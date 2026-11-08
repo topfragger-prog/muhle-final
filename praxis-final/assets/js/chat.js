@@ -43,7 +43,7 @@
         '<form class="hc-form" novalidate>' +
           '<label class="hc-label" for="hc-input">Ihre Nachricht</label>' +
           '<div class="hc-row">' +
-            '<textarea id="hc-input" rows="2" maxlength="' + MAX_LEN + '" aria-describedby="hc-hint hc-err"></textarea>' +
+            '<textarea id="hc-input" name="nachricht" autocomplete="off" rows="2" maxlength="' + MAX_LEN + '" aria-describedby="hc-hint hc-err"></textarea>' +
             '<button class="btn hc-send" type="submit"><span>Senden</span></button>' +
           '</div>' +
           '<p class="hc-hint" id="hc-hint">Enter sendet, Umschalt + Enter macht eine neue Zeile.</p>' +

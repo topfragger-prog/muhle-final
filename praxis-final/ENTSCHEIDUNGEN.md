@@ -36,7 +36,6 @@ Offene Punkte, die ohne Rückfrage entschieden wurden: was, warum, welche Altern
 | I3 | „Vor Veröffentlichung bestätigen“ nur als HTML-Kommentar `<!-- BESTÄTIGEN: … -->` + `OFFENE-PUNKTE.md` | Auftrag | sichtbarer Kasten (alter Fehler) |
 | I4 | Schweizer „ss“ aus praxis-neu in „ß“ korrigiert | deutsche Rechtschreibung | übernehmen |
 
-(Wird in den folgenden Phasen fortgesetzt.)
 
 ## Chatbot und Backend (Phase 7)
 
@@ -87,3 +86,17 @@ Offene Punkte, die ohne Rückfrage entschieden wurden: was, warum, welche Altern
 - `practice-context.ts` bereinigen: zwei verirrte Zeichenfolgen `"]` (Öffentliche Verkehrsmittel, Termin absagen), Tippfehler „abgeholt abhol bereit“, doppeltes `@Injectable()` in `chat.service.ts`.
 - **HWG-Abgleich des Bot-Wissens mit der Website**: Der Prompt nennt „Detox & F.X. Mayr-Kur“, „Darmsanierung & Colon-Hydro-Therapie“, „Biologische Krebstherapie“, „Regulation & Ausleitung“. Die Website verwendet bewusst „Ernährungs- & Mayr-Medizin“ und „Begleitende integrative Onkologie“ und vermeidet „Entgiftung/Darmsanierung“ als Wirkversprechen. Der Bot gibt die Begriffe sonst unverändert weiter. Ebenso: „offizielle Gelbfieberimpfstelle“ erst nach Nachweis.
 - SMTP bleibt Platzhalter, bis Anbieter und Zugang feststehen.
+
+## Prüfung und Abschluss (Phase 8)
+
+| # | Entscheidung | Warum | Alternative |
+|---|---|---|---|
+| P1 | `npx impeccable detect .` durch den mitgelieferten Detektor des installierten Skills ersetzt (`.claude/skills/impeccable/scripts/impeccable detect .`) | Der `npx --yes`-Download eines Pakets wurde in dieser Umgebung von der Berechtigungsprüfung abgelehnt; der Skill bringt denselben Detektor mit | Freigabe für `npx` erteilen und erneut laufen lassen |
+| P2 | Zusätzlich gerenderter Scan je Seite (`detect http://127.0.0.1:4173/<seite>`) | Der Ordner-Scan arbeitet statisch, kennt kein Layout; der Skill empfiehlt den gerenderten Scan | nur statisch |
+| P3 | `.wrap` mit festen Innenabständen (1,25 / 2 / 3 rem) statt `width: calc(...)`, Abschnittsabstände in Stufen (2,6 / 3,6 / 4,8 rem) statt `clamp()` | identisches Layout; der statische Scan konnte `calc()`/`var()` nicht auflösen und meldete 92 Scheintreffer „cramped-padding“ | Treffer pauschal ignorieren |
+| P4 | Drei begründete Detektor-Ausnahmen in `.impeccable/config.json`: `cream-palette` (Auftrag: warme Neutraltöne), `low-contrast` und `buried-raster` nur für `index.html` (Text über Video bzw. ausgeblendeter Modus 2) | gerenderte Pixel-Scans bestätigen ausreichenden Kontrast | Palette kühler/weißer machen (widerspricht dem Auftrag) |
+| P5 | Rechtsseiten-Spalte 38rem (≈ 66 Zeichen in Jost) statt 68ch | `68ch` ergab mit Jost > 80 Zeichen je Zeile (Detektor „line-length“), Auftrag: ~66–70 Zeichen | 68ch |
+| P6 | H1 der Onkologie-Seite „Integrative Onkologie in Baden-Baden“ (Navigation/Titel bleiben „Begleitende integrative Onkologie“) | „Begleitende integrative Onkologie in Baden-Baden“ lief auf vier Zeilen (Regel: höchstens drei) | kleinere Schrift |
+| P7 | Hero-Video wird bei `prefers-reduced-motion: reduce` per CSS ausgeblendet (Standbild liegt darunter), auch ohne JavaScript; Pause-Knopf dann aus | web-design-guidelines: stumme Schleifen müssen bei reduzierter Bewegung stehen | nur per JS pausieren |
+| P8 | Browsertests als Node-Skript `_pruefung/browsertest.cjs` (Muster aus webapp-testing) | Python-Playwright nicht installiert | Python-Playwright nachinstallieren |
+| P9 | `robots.txt` sperrt `/_build/` und `/_pruefung/`; README rät, beide nicht hochzuladen | interne Dateien | – |

@@ -64,7 +64,7 @@ def main():
                     % (loc, meta.get("freq", "monthly"), meta.get("prio", "0.7")))
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s\n</urlset>\n' % "\n".join(urls))
-    write("robots.txt", "User-agent: *\nAllow: /\nDisallow: /_build/\n\nSitemap: %s/sitemap.xml\n" % C.DOMAIN)
+    write("robots.txt", "User-agent: *\nAllow: /\nDisallow: /_build/\nDisallow: /_pruefung/\n\nSitemap: %s/sitemap.xml\n" % C.DOMAIN)
 
     # assets/BILDER.md
     rows = []

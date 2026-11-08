@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-08T13:50:50.109Z",
+        "reason": "Hero-Text liegt auf Video mit Tannengrün-Schleier; statischer Scan kennt den Hintergrund nicht (#ffffff angenommen). Gerenderter Pixel-Scan: keine Kontrastbefunde, berechnet >= 6,1:1."
+      },
+      {
+        "rule": "buried-raster",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-08T13:50:50.125Z",
+        "reason": "Standbild von Hero-Modus 2 ist absichtlich ausgeblendet (opacity 0), bis der Modus gewählt wird."
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "*.html"
+        ],
+        "createdAt": "2026-11-08T13:52:37.008Z",
+        "reason": "Vom Auftrag verlangt: warme Neutraltöne, kein reines Weiß (Kalkstein #F4F2ED, Palette V2 Kurpark)."
+      }
+    ]
+  }
+}

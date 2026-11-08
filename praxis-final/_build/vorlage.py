@@ -227,7 +227,7 @@ def header(slug):
     return """<a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <header class="head" data-head>
   <div class="wrap head-in">
-    <a class="brand" href="index.html" aria-label="Dr. Hildegard Muhle, zur Startseite">%s%s</a>
+    <a class="brand" translate="no" href="index.html" aria-label="Dr. Hildegard Muhle, zur Startseite">%s%s</a>
     <nav class="nav" aria-label="Hauptnavigation"><ul>%s</ul></nav>
     <div class="head-act">
       %s
@@ -268,7 +268,7 @@ def footer():
     return """<footer class="foot" data-foot>
   <div class="wrap">
     <div class="foot-top">
-      <a class="brand brand-foot" href="index.html" aria-label="Dr. Hildegard Muhle, zur Startseite">%s</a>
+      <a class="brand brand-foot" translate="no" href="index.html" aria-label="Dr. Hildegard Muhle, zur Startseite">%s</a>
       <p class="foot-claim">Privatpraxis für Funktionelle Medizin und Longevity in Baden-Baden.</p>
     </div>
     <div class="foot-grid">
@@ -375,7 +375,7 @@ def page(slug, title, desc, body, crumbs=None, faqs=None, extra_ld=None, body_cl
 <meta property="og:url" content="%s">
 <meta property="og:image" content="%s/%s">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#22332B">
+<meta name="theme-color" content="#F4F2ED">
 <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/bodoni-moda-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/jost-var.woff2" as="font" type="font/woff2" crossorigin>

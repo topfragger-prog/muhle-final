@@ -680,7 +680,7 @@ SERVICES = [
         keywords="integrative Onkologie Baden-Baden, komplementäre Krebsmedizin, Misteltherapie, "
                  "Begleitung Krebstherapie",
         eyebrow="Ergänzende Begleitung",
-        h1="Begleitende integrative Onkologie in Baden-Baden",
+        h1="Integrative Onkologie in Baden-Baden",
         lede="Ergänzende Begleitung nimmt Beschwerden und Lebensqualität in den Blick. Sie ist nie eine Alternative zur onkologischen Behandlung.",
         intro=[
             ("Was bedeutet ergänzende Begleitung?",

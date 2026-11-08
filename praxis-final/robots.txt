@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /_build/
+Disallow: /_pruefung/
 
 Sitemap: https://www.drmuhle.com/sitemap.xml

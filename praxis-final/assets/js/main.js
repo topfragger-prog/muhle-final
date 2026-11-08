@@ -66,7 +66,7 @@
       });
       if (pauseBtn) {
         var hasVideo = !!activeVideo();
-        pauseBtn.hidden = !hasVideo;
+        pauseBtn.hidden = !hasVideo || reduce.matches;
         pauseBtn.setAttribute('aria-pressed', String(paused));
         pauseBtn.querySelector('span').textContent = paused ? 'Video abspielen' : 'Video anhalten';
         pauseBtn.querySelector('.i-pause').style.display = paused ? 'none' : '';

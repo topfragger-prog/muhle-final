@@ -63,7 +63,8 @@ def hero():
                          'bis das Video geliefert ist.<code>assets/video/%s.mp4</code></p>' % ("" if i == 0 else " hidden", label, vid))
         if len(hints) < i + 1:
             hints.append('<span data-mode-ph hidden></span>')
-        panes.append('<div class="hero-mode%s" id="hero-pane-%d">%s</div>' % (" is-on" if i == 0 else "", i + 1, media))
+        panes.append('<div class="hero-mode%s" id="hero-pane-%d" style="background-image:url(assets/img/%s.jpg)">%s</div>'
+                     % (" is-on" if i == 0 else "", i + 1, still, media))
         tabs.append('<button type="button" role="tab" id="hero-tab-%d" aria-selected="%s" aria-controls="hero-panel"%s>%s</button>'
                     % (i + 1, "true" if i == 0 else "false", "" if i == 0 else ' tabindex="-1"', label))
         titles.append('<span data-mode-title%s>%s<span class="l2">%s</span></span>'

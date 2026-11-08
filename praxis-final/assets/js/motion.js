@@ -145,7 +145,7 @@
         for (var i = 1; i < pts.length; i++) {
           var p0 = pts[i - 1], p1 = pts[i];
           var horizontal = Math.abs(p1[0] - p0[0]) > Math.abs(p1[1] - p0[1]);
-          var lift = horizontal ? -46 : 0, side = horizontal ? 0 : 40;
+          var lift = horizontal ? -26 : 0, side = horizontal ? 0 : -26;
           d += ' C' + (p0[0] + (p1[0] - p0[0]) * .35 + side) + ' ' + (p0[1] + lift + (p1[1] - p0[1]) * .1) + ' ' +
                (p0[0] + (p1[0] - p0[0]) * .65 + side) + ' ' + (p1[1] + lift - (p1[1] - p0[1]) * .1) + ' ' + p1[0] + ' ' + p1[1];
         }

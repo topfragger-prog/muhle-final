@@ -53,3 +53,22 @@ Gesucht: hilft, wirkt gegen, heilt/Heilung, Entgiftung, Darmsanierung, Immunsyst
 ### impeccable audit (Score, alle Phase-4-Seiten)
 
 Accessibility 4 · Performance 4 · Theming 4 · Responsive 4 · Implementation Integrity 3 (viele Bildplätze noch Platzhalter, bewusst) – **19/20**.
+
+## Phase 5 – Über mich, Team, Kontakt, Flugmedizin
+
+### impeccable detect + copy-lint
+
+Alle vier Seiten: nur `cream-palette` (begründet); copy-lint 0 FAIL, 0 WARN.
+
+### impeccable animate (Flugmedizin)
+
+- Fokusmoment: Kondensstreifen zeichnet sich (`stroke-dashoffset`), Flugzeug folgt per MotionPath dem Bogen (2,2 s, einmal).
+- Ablauf: Flugzeug zieht beim Scrollen über drei Wegpunkte (ScrollTrigger `scrub: .6`). Lauf 1: Linie lief hinter den Karten → Wegpunkte in eigenen Streifen über den Karten (Desktop) bzw. links daneben (Mobil) verlegt; Bogenhöhe reduziert.
+- Wolkenlinien mit sehr leichter Parallaxe (yPercent −8 bis −16).
+- Boarding-Pass-Karten: Lauf 1 Überlauf 115 px (3 Spalten in schmaler Spalte) → gestapelt, Abriss rechts mit Perforation; untere Kerbe wurde von späterer Regel überschrieben → Reihenfolge korrigiert.
+- Reduced Motion geprüft: kein Intro, Linie vollständig gezeichnet, Flugzeug am Ziel, Routenflugzeug aus, H1 sofort sichtbar, kein Bild verdeckt.
+
+### impeccable adapt (320 / 390 / 768 px, Skript)
+
+- Lauf 1: kein Überlauf; Klickflächen < 44 px: Fußlinks (32 px), Quellenlinks (23 px), „In Google Maps öffnen“ (31 px).
+- Lauf 2 nach Korrektur: **0 Klickflächen unter 44 px**, kein Überlauf auf allen Seiten.

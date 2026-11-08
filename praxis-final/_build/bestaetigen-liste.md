@@ -10,3 +10,6 @@ Diese Angaben stehen auf der Website **nur als HTML-Kommentar** `<!-- VOR VERÖF
 - **osteopathie.html** – Osteopathie: Diplom DAAO und Angebot Kinderosteopathie anhand aktueller Nachweise
 - **akupunktur-tcm.html** – Akupunktur: B-Diplom der DÄGfA anhand eines aktuellen Nachweises
 - **integrative-onkologie.html** – Integrative Onkologie: Qualifikationen, Kooperationen und tatsächlich angebotene begleitende Leistungen
+- **ueber-mich.html** – Werdegang (Stationen, Funktionen, Zeiträume) und alle Qualifikationen: Facharzt Allgemeinmedizin, Zusatzbezeichnungen, DAAO-Diplom, Kinderosteopathie, DÄGfA-B-Diplom
+- **team.html** – Team: Namen, Funktionen und Fotos der drei Mitarbeiterinnen; Einverständnis zur Veröffentlichung
+- **flugmedizin.html** – Flugmedizin: AME-Anerkennung beim LBA (Nummer, Umfang), untersuchte Klassen (1, 2, LAPL, Kabinenpersonal), Stand der drei Formulare, Angebot Reisemedizin und offizielle Gelbfieberimpfstelle

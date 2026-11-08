@@ -12,9 +12,9 @@ SYSTEME = [
     ("Energie", "Zellstoffwechsel, Belastbarkeit, Erschöpfung",
      "Anhaltende Erschöpfung ist ein Symptom, keine Diagnose."),
     ("Abwehr & Entzündung", "Immunsystem, stille Entzündung, Allergie",
-     "Entzündung ist eine sinnvolle Reaktion — bis sie bleibt."),
+     "Entzündung ist eine sinnvolle Reaktion, bis sie bleibt."),
     ("Biotransformation", "Leber, Nieren, Ausscheidung, Umwelt",
-     "Der Körper entgiftet selbst. Die Frage ist, was ihn dabei stört."),
+     "Leber und Nieren verarbeiten und scheiden selbst aus. Die Frage ist, was sie dabei stört."),
     ("Kommunikation", "Hormone, Botenstoffe, Regelkreise",
      "Hormone wirken in Regelkreisen, nie als Einzelwert."),
     ("Transport", "Herz, Kreislauf, Gefäße, Lymphe",
@@ -40,7 +40,7 @@ PRINZIPIEN = [
 # --------------------------------------------------------------------------- #
 ABLAUF = [
     ("Erstgespräch",
-     "Verlauf, Vorgeschichte, Medikamente und vorhandene Befunde — ausführlich und in Ruhe.",
+     "Verlauf, Vorgeschichte, Medikamente und vorhandene Befunde, ausführlich und in Ruhe.",
      ["Zeitachse", "Vorbefunde", "Medikamente", "Ziele"]),
     ("Untersuchung und Diagnostik",
      "Untersuchung nach Beschwerdebild, Labor und weitere Abklärung nur mit klarer Fragestellung.",
@@ -49,7 +49,7 @@ ABLAUF = [
      "Was die Ergebnisse zeigen, was sie nicht zeigen und wie sicher die Aussage ist.",
      ["Befunde im Kontext", "Offene Fragen"]),
     ("Behandlungsplan",
-     "Wenige, überprüfbare Schritte — mit Nutzen, Risiken und Alternativen vorab besprochen.",
+     "Wenige, überprüfbare Schritte, mit Nutzen, Risiken und Alternativen vorab besprochen.",
      ["Klare Schritte", "Nutzen-Risiko", "Alltagstauglich"]),
     ("Verlauf",
      "Wirkung und Ziel werden regelmäßig neu bewertet, notfalls auch die Diagnose.",
@@ -67,10 +67,10 @@ SERVICES = [
         short="Assimilation",
         photo="mayr",
         photo2="ernaehrung",
-        card="Ernährung, Verdauung und Mikrobiom als eigenes System — ärztlich begleitet, ohne Entgiftungsversprechen.",
+        card="Ernährung, Verdauung und Mikrobiom als eigenes System: ärztlich begleitet, ohne Entgiftungsversprechen.",
         subtitle="Ernährung und Verdauung",
         title="Ernährungs- & Mayr-Medizin in Baden-Baden | Dr. Muhle",
-        desc="Ärztlich begleitete Ernährungs- und F.X. Mayr-Medizin in Baden-Baden: Verdauung, Mikrobiom und Nährstoffe funktionell einordnen — ohne Detox-Versprechen.",
+        desc="Ärztlich begleitete Ernährungs- und F.X. Mayr-Medizin in Baden-Baden: Verdauung, Mikrobiom und Nährstoffe funktionell einordnen, ohne Detox-Versprechen.",
         keywords="Ernährungsmedizin Baden-Baden, F.X. Mayr Kur, funktionelle Medizin Darm, "
                  "Mikrobiom, Ernährungstherapie Privatpraxis",
         eyebrow="Ernährung & Verdauung",
@@ -81,7 +81,7 @@ SERVICES = [
              "Funktionelle Medizin betrachtet die Verdauung als Kette: Essverhalten, "
              "Kauen, Magensäure, Enzyme, Gallefluss, Schleimhaut, Mikrobiom und "
              "Ausscheidung. Störungen an einer Stelle können sich weiter oben oder "
-             "weiter unten bemerkbar machen. Diese Betrachtung ersetzt keine Diagnose — "
+             "weiter unten bemerkbar machen. Diese Betrachtung ersetzt keine Diagnose, "
              "sie hilft, gezielter zu fragen, welche Abklärung sinnvoll ist."),
             ("Was bedeutet „Detox“?",
              "„Detox“ ist kein einheitlich definierter medizinischer Behandlungsbegriff. "
@@ -204,7 +204,7 @@ SERVICES = [
                  "Schilddrüse, funktionelle Medizin Hormone",
         eyebrow="Hormone & Stoffwechsel",
         h1="Hormon- und Stoffwechselmedizin in Baden-Baden",
-        lede="Hormone werden im Zusammenhang beurteilt — mit Beschwerden, Lebensphase und Risiken. „Bioidentisch“ sagt nichts über Notwendigkeit oder Sicherheit.",
+        lede="Hormone werden im Zusammenhang beurteilt: mit Beschwerden, Lebensphase und Risiken. „Bioidentisch“ sagt nichts über Notwendigkeit oder Sicherheit.",
         intro=[
             ("Regelkreise statt Einzelwerte",
              "Schilddrüse, Nebenniere, Geschlechtshormone, Insulin und Stoffwechsel stehen "
@@ -345,7 +345,7 @@ SERVICES = [
              "und persönliche Ziele."),
             ("Was der funktionelle Blick ergänzt",
              "Zusätzlich betrachtet werden Schlafqualität, Bewegungsmuster, Ernährung, "
-             "Stoffwechsel- und Entzündungsbefunde sowie Medikamentenwirkungen — soweit sie "
+             "Stoffwechsel- und Entzündungsbefunde sowie Medikamentenwirkungen, soweit sie "
              "für das konkrete Beschwerdebild überprüfbar relevant sind. Nicht jeder Baustein "
              "ist für jede Person sinnvoll."),
         ],
@@ -558,7 +558,7 @@ SERVICES = [
         short="Regulation",
         photo="akupunktur",
         photo2="kraeuter",
-        card="Ein ärztlich eingeordnetes ergänzendes Verfahren — mit offen benannten Grenzen.",
+        card="Ein ärztlich eingeordnetes ergänzendes Verfahren mit offen benannten Grenzen.",
         subtitle="Akupunktur ärztlich",
         title="Akupunktur & TCM in Baden-Baden | Privatpraxis Dr. Muhle",
         desc="Ärztliche Akupunktur und TCM in Baden-Baden als ergänzendes Verfahren: Ablauf, Anwendungsbereiche, Risiken und die wissenschaftliche Einordnung.",
@@ -577,7 +577,7 @@ SERVICES = [
              "wissenschaftlich bestätigten anatomischen Strukturen."),
             ("Einordnung in die funktionelle Medizin",
              "Akupunktur wird hier nicht als eigenständiges Erklärungsmodell verwendet, sondern als ein "
-             "mögliches ergänzendes Verfahren innerhalb eines ärztlich begründeten Behandlungsplans — "
+             "mögliches ergänzendes Verfahren innerhalb eines ärztlich begründeten Behandlungsplans: "
              "erst nach Diagnostik, nie an ihrer Stelle."),
         ],
         confirm="Die bestehende Praxisangabe „B-Diplom der DÄGfA“ muss anhand eines aktuellen Nachweises "
@@ -676,7 +676,7 @@ SERVICES = [
         card="Ergänzende Begleitung während und nach einer Krebserkrankung, abgestimmt mit der Onkologie.",
         subtitle="Begleitung in der Onkologie",
         title="Integrative Onkologie in Baden-Baden | Dr. Muhle",
-        desc="Ergänzende ärztliche Begleitung bei Krebs in Baden-Baden: Lebensqualität, Ernährung und Sicherheitsprüfung — stets abgestimmt mit dem onkologischen Team.",
+        desc="Ergänzende ärztliche Begleitung bei Krebs in Baden-Baden: Lebensqualität, Ernährung und Sicherheitsprüfung, stets abgestimmt mit dem onkologischen Team.",
         keywords="integrative Onkologie Baden-Baden, komplementäre Krebsmedizin, Misteltherapie, "
                  "Begleitung Krebstherapie",
         eyebrow="Ergänzende Begleitung",
@@ -695,7 +695,7 @@ SERVICES = [
              "oder bessere Überlebenschancen werden hier keine Versprechen gemacht."),
             ("Der funktionelle Beitrag",
              "Ernährungszustand, Kraft, Schlaf, Verdauung und Belastbarkeit lassen sich strukturiert "
-             "erfassen und begleiten. Diese Ziele betreffen unterstützende Versorgung und Lebensqualität — "
+             "erfassen und begleiten. Diese Ziele betreffen unterstützende Versorgung und Lebensqualität; "
              "sie erlauben keine Aussage über Tumorwachstum, Heilung oder Überlebenszeit."),
         ],
         confirm="Die Kartenbezeichnung, Qualifikationen, Kooperationen und tatsächlich angebotenen "
@@ -954,7 +954,7 @@ SPEKTRUM = [
 #  FAQ (Startseite / Ansatz)
 # --------------------------------------------------------------------------- #
 FAQ_HOME = [
-    ("Was ist funktionelle Medizin — und was ist sie nicht?",
+    ("Was ist funktionelle Medizin, und was ist sie nicht?",
      "<p>Funktionelle Medizin ist ein systemorientierter Arbeitsansatz: Beschwerden werden nicht nur "
      "einem Organ zugeordnet, sondern im Zusammenspiel von Ernährung, Verdauung, Hormonen, "
      "Stoffwechsel, Entzündung, Schlaf, Bewegung und Belastung betrachtet.</p>"
@@ -996,7 +996,7 @@ LONGEVITY_SAEULEN = [
     ("Stress und Psyche", "Belastung",
      "Chronische Belastung verändert Verlauf und Behandelbarkeit vieler Beschwerden."),
     ("Prävention und Früherkennung", "Vorsorge",
-     "Die wirksamsten Maßnahmen sind seit Jahrzehnten bekannt — sie kommen zuerst."),
+     "Die wirksamsten Maßnahmen sind seit Jahrzehnten bekannt. Sie kommen zuerst."),
     ("Umwelt und Alltag", "Exposition",
      "Arbeitsplatz, Wohnumfeld und Bewegungsmuster gehören zur Vorgeschichte."),
     ("Beziehungen und Sinn", "Soziale Faktoren",
@@ -1005,7 +1005,7 @@ LONGEVITY_SAEULEN = [
 
 LONGEVITY_MESSEN = [
     ("Kardiometabolisches Risiko",
-     "Blutdruck, Lipide, Blutzucker, Nieren- und Leberwerte, Blutbild — die belastbarste Datengrundlage."),
+     "Blutdruck, Lipide, Blutzucker, Nieren- und Leberwerte, Blutbild: die belastbarste Datengrundlage."),
     ("Körperzusammensetzung und Funktion",
      "Gewichtsverlauf, Kraft und Belastbarkeit sagen oft mehr aus als ein einzelner Laborwert."),
     ("Entzündung und Mikronährstoffe",
@@ -1027,13 +1027,13 @@ LONGEVITY_NICHT = [
 
 FAQ_LONGEVITY = [
     ("Was bedeutet Longevity in der Medizin?",
-     "<p>Longevity-Medizin richtet den Blick auf die Gesundheitsspanne — also auf die Jahre, "
-     "die man funktionsfähig und selbstbestimmt verbringt — und nicht allein auf die "
+     "<p>Longevity-Medizin richtet den Blick auf die Gesundheitsspanne, also auf die Jahre, "
+     "die man funktionsfähig und selbstbestimmt verbringt, und nicht allein auf die "
      "Lebensdauer. Praktisch bedeutet das: Risikofaktoren früh erkennen, Funktion erhalten "
      "und Prävention konsequent umsetzen.</p>"),
     ("Kann eine Longevity-Sprechstunde mein Leben verlängern?",
-     "<p>Eine solche Zusage wäre unseriös. Für einzelne Maßnahmen — etwa Blutdruck- und "
-     "Lipidkontrolle, Nikotinverzicht, körperliche Aktivität und Krebsfrüherkennung — gibt es "
+     "<p>Eine solche Zusage wäre unseriös. Für einzelne Maßnahmen (etwa Blutdruck- und "
+     "Lipidkontrolle, Nikotinverzicht, körperliche Aktivität und Krebsfrüherkennung) gibt es "
      "belastbare Daten auf Bevölkerungsebene. Ein individueller Verlauf lässt sich daraus "
      "nicht vorhersagen.</p>"),
     ("Wird mein biologisches Alter bestimmt?",

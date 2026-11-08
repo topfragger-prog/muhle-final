@@ -160,6 +160,8 @@ def img(key, ratio="r-43", cls="", eager=False, sizes="(min-width: 64rem) 50vw, 
     USED.setdefault(key, [])
     if _state["page"] not in USED[key]:
         USED[key].append(_state["page"])
+    elif _state["page"] not in ("404.html",):
+        print("  Hinweis: Bild %s doppelt auf %s" % (key, _state["page"]))
     rv = ""
     if reveal:
         rv = ' data-reveal="%s"' % _REVEALS[_state["rv"] % len(_REVEALS)]

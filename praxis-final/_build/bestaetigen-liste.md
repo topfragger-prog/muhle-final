@@ -3,3 +3,10 @@
 Diese Angaben stehen auf der Website **nur als HTML-Kommentar** `<!-- VOR VERÖFFENTLICHUNG BESTÄTIGEN: … -->`. Vor dem Livegang prüfen.
 
 - **index.html** – Qualifikationszeile: Facharzt Allgemeinmedizin, Zusatzbezeichnungen Naturheilverfahren, Akupunktur (DÄGfA-B-Diplom), Chirotherapie, Sportmedizin sowie Osteopathie (Diplom DAAO) anhand aktueller Urkunden bestätigen
+- **leistungen.html** – Leistungsspektrum (u. a. Colon-Hydro-Therapie, Eigenbluttherapie, Ozon- und Sauerstofftherapie, Homöopathie, Hochdosis-Vitamine, Misteltherapie, Neuraltherapie) als tatsächliches Praxisangebot; Reise-/Flugmedizin und Gelbfieberimpfstelle
+- **ernaehrungsmedizin.html** – Mayr-Angebot: konkrete Bestandteile, Zielgruppe, Diagnostik, Dauer, Vorbereitung und Nachsorge
+- **hormonmedizin.html** – Hormonmedizin: Indikationen, verwendete zugelassene Präparate oder Rezepturen, Laborstrategie und Verlaufskontrollen
+- **schmerzmedizin.html** – Schmerzmedizin: verfügbare Bausteine, Kooperationen und Überweisungswege
+- **osteopathie.html** – Osteopathie: Diplom DAAO und Angebot Kinderosteopathie anhand aktueller Nachweise
+- **akupunktur-tcm.html** – Akupunktur: B-Diplom der DÄGfA anhand eines aktuellen Nachweises
+- **integrative-onkologie.html** – Integrative Onkologie: Qualifikationen, Kooperationen und tatsächlich angebotene begleitende Leistungen

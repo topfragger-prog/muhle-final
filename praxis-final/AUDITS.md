@@ -31,3 +31,25 @@ Protokoll aller Prüfläufe (impeccable, web-design-guidelines, Browsertests).
 - Tab 1 = „Zum Inhalt springen“; Kopf wird beim Scrollen hell mit Haarlinie; Modus 2 zeigt Standbild + Platzhalter-Hinweis, Pause-Knopf blendet sich aus.
 - Bindestrich-Haarlinie der Bodoni („Baden Baden“) behoben: Striche kommen per `unicode-range` aus Jost.
 - Bildkapitel variiert: Quer, Hoch, Quer, Hoch, ganzflächiges Band, 4:3.
+
+## Phase 4 – Ansatz, Longevity, Leistungen, sechs Schwerpunkte
+
+### impeccable detect je Seite (gerendert)
+
+| Seite | Lauf 1 | Maßnahme | Lauf 2 |
+|---|---|---|---|
+| funktionelle-medizin, longevity, osteopathie, akupunktur-tcm | nur cream-palette | – | nur cream-palette |
+| leistungen, ernaehrungsmedizin, hormonmedizin, schmerzmedizin, integrative-onkologie | line-length ~94 Zeichen (Medizinischer Hinweis) | Maß auf 62ch, Hinweis begrenzt | nur cream-palette |
+
+### design-taste-frontend `copy-lint` (kind: service)
+
+- Lauf 1: funktionelle-medizin 4, longevity 6 Gedankenstriche über Budget (2) → in `data.py` durch Komma, Doppelpunkt, Klammer ersetzt.
+- Lauf 2: alle Seiten **0 FAIL, 0 WARN**.
+
+### HWG-Scan (Skript über alle Seiten)
+
+Gesucht: hilft, wirkt gegen, heilt/Heilung, Entgiftung, Darmsanierung, Immunsystem, Erfolgsquote, garantiert, Detox, Anti-Aging, Verjüngung, Vorher/Nachher, Dank. Alle Treffer stehen in verneinenden oder abgrenzenden Sätzen („… kann nicht garantiert werden“, „Der Begriff „Darmsanierung“ ist medizinisch nicht einheitlich definiert“). Geändert: „Der Körper entgiftet selbst“ → „Leber und Nieren verarbeiten und scheiden selbst aus“. Interne Sätze („Die medizinischen Inhalte müssen vor der Veröffentlichung … freigegeben werden“, „fachlich zu prüfende Sammelbezeichnung“, Gelbfieber-Nachweis) aus dem sichtbaren Text entfernt und als HTML-Kommentar geführt.
+
+### impeccable audit (Score, alle Phase-4-Seiten)
+
+Accessibility 4 · Performance 4 · Theming 4 · Responsive 4 · Implementation Integrity 3 (viele Bildplätze noch Platzhalter, bewusst) – **19/20**.

@@ -13,3 +13,5 @@ Diese Angaben stehen auf der Website **nur als HTML-Kommentar** `<!-- VOR VERÖF
 - **ueber-mich.html** – Werdegang (Stationen, Funktionen, Zeiträume) und alle Qualifikationen: Facharzt Allgemeinmedizin, Zusatzbezeichnungen, DAAO-Diplom, Kinderosteopathie, DÄGfA-B-Diplom
 - **team.html** – Team: Namen, Funktionen und Fotos der drei Mitarbeiterinnen; Einverständnis zur Veröffentlichung
 - **flugmedizin.html** – Flugmedizin: AME-Anerkennung beim LBA (Nummer, Umfang), untersuchte Klassen (1, 2, LAPL, Kabinenpersonal), Stand der drei Formulare, Angebot Reisemedizin und offizielle Gelbfieberimpfstelle
+- **impressum.html** – Impressum: Approbationsland, offizielle Kammerbezeichnung (ggf. Bezirksärztekammer Nordbaden, Sitz Karlsruhe) und Anschrift, Aufsichtsbehörde, Berufshaftpflicht, USt-IdNr., Bildnachweise, Erklärung zur Verbraucherstreitbeilegung
+- **datenschutz.html** – Datenschutz: Hoster und AVV, Logfile-Löschfrist, Datenschutzbeauftragte Person, Backend-Hosting, Anthropic-Vertragspartner und AVV, Drittlandgrundlage, Löschfristen Chat, SMTP-Anbieter, Terminbuchung, Anschrift der Aufsichtsbehörde, Stand

@@ -507,6 +507,12 @@ a:hover .fig img, .fig-link:hover img { transform: scale(1.025); }
 .legal p, .legal ul { color: var(--ink); }
 .legal p + p, .legal ul + p, .legal p + ul { margin-top: .8rem; }
 .legal ul { padding-left: 1.2rem; }
+.legal-hero { padding-bottom: 0; }
+.legal-hero .h1 { max-width: none; }
+.legal-hero .lede { margin-top: 1rem; }
+.legal-hero .legal-note { margin-top: 1.5rem; }
+.legal code { font-size: .95em; color: var(--brass-ink); }
+.nf-links { width: 100%; max-width: 32rem; }
 .legal-note { font-size: var(--fs-small); color: var(--ink-2); border-left: 1px solid var(--brass); padding-left: 1rem; max-width: 60ch; }
 
 /* ---------- Team ---------- */

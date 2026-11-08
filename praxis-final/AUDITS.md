@@ -72,3 +72,11 @@ Alle vier Seiten: nur `cream-palette` (begründet); copy-lint 0 FAIL, 0 WARN.
 
 - Lauf 1: kein Überlauf; Klickflächen < 44 px: Fußlinks (32 px), Quellenlinks (23 px), „In Google Maps öffnen“ (31 px).
 - Lauf 2 nach Korrektur: **0 Klickflächen unter 44 px**, kein Überlauf auf allen Seiten.
+
+## Phase 6 – Rechtsseiten, 404, Sitemap, robots, strukturierte Daten
+
+- Impressum nach § 5 DDG mit ärztlichen Angaben; Datenschutz mit Hosting, Sitzungsspeicher, Chatbot (Anthropic als Auftragsverarbeiter), Google Maps (Zwei-Klick), Terminbuchung; Haftungsausschluss mit medizinischem Hinweis. Alle offenen Angaben als `【…】`, Vorlagen-Hinweis auf jeder Rechtsseite, nirgends „rechtssicher“.
+- copy-lint: Impressum, Datenschutz, Haftungsausschluss, 404 – 0 FAIL, 0 WARN.
+- SEO-Skript: alle Titel < 65 Zeichen (43–60), alle Beschreibungen 110–175 Zeichen (137–168); Canonical auf allen indexierten Seiten aus `config.DOMAIN`; Team und 404 `noindex`, nicht in der Sitemap.
+- JSON-LD je Seite: `MedicalClinic`+`Physician` (Praxis), `WebSite`, `MedicalWebPage`/`WebPage`, `BreadcrumbList`; `FAQPage` auf allen Seiten mit Fragen; `Physician` (Ärztin) auf Über mich. Geo-Koordinaten bewusst weggelassen, bis geprüft.
+- 404 mit `<base href="/">`, damit Pfade auch unter tieferen Adressen auflösen.

@@ -336,7 +336,7 @@ def org_ld():
 
 
 def page(slug, title, desc, body, crumbs=None, faqs=None, extra_ld=None, body_cls="", noindex=False,
-         og_img="assets/img/stadt.jpg"):
+         og_img="assets/img/stadt.jpg", base=None):
     assert len(title) < 65, "Titel zu lang: %s (%d)" % (title, len(title))
     assert 110 <= len(desc) <= 175, "Beschreibung %d Zeichen: %s" % (len(desc), slug)
     url = C.DOMAIN + "/" + ("" if slug == "index.html" else slug)
@@ -363,7 +363,7 @@ def page(slug, title, desc, body, crumbs=None, faqs=None, extra_ld=None, body_cl
 <html lang="de" data-palette="%s">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+%s<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%s</title>
 <meta name="description" content="%s">
 <meta name="robots" content="%s">
@@ -382,7 +382,7 @@ def page(slug, title, desc, body, crumbs=None, faqs=None, extra_ld=None, body_cl
 <link rel="stylesheet" href="assets/css/main.css">
 <script>(function(d){var h=d.documentElement;h.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('hm-intro')){h.classList.add('has-intro');sessionStorage.setItem('hm-intro','1')}}catch(e){}})(document)</script>
 <script type="application/ld+json">%s</script>
-</head>""" % (C.PALETTE, esc(title), esc(desc), robots, canonical, esc(P["praxis"]), esc(title), esc(desc),
+</head>""" % (C.PALETTE, ('<base href="%s">\n' % base) if base else "", esc(title), esc(desc), robots, canonical, esc(P["praxis"]), esc(title), esc(desc),
                url, C.DOMAIN, og_img, ld.replace("</", "<\\/"))
     scripts = """<script src="assets/js/config.js"></script>
 <script src="assets/vendor/gsap.min.js" defer></script>

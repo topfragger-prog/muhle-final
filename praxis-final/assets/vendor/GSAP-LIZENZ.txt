@@ -1,0 +1,3 @@
+GSAP 3.13.0 (gsap.min.js, ScrollTrigger.min.js, MotionPathPlugin.min.js, SplitText.min.js)
+Copyright GreenSock / Webflow. Standard "no charge" license: https://gsap.com/standard-license
+Lokal ausgeliefert aus dem npm-Paket gsap@3.13.0 - kein CDN, keine externe Verbindung.

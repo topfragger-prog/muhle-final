@@ -37,3 +37,53 @@ Offene Punkte, die ohne Rückfrage entschieden wurden: was, warum, welche Altern
 | I4 | Schweizer „ss“ aus praxis-neu in „ß“ korrigiert | deutsche Rechtschreibung | übernehmen |
 
 (Wird in den folgenden Phasen fortgesetzt.)
+
+## Chatbot und Backend (Phase 7)
+
+| # | Entscheidung | Warum | Alternative |
+|---|---|---|---|
+| B1 | Widget-Skript und -Stil werden erst beim ersten Klick geladen (`assets/js/chat.js`, `assets/css/chat.css`, eigene Domain) | Auftrag: ohne Klick nichts laden, keine Verbindung | Widget immer laden, nur Verbindung verzögern |
+| B2 | Zustimmung per Checkbox + „Assistent starten“; gilt nur für die aktuelle Seite (nicht gespeichert) | keine zusätzliche Speicherung im Browser, Datenschutzerklärung bleibt schlank | Zustimmung in sessionStorage merken |
+| B3 | `CHAT_ENDPOINT` in `_build/config.py` leer gelassen | Backend-Adresse ist noch unbekannt; leer = Assistent öffnet, sendet nichts und verweist auf Telefon/E-Mail | erfundene Adresse eintragen |
+| B4 | Kein blinkender Tipp-Indikator, stattdessen Text „Antwort wird geschrieben …“ | impeccable markierte „pulsing-dot“ im alten Stand; ruhiger | animierte Punkte |
+| B5 | Terminziel bleibt `kontakt` (kontakt.html#termin); Umstellung auf `chat`, `telefon` oder `extern` in `config.py` | Auftrag: Doctolib nur nach Freigabe | Doctolib-Link |
+
+### Prüfung `praxis-backend` (Stand Commit `940e131`, nur gelesen, nichts committet)
+
+**Verhalten laut Auftrag – vorhanden und nicht abgeschwächt** (`src/chat/practice-context.ts`, `chat.service.ts`):
+- beantwortet nur Praxisfragen (Leistungen, Sprechzeiten, Adresse, Parken) ✔
+- sammelt Name, Kontakt, Anliegen, Wunschzeitraum und ruft erst dann `submit_appointment_request` → E-Mail an `PRACTICE_EMAIL`; „Erfinde KEINE konkreten Termine … du buchst nicht selbst“ ✔
+- keine medizinischen Ratschläge, bietet stattdessen Termin an ✔
+- erfindet nichts, verweist bei Unwissen auf Anruf; Platzhalter `[ … ]` gelten als unbekannt ✔
+- Notfall → 112, dann keinen Termin aufnehmen ✔
+- API-Schlüssel nur aus `process.env.ANTHROPIC_API_KEY`; `.env` steht in `.gitignore` ✔; im Frontend kein Schlüssel (geprüft per Suche) ✔
+
+**Nötige Konfigurationsänderungen – bitte im Backend-Repo übernehmen:**
+
+1. **`.env.example` anlegen** (ohne Werte, damit klar ist, was gesetzt werden muss):
+   ```
+   ANTHROPIC_API_KEY=
+   PORT=3000
+   CORS_ORIGIN=https://www.drmuhle.com,https://drmuhle.com
+   SMTP_HOST=【…】
+   SMTP_PORT=587
+   SMTP_SECURE=false
+   SMTP_USER=【…】
+   SMTP_PASS=【…】
+   SMTP_FROM=【…】
+   PRACTICE_EMAIL=praxis@drmuhle.com
+   ```
+   Der echte Schlüssel kommt ausschließlich in `praxis-backend/.env`.
+2. **CORS geschlossen starten** (`src/main.ts`). Heute: `app.enableCors({ origin: process.env.CORS_ORIGIN })` – ist die Variable nicht gesetzt, erlaubt das `cors`-Paket **jede** Herkunft (`*`), und fremde Seiten könnten das Backend auf Kosten der Praxis nutzen. Vorschlag:
+   ```ts
+   const origins = (process.env.CORS_ORIGIN ?? '').split(',').map((s) => s.trim()).filter(Boolean);
+   app.enableCors({ origin: origins.length ? origins : false, methods: ['POST'], allowedHeaders: ['Content-Type'] });
+   ```
+3. **Backend-URL im Frontend**: eine Stelle, `praxis-final/_build/config.py` → `CHAT_ENDPOINT = "https://<backend-host>/chat"`, danach `python3 _build/build.py`. Muss zu `CORS_ORIGIN` passen.
+
+**Empfehlungen (nicht zwingend, keine Umbauten vorgenommen):**
+- Modellkennung prüfen: `MODEL = 'claude-sonnet-5'` in `chat.service.ts`; aktuelle Kennungen sind z. B. `claude-sonnet-5-5` oder (günstiger) `claude-haiku-5-5`.
+- Missbrauchsschutz: `@nestjs/throttler` (z. B. 20 Anfragen/10 min je IP), Begrenzung von Nachrichtenlänge und Verlauf im Controller (das Widget sendet höchstens 20 Nachrichten à 1 000 Zeichen).
+- `practice-context.ts` bereinigen: zwei verirrte Zeichenfolgen `"]` (Öffentliche Verkehrsmittel, Termin absagen), Tippfehler „abgeholt abhol bereit“, doppeltes `@Injectable()` in `chat.service.ts`.
+- **HWG-Abgleich des Bot-Wissens mit der Website**: Der Prompt nennt „Detox & F.X. Mayr-Kur“, „Darmsanierung & Colon-Hydro-Therapie“, „Biologische Krebstherapie“, „Regulation & Ausleitung“. Die Website verwendet bewusst „Ernährungs- & Mayr-Medizin“ und „Begleitende integrative Onkologie“ und vermeidet „Entgiftung/Darmsanierung“ als Wirkversprechen. Der Bot gibt die Begriffe sonst unverändert weiter. Ebenso: „offizielle Gelbfieberimpfstelle“ erst nach Nachweis.
+- SMTP bleibt Platzhalter, bis Anbieter und Zugang feststehen.

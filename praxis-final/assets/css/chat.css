@@ -1,0 +1,63 @@
+/* Praxis-Assistent – übernimmt die Design-Tokens der Seite (main.css) */
+.hc-panel {
+  position: fixed; right: var(--gutter); bottom: 1.25rem; z-index: 120;
+  width: min(26rem, calc(100vw - 2 * var(--gutter)));
+  max-height: min(40rem, calc(100vh - var(--head-h) - 2rem));
+  display: flex; flex-direction: column;
+  background: var(--paper); color: var(--ink);
+  border: 1px solid var(--brass); border-radius: 6px;
+  box-shadow: 0 18px 40px rgb(var(--scrim) / .22);
+  font-family: var(--sans);
+  opacity: 0;
+}
+.hc-panel.is-in { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .hc-panel { transform: translateY(10px); transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out); }
+  .hc-panel.is-in { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) { .hc-panel { transition: opacity 150ms var(--ease-out); } }
+.hc-open .chat-launch { opacity: 0; pointer-events: none; }
+
+.hc-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; padding: 1rem 1rem .9rem 1.25rem; border-bottom: 1px solid var(--line); }
+.hc-title { font: 500 1.375rem/1.2 var(--serif); }
+.hc-sub { color: var(--ink-2); font-size: var(--fs-small); margin-top: .15rem; }
+.hc-close { flex: none; width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 1px solid transparent; border-radius: 50%; color: var(--ink); cursor: pointer; transition: border-color var(--t-fast) var(--ease-out); }
+.hc-close:hover { border-color: var(--brass); }
+.hc-close svg { width: 16px; height: 16px; stroke: currentColor; stroke-width: 1.4; fill: none; }
+
+.hc-consent { padding: 1.25rem; overflow-y: auto; display: grid; gap: .9rem; }
+.hc-consent[hidden] { display: none; }
+.hc-consent h3 { font: 500 1.125rem var(--serif); }
+.hc-consent ul { padding-left: 1.1rem; display: grid; gap: .45rem; font-size: 1rem; line-height: 1.5; }
+.hc-consent li::marker { color: var(--brass); }
+.hc-more { font-size: var(--fs-small); color: var(--ink-2); }
+.hc-more a { color: var(--ink); }
+.hc-check { display: flex; gap: .75rem; align-items: flex-start; padding: .75rem; background: var(--paper-2); border: 1px solid var(--line); cursor: pointer; min-height: 44px; }
+.hc-check input { width: 1.25rem; height: 1.25rem; margin: .15rem 0 0; accent-color: var(--fir); flex: none; }
+.hc-start { width: 100%; }
+.hc-start:disabled, .hc-send:disabled { opacity: .5; cursor: not-allowed; }
+.hc-start:disabled:hover { background: var(--fir); border-color: var(--fir); }
+
+.hc-chat { display: flex; flex-direction: column; min-height: 0; flex: 1; }
+.hc-chat[hidden] { display: none; }
+.hc-log { flex: 1; min-height: 12rem; overflow-y: auto; padding: 1rem 1.25rem; display: grid; align-content: start; gap: .6rem; }
+.hc-msg { max-width: 88%; padding: .6rem .85rem; border-radius: 6px; font-size: 1rem; line-height: 1.5; white-space: pre-wrap; hyphens: manual; }
+.hc-bot { background: var(--paper-2); justify-self: start; border-top-left-radius: 1px; }
+.hc-user { background: var(--fir); color: var(--on-dark); justify-self: end; border-top-right-radius: 1px; }
+.hc-wait { color: var(--ink-2); font-style: italic; }
+.hc-form { border-top: 1px solid var(--line); padding: .75rem 1.25rem 1rem; }
+.hc-label { display: block; font-size: var(--fs-small); color: var(--ink-2); margin-bottom: .35rem; }
+.hc-row { display: flex; gap: .5rem; align-items: stretch; }
+.hc-row textarea {
+  flex: 1; min-width: 0; resize: none; font: 400 1rem/1.4 var(--sans); color: var(--ink);
+  background: var(--paper); border: 1px solid var(--ink-2); border-radius: var(--radius); padding: .55rem .7rem;
+}
+.hc-row textarea:focus-visible { outline: 2px solid var(--brass-ink); outline-offset: 1px; }
+.hc-send { padding-inline: 1rem; }
+.hc-hint { font-size: .875rem; color: var(--ink-2); margin-top: .4rem; }
+.hc-err { font-size: .9375rem; color: var(--danger); margin-top: .3rem; }
+
+@media (max-width: 40rem) {
+  .hc-panel { inset: 0; width: auto; max-height: none; border-radius: 0; border: 0; }
+  .hc-log { min-height: 0; }
+}

@@ -227,7 +227,7 @@ def header(slug):
     return """<a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <header class="head" data-head>
   <div class="wrap head-in">
-    <a class="brand" translate="no" href="index.html" aria-label="Dr. Hildegard Muhle, zur Startseite">%s%s</a>
+    <a class="brand" translate="no" href="index.html"><img class="logo logo-final" src="assets/logo/HM_Logo_final_transparent_3.png" alt="Dr. Hildegard Muhle – Startseite" width="3053" height="1530"><img class="logo logo-final logo-final-hell" src="assets/logo/HM_Logo_final_transparent_3_hell.png" alt="Dr. Hildegard Muhle – Startseite" width="3053" height="1530"></a>
     <nav class="nav" aria-label="Hauptnavigation"><ul>%s</ul></nav>
     <div class="head-act">
       %s
@@ -247,7 +247,7 @@ def header(slug):
       </div>
     </div>
   </div>
-</header>""" % (logo("quer", "logo logo-quer"), logo("mono", "logo logo-mono"), li, termin_btn('Termin<span class="lg"> vereinbaren</span>', "btn-sm head-cta"), li, sub,
+</header>""" % (li, termin_btn('Termin<span class="lg"> vereinbaren</span>', "btn-sm head-cta"), li, sub,
                 P["strasse"], P["plz"], P["ort"], tel_link(), P["sprechzeiten"], termin_btn())
 
 
@@ -303,7 +303,9 @@ def chat_launcher():
 
 
 def intro():
-    return '<div class="intro" aria-hidden="true">%s</div>' % logo("stapel", "logo logo-intro")
+    if _state["page"] != "index.html":
+        return ""
+    return '<div class="hm-intro" data-hm-intro aria-hidden="true"><video muted autoplay playsinline preload="auto" disablepictureinpicture tabindex="-1" src="assets/video/HM_Logo_Animation_3.mp4"></video></div>'
 
 
 # ---------------------------------------------------------------------------
@@ -359,6 +361,10 @@ def page(slug, title, desc, body, crumbs=None, faqs=None, extra_ld=None, body_cl
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=None)
     robots = "noindex, follow" if noindex else "index, follow"
     canonical = "" if noindex else '<link rel="canonical" href="%s">\n' % url
+    intro_setup = ("""<style>.hm-intro{display:none}.has-intro .hm-intro{display:flex;position:fixed;inset:0;z-index:300;align-items:center;justify-content:center;background:#f5f0e8;opacity:1;transition:opacity .35s ease-out}.has-intro .hm-intro video{display:block;width:min(760px,88vw);height:auto;max-height:100%;object-fit:contain}.has-intro .hm-intro.is-leaving{opacity:0;pointer-events:none}html.hm-lock{overflow:hidden}</style>
+<script>(function(d,w){var h=d.documentElement;h.classList.add('js');try{if(w.sessionStorage.getItem('hm-intro-video')||w.matchMedia('(prefers-reduced-motion: reduce)').matches)return;w.sessionStorage.setItem('hm-intro-video','1')}catch(e){return}h.classList.add('has-intro','hm-lock');w.setTimeout(function(){h.classList.remove('has-intro','hm-lock')},4500)})(document,window)</script>"""
+                   if slug == "index.html" else
+                   '<script>document.documentElement.classList.add("js")</script>')
     head = """<!doctype html>
 <html lang="de" data-palette="%s">
 <head>
@@ -380,10 +386,10 @@ def page(slug, title, desc, body, crumbs=None, faqs=None, extra_ld=None, body_cl
 <link rel="preload" href="assets/fonts/bodoni-moda-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/jost-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/main.css">
-<script>(function(d){var h=d.documentElement;h.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('hm-intro')){h.classList.add('has-intro');sessionStorage.setItem('hm-intro','1')}}catch(e){}})(document)</script>
+%s
 <script type="application/ld+json">%s</script>
 </head>""" % (C.PALETTE, ('<base href="%s">\n' % base) if base else "", esc(title), esc(desc), robots, canonical, esc(P["praxis"]), esc(title), esc(desc),
-               url, C.DOMAIN, og_img, ld.replace("</", "<\\/"))
+               url, C.DOMAIN, og_img, intro_setup, ld.replace("</", "<\\/"))
     scripts = """<script src="assets/js/config.js"></script>
 <script src="assets/vendor/gsap.min.js" defer></script>
 <script src="assets/vendor/ScrollTrigger.min.js" defer></script>

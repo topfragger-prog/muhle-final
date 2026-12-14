@@ -80,8 +80,8 @@ Geprüft in `.claude/skills/` (Projekt). `~/.claude/skills/` enthält nur den Si
 1. Headline-Splitting verschluckt Leerzeichen („undsicher“, „derLuft“) → SplitText mit `type: "lines,words"`, Test prüft `textContent` gegen das Original.
 2. Flugmedizin fehlte im Footer, Team nur auf der Team-Seite → Kopf/Navi/Fuß aus *einer* Vorlage, Team über einen Schalter.
 3. Gold-Verläufe, Shimmer, Sweep auf Knöpfen wirkten kitschig → Gold nur als matte Linie/Rahmen/Label.
-4. Video in WhatsApp-Qualität → nur `hero-1080.mp4` (Originalschnitt 1920×1080), kein Ken-Burns.
-5. Loader bei jedem Seitenwechsel, Inhalt erst nach Sekunden → Intro nur einmal pro Sitzung, sonst 250 ms Überblendung, Hauptinhalt < 1,5 s.
+4. Hero-Video in WhatsApp-Qualität → nur `hero-1080.mp4` (Originalschnitt 1920×1080), kein Ken-Burns; das kurze Logo-Intro nutzt `intro-hm.mp4`.
+5. Langsamer Loader bei Seitenwechsel → kurzes Introvideo nur auf der Startseite, sonst 250 ms Überblendung; reduzierte Bewegung überspringt das Intro.
 6. Inhalte blieben bei JS-Fehler unsichtbar → Text wird nie versteckt; nur Bilder werden per `clip-path` aufgedeckt, mit Selbstheilung nach Timeout.
 7. Blasse Verlaufsflächen statt Platzhalter → getönte Fläche mit Rahmen, Bildsymbol, Motiv und Dateipfad.
 8. Interne Notizen im sichtbaren Text → Bestätigungsbedarf nur als HTML-Kommentar + `OFFENE-PUNKTE.md`.

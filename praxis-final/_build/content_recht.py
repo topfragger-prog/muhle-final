@@ -103,7 +103,7 @@ def datenschutz():
 <p>Mit dem Hoster besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO: %s</p>
 
 <h2>Speicherung im Browser (Sitzungsspeicher)</h2>
-<p>Die Website legt im Sitzungsspeicher Ihres Browsers (sessionStorage) zwei Einträge ab: <code>hm-intro</code> merkt sich, dass das Logo-Intro bereits gezeigt wurde, damit es nur einmal pro Sitzung erscheint; <code>hm-hero-modus</code> merkt sich, welchen Bereich der Startseite Sie gewählt haben. Es werden keine personenbezogenen Daten gespeichert und nichts an den Server übertragen. Beide Einträge werden gelöscht, wenn Sie den Browser-Tab schließen. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG.</p>
+<p>Die Website legt im Sitzungsspeicher Ihres Browsers (sessionStorage) den Eintrag <code>hm-hero-modus</code> ab. Er merkt sich, welchen Bereich der Startseite Sie gewählt haben. Es werden keine personenbezogenen Daten gespeichert und nichts an den Server übertragen. Der Eintrag wird gelöscht, wenn Sie den Browser-Tab schließen. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG.</p>
 
 <h2>Kontaktaufnahme per Telefon und E-Mail</h2>
 <p>Wenn Sie die Praxis kontaktieren, werden Ihre Angaben zur Bearbeitung der Anfrage und zur Terminvereinbarung verarbeitet (Art. 6 Abs. 1 lit. b DSGVO, bei Gesundheitsdaten Art. 9 Abs. 2 lit. h DSGVO). Bitte senden Sie keine ausführlichen Gesundheitsangaben per unverschlüsselter E-Mail.</p>

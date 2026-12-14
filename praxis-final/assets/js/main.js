@@ -5,8 +5,50 @@
 (function () {
   'use strict';
   var CFG = window.HM_CONFIG || {};
+
+  // Intro-Video: ab dieser Sekunde wird ausgeblendet (danach nur noch Standbild). Hier nachjustieren.
+  var INTRO_CUT_AT = 1.5;
   var doc = document;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* ---------- Homepage-Intro: Logo-Video (einmal pro Browser-Sitzung, Entscheidung im <head>) ---------- */
+  var intro = doc.querySelector('[data-hm-intro]');
+  if (intro && doc.documentElement.classList.contains('has-intro')) {
+    var introVideo = intro.querySelector('video');
+    var introDone = false;
+    var introTimer;
+    function removeIntro() {
+      if (!intro.parentNode) return;
+      intro.parentNode.removeChild(intro);
+      doc.documentElement.classList.remove('has-intro', 'hm-lock');
+    }
+    function finishIntro() {
+      if (introDone) return;
+      introDone = true;
+      window.clearTimeout(introTimer);
+      doc.documentElement.classList.remove('hm-lock');
+      doc.dispatchEvent(new Event('hm:intro-done'));
+      intro.classList.add('is-leaving');
+      intro.addEventListener('transitionend', function (e) {
+        if (e.target === intro && e.propertyName === 'opacity') removeIntro();
+      });
+      window.setTimeout(removeIntro, 550);
+    }
+    // Originalgeschwindigkeit; gekuerzt wird nur die Standzeit am Ende
+    introVideo.addEventListener('timeupdate', function () {
+      if (introVideo.currentTime >= INTRO_CUT_AT) finishIntro();
+    });
+    // Sicherheits-Timeout: spaetestens nach 2,2 s ausblenden (Video laedt nicht, Autoplay blockiert, 'ended' bleibt aus)
+    introTimer = window.setTimeout(finishIntro, 2200);
+    introVideo.addEventListener('ended', finishIntro, { once: true });
+    introVideo.addEventListener('error', finishIntro, { once: true });
+    intro.addEventListener('click', finishIntro);
+    doc.addEventListener('keydown', function (e) { if (e.key === 'Escape') finishIntro(); });
+    var introPlayback = introVideo.play();
+    if (introPlayback && introPlayback.catch) introPlayback.catch(finishIntro);
+  } else if (intro) {
+    intro.parentNode.removeChild(intro);
+  }
 
   /* ---------- Kopf: Linie/Fläche nach dem Scrollen ---------- */
   var head = doc.querySelector('[data-head]');
@@ -117,7 +159,13 @@
   }
 
   /* ---------- Termin-Knöpfe: Ziel aus der Konfiguration ---------- */
-  if (CFG.booking === 'chat' && CFG.chatActive) {
+  if (CFG.booking === 'extern' && CFG.bookingUrl) {
+    [].forEach.call(doc.querySelectorAll('[data-booking]'), function (a) {
+      a.href = CFG.bookingUrl;
+      a.target = '_blank';
+      a.rel = 'noopener';
+    });
+  } else if (CFG.booking === 'chat' && CFG.chatActive) {
     [].forEach.call(doc.querySelectorAll('[data-booking]'), function (a) {
       a.addEventListener('click', function (e) { e.preventDefault(); openChat(a); });
     });

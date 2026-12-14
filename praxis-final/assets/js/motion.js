@@ -38,8 +38,15 @@
   var EASE_OUT = bezier(.22, 1, .36, 1);
   var EASE_REVEAL = bezier(.65, .05, .2, 1);
 
-  // Bei Logo-Intro (1× pro Sitzung) warten, bis das Intro abblendet
-  var introDelay = root.classList.contains('has-intro') ? 0.8 : 0;
+  // Bei Logo-Intro (1x pro Sitzung): Animationen anhalten, bis das Intro endet oder uebersprungen wird
+  var introDelay = 0;
+  if (root.classList.contains('has-intro') && window.gsap) {
+    introDelay = 0.15;
+    gsap.globalTimeline.pause();
+    var resumeMotion = function () { gsap.globalTimeline.resume(); };
+    doc.addEventListener('hm:intro-done', resumeMotion, { once: true });
+    window.setTimeout(resumeMotion, 4500);
+  }
 
   window.addEventListener('error', healAll);
 
@@ -124,8 +131,8 @@
       gsap.set(trail, { strokeDasharray: len, strokeDashoffset: len });
       var tl = gsap.timeline({ delay: introDelay + 0.2 });
       tl.to(trail, { strokeDashoffset: 0, duration: 2.2, ease: EASE_REVEAL }, 0)
-        .fromTo(plane, { motionPath: { path: trail, align: trail, alignOrigin: [0.5, 0.5], autoRotate: true, start: 0, end: 0 } },
-          { motionPath: { path: trail, align: trail, alignOrigin: [0.5, 0.5], autoRotate: true, start: 0, end: 1 }, duration: 2.2, ease: EASE_REVEAL }, 0);
+        .fromTo(plane, { motionPath: { path: trail, align: trail, alignOrigin: [0.5, 0.5], autoRotate: 180, start: 0, end: 0 } },
+          { motionPath: { path: trail, align: trail, alignOrigin: [0.5, 0.5], autoRotate: 180, start: 0, end: 1 }, duration: 2.2, ease: EASE_REVEAL }, 0);
     }
 
     /* 2) Ablauf: Flugzeug zieht beim Scrollen von Wegpunkt zu Wegpunkt */
@@ -154,8 +161,8 @@
       build();
       svg.style.visibility = 'visible';
       var tween = gsap.fromTo(rplane,
-        { motionPath: { path: line, align: line, alignOrigin: [0.5, 0.5], autoRotate: true, start: 0, end: 0 } },
-        { motionPath: { path: line, align: line, alignOrigin: [0.5, 0.5], autoRotate: true, start: 0, end: 1 }, ease: 'none',
+        { motionPath: { path: line, align: line, alignOrigin: [0.5, 0.5], autoRotate: 180, start: 0, end: 0 } },
+        { motionPath: { path: line, align: line, alignOrigin: [0.5, 0.5], autoRotate: 180, start: 0, end: 1 }, ease: 'none',
           scrollTrigger: { trigger: wrap, start: 'top 70%', end: 'bottom 55%', scrub: 0.6, invalidateOnRefresh: true } });
       ST.addEventListener('refreshInit', build);
     }

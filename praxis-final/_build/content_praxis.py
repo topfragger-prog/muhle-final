@@ -215,11 +215,10 @@ CLOUD = "M0 44 a22 22 0 0 1 34 -20 a30 30 0 0 1 56 -8 a20 20 0 0 1 34 14 h70"
 def _sky():
     return """<div class="fm-sky" aria-hidden="true">
   <svg viewBox="0 0 1440 600" preserveAspectRatio="xMidYMid slice">
-    <g data-cloud="1" transform="translate(120 90)"><path class="cloud" d="%s"/></g>
     <g data-cloud="2" transform="translate(1080 60) scale(1.2)"><path class="cloud" d="%s"/></g>
     <g data-cloud="1.5" transform="translate(760 470) scale(.8)"><path class="cloud" d="%s"/></g>
   </svg>
-</div>""" % (CLOUD, CLOUD, CLOUD)
+</div>""" % (CLOUD, CLOUD)
 
 
 def _arc():
@@ -240,7 +239,7 @@ def _pdf_meta(name):
 def flugmedizin():
     slug = "flugmedizin.html"
     begin_page(slug)
-    klassen = "".join("<li>%s</li>" % todo(k) for k in ("Klasse 1", "Klasse 2", "LAPL", "Kabinenpersonal"))
+    klassen = "".join("<li>%s</li>" % k for k in ("Klasse 1", "Klasse 2", "LAPL", "Kabinenpersonal"))
     unters = [
         ("Erstuntersuchung", "Erste Tauglichkeitsuntersuchung für eine Klasse, auch beim Wechsel in eine höhere "
                              "Klasse, etwa von LAPL auf Klasse 2."),
@@ -300,6 +299,7 @@ def flugmedizin():
   %s
   <div class="wrap phero-in">
     <div class="phero-t">
+      <svg class="fm-cloud-side" data-cloud="1" viewBox="-2 -6 198 52" aria-hidden="true" focusable="false"><path class="cloud" d="M0 44 a22 22 0 0 1 34 -20 a30 30 0 0 1 56 -8 a20 20 0 0 1 34 14 h70"/></svg>
       <h1 class="h1" data-split>Flugmedizin in Baden-Baden</h1>
       <p class="lede">Fliegerärztliche Untersuchungen und Beratung für die Tauglichkeitsklassen:</p>
       <ul class="classes" aria-label="Tauglichkeitsklassen">%s</ul>
@@ -352,7 +352,7 @@ def flugmedizin():
 %s""" % (
         confirm(slug, "Flugmedizin: AME-Anerkennung beim LBA (Nummer, Umfang), untersuchte Klassen (1, 2, LAPL, Kabinenpersonal), "
                       "Stand der drei Formulare, Angebot Reisemedizin und offizielle Gelbfieberimpfstelle"),
-        _sky(), klassen, shield, todo("Anerkennungsnummer und Umfang"), termin_btn(), _arc(),
+        _sky(), klassen, shield, "Anerkennungsnummer und Umfang", termin_btn(), _arc(),
         img("cockpit", ratio="r-45", sizes="(min-width: 64rem) 40vw, 100vw"), u,
         PLANE, st,
         band("flug"),

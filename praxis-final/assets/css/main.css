@@ -78,7 +78,7 @@
   --sec: clamp(2.6rem, 4.2vw, 4.8rem);
   --gap: clamp(1.5rem, 3.2vw, 3.5rem);
   --radius: 2px;
-  --head-h: 4.75rem;
+  --head-h: 6rem;
 
   /* Bewegung */
   --ease-out: cubic-bezier(.22, 1, .36, 1);
@@ -255,6 +255,7 @@ a, button, summary, label, [role="tab"] { touch-action: manipulation; -webkit-ta
 .logo .logo-path { fill: none; stroke: var(--logo-accent, var(--brass)); stroke-width: 2.2; stroke-linecap: round; }
 .logo .logo-plane { fill: var(--logo-accent, var(--brass)); }
 .logo-quer { height: 50px; width: auto; }
+.logo-final { width: auto; height: 80px; }
 .logo-mono { height: 44px; width: auto; display: none; }
 .nav { margin-left: auto; }
 .nav ul { display: flex; gap: clamp(.9rem, 1.6vw, 1.75rem); list-style: none; padding: 0; }
@@ -284,6 +285,7 @@ a, button, summary, label, [role="tab"] { touch-action: manipulation; -webkit-ta
   :root { --head-h: 4rem; }
   .logo-quer { display: none; }
   .logo-mono { display: block; }
+  .logo-final { width: auto; height: 52px; }
   .head-cta { padding-inline: .9rem; }
   .menu-foot .btn { justify-self: stretch; }
 }
@@ -294,8 +296,16 @@ a, button, summary, label, [role="tab"] { touch-action: manipulation; -webkit-ta
 .p-index .head { position: absolute; left: 0; right: 0; background: transparent; color: var(--on-dark); --logo-accent: var(--brass-light); }
 .p-index .head .head-cta { background: transparent; color: var(--on-dark); border-color: var(--brass-light); }
 .js .p-index .head { position: fixed; }
+/* Dunkler Verlauf hinter der transparenten Kopfleiste (faengt keine Klicks ab) */
+.p-index .head::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 160px; z-index: -1; pointer-events: none; background: linear-gradient(to bottom, rgba(0, 0, 0, .45), transparent); transition: opacity var(--t-mid) var(--ease-out); }
+.js .p-index .head.is-solid::before, .js .p-index.menu-open .head::before { opacity: 0; }
 .js .p-index .head.is-solid, .js .p-index.menu-open .head { background: var(--paper); color: var(--ink); --logo-accent: var(--brass); }
 .js .p-index .head.is-solid .head-cta, .js .p-index.menu-open .head .head-cta { background: var(--fir); color: var(--on-dark); border-color: var(--fir); }
+/* Logo-Standbild: helle Fassung, solange der Kopf durchsichtig über dem dunklen Hero liegt */
+.logo.logo-final-hell, .p-index .head .logo-final { display: none; }
+.p-index .head .logo-final-hell { display: block; }
+.js .p-index .head.is-solid .logo-final, .js .p-index.menu-open .head .logo-final { display: block; }
+.js .p-index .head.is-solid .logo-final-hell, .js .p-index.menu-open .head .logo-final-hell { display: none; }
 
 /* ---------- Hero (Startseite) ---------- */
 .hero { position: relative; min-height: 100svh; min-height: 100vh; display: grid; align-items: end; color: var(--on-dark); background: var(--fir); isolation: isolate; overflow: clip; }
@@ -469,19 +479,8 @@ a:hover .fig img, .fig-link:hover img { transform: scale(1.025); }
 .p-index .chat-launch { display: none; }
 .js .p-index .chat-launch.is-scrolled { display: inline-flex; }
 
-/* ---------- Logo-Intro (1× pro Sitzung) ---------- */
-.intro { display: none; }
-.has-intro .intro {
-  display: grid; place-items: center; position: fixed; inset: 0; z-index: 300; background: var(--paper); color: var(--ink);
-  animation: intro-out 300ms var(--ease-out) 900ms forwards;
-}
-.logo-intro { width: min(56vw, 300px); height: auto; }
-.has-intro .intro .logo-path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 750ms var(--ease-reveal) 100ms forwards; }
-.has-intro .intro .logo-hm, .has-intro .intro .logo-wm, .has-intro .intro .logo-plane { opacity: 0; animation: fade-in 450ms var(--ease-out) 150ms forwards; }
-.has-intro .intro .logo-plane { animation-delay: 700ms; }
-@keyframes draw { to { stroke-dashoffset: 0; } }
-@keyframes fade-in { to { opacity: 1; } }
-@keyframes intro-out { to { opacity: 0; visibility: hidden; } }
+/* Homepage-Intro (Logo-Video): kritisches CSS steht inline im <head> von index.html */
+.intro { display: none !important; }
 
 /* ---------- Seitenübergang (View Transitions, ≤ 300 ms) ---------- */
 @media (prefers-reduced-motion: no-preference) {
@@ -554,6 +553,17 @@ a:hover .fig img, .fig-link:hover img { transform: scale(1.025); }
 .fm-arc .dot { fill: var(--paper); stroke: var(--brass); stroke-width: 1.2; }
 .fm-arc text { font: 500 13px var(--sans); fill: var(--brass-ink); letter-spacing: .02em; }
 .cloud { fill: none; stroke: var(--line); stroke-width: 1.2; stroke-linecap: round; }
+/* Wolke im linken Rand neben der ersten Headline-Zeile; nur wenn der Rand breit genug ist */
+.fm-hero .phero-t { position: relative; }
+.fm-cloud-side { display: none; }
+@media (min-width: 88rem) {
+  .fm-cloud-side {
+    --w: min(10.5rem, calc((100vw - 82rem) / 2 + .25rem));  /* freier Rand minus Abstände und Scrollbalken */
+    display: block; position: absolute; width: var(--w); height: auto; overflow: visible; color: var(--brass); pointer-events: none;
+    right: calc(100% + 1.5rem); top: calc(var(--fs-h1) * .56 - var(--w) * .13);
+  }
+  .fm-cloud-side .cloud { vector-effect: non-scaling-stroke; }
+}
 .classes { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; }
 .classes li { border: 1px solid var(--brass); padding: .35rem .8rem; border-radius: 999px; font-size: var(--fs-small); }
 .trust { display: flex; gap: 1rem; align-items: center; border-top: 1px solid var(--brass); border-bottom: 1px solid var(--line); padding: 1rem 0; max-width: 40rem; }
@@ -612,11 +622,10 @@ a:hover .fig img, .fig-link:hover img { transform: scale(1.025); }
   .fig img, .pass, .btn, .more::after, .menu-lines { transition-property: color, background-color, border-color, opacity !important; }
   a:hover .fig img, .fig-link:hover img { transform: none; }
   .pass:hover { transform: none; }
-  .has-intro .intro { display: none; }
 }
 
 /* ---------- Druck ---------- */
 @media print {
-  .head, .foot-chat, .chat-launch, .hero-pause, .hero-switch, .intro, .menu { display: none !important; }
+  .head, .foot-chat, .chat-launch, .hero-pause, .hero-switch, .intro, .hm-intro, .menu { display: none !important; }
   body { background: none; color: var(--ink); }
 }

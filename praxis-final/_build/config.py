@@ -31,8 +31,8 @@ TEAM_SICHTBAR = False
 #   "chat"     -> öffnet den Praxis-Assistenten (Terminwunsch per Chat)
 #   "extern"   -> TERMIN_EXTERN_URL (z. B. Doctolib) – erst nach Freigabe!
 # --------------------------------------------------------------------------
-TERMIN_ZIEL = "kontakt"
-TERMIN_EXTERN_URL = ""
+TERMIN_ZIEL = "extern"
+TERMIN_EXTERN_URL = "https://www.doctolib.de/allgemeinmedizin/baden-baden/hildegard-muhle/booking/new-patient?specialityId=1286&pid=practice-717969&source=profile"
 
 # --------------------------------------------------------------------------
 # Praxis-Assistent (KI-Chat)

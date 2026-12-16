@@ -14,6 +14,8 @@ P = C.PRAXIS
 
 # Gesammelte Bestätigungs-Vermerke (werden als Liste ausgegeben)
 BESTAETIGEN = []
+# Quellen der Strukturrecherche (nur für _build/bestaetigen-liste.md, nie im öffentlichen Text)
+RECHERCHE = []
 
 
 def esc(s):
@@ -122,6 +124,8 @@ PHOTOS = {
     "stadt2":      ("Blick über die Dächer von Baden-Baden", "Baden-Baden, Dächer"),
     "stadt3":      ("Baden-Baden zwischen den Schwarzwaldhügeln", "Baden-Baden, Lage"),
     "stadt4":      ("Baden-Baden mit Stiftskirche", "Baden-Baden, Stadt"),
+    "ortho-untersuchung": ("Ruhige Untersuchung des Bewegungsapparats", "Orthopädie, Untersuchung (Rücken, Schulter)"),
+    "ortho-bewegung": ("Bewegung und Belastung im Alltag", "Orthopädie, Bewegung (Gehen, Training)"),
     "hero-poster": ("", "Standbild aus dem Hero-Video"),
 }
 
@@ -253,8 +257,8 @@ def header(slug):
 
 
 def footer():
-    med = [("funktionelle-medizin.html", "Funktionelle Medizin"), ("longevity.html", "Longevity"),
-           ("leistungen.html", "Alle Leistungen")] + SCHWERPUNKTE
+    med = [("longevity.html", "Longevity"), ("funktionelle-medizin.html", "Funktionelle Medizin"),
+           ("orthopaedie.html", "Orthopädie"), ("leistungen.html", "Alle Leistungen")] + SCHWERPUNKTE
     prax = [("ueber-mich.html", "Über mich")]
     if C.TEAM_SICHTBAR:
         prax.append(("team.html", "Team"))

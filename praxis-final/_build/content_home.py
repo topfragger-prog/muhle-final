@@ -33,7 +33,7 @@ KAPITEL = [
      "Im Mittelpunkt stehen die Jahre, die man belastbar und selbstbestimmt verbringt.",
      "longevity.html", "bewegung", True),
     ("Behandlung", "Leistungen",
-     "Sechs Schwerpunkte, von der Ernährungsmedizin bis zur begleitenden Onkologie.",
+     "Sieben Schwerpunkte, von der Ernährungsmedizin bis zur Orthopädie.",
      "leistungen.html", "praxis-raum", False),
     ("Ärztin", "Dr. med. Hildegard Muhle",
      "Studium in Aachen und München, Stationen am NIH in Washington, heute Privatpraxis in Baden-Baden.",

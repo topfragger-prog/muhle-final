@@ -26,6 +26,8 @@ Qualität 80, möglichst unter 400 KB. Keine externen Bild-URLs, keine Stockfoto
 | `assets/img/mayr.jpg` | Mayr-Medizin, Gemüse | Frisches Gemüse | leistungen.html, ernaehrungsmedizin.html | **fehlt** |
 | `assets/img/mikrobiom.jpg` | Ernährung, frische Lebensmittel | Frische Lebensmittel auf einem Tisch | leistungen.html | **fehlt** |
 | `assets/img/onko.jpg` | Onkologie, Mistel | Mistelzweig | leistungen.html, integrative-onkologie.html | **fehlt** |
+| `assets/img/ortho-bewegung.jpg` | Orthopädie, Bewegung (Gehen, Training) | Bewegung und Belastung im Alltag | orthopaedie.html | **fehlt** |
+| `assets/img/ortho-untersuchung.jpg` | Orthopädie, Untersuchung (Rücken, Schulter) | Ruhige Untersuchung des Bewegungsapparats | leistungen.html, orthopaedie.html | **fehlt** |
 | `assets/img/portrait.jpg` | Porträt Dr. med. Hildegard Muhle, hochformatig | Dr. med. Hildegard Muhle | index.html, ueber-mich.html | **fehlt** |
 | `assets/img/portrait2.jpg` | Porträt Dr. med. Hildegard Muhle, querformatig | Dr. med. Hildegard Muhle im Gespräch | ueber-mich.html | **fehlt** |
 | `assets/img/praxis-raum.jpg` | Praxis, Behandlungsraum | Behandlungsraum der Praxis | index.html, leistungen.html | **fehlt** |
@@ -34,7 +36,7 @@ Qualität 80, möglichst unter 400 KB. Keine externen Bild-URLs, keine Stockfoto
 | `assets/img/stadt.jpg` | Baden-Baden, Luftbild | Baden-Baden aus der Luft | index.html, kontakt.html | vorhanden |
 | `assets/img/stadt2.jpg` | Baden-Baden, Dächer | Blick über die Dächer von Baden-Baden | schmerzmedizin.html, 404.html | vorhanden |
 | `assets/img/stadt3.jpg` | Baden-Baden, Lage | Baden-Baden zwischen den Schwarzwaldhügeln | funktionelle-medizin.html, integrative-onkologie.html, ueber-mich.html | vorhanden |
-| `assets/img/stadt4.jpg` | Baden-Baden, Stadt | Baden-Baden mit Stiftskirche | osteopathie.html, kontakt.html | vorhanden |
+| `assets/img/stadt4.jpg` | Baden-Baden, Stadt | Baden-Baden mit Stiftskirche | osteopathie.html, orthopaedie.html, kontakt.html | vorhanden |
 | `assets/img/team1.jpg` | Team, Porträt 1 | Mitarbeiterin der Praxis | team.html | **fehlt** |
 | `assets/img/team2.jpg` | Team, Porträt 2 | Mitarbeiterin der Praxis | team.html | **fehlt** |
 | `assets/img/team3.jpg` | Team, Porträt 3 | Mitarbeiterin der Praxis | team.html | **fehlt** |

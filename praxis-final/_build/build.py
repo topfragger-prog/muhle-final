@@ -18,7 +18,7 @@ sys.path.insert(0, HERE)
 import config as C  # noqa: E402
 import vorlage as S  # noqa: E402
 
-MODULES = ["content_home", "content_ansatz", "content_leistungen", "content_praxis", "content_recht"]
+MODULES = ["content_home", "content_ansatz", "content_leistungen", "content_orthopaedie", "content_praxis", "content_recht"]
 
 
 def write(rel, text):
@@ -111,6 +111,11 @@ Video ablegen und `python3 _build/build.py` ausführen; der Build bindet vorhand
             continue
         seen.add((page_, text))
         lines.append("- **%s** – %s" % (page_, text))
+    if S.RECHERCHE:
+        lines += ["", "## Quellen der Strukturrecherche (nur intern)", "",
+                  "Nur Aufbau und typische Abschnitte betrachtet; keine Formulierungen übernommen. "
+                  "Im öffentlichen Text werden die Quellen nicht genannt.", ""]
+        lines += ["- **%s** – %s" % r for r in S.RECHERCHE]
     write("_build/bestaetigen-liste.md", "\n".join(lines) + "\n")
 
     print("%d Seiten gebaut, %d Bildplätze (%d fehlen), %d Bestätigungs-Vermerke."

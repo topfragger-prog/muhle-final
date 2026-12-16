@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Leistungen (Übersicht) und die sechs Schwerpunkt-Seiten.
+"""Leistungen (Übersicht) und die Schwerpunkt-Seiten.
 Lange Texte (Risiken, Gegenanzeigen, Evidenz, FAQ) vollständig in Aufklappern."""
 import config as C
 import vorlage as V
@@ -194,6 +194,15 @@ def leistungen():
   </div>
 </article>""" % (" flip" if i % 2 else "", s["slug"], img(s["photo"], ratio="r-32"), s["slug"], s["nav"],
                  s["subtitle"], s["card"], s["slug"], s["nav"]))
+    rows.append("""<article class="focus%s">
+  <a class="fig-link" href="orthopaedie.html" tabindex="-1" aria-hidden="true">%s</a>
+  <div class="focus-t">
+    <h3 class="h2"><a class="chap-a" href="orthopaedie.html">Orthopädie</a></h3>
+    <p class="chap-cat">Bewegungsapparat</p>
+    <p>Rücken, Gelenke und Sportverletzungen: ärztlich eingeordnet, manuell und sportmedizinisch begleitet.</p>
+    <a class="more" href="orthopaedie.html" aria-label="Orthopädie: mehr erfahren">Mehr erfahren</a>
+  </div>
+</article>""" % (" flip" if len(SERVICES) % 2 else "", img("ortho-untersuchung", ratio="r-32")))
     groups = []
     GIMG = {"haende": "wasser"}  # Hände stehen schon bei Osteopathie
     for gi, (gname, gimg, items) in enumerate(SPEKTRUM):
@@ -208,7 +217,7 @@ def leistungen():
     body = """%s
 <section class="sec">
   <div class="wrap">
-    <div class="sec-head"><h2 class="h2">Sechs Schwerpunkte</h2>
+    <div class="sec-head"><h2 class="h2">Sieben Schwerpunkte</h2>
       <p>Welcher Schwerpunkt im Vordergrund steht, entscheidet sich nach Anamnese und Befund.</p></div>
     %s
   </div>
@@ -222,7 +231,7 @@ def leistungen():
   </div>
 </section>
 %s
-%s""" % (phero("Leistungen der Privatpraxis", "Sechs Schwerpunkte und das gesamte Spektrum, jeweils mit offen benannten Grenzen.",
+%s""" % (phero("Leistungen der Privatpraxis", "Sieben Schwerpunkte und das gesamte Spektrum, jeweils mit offen benannten Grenzen.",
                "praxis-raum"),
          "\n".join(rows),
          confirm(slug, "Leistungsspektrum (u. a. Colon-Hydro-Therapie, Eigenbluttherapie, Ozon- und Sauerstofftherapie, "
@@ -234,7 +243,7 @@ def leistungen():
                      "weder ersetzt noch verzögert."),
          abbinder())
     html = page(slug, "Leistungen | Dr. med. Hildegard Muhle, Baden-Baden",
-                "Leistungen der Privatpraxis Dr. med. Hildegard Muhle in Baden-Baden: sechs Schwerpunkte und das gesamte "
+                "Leistungen der Privatpraxis Dr. med. Hildegard Muhle in Baden-Baden: sieben Schwerpunkte und das gesamte "
                 "Spektrum mit Ablauf, Grenzen und Risiken je Verfahren.",
                 body, crumbs=crumbs)
     return (slug, html, {"prio": "0.9"})

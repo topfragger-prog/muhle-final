@@ -50,38 +50,74 @@
     intro.parentNode.removeChild(intro);
   }
 
-  /* ---------- Kopf: Linie/Fläche nach dem Scrollen ---------- */
+  /* ---------- Kopf: Linie/Fläche nach dem Scrollen, danach kompakt ---------- */
   var head = doc.querySelector('[data-head]');
   var launch = doc.querySelector('.chat-launch');
   function onScroll() {
     var y = window.scrollY || 0;
-    if (head) head.classList.toggle('is-solid', y > 24);
+    if (head) {
+      head.classList.toggle('is-solid', y > 24);
+      head.classList.toggle('is-compact', y > 160);
+    }
     if (launch) launch.classList.toggle('is-scrolled', y > window.innerHeight * 0.6);
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  /* ---------- Menü (Vollbild auf kleinen Bildschirmen) ---------- */
+  /* ---------- Menü: Panel mit Fokusfalle, Esc, Scroll-Sperre ---------- */
   var openBtn = doc.querySelector('[data-menu-open]');
   var menu = doc.querySelector('[data-menu]');
+  var menuTimer = null;
+  var FOCUSABLE = 'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])';
+  function menuFocusables() {
+    return [].filter.call(head.querySelectorAll(FOCUSABLE), function (el) {
+      return el.offsetParent !== null && getComputedStyle(el).visibility !== 'hidden';
+    });
+  }
+  function setBackgroundInert(on) {
+    [].forEach.call(doc.body.children, function (el) {
+      if (el === head || el.tagName === 'SCRIPT' || el.tagName === 'NOSCRIPT') return;
+      if (on) el.setAttribute('inert', ''); else el.removeAttribute('inert');
+    });
+  }
   function setMenu(open) {
     if (!menu || !openBtn) return;
-    menu.hidden = !open;
+    window.clearTimeout(menuTimer);
     openBtn.setAttribute('aria-expanded', String(open));
     openBtn.querySelector('.menu-label').textContent = open ? 'Schließen' : 'Menü';
     doc.body.classList.toggle('menu-open', open);
+    doc.documentElement.classList.toggle('menu-lock', open);
+    setBackgroundInert(open);
     if (open) {
+      menu.hidden = false;
+      void menu.offsetWidth; // Reflow, damit die Einblendung läuft
+      menu.classList.add('is-open');
       var first = menu.querySelector('a');
-      if (first) first.focus();
+      if (first) first.focus({ preventScroll: true });
+    } else {
+      menu.classList.remove('is-open');
+      var wait = reduce.matches ? 0 : 600;
+      if (wait) menuTimer = window.setTimeout(function () { menu.hidden = true; }, wait);
+      else menu.hidden = true;
     }
   }
-  if (openBtn && menu) {
-    openBtn.addEventListener('click', function () { setMenu(menu.hidden); });
+  if (openBtn && menu && head) {
+    openBtn.addEventListener('click', function () { setMenu(!menu.classList.contains('is-open')); });
     doc.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && !menu.hidden) { setMenu(false); openBtn.focus(); }
+      if (menu.hidden || !menu.classList.contains('is-open')) return;
+      if (e.key === 'Escape') { setMenu(false); openBtn.focus(); return; }
+      if (e.key === 'Tab') {
+        var f = menuFocusables();
+        if (!f.length) return;
+        var firstEl = f[0], lastEl = f[f.length - 1];
+        if (e.shiftKey && doc.activeElement === firstEl) { e.preventDefault(); lastEl.focus(); }
+        else if (!e.shiftKey && doc.activeElement === lastEl) { e.preventDefault(); firstEl.focus(); }
+        else if (!head.contains(doc.activeElement)) { e.preventDefault(); firstEl.focus(); }
+      }
     });
-    window.addEventListener('resize', function () {
-      if (window.innerWidth >= 1152 && !menu.hidden) setMenu(false);
+    menu.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]');
+      if (a) setMenu(false);
     });
   }
 

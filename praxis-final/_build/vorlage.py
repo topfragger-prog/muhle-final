@@ -201,8 +201,9 @@ SCHWERPUNKTE = [
 
 def nav_items():
     items = [
-        ("funktionelle-medizin.html", "Funktionelle Medizin"),
         ("longevity.html", "Longevity"),
+        ("funktionelle-medizin.html", "Funktionelle Medizin"),
+        ("orthopaedie.html", "Orthopädie"),
         ("leistungen.html", "Leistungen"),
         ("ueber-mich.html", "Über mich"),
     ]
@@ -220,15 +221,16 @@ def _section_of(slug):
 
 def header(slug):
     cur = _section_of(slug)
-    li = "".join('<li><a href="%s"%s>%s</a></li>'
-                 % (h, ' aria-current="page"' if h == cur else "", t) for h, t in nav_items())
-    sub = "".join('<li><a href="%s"%s>%s</a></li>' % (h, ' aria-current="page"' if h == slug else "", t)
-                  for h, t in SCHWERPUNKTE)
+    items = nav_items()
+    li = "".join('<li style="--i:%d"><a href="%s"%s><span>%s</span></a></li>'
+                 % (i, h, ' aria-current="page"' if h == cur else "", t) for i, (h, t) in enumerate(items))
+    plain = "".join('<li><a href="%s"%s>%s</a></li>' % (h, ' aria-current="page"' if h == cur else "", t)
+                    for h, t in items)
     return """<a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <header class="head" data-head>
   <div class="wrap head-in">
     <a class="brand" translate="no" href="index.html"><img class="logo logo-final" src="assets/logo/HM_Logo_final_transparent_3.png" alt="Dr. med. Hildegard Muhle – Startseite" width="3053" height="1530"><img class="logo logo-final logo-final-hell" src="assets/logo/HM_Logo_final_transparent_3_hell.png" alt="Dr. med. Hildegard Muhle – Startseite" width="3053" height="1530"></a>
-    <nav class="nav" aria-label="Hauptnavigation"><ul>%s</ul></nav>
+    <noscript><nav class="nav-plain" aria-label="Hauptnavigation"><ul>%s</ul></nav></noscript>
     <div class="head-act">
       %s
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu-open>
@@ -238,16 +240,15 @@ def header(slug):
   </div>
   <div class="menu" id="menu" data-menu hidden>
     <div class="wrap menu-in">
-      <nav aria-label="Menü"><ul class="menu-main">%s</ul>
-        <p class="menu-sub-h">Schwerpunkte</p><ul class="menu-sub">%s</ul></nav>
+      <nav class="menu-nav" aria-label="Hauptnavigation"><ul class="menu-main">%s</ul></nav>
       <div class="menu-foot">
-        <p>%s<br>%s %s</p>
-        <p>%s<br>%s</p>
+        <p class="menu-addr">%s<br>%s %s</p>
+        <p class="menu-tel">%s<br>%s</p>
         %s
       </div>
     </div>
   </div>
-</header>""" % (li, termin_btn('Termin<span class="lg"> vereinbaren</span>', "btn-sm head-cta"), li, sub,
+</header>""" % (plain, termin_btn('Termin<span class="lg"> vereinbaren</span>', "btn-sm head-cta"), li,
                 P["strasse"], P["plz"], P["ort"], tel_link(), P["sprechzeiten"], termin_btn())
 
 

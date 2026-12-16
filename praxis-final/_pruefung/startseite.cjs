@@ -63,8 +63,8 @@ const inter = (a, b) => a && b && !(a.x + a.width <= b.x || b.x + b.width <= a.x
 
     // Kernleistungen
     const core = await p.evaluate(() => [...document.querySelectorAll('.core-a')].map(a => ({ href: a.getAttribute('href'), h: a.getBoundingClientRect().height })));
-    ok(core.length === 6 && core.every(c => c.h >= 44), tag + '6 Kernleistungen, Tippfläche ≥ 44 px');
-    ok(core.every(c => /^leistungen\.html#[a-z-]+$/.test(c.href)), tag + 'Kernleistungen verlinken Anker auf leistungen.html');
+    ok(core.length === 8 && core.every(c => c.h >= 44), tag + '8 Leistungen, Tippfläche ≥ 44 px');
+    ok(core[1].href === 'flugmedizin.html' && core.filter(c => /^leistungen\.html#[a-z-]+$/.test(c.href)).length === 6, tag + 'Flugmedizin an Stelle 2, Anker auf leistungen.html');
 
     // Menü
     const btn = p.locator('[data-menu-open]');

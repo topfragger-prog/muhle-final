@@ -110,8 +110,8 @@ PHOTOS = {
     "wald":        ("Lichtdurchfluteter Schwarzwald", "Natur, Schwarzwald"),
     "wald2":       ("Nebel über den Schwarzwaldhügeln", "Natur, Nebel"),
     "allee":       ("Lichtentaler Allee im Herbst", "Baden-Baden, Lichtentaler Allee"),
-    "portrait":    ("Dr. Hildegard Muhle", "Porträt Dr. Muhle, hochformatig"),
-    "portrait2":   ("Dr. Hildegard Muhle im Gespräch", "Porträt Dr. Muhle, querformatig"),
+    "portrait":    ("Dr. med. Hildegard Muhle", "Porträt Dr. med. Hildegard Muhle, hochformatig"),
+    "portrait2":   ("Dr. med. Hildegard Muhle im Gespräch", "Porträt Dr. med. Hildegard Muhle, querformatig"),
     "team1":       ("Mitarbeiterin der Praxis", "Team, Porträt 1"),
     "team2":       ("Mitarbeiterin der Praxis", "Team, Porträt 2"),
     "team3":       ("Mitarbeiterin der Praxis", "Team, Porträt 3"),
@@ -227,7 +227,7 @@ def header(slug):
     return """<a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <header class="head" data-head>
   <div class="wrap head-in">
-    <a class="brand" translate="no" href="index.html"><img class="logo logo-final" src="assets/logo/HM_Logo_final_transparent_3.png" alt="Dr. Hildegard Muhle – Startseite" width="3053" height="1530"><img class="logo logo-final logo-final-hell" src="assets/logo/HM_Logo_final_transparent_3_hell.png" alt="Dr. Hildegard Muhle – Startseite" width="3053" height="1530"></a>
+    <a class="brand" translate="no" href="index.html"><img class="logo logo-final" src="assets/logo/HM_Logo_final_transparent_3.png" alt="Dr. med. Hildegard Muhle – Startseite" width="3053" height="1530"><img class="logo logo-final logo-final-hell" src="assets/logo/HM_Logo_final_transparent_3_hell.png" alt="Dr. med. Hildegard Muhle – Startseite" width="3053" height="1530"></a>
     <nav class="nav" aria-label="Hauptnavigation"><ul>%s</ul></nav>
     <div class="head-act">
       %s
@@ -268,7 +268,7 @@ def footer():
     return """<footer class="foot" data-foot>
   <div class="wrap">
     <div class="foot-top">
-      <a class="brand brand-foot" translate="no" href="index.html" aria-label="Dr. Hildegard Muhle, zur Startseite">%s</a>
+      <a class="brand brand-foot" translate="no" href="index.html" aria-label="Dr. med. Hildegard Muhle, zur Startseite">%s</a>
       <p class="foot-claim">Privatpraxis für Funktionelle Medizin und Longevity in Baden-Baden.</p>
     </div>
     <div class="foot-grid">

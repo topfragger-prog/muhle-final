@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Praxis-Assistent (KI-Chat) – Privatpraxis Dr. Muhle
+   Praxis-Assistent (KI-Chat) – Privatpraxis Dr. med. Hildegard Muhle
    Wird erst geladen, wenn jemand den Assistenten öffnet (main.js).
    Vor der Zustimmung: keine Verbindung. Nach der Zustimmung: erst beim
    Senden eine Anfrage an CHAT_ENDPOINT (praxis-backend, POST /chat).
@@ -22,7 +22,7 @@
     '<section class="hc-panel" role="dialog" aria-modal="false" aria-labelledby="hc-title" hidden>' +
       '<header class="hc-head">' +
         '<div><h2 class="hc-title" id="hc-title">Praxis-Assistent</h2>' +
-        '<p class="hc-sub">Fragen zur Praxis und Terminwünsche</p></div>' +
+        '<p class="hc-sub">Privatpraxis Dr. med. Hildegard Muhle: Fragen zur Praxis und Terminwünsche</p></div>' +
         '<button class="hc-close" type="button" aria-label="Assistent schließen">' +
           '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>' +
       '</header>' +

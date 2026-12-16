@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Privatpraxis Dr. Muhle – Bedienung (ohne Bewegungseffekte)
+   Privatpraxis Dr. med. Hildegard Muhle – Bedienung (ohne Bewegungseffekte)
    Alles hier ist Zugabe: Ohne JavaScript bleibt jede Seite vollständig.
    ========================================================================== */
 (function () {

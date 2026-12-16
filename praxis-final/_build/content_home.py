@@ -29,7 +29,7 @@ KAPITEL = [
     ("Behandlung", "Leistungen",
      "Sechs Schwerpunkte, von der Ernährungsmedizin bis zur begleitenden Onkologie.",
      "leistungen.html", "praxis-raum", False),
-    ("Ärztin", "Dr. Hildegard Muhle",
+    ("Ärztin", "Dr. med. Hildegard Muhle",
      "Studium in Aachen und München, Stationen am NIH in Washington, heute Privatpraxis in Baden-Baden.",
      "ueber-mich.html", "portrait", True),
     ("Fliegerärztliche Sprechstunde", "Flugmedizin",
@@ -133,7 +133,7 @@ def quali():
 def pages():
     begin_page(SLUG)
     body = hero() + kapitel() + quali() + abbinder()
-    html = page(SLUG, "Privatpraxis Dr. Muhle Baden-Baden | Funktionelle Medizin",
+    html = page(SLUG, "Dr. med. Hildegard Muhle | Privatpraxis Baden-Baden",
                 "Privatpraxis Dr. med. Hildegard Muhle am Ludwig-Wilhelm-Platz in Baden-Baden: Funktionelle "
                 "Medizin, Longevity, Naturheilverfahren und Flugmedizin nach GOÄ.",
                 body, crumbs=[("index.html", "Startseite")], body_cls="", og_img="assets/img/hero-poster.jpg")

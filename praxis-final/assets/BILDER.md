@@ -26,8 +26,8 @@ Qualität 80, möglichst unter 400 KB. Keine externen Bild-URLs, keine Stockfoto
 | `assets/img/mayr.jpg` | Mayr-Medizin, Gemüse | Frisches Gemüse | leistungen.html, ernaehrungsmedizin.html | **fehlt** |
 | `assets/img/mikrobiom.jpg` | Ernährung, frische Lebensmittel | Frische Lebensmittel auf einem Tisch | leistungen.html | **fehlt** |
 | `assets/img/onko.jpg` | Onkologie, Mistel | Mistelzweig | leistungen.html, integrative-onkologie.html | **fehlt** |
-| `assets/img/portrait.jpg` | Porträt Dr. Muhle, hochformatig | Dr. Hildegard Muhle | index.html, ueber-mich.html | **fehlt** |
-| `assets/img/portrait2.jpg` | Porträt Dr. Muhle, querformatig | Dr. Hildegard Muhle im Gespräch | ueber-mich.html | **fehlt** |
+| `assets/img/portrait.jpg` | Porträt Dr. med. Hildegard Muhle, hochformatig | Dr. med. Hildegard Muhle | index.html, ueber-mich.html | **fehlt** |
+| `assets/img/portrait2.jpg` | Porträt Dr. med. Hildegard Muhle, querformatig | Dr. med. Hildegard Muhle im Gespräch | ueber-mich.html | **fehlt** |
 | `assets/img/praxis-raum.jpg` | Praxis, Behandlungsraum | Behandlungsraum der Praxis | index.html, leistungen.html | **fehlt** |
 | `assets/img/schlaf.jpg` | Longevity, Schlaf und Regeneration | Ruhiger Rückzugsort mit Leinen | longevity.html | **fehlt** |
 | `assets/img/schmerz.jpg` | Schmerzmedizin, Untersuchung | Ruhige Behandlungssituation | leistungen.html, schmerzmedizin.html | **fehlt** |

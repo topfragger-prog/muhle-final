@@ -114,8 +114,8 @@ def team():
 %s""" % (confirm(slug, "Team: Namen, Funktionen und Fotos der drei Mitarbeiterinnen; Einverständnis zur Veröffentlichung"),
          phero("Das Team der Praxis", "Freundlich am Telefon, sorgfältig in der Organisation, ruhig am Empfang.", "empfang"),
          members, abbinder())
-    html = page(slug, "Team der Privatpraxis Dr. Muhle | Baden-Baden",
-                "Das Team der Privatpraxis Dr. Hildegard Muhle in Baden-Baden: drei Mitarbeiterinnen für Telefon, "
+    html = page(slug, "Team | Dr. med. Hildegard Muhle, Baden-Baden",
+                "Das Team der Privatpraxis Dr. med. Hildegard Muhle in Baden-Baden: drei Mitarbeiterinnen für Telefon, "
                 "Empfang, Terminplanung und Organisation.",
                 body, crumbs=[HOME, (slug, "Team")], noindex=not C.TEAM_SICHTBAR)
     return (slug, html, {"noindex": not C.TEAM_SICHTBAR, "prio": "0.5"})
@@ -200,8 +200,8 @@ def kontakt():
         P["sprechzeiten_lang"], P["termine"], P["abrechnung"],
         parken, todo("Zugang, Stockwerk, Aufzug – bitte ergänzen"), map_box(),
         band("stadt"))
-    html = page(slug, "Kontakt und Anfahrt | Privatpraxis Dr. Muhle Baden-Baden",
-                "Privatpraxis Dr. Hildegard Muhle, Ludwig-Wilhelm-Platz 7, 76530 Baden-Baden: Telefon 07221 3579543, "
+    html = page(slug, "Kontakt und Anfahrt | Dr. med. Hildegard Muhle",
+                "Privatpraxis Dr. med. Hildegard Muhle, Ludwig-Wilhelm-Platz 7, 76530 Baden-Baden: Telefon 07221 3579543, "
                 "Sprechzeiten Mo–Fr 9–17 Uhr, Parkhäuser in der Nähe.",
                 body, crumbs=[HOME, (slug, "Kontakt")])
     return (slug, html, {"prio": "0.9"})
@@ -360,7 +360,7 @@ def flugmedizin():
         faq_html,
         abbinder("Termin für die flugmedizinische Sprechstunde.",
                  "Vereinbaren Sie den Termin rechtzeitig vor Ablauf Ihres Medicals. Bei Fragen zum passenden Termin hilft die Praxis telefonisch weiter."))
-    html = page(slug, "Fliegerarzt Baden-Baden | Flugmedizin Dr. Muhle",
+    html = page(slug, "Fliegerarzt Baden-Baden | Dr. med. Hildegard Muhle",
                 "Flugmedizin in Baden-Baden: fliegerärztliche Untersuchung, Medical verlängern oder erneuern, Ablauf, "
                 "mitzubringende Unterlagen und Formulare zum Herunterladen.",
                 body, crumbs=[HOME, (slug, "Flugmedizin")], faqs=faqs,

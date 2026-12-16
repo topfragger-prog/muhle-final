@@ -233,8 +233,8 @@ def leistungen():
                      "persönliche Behandlungsempfehlung. Leitliniengerechte Medizin wird durch ergänzende Verfahren "
                      "weder ersetzt noch verzögert."),
          abbinder())
-    html = page(slug, "Leistungen der Privatpraxis Dr. Muhle | Baden-Baden",
-                "Leistungen der Privatpraxis Dr. Hildegard Muhle in Baden-Baden: sechs Schwerpunkte und das gesamte "
+    html = page(slug, "Leistungen | Dr. med. Hildegard Muhle, Baden-Baden",
+                "Leistungen der Privatpraxis Dr. med. Hildegard Muhle in Baden-Baden: sechs Schwerpunkte und das gesamte "
                 "Spektrum mit Ablauf, Grenzen und Risiken je Verfahren.",
                 body, crumbs=crumbs)
     return (slug, html, {"prio": "0.9"})

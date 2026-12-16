@@ -69,7 +69,7 @@ SERVICES = [
         photo2="ernaehrung",
         card="Ernährung, Verdauung und Mikrobiom als eigenes System: ärztlich begleitet, ohne Entgiftungsversprechen.",
         subtitle="Ernährung und Verdauung",
-        title="Ernährungs- & Mayr-Medizin in Baden-Baden | Dr. Muhle",
+        title="Ernährungs- & Mayr-Medizin | Dr. med. Hildegard Muhle",
         desc="Ärztlich begleitete Ernährungs- und F.X. Mayr-Medizin in Baden-Baden: Verdauung, Mikrobiom und Nährstoffe funktionell einordnen, ohne Detox-Versprechen.",
         keywords="Ernährungsmedizin Baden-Baden, F.X. Mayr Kur, funktionelle Medizin Darm, "
                  "Mikrobiom, Ernährungstherapie Privatpraxis",
@@ -198,7 +198,7 @@ SERVICES = [
         photo2="labor",
         card="Hormone wirken in Regelkreisen. Beurteilt wird das Zusammenspiel, nicht der Einzelwert.",
         subtitle="Hormone und Stoffwechsel",
-        title="Hormon- & Stoffwechselmedizin Baden-Baden | Dr. Muhle",
+        title="Hormon- & Stoffwechselmedizin | Dr. med. Hildegard Muhle",
         desc="Hormon- und Stoffwechselmedizin in Baden-Baden: Regelkreise verstehen, Laborwerte im Zusammenhang beurteilen, bioidentische Hormone nur bei klarer Indikation.",
         keywords="Hormontherapie Baden-Baden, bioidentische Hormone, Wechseljahre Privatpraxis, "
                  "Schilddrüse, funktionelle Medizin Hormone",
@@ -325,7 +325,7 @@ SERVICES = [
         photo2="bewegung",
         card="Sorgfältige Diagnostik, realistische Ziele und die Faktoren, die tatsächlich veränderbar sind.",
         subtitle="Schmerz verstehen",
-        title="Schmerzmedizin in Baden-Baden | Privatpraxis Dr. Muhle",
+        title="Schmerzmedizin Baden-Baden | Dr. med. Hildegard Muhle",
         desc="Ärztliche Schmerzmedizin in Baden-Baden: sorgfältige Diagnostik, biopsychosoziale Einordnung und realistische Ziele statt Heilsversprechen.",
         keywords="Schmerztherapie Baden-Baden, chronische Schmerzen, Rückenschmerzen Privatpraxis, "
                  "funktionelle Schmerzmedizin",
@@ -447,7 +447,7 @@ SERVICES = [
         photo2="detail",
         card="Manuelle Untersuchung und Behandlung mit klarer Indikation und klaren Sicherheitsgrenzen.",
         subtitle="Manuelle Medizin",
-        title="Osteopathie & manuelle Medizin Baden-Baden | Dr. Muhle",
+        title="Osteopathie & manuelle Medizin | Dr. med. Hildegard Muhle",
         desc="Ärztliche Osteopathie und manuelle Medizin in Baden-Baden: Untersuchung, Mobilisation und Chirotherapie mit klarer Indikation und Sicherheitsprüfung.",
         keywords="Osteopathie Baden-Baden, ärztliche Osteopathie, Chirotherapie, manuelle Medizin, "
                  "Kinderosteopathie",
@@ -560,7 +560,7 @@ SERVICES = [
         photo2="kraeuter",
         card="Ein ärztlich eingeordnetes ergänzendes Verfahren mit offen benannten Grenzen.",
         subtitle="Akupunktur ärztlich",
-        title="Akupunktur & TCM in Baden-Baden | Privatpraxis Dr. Muhle",
+        title="Akupunktur & TCM Baden-Baden | Dr. med. Hildegard Muhle",
         desc="Ärztliche Akupunktur und TCM in Baden-Baden als ergänzendes Verfahren: Ablauf, Anwendungsbereiche, Risiken und die wissenschaftliche Einordnung.",
         keywords="Akupunktur Baden-Baden, TCM, ärztliche Akupunktur, Migräne, Rückenschmerz Akupunktur",
         eyebrow="Ergänzendes Verfahren",
@@ -675,7 +675,7 @@ SERVICES = [
         photo2="wald2",
         card="Ergänzende Begleitung während und nach einer Krebserkrankung, abgestimmt mit der Onkologie.",
         subtitle="Begleitung in der Onkologie",
-        title="Integrative Onkologie in Baden-Baden | Dr. Muhle",
+        title="Integrative Onkologie | Dr. med. Hildegard Muhle",
         desc="Ergänzende ärztliche Begleitung bei Krebs in Baden-Baden: Lebensqualität, Ernährung und Sicherheitsprüfung, stets abgestimmt mit dem onkologischen Team.",
         keywords="integrative Onkologie Baden-Baden, komplementäre Krebsmedizin, Misteltherapie, "
                  "Begleitung Krebstherapie",

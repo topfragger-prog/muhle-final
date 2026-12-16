@@ -86,8 +86,8 @@ def funktionelle_medizin():
          band("stadt3"),
          img("empfang", ratio="r-45", sizes="(min-width: 64rem) 40vw, 100vw"), ablauf,
          diag, faqs, abbinder())
-    html = page(slug, "Funktionelle Medizin in Baden-Baden | Dr. Muhle",
-                "Funktionelle Medizin in der Privatpraxis Dr. Muhle, Baden-Baden: Ursache vor Symptom, System vor Organ, "
+    html = page(slug, "Funktionelle Medizin Baden-Baden | Dr. med. Hildegard Muhle",
+                "Funktionelle Medizin in der Privatpraxis Dr. med. Hildegard Muhle, Baden-Baden: Ursache vor Symptom, System vor Organ, "
                 "begründete Diagnostik statt pauschaler Testpakete.",
                 body, crumbs=[HOME, (slug, "Funktionelle Medizin")], faqs=FAQ_HOME)
     return (slug, html, {"prio": "0.9"})
@@ -141,7 +141,7 @@ def longevity():
          med_hinweis("Die Longevity-Sprechstunde ergänzt die gesetzlichen Vorsorge- und Früherkennungsangebote und "
                      "ersetzt sie nicht. Bei akuten Beschwerden steht zuerst die reguläre Abklärung."),
          abbinder())
-    html = page(slug, "Longevity-Medizin in Baden-Baden | Privatpraxis Dr. Muhle",
+    html = page(slug, "Longevity-Medizin Baden-Baden | Dr. med. Hildegard Muhle",
                 "Longevity-Sprechstunde in Baden-Baden: Gesundheitsspanne, Prävention und begründete Diagnostik – ohne "
                 "Anti-Aging-Versprechen und ohne Deutung des biologischen Alters.",
                 body, crumbs=[HOME, (slug, "Longevity")], faqs=FAQ_LONGEVITY)

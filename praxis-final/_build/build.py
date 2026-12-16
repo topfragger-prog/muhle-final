@@ -93,9 +93,10 @@ Qualität 80, möglichst unter 400 KB. Keine externen Bild-URLs, keine Stockfoto
 | Datei | Zweck | Status |
 |---|---|---|
 | `assets/video/intro-logo.mp4` | Homepage-Intro, einmal pro Browser-Sitzung (1920×1080, ohne Ton) | vorhanden |
-| `assets/video/hero-1080.mp4` | Hero, Modus „Funktionelle Medizin“ (Baden-Baden, 1920×1080, ohne Ton) | vorhanden, Platzhalter für `hero-mode-1.mp4` |
-| `assets/video/hero-mode-1.mp4` | Hero, Modus „Funktionelle Medizin“ | **fehlt** – bis dahin `hero-1080.mp4` |
-| `assets/video/hero-mode-2.mp4` | Hero, Modus „Longevity“ | **fehlt** – bis dahin Standbild `stadt3.jpg` mit Hinweis |
+| `assets/video/hero-1080.mp4` | Hero, Modus „Longevity“, bis `hero-longevity.mp4` geliefert ist (Baden-Baden, 1920×1080, ohne Ton) | vorhanden |
+| `assets/video/hero-longevity.mp4` | Hero, Modus „Longevity“ (vorausgewählt) | **fehlt** – bis dahin `hero-1080.mp4` |
+| `assets/video/hero-funktionelle-medizin.mp4` | Hero, Modus „Funktionelle Medizin“ | **fehlt** – bis dahin Standbild `stadt3.jpg` mit Hinweis |
+| `assets/video/hero-orthopaedie.mp4` | Hero, Modus „Orthopädie“ | **fehlt** – bis dahin Standbild `stadt2.jpg` mit Hinweis |
 
 Video ablegen und `python3 _build/build.py` ausführen; der Build bindet vorhandene Dateien automatisch ein.
 """ % "\n".join(rows))

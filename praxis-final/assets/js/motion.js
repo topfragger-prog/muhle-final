@@ -63,8 +63,8 @@
         onStart: function () { heroIn.classList.add('is-shown'); }
       });
       doc.addEventListener('hm:hero-mode', function () {
-        var t = heroIn.querySelector('[data-mode-title]:not([hidden])');
-        if (t) gsap.fromTo(t, { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.45, ease: EASE_OUT });
+        var t = heroIn.querySelectorAll('[data-mode-title]:not([hidden]), [data-mode-cta]:not([hidden])');
+        if (t.length) gsap.fromTo(t, { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.45, ease: EASE_OUT, clearProps: 'opacity,visibility,transform' });
       });
     }
 

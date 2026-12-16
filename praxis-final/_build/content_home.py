@@ -10,12 +10,18 @@ from vorlage import page, begin_page, termin_btn, img, confirm, abbinder
 P = C.PRAXIS
 SLUG = "index.html"
 
-# Hero-Modi: (Beschriftung Schalter, Video-Datei, Ersatzbild, Zeile 1, Zeile 2)
+# Hero-Modi: (Beschriftung Schalter, Video-Datei, Ersatzbild, Headline, Unterzeile, Ziel, Knopf)
+# Longevity ist vorausgewählt. Fehlt die Video-Datei, zeigt der Modus sein Standbild (Longevity: hero-1080.mp4).
 MODI = [
-    ("Funktionelle Medizin", "hero-mode-1", "hero-poster",
-     "Ursache, System, Zeit.", "Funktionelle Medizin in Baden-Baden"),
-    ("Longevity", "hero-mode-2", "stadt3",
-     "Kraft, Schlaf, Stoffwechsel.", "Longevity-Medizin in Baden-Baden"),
+    ("Longevity", "hero-longevity", "hero-poster",
+     "Kraft, Schlaf, Stoffwechsel.", "Longevity-Medizin für gesunde, selbstbestimmte Jahre.",
+     "longevity.html", "Longevity entdecken"),
+    ("Funktionelle Medizin", "hero-funktionelle-medizin", "stadt3",
+     "Ursache, System, Zeit.", "Funktionelle Medizin betrachtet Beschwerden im Zusammenhang.",
+     "funktionelle-medizin.html", "Funktionelle Medizin entdecken"),
+    ("Orthopädie", "hero-orthopaedie", "stadt2",
+     "Haltung, Gelenke, Belastung.", "Beschwerden des Bewegungsapparats ärztlich eingeordnet.",
+     "orthopaedie.html", "Orthopädie entdecken"),
 ]
 
 # Sechs Bildkapitel: (Kategorie, Titel, ein Satz, Ziel, Bild, gespiegelt)
@@ -49,8 +55,8 @@ def _video_exists(name):
 
 
 def hero():
-    panes, tabs, titles, hints = [], [], [], []  # hints: je Modus ein Eintrag
-    for i, (label, vid, still, l1, l2) in enumerate(MODI):
+    panes, tabs, titles, ctas, hints = [], [], [], [], []
+    for i, (label, vid, still, l1, l2, href, cta) in enumerate(MODI):
         src = vid if _video_exists(vid) else ("hero-1080" if i == 0 else None)
         if src:
             media = ('<video autoplay muted loop playsinline preload="%s" poster="assets/img/%s.jpg" '
@@ -69,6 +75,7 @@ def hero():
                     % (i + 1, "true" if i == 0 else "false", "" if i == 0 else ' tabindex="-1"', label))
         titles.append('<span data-mode-title%s>%s<span class="l2">%s</span></span>'
                       % ("" if i == 0 else " hidden", l1, l2))
+        ctas.append(V.btn(href, cta, "btn-light", ' data-mode-cta%s' % ("" if i == 0 else " hidden")))
     hint_html = "".join(hints)
     return """<section class="hero" data-hero aria-label="Einstieg">
   <div class="hero-media">%s</div>
@@ -79,14 +86,14 @@ def hero():
     <div id="hero-panel" role="tabpanel" aria-labelledby="hero-tab-1">
       <h1 class="hero-title">%s</h1>
     </div>
-    %s
+    <div class="hero-ctas">%s</div>
   </div>
   <button class="hero-pause" type="button" aria-pressed="false" hidden>
     <svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12"/><rect x="8.5" y="1" width="3.5" height="12"/></svg>
     <svg class="i-play" viewBox="0 0 14 14" aria-hidden="true" style="display:none"><path d="M3 1l10 6-10 6z"/></svg>
     <span>Video anhalten</span>
   </button>
-</section>""" % ("".join(panes), hint_html, "".join(tabs), "".join(titles), termin_btn("Termin vereinbaren", "btn-light"))
+</section>""" % ("".join(panes), hint_html, "".join(tabs), "".join(titles), "".join(ctas))
 
 
 LAYOUT = ["r-32", "tall", "r-32", "tall", "band", "r-43"]

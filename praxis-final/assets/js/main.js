@@ -128,6 +128,7 @@
     var panes = [].slice.call(hero.querySelectorAll('.hero-mode'));
     var titles = [].slice.call(hero.querySelectorAll('[data-mode-title]'));
     var phs = [].slice.call(hero.querySelectorAll('[data-mode-ph]'));
+    var ctas = [].slice.call(hero.querySelectorAll('[data-mode-cta]'));
     var pauseBtn = hero.querySelector('.hero-pause');
     var switcher = hero.querySelector('.hero-switch');
     var paused = reduce.matches;
@@ -161,6 +162,7 @@
       });
       panes.forEach(function (p, k) { p.classList.toggle('is-on', k === i); });
       titles.forEach(function (t, k) { t.hidden = k !== i; });
+      ctas.forEach(function (t, k) { t.hidden = k !== i; });
       phs.forEach(function (t, k) { t.hidden = k !== i; });
       var panel = hero.querySelector('[role="tabpanel"]');
       if (panel && tabs[i]) panel.setAttribute('aria-labelledby', tabs[i].id);

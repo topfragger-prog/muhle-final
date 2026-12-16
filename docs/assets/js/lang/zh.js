@@ -1,0 +1,36 @@
+/* Erzeugt von _build/build.py aus _build/i18n/zh.py – hier nicht bearbeiten. */
+window.HM_LANG = {
+  "base": "../",
+  "chat_bot": "助手：",
+  "chat_close": "关闭助手",
+  "chat_consent": [
+    "您的消息将发送给人工智能服务提供商 Anthropic，以便生成回复。",
+    "请<strong>勿填写详细健康信息</strong>。简要说明来意即可。",
+    "助手不提供医疗建议，也不会自行安排预约。每次预约均由诊所确认。",
+    "紧急情况下请拨打 112。"
+  ],
+  "chat_consent_h": "开始前请阅读",
+  "chat_empty": "请输入消息。",
+  "chat_fail": "暂时无法处理您的消息。请稍后重试，或致电诊所 {tel}。",
+  "chat_hello": "您好。我可以回答有关门诊时间、路线和诊疗服务等问题，并记录您的预约申请。请问有什么可以帮您？",
+  "chat_hint": "按 Enter 发送，按 Shift + Enter 换行。",
+  "chat_label": "您的消息",
+  "chat_log": "对话记录",
+  "chat_more": "详情请参阅<a href=\"{url}\">隐私声明</a>。",
+  "chat_offline": "助手尚未连接诊所服务器。请致电 {tel} 或发送电子邮件至 {mail}。",
+  "chat_ok": "我已阅读提示并同意。",
+  "chat_send": "发送",
+  "chat_start": "启动助手",
+  "chat_sub": "诊所咨询与预约申请",
+  "chat_title": "诊所助手",
+  "chat_wait": "正在生成回复…",
+  "chat_you": "您：",
+  "contactUrl": "kontakt.html#termin",
+  "lang": "zh-Hans",
+  "map_title": "地图: {ort}",
+  "menu_close": "关闭",
+  "menu_open": "菜单",
+  "privacyUrl": "datenschutz.html#chat",
+  "video_pause": "暂停视频",
+  "video_play": "播放视频"
+};

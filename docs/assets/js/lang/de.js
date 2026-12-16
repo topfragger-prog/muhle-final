@@ -1,0 +1,36 @@
+/* Erzeugt von _build/build.py aus _build/i18n/de.py – hier nicht bearbeiten. */
+window.HM_LANG = {
+  "base": "",
+  "chat_bot": "Assistent: ",
+  "chat_close": "Assistent schließen",
+  "chat_consent": [
+    "Ihre Nachrichten werden zur Beantwortung an den KI-Anbieter Anthropic übermittelt.",
+    "Bitte geben Sie <strong>keine Gesundheitsdetails</strong> ein. Ein Stichwort zum Anliegen genügt.",
+    "Der Assistent gibt keine medizinischen Ratschläge und bucht keine Termine selbst; die Praxis bestätigt jeden Termin.",
+    "Im Notfall rufen Sie 112."
+  ],
+  "chat_consent_h": "Bevor es losgeht",
+  "chat_empty": "Bitte geben Sie eine Nachricht ein.",
+  "chat_fail": "Das hat gerade nicht geklappt. Bitte versuchen Sie es später erneut oder rufen Sie die Praxis an: {tel}.",
+  "chat_hello": "Guten Tag. Ich beantworte Fragen zur Praxis, etwa zu Sprechzeiten, Anfahrt oder Leistungen, und nehme Ihren Terminwunsch auf. Wie kann ich helfen?",
+  "chat_hint": "Enter sendet, Umschalt + Enter macht eine neue Zeile.",
+  "chat_label": "Ihre Nachricht",
+  "chat_log": "Gesprächsverlauf",
+  "chat_more": "Mehr dazu in der <a href=\"{url}\">Datenschutzerklärung</a>.",
+  "chat_offline": "Der Assistent ist noch nicht mit dem Praxis-Server verbunden. Bitte rufen Sie die Praxis an ({tel}) oder schreiben Sie an {mail}.",
+  "chat_ok": "Ich habe den Hinweis gelesen und bin einverstanden.",
+  "chat_send": "Senden",
+  "chat_start": "Assistent starten",
+  "chat_sub": "Fragen zur Praxis und Terminwünsche",
+  "chat_title": "Praxis-Assistent",
+  "chat_wait": "Antwort wird geschrieben …",
+  "chat_you": "Sie: ",
+  "contactUrl": "kontakt.html#termin",
+  "lang": "de",
+  "map_title": "Karte: {ort}",
+  "menu_close": "Schließen",
+  "menu_open": "Menü",
+  "privacyUrl": "datenschutz.html#chat",
+  "video_pause": "Video anhalten",
+  "video_play": "Video abspielen"
+};

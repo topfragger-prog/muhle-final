@@ -1,0 +1,2279 @@
+# Prüfliste Українська (uk): medizinische Texte
+
+Automatisch erzeugt von `_build/build.py`. Je Textstelle: Schlüssel, deutsches Original, Übersetzung.
+Korrekturen bitte in `_build/i18n/uk.py` beim angegebenen Schlüssel eintragen.
+
+## Navigation, Fußzeile, Leistungen
+
+- [ ] `SCHWERPUNKTE.ernaehrungsmedizin.html`
+  - **DE:** Ernährungs- & Mayr-Medizin
+  - **UK:** Медицина харчування й метод Майра
+- [ ] `SCHWERPUNKTE.hormonmedizin.html`
+  - **DE:** Hormon- & Stoffwechselmedizin
+  - **UK:** Гормональна й метаболічна медицина
+- [ ] `SCHWERPUNKTE.schmerzmedizin.html`
+  - **DE:** Schmerzmedizin
+  - **UK:** Медицина болю
+- [ ] `SCHWERPUNKTE.osteopathie.html`
+  - **DE:** Osteopathie & manuelle Medizin
+  - **UK:** Остеопатія й мануальна медицина
+- [ ] `SCHWERPUNKTE.akupunktur-tcm.html`
+  - **DE:** Akupunktur & TCM
+  - **UK:** Акупунктура й ТКМ
+- [ ] `SCHWERPUNKTE.integrative-onkologie.html`
+  - **DE:** Begleitende integrative Onkologie
+  - **UK:** Підтримувальна інтегративна онкологія
+
+## Fußzeile
+
+- [ ] `foot.notfall`
+  - **DE:** Im Notfall: 112 · Ärztlicher Bereitschaftsdienst: 116117
+  - **UK:** Екстрена допомога: 112 · Чергова медична служба: 116117
+
+## alle Seiten (Abschluss)
+
+- [ ] `abb.h2`
+  - **DE:** Ein Termin beginnt mit einem Gespräch.
+  - **UK:** Прийом починається з розмови.
+- [ ] `abb.text`
+  - **DE:** Die Praxis vereinbart Termine telefonisch, per E-Mail oder über den Praxis-Assistenten. Für das Erstgespräch wird ausreichend Zeit eingeplant.
+  - **UK:** Практика записує на прийом телефоном, електронною поштою або через асистента. Для першої консультації відводять достатньо часу.
+
+## alle Seiten mit medizinischem Hinweis
+
+- [ ] `med.h`
+  - **DE:** Medizinischer Hinweis
+  - **UK:** Медична примітка
+- [ ] `med.notfall`
+  - **DE:** Im Notfall rufen Sie 112. Den ärztlichen Bereitschaftsdienst erreichen Sie unter 116117.
+  - **UK:** В екстреній ситуації телефонуйте 112. Зв’язатися з черговою медичною службою можна за номером 116117.
+
+## Praxis-Assistent (chat.js)
+
+- [ ] `js.chat_title`
+  - **DE:** Praxis-Assistent
+  - **UK:** Асистент практики
+- [ ] `js.chat_sub`
+  - **DE:** Fragen zur Praxis und Terminwünsche
+  - **UK:** Запитання про практику та запис на прийом
+- [ ] `js.chat_close`
+  - **DE:** Assistent schließen
+  - **UK:** Закрити асистента
+- [ ] `js.chat_consent_h`
+  - **DE:** Bevor es losgeht
+  - **UK:** Перед початком
+- [ ] `js.chat_consent[0]`
+  - **DE:** Ihre Nachrichten werden zur Beantwortung an den KI-Anbieter Anthropic übermittelt.
+  - **UK:** Ваші повідомлення передаються постачальнику послуг ШІ Anthropic для підготовки відповіді.
+- [ ] `js.chat_consent[1]`
+  - **DE:** Bitte geben Sie keine Gesundheitsdetails ein. Ein Stichwort zum Anliegen genügt.
+  - **UK:** Будь ласка, не вводьте детальних відомостей про здоров’я. Достатньо коротко вказати причину звернення.
+- [ ] `js.chat_consent[2]`
+  - **DE:** Der Assistent gibt keine medizinischen Ratschläge und bucht keine Termine selbst; die Praxis bestätigt jeden Termin.
+  - **UK:** Асистент не надає медичних порад і самостійно не записує на прийом. Кожен запис підтверджує практика.
+- [ ] `js.chat_consent[3]`
+  - **DE:** Im Notfall rufen Sie 112.
+  - **UK:** В екстреній ситуації телефонуйте 112.
+- [ ] `js.chat_more`
+  - **DE:** Mehr dazu in der Datenschutzerklärung.
+  - **UK:** Докладніше в повідомленні про конфіденційність.
+- [ ] `js.chat_ok`
+  - **DE:** Ich habe den Hinweis gelesen und bin einverstanden.
+  - **UK:** Я прочитав(-ла) повідомлення та даю згоду.
+- [ ] `js.chat_start`
+  - **DE:** Assistent starten
+  - **UK:** Запустити асистента
+- [ ] `js.chat_log`
+  - **DE:** Gesprächsverlauf
+  - **UK:** Історія розмови
+- [ ] `js.chat_label`
+  - **DE:** Ihre Nachricht
+  - **UK:** Ваше повідомлення
+- [ ] `js.chat_send`
+  - **DE:** Senden
+  - **UK:** Надіслати
+- [ ] `js.chat_hint`
+  - **DE:** Enter sendet, Umschalt + Enter macht eine neue Zeile.
+  - **UK:** Натисніть Enter, щоб надіслати, або Shift + Enter, щоб перейти на новий рядок.
+- [ ] `js.chat_you`
+  - **DE:** Sie:
+  - **UK:** Ви:
+- [ ] `js.chat_bot`
+  - **DE:** Assistent:
+  - **UK:** Асистент:
+- [ ] `js.chat_hello`
+  - **DE:** Guten Tag. Ich beantworte Fragen zur Praxis, etwa zu Sprechzeiten, Anfahrt oder Leistungen, und nehme Ihren Terminwunsch auf. Wie kann ich helfen?
+  - **UK:** Добрий день. Я відповідаю на запитання про практику, зокрема про години прийому, маршрут і послуги, та приймаю Ваші запити на прийом. Чим можу Вам допомогти?
+- [ ] `js.chat_fail`
+  - **DE:** Das hat gerade nicht geklappt. Bitte versuchen Sie es später erneut oder rufen Sie die Praxis an: {tel}.
+  - **UK:** Не вдалося обробити Ваше повідомлення. Будь ласка, спробуйте пізніше або зателефонуйте до практики за номером {tel}.
+- [ ] `js.chat_empty`
+  - **DE:** Bitte geben Sie eine Nachricht ein.
+  - **UK:** Будь ласка, введіть повідомлення.
+- [ ] `js.chat_offline`
+  - **DE:** Der Assistent ist noch nicht mit dem Praxis-Server verbunden. Bitte rufen Sie die Praxis an ({tel}) oder schreiben Sie an {mail}.
+  - **UK:** Асистент ще не підключений до сервера практики. Будь ласка, зателефонуйте за номером {tel} або напишіть на {mail}.
+- [ ] `js.chat_wait`
+  - **DE:** Antwort wird geschrieben …
+  - **UK:** Готується відповідь…
+
+## index.html
+
+- [ ] `home.modi[0][0]`
+  - **DE:** Funktionelle Medizin
+  - **UK:** Функціональна медицина
+- [ ] `home.modi[0][1]`
+  - **DE:** Ursache, System, Zeit.
+  - **UK:** Причина, система і час.
+- [ ] `home.modi[0][2]`
+  - **DE:** Funktionelle Medizin in Baden-Baden
+  - **UK:** Функціональна медицина в Baden-Baden
+- [ ] `home.modi[1][0]`
+  - **DE:** Longevity
+  - **UK:** Довголіття
+- [ ] `home.modi[1][1]`
+  - **DE:** Kraft, Schlaf, Stoffwechsel.
+  - **UK:** Сила, сон і обмін речовин.
+- [ ] `home.modi[1][2]`
+  - **DE:** Longevity-Medizin in Baden-Baden
+  - **UK:** Медицина довголіття в Baden-Baden
+- [ ] `home.kapitel[0][0]`
+  - **DE:** Ansatz
+  - **UK:** підхід
+- [ ] `home.kapitel[0][1]`
+  - **DE:** Funktionelle Medizin
+  - **UK:** Функціональна медицина
+- [ ] `home.kapitel[0][2]`
+  - **DE:** Beschwerden werden im Zusammenspiel von Ernährung, Hormonen, Stoffwechsel, Schlaf und Belastung betrachtet.
+  - **UK:** Недоліки розглядаються в поєднанні харчування, гормонів, обміну речовин, сну і навантаження.
+- [ ] `home.kapitel[1][0]`
+  - **DE:** Vorsorge
+  - **UK:** попередження
+- [ ] `home.kapitel[1][1]`
+  - **DE:** Longevity
+  - **UK:** Довголіття
+- [ ] `home.kapitel[1][2]`
+  - **DE:** Im Mittelpunkt stehen die Jahre, die man belastbar und selbstbestimmt verbringt.
+  - **UK:** В центрі уваги стоять роки, які ми проводимо навантаженими і самостійними.
+- [ ] `home.kapitel[2][0]`
+  - **DE:** Behandlung
+  - **UK:** Лікування
+- [ ] `home.kapitel[2][1]`
+  - **DE:** Leistungen
+  - **UK:** Послуги
+- [ ] `home.kapitel[2][2]`
+  - **DE:** Sechs Schwerpunkte, von der Ernährungsmedizin bis zur begleitenden Onkologie.
+  - **UK:** Шість ключових пунктів, від дієтичної медицини до супутніх онкологій.
+- [ ] `home.kapitel[3][0]`
+  - **DE:** Ärztin
+  - **UK:** Доктор
+- [ ] `home.kapitel[3][1]`
+  - **DE:** Dr. Hildegard Muhle
+  - **UK:** Dr. Hildegard Muhle
+- [ ] `home.kapitel[3][2]`
+  - **DE:** Studium in Aachen und München, Stationen am NIH in Washington, heute Privatpraxis in Baden-Baden.
+  - **UK:** Навчання в Мюнхені та Аахені, станції NIH У Вашингтоні, сьогодні приватна практика Baden-Baden.
+- [ ] `home.kapitel[4][0]`
+  - **DE:** Fliegerärztliche Sprechstunde
+  - **UK:** Авіаційна розмова
+- [ ] `home.kapitel[4][1]`
+  - **DE:** Flugmedizin
+  - **UK:** Авіаційна медицина
+- [ ] `home.kapitel[4][2]`
+  - **DE:** Gesundheitliche Fragen rund ums Fliegen, persönlich und mit den passenden Unterlagen geklärt.
+  - **UK:** Здоров'я питання про літання, розкрито особисто і з відповідними документами.
+- [ ] `home.kapitel[5][0]`
+  - **DE:** Anfahrt
+  - **UK:** Прибуття
+- [ ] `home.kapitel[5][1]`
+  - **DE:** Ludwig-Wilhelm-Platz 7
+  - **UK:** Ludwig-Wilhelm-Platz 7
+- [ ] `home.kapitel[5][2]`
+  - **DE:** Mitten in Baden-Baden, zwei Parkhäuser in wenigen Gehminuten.
+  - **UK:** У середині Baden-Baden2 парковки за кілька хвилин ходьби.
+- [ ] `home.quali_h`
+  - **DE:** Qualifikationen
+  - **UK:** Кваліфікація
+- [ ] `home.quali[0]`
+  - **DE:** Fachärztin für Allgemeinmedizin
+  - **UK:** Спеціаліст з загальної медицини
+- [ ] `home.quali[1]`
+  - **DE:** Naturheilverfahren
+  - **UK:** Природні процедури
+- [ ] `home.quali[2]`
+  - **DE:** Akupunktur
+  - **UK:** Акупунктура
+- [ ] `home.quali[3]`
+  - **DE:** Chirotherapie
+  - **UK:** Хіротерапія
+- [ ] `home.quali[4]`
+  - **DE:** Sportmedizin
+  - **UK:** Спорт Медицина
+- [ ] `home.quali[5]`
+  - **DE:** Osteopathie
+  - **UK:** Остеопатія
+
+## funktionelle-medizin.html
+
+- [ ] `fm.title`
+  - **DE:** Funktionelle Medizin in Baden-Baden | Dr. Muhle
+  - **UK:** Функціональна медицина | Baden-Baden | Dr. Muhle
+- [ ] `fm.desc`
+  - **DE:** Funktionelle Medizin in der Privatpraxis Dr. Muhle, Baden-Baden: Ursache vor Symptom, System vor Organ, begründete Diagnostik statt pauschaler Testpakete.
+  - **UK:** Функціональна медицина в приватній практиці Dr. Muhle, Baden-BadenПричина перед симптомом, система перед органами, обґрунтована діагностика замість періодичних тестів.
+- [ ] `fm.h1`
+  - **DE:** Funktionelle Medizin in Baden-Baden
+  - **UK:** Функціональна медицина в Baden-Baden
+- [ ] `fm.lede`
+  - **DE:** Beschwerden werden im Zusammenspiel betrachtet: Ernährung, Verdauung, Hormone, Stoffwechsel, Entzündung, Schlaf und Belastung.
+  - **UK:** Недоліки розглядаються в взаємодії: дієта, травлення, гормони, обмін речовин, запалення, сон і навантаження.
+- [ ] `fm.prinz_h`
+  - **DE:** Sechs Prinzipien
+  - **UK:** 6 Принципи
+- [ ] `fm.prinz_p`
+  - **DE:** Keine Weltanschauung, sondern eine Arbeitsweise.
+  - **UK:** Це не погляд на світ, а спосіб роботи.
+- [ ] `fm.sys_h`
+  - **DE:** Sieben Systeme
+  - **UK:** 7 Системи
+- [ ] `fm.sys_p`
+  - **DE:** Beschwerden werden nach Funktionen des Körpers geordnet, nicht nach Fachgebieten.
+  - **UK:** Порушення розподіляються за функціями тіла, а не за спеціальними областями.
+- [ ] `fm.ablauf_h`
+  - **DE:** Ablauf
+  - **UK:** Пробіг
+- [ ] `fm.ablauf_p`
+  - **DE:** Vom Erstgespräch bis zur Verlaufskontrolle, in Ruhe und nachvollziehbar.
+  - **UK:** Від першої зустрічі до перевірки, спокійно і зрозуміло.
+- [ ] `fm.diag_h`
+  - **DE:** Diagnostik mit Begründung
+  - **UK:** Диагностика з обґрунтованими
+- [ ] `fm.diag_p`
+  - **DE:** Untersucht wird, was eine Frage beantwortet. Pauschale Testpakete erzeugen oft Befunde ohne Konsequenz.
+  - **UK:** Постійні пакети випробувань часто створюють висновки без наслідків.
+- [ ] `fm.grenzen_h`
+  - **DE:** Grenzen
+  - **UK:** кордони
+- [ ] `fm.grenzen_p`
+  - **DE:** Was funktionelle Medizin ist, zeigt sich auch daran, was sie nicht ist.
+  - **UK:** Те, що є функціональною медициною, також проявляється тим, що вона не є.
+- [ ] `fm.grenzen[0][0]`
+  - **DE:** Keine Facharztbezeichnung
+  - **UK:** Немає спеціалізованих назв
+- [ ] `fm.grenzen[0][1]`
+  - **DE:** „Funktionelle Medizin“ ist keine geschützte Bezeichnung. Sie beschreibt hier eine Arbeitsweise, keine Zusatzqualifikation.
+  - **UK:** «Функціональна медицина» не є захищеною назвою; вона описує тут спосіб роботи, а не додаткову кваліфікацію.
+- [ ] `fm.grenzen[1][0]`
+  - **DE:** Kein Ersatz
+  - **UK:** Немає заміни
+- [ ] `fm.grenzen[1][1]`
+  - **DE:** Leitliniengerechte Diagnostik und Behandlung bleiben vorrangig und werden weder ersetzt noch verzögert.
+  - **UK:** Диагностика і лікування залишаються пріоритетними і не замінюються і не затримуються.
+- [ ] `fm.grenzen[2][0]`
+  - **DE:** Kein Heilversprechen
+  - **UK:** Без обіцянок оздоровлення
+- [ ] `fm.grenzen[2][1]`
+  - **DE:** Die Qualität der Evidenz unterscheidet sich je nach Verfahren und wird im Gespräch offen benannt.
+  - **UK:** Якість довідки відрізняється за процедурою і відкрито називається в розмові.
+- [ ] `fm.grenzen[3][0]`
+  - **DE:** Keine Selbstbehandlung
+  - **UK:** Без самолікування
+- [ ] `fm.grenzen[3][1]`
+  - **DE:** Verordnete Medikamente werden nicht eigenmächtig verändert oder abgesetzt.
+  - **UK:** Призначані препарати не змінюються або припиняються самостійно.
+- [ ] `SYSTEME[0][0]`
+  - **DE:** Assimilation
+  - **UK:** Асиміляція
+- [ ] `SYSTEME[0][1]`
+  - **DE:** Verdauung, Aufnahme, Mikrobiom
+  - **UK:** Потіння, прийом, мікробіологія
+- [ ] `SYSTEME[0][2]`
+  - **DE:** Was der Körper aufnimmt und verwertet, entscheidet mit über alles Weitere.
+  - **UK:** Те, що організм приймає і використовує, вирішує з усім іншим.
+- [ ] `SYSTEME[1][0]`
+  - **DE:** Energie
+  - **UK:** Енергія
+- [ ] `SYSTEME[1][1]`
+  - **DE:** Zellstoffwechsel, Belastbarkeit, Erschöpfung
+  - **UK:** Зміни клітин, навантаження, виснаження
+- [ ] `SYSTEME[1][2]`
+  - **DE:** Anhaltende Erschöpfung ist ein Symptom, keine Diagnose.
+  - **UK:** Постійне виснаження – це симптом, а не діагноз.
+- [ ] `SYSTEME[2][0]`
+  - **DE:** Abwehr & Entzündung
+  - **UK:** Захист і запалення
+- [ ] `SYSTEME[2][1]`
+  - **DE:** Immunsystem, stille Entzündung, Allergie
+  - **UK:** імунна система, тихий запалення, алергія
+- [ ] `SYSTEME[2][2]`
+  - **DE:** Entzündung ist eine sinnvolle Reaktion, bis sie bleibt.
+  - **UK:** Захворювання - це сенс, поки він не залишиться.
+- [ ] `SYSTEME[3][0]`
+  - **DE:** Biotransformation
+  - **UK:** Біотрансформація
+- [ ] `SYSTEME[3][1]`
+  - **DE:** Leber, Nieren, Ausscheidung, Umwelt
+  - **UK:** печінка, нирки, виділення, середовище
+- [ ] `SYSTEME[3][2]`
+  - **DE:** Leber und Nieren verarbeiten und scheiden selbst aus. Die Frage ist, was sie dabei stört.
+  - **UK:** Печінка і нирки обробляються і розлучаються самостійно. питання полягає в тому, що їх турбує.
+- [ ] `SYSTEME[4][0]`
+  - **DE:** Kommunikation
+  - **UK:** комунікації
+- [ ] `SYSTEME[4][1]`
+  - **DE:** Hormone, Botenstoffe, Regelkreise
+  - **UK:** Гормони, гормони, регулярні переходи
+- [ ] `SYSTEME[4][2]`
+  - **DE:** Hormone wirken in Regelkreisen, nie als Einzelwert.
+  - **UK:** Гормони діють в циклах норм, ніколи як індивідуальна цінність.
+- [ ] `SYSTEME[5][0]`
+  - **DE:** Transport
+  - **UK:** Транспорт
+- [ ] `SYSTEME[5][1]`
+  - **DE:** Herz, Kreislauf, Gefäße, Lymphe
+  - **UK:** Серце, цикл, судини, лімфа
+- [ ] `SYSTEME[5][2]`
+  - **DE:** Blutdruck, Lipide und Blutzucker bleiben die Basis jeder Beurteilung.
+  - **UK:** Кров'яний тиск, ліпіди і цукор залишаються основою будь-якої оцінки.
+- [ ] `SYSTEME[6][0]`
+  - **DE:** Struktur & Psyche
+  - **UK:** Структура і психіка
+- [ ] `SYSTEME[6][1]`
+  - **DE:** Bewegungsapparat, Schlaf, Stress
+  - **UK:** Спортивний пристрій, сон, стрес
+- [ ] `SYSTEME[6][2]`
+  - **DE:** Körper, Schlaf und Belastung lassen sich nicht getrennt behandeln.
+  - **UK:** Тіло, сон і навантаження не можна розрізняти.
+- [ ] `PRINZIPIEN[0][0]`
+  - **DE:** Ursache vor Symptom
+  - **UK:** Причини перед симптомом
+- [ ] `PRINZIPIEN[0][1]`
+  - **DE:** Ein Symptom ist ein Hinweis, keine Erklärung.
+  - **UK:** Симптом – це ознака, а не пояснення.
+- [ ] `PRINZIPIEN[1][0]`
+  - **DE:** System vor Organ
+  - **UK:** Система перед органами
+- [ ] `PRINZIPIEN[1][1]`
+  - **DE:** Beschwerden halten sich selten an Fachgebietsgrenzen.
+  - **UK:** На жаль, скарги рідко виникають на межі спеціальної сфери.
+- [ ] `PRINZIPIEN[2][0]`
+  - **DE:** Zeit vor Takt
+  - **UK:** Час перед тактом
+- [ ] `PRINZIPIEN[2][1]`
+  - **DE:** Die ausführliche Vorgeschichte ist der wichtigste Befund.
+  - **UK:** Загальна історія є найважливішим висновком.
+- [ ] `PRINZIPIEN[3][0]`
+  - **DE:** Messen vor Vermuten
+  - **UK:** Попередня статтяКто чего не ест
+- [ ] `PRINZIPIEN[3][1]`
+  - **DE:** Diagnostik wird begründet ausgewählt, nicht als Paket.
+  - **UK:** Діагностика вибирається на підставі, а не як пакет.
+- [ ] `PRINZIPIEN[4][0]`
+  - **DE:** Ergänzen statt ersetzen
+  - **UK:** Додатки замість заміни
+- [ ] `PRINZIPIEN[4][1]`
+  - **DE:** Leitliniengerechte Medizin bleibt vorrangig.
+  - **UK:** Лікарські засоби залишаються пріоритетом.
+- [ ] `PRINZIPIEN[5][0]`
+  - **DE:** Beteiligung statt Verordnung
+  - **UK:** Управління замість регламенту
+- [ ] `PRINZIPIEN[5][1]`
+  - **DE:** Ziele werden gemeinsam festgelegt und überprüft.
+  - **UK:** Цілі встановлюються і переглядаються.
+- [ ] `ABLAUF[0][0]`
+  - **DE:** Erstgespräch
+  - **UK:** Перша розмова
+- [ ] `ABLAUF[0][1]`
+  - **DE:** Verlauf, Vorgeschichte, Medikamente und vorhandene Befunde, ausführlich und in Ruhe.
+  - **UK:** Проходження, прогноз, ліки і існуючі висновки, детально і спокійно.
+- [ ] `ABLAUF[0][2][0]`
+  - **DE:** Zeitachse
+  - **UK:** Час
+- [ ] `ABLAUF[0][2][1]`
+  - **DE:** Vorbefunde
+  - **UK:** попередня
+- [ ] `ABLAUF[0][2][2]`
+  - **DE:** Medikamente
+  - **UK:** ліки
+- [ ] `ABLAUF[0][2][3]`
+  - **DE:** Ziele
+  - **UK:** Цілі
+- [ ] `ABLAUF[1][0]`
+  - **DE:** Untersuchung und Diagnostik
+  - **UK:** Дослідження та діагностика
+- [ ] `ABLAUF[1][1]`
+  - **DE:** Untersuchung nach Beschwerdebild, Labor und weitere Abklärung nur mit klarer Fragestellung.
+  - **UK:** Вивчення по скульптурі, лабораторії та іншим поясненням тільки з чітким питанням.
+- [ ] `ABLAUF[1][2][0]`
+  - **DE:** Untersuchung
+  - **UK:** дослідження
+- [ ] `ABLAUF[1][2][1]`
+  - **DE:** Begründetes Labor
+  - **UK:** Основні лабораторії
+- [ ] `ABLAUF[1][2][2]`
+  - **DE:** Warnzeichen ausschließen
+  - **UK:** Виключити попереджувальні знаки
+- [ ] `ABLAUF[2][0]`
+  - **DE:** Befundbesprechung
+  - **UK:** Відкриття зустрічі
+- [ ] `ABLAUF[2][1]`
+  - **DE:** Was die Ergebnisse zeigen, was sie nicht zeigen und wie sicher die Aussage ist.
+  - **UK:** Що показують результати, що вони не показують і наскільки безпечним є заява.
+- [ ] `ABLAUF[2][2][0]`
+  - **DE:** Befunde im Kontext
+  - **UK:** Виявлення в контексті
+- [ ] `ABLAUF[2][2][1]`
+  - **DE:** Offene Fragen
+  - **UK:** Відкриті запитання
+- [ ] `ABLAUF[3][0]`
+  - **DE:** Behandlungsplan
+  - **UK:** План лікування
+- [ ] `ABLAUF[3][1]`
+  - **DE:** Wenige, überprüfbare Schritte, mit Nutzen, Risiken und Alternativen vorab besprochen.
+  - **UK:** Невелика кількість переглянутих кроків, з перевагами, ризиками і альтернативами обговорюється заздалегідь.
+- [ ] `ABLAUF[3][2][0]`
+  - **DE:** Klare Schritte
+  - **UK:** Яскраві кроки
+- [ ] `ABLAUF[3][2][1]`
+  - **DE:** Nutzen-Risiko
+  - **UK:** Користь ризику
+- [ ] `ABLAUF[3][2][2]`
+  - **DE:** Alltagstauglich
+  - **UK:** Щоденна доступність
+- [ ] `ABLAUF[4][0]`
+  - **DE:** Verlauf
+  - **UK:** Проходження
+- [ ] `ABLAUF[4][1]`
+  - **DE:** Wirkung und Ziel werden regelmäßig neu bewertet, notfalls auch die Diagnose.
+  - **UK:** Ефект і мета регулярно переоцінюються, а також, якщо це необхідно, діагноз.
+- [ ] `ABLAUF[4][2][0]`
+  - **DE:** Kontrolle
+  - **UK:** Контроль
+- [ ] `ABLAUF[4][2][1]`
+  - **DE:** Anpassung
+  - **UK:** Адаптація
+- [ ] `FAQ_HOME[0][0]`
+  - **DE:** Was ist funktionelle Medizin, und was ist sie nicht?
+  - **UK:** Що таке функціональна медицина, а що не?
+- [ ] `FAQ_HOME[0][1]`
+  - **DE:** Funktionelle Medizin ist ein systemorientierter Arbeitsansatz: Beschwerden werden nicht nur einem Organ zugeordnet, sondern im Zusammenspiel von Ernährung, Verdauung, Hormonen, Stoffwechsel, Entzündung, Schlaf, Bewegung und Belastung betrachtet.Sie ist keine eigene Facharztbezeichnung, kein Ersatz für leitliniengerechte Medizin und kein Heilversprechen. Die Qualität der Evidenz unterscheidet sich je nach Fragestellung und Verfahren erheblich und wird im Gespräch offen benannt.
+  - **UK:** Функціональна медицина - це систематичний підхід до роботи: дискомфорт розглядається не тільки в організмі, але і в поєднанні з дієтою, травленням, гормонами, обміну речовин, запаленням, сном, тренуванням і навантаженням.Вона не є власною професіональною назвою, не є заміною лінійної медицини і не є обіцянкою лікування. якість доказів значно відрізняється залежно від запиту і процедури і відкрито називається в розмові.
+- [ ] `FAQ_HOME[1][0]`
+  - **DE:** Ist die Praxis eine Privatpraxis?
+  - **UK:** Чи є практика приватною практикою?
+- [ ] `FAQ_HOME[1][1]`
+  - **DE:** Ja. Die Abrechnung erfolgt nach der Gebührenordnung für Ärzte (GOÄ) für Privatversicherte, Beihilfeberechtigte und Selbstzahler. Ob und in welchem Umfang ein Kostenträger erstattet, hängt vom jeweiligen Vertrag ab und sollte vorab geklärt werden.
+  - **UK:** Виплата податків здійснюється відповідно до законодавства про медичні послуги (GOÄ1) для приватних страхових осіб, правоохоронців та самоплатників. чи і в якій мірі витрат повертається оператор, залежить від відповідної угоди і повинно бути уточнено заздалегідь.
+- [ ] `FAQ_HOME[2][0]`
+  - **DE:** Wie lange dauert ein Erstgespräch?
+  - **UK:** Скільки часу триває перша зустріч?
+- [ ] `FAQ_HOME[2][1]`
+  - **DE:** Eine funktionelle Anamnese braucht deutlich mehr Zeit als ein Routinetermin. Der konkrete Zeitrahmen wird bei der Terminvereinbarung besprochen, damit Vorgeschichte, Befunde und Ziele vollständig Platz haben.
+  - **UK:** Функціональна анамнеза потребує значно більше часу, ніж рутинний термін. Конкретний термін обговорюється в терміновому договорі, так що прогноз, висновки і цілі мають повну місце.
+- [ ] `FAQ_HOME[3][0]`
+  - **DE:** Welche Unterlagen sollte ich mitbringen?
+  - **UK:** Які документи я повинен принести?
+- [ ] `FAQ_HOME[3][1]`
+  - **DE:** Aktuelle Arztbriefe und Befunde, frühere Laborwerte, eine vollständige Medikamentenliste sowie eine Liste aller Nahrungsergänzungsmittel und pflanzlichen Präparate. Je vollständiger die Vorgeschichte, desto gezielter kann die weitere Diagnostik ausfallen.
+  - **UK:** Теперішні листи лікарів і висновки, попередні лабораторні оцінки, повний список лікарських препаратів, а також список всіх харчових добавок і рослинних препаратів. Чим повноцінніша історія, тим більш цілеспрямована може бути подальша діагностика.
+- [ ] `FAQ_HOME[4][0]`
+  - **DE:** Ersetzt funktionelle Medizin meine bisherige Behandlung?
+  - **UK:** Чи замінює функціональна медицина мою попередню терапію?
+- [ ] `FAQ_HOME[4][1]`
+  - **DE:** Nein. Notwendige Diagnostik und leitliniengerechte Behandlung dürfen weder ersetzt noch verzögert werden. Verordnete Medikamente dürfen nicht eigenmächtig verändert oder abgesetzt werden. Ergänzende Maßnahmen werden mit den behandelnden Ärztinnen und Ärzten abgestimmt.
+  - **UK:** Необхідна діагностика і ліцензована терапія не можуть бути замінені або відкладені. рекомендовані препарати не можуть бути самостійно змінені або припинені. Додаткові заходи узгоджуються з лікарями, які лікують.
+- [ ] `FAQ_HOME[5][0]`
+  - **DE:** Werden Laborwerte pauschal in großen Paketen bestimmt?
+  - **UK:** Чи встановлюються лабораторні значення в великих пакетах?
+- [ ] `FAQ_HOME[5][1]`
+  - **DE:** Nein. Diagnostik wird begründet und auf die Fragestellung bezogen ausgewählt. Pauschale Testpakete erzeugen häufig Befunde ohne Behandlungskonsequenz und neue Verunsicherung. Nicht validierte Testverfahren werden nicht als Diagnosegrundlage verwendet.
+  - **UK:** Ні. діагностика вибирається на підставі і відповідно до запитання. Пакутні пакети випробувань часто створюють висновки без послідовності лікування і нових недовіри. Невадифіковані методи випробування не використовуються як основа для діагностики.
+
+## longevity.html
+
+- [ ] `lon.title`
+  - **DE:** Longevity-Medizin in Baden-Baden | Privatpraxis Dr. Muhle
+  - **UK:** Медицина довголіття в Baden-Baden | Dr. Muhle
+- [ ] `lon.desc`
+  - **DE:** Longevity-Sprechstunde in Baden-Baden: Gesundheitsspanne, Prävention und begründete Diagnostik – ohne Anti-Aging-Versprechen und ohne Deutung des biologischen Alters.
+  - **UK:** Довгоочікуваний час в Baden-BadenЗдоров'я, профілактика і обґрунтована діагностика - без анти-старіння обіцянок і без пояснення біологічного віку.
+- [ ] `lon.h1`
+  - **DE:** Longevity-Medizin in Baden-Baden
+  - **UK:** Медицина довголіття в Baden-Baden
+- [ ] `lon.lede`
+  - **DE:** Im Mittelpunkt steht die Gesundheitsspanne: die Jahre, die man funktionsfähig und selbstbestimmt verbringt.
+  - **UK:** В центрі уваги стоїть сфера здоров'я: роки, які людина проводить функціонально і самостійно.
+- [ ] `lon.saeulen_h`
+  - **DE:** Sieben Säulen
+  - **UK:** 7 Стіллі
+- [ ] `lon.saeulen_p`
+  - **DE:** Die belastbarsten Einflussgrößen auf gesunde Jahre sind seit Langem bekannt. Sie kommen zuerst.
+  - **UK:** Найбільш завантажені розміри впливу на здорові роки давно відомі. вони приходять першими.
+- [ ] `lon.diag_h`
+  - **DE:** Diagnostik
+  - **UK:** Диагностика
+- [ ] `lon.diag_p`
+  - **DE:** Gemessen wird, was eine Entscheidung trägt. Aussagekraft entsteht durch den Verlauf.
+  - **UK:** Поняття, яке виникає в процесі прийняття рішення, визначається шляхом прийняття рішення.
+- [ ] `lon.abgr_h`
+  - **DE:** Klare Abgrenzung
+  - **UK:** Яскраве відхилення
+- [ ] `lon.abgr_p`
+  - **DE:** Longevity-Medizin verspricht keine Lebensjahre. Sie arbeitet an den Faktoren, die sich belegen lassen.
+  - **UK:** Довгоочікувана медицина не обіцяє років життя, вона працює над факторами, які можуть бути підтверджені.
+- [ ] `lon.med`
+  - **DE:** Die Longevity-Sprechstunde ergänzt die gesetzlichen Vorsorge- und Früherkennungsangebote und ersetzt sie nicht. Bei akuten Beschwerden steht zuerst die reguläre Abklärung.
+  - **UK:** Довгий час розмови доповнює і не замінює законні пропозиції про попередження та раннє пізнання.
+- [ ] `LONGEVITY_SAEULEN[0][0]`
+  - **DE:** Kraft und Ausdauer
+  - **UK:** Сила і витривалість
+- [ ] `LONGEVITY_SAEULEN[0][1]`
+  - **DE:** Bewegung
+  - **UK:** рух
+- [ ] `LONGEVITY_SAEULEN[0][2]`
+  - **DE:** Muskelkraft und Ausdauer gehören zu den bestuntersuchten Einflussgrößen auf die Jahre danach.
+  - **UK:** Зручність і стійкість м'язів є однією з найбільш розглянутих розмірів впливу на наступні роки.
+- [ ] `LONGEVITY_SAEULEN[1][0]`
+  - **DE:** Stoffwechsel und Ernährung
+  - **UK:** Метаболізм і дієта
+- [ ] `LONGEVITY_SAEULEN[1][1]`
+  - **DE:** Metabolik
+  - **UK:** метаболіки
+- [ ] `LONGEVITY_SAEULEN[1][2]`
+  - **DE:** Blutdruck, Blutzucker und Fettstoffwechsel entscheiden mehr als jedes Nahrungsergänzungsmittel.
+  - **UK:** Кров'яний тиск, цукор в крові і обмін жирами визначають більше, ніж будь-який харчовий добавка.
+- [ ] `LONGEVITY_SAEULEN[2][0]`
+  - **DE:** Schlaf und Regeneration
+  - **UK:** Сон і регенерація
+- [ ] `LONGEVITY_SAEULEN[2][1]`
+  - **DE:** Erholung
+  - **UK:** Відновлення
+- [ ] `LONGEVITY_SAEULEN[2][2]`
+  - **DE:** Schlaf ist keine Restgröße, sondern ein eigener medizinischer Faktor.
+  - **UK:** Сон – це не решта розмірів, а власний медичний фактор.
+- [ ] `LONGEVITY_SAEULEN[3][0]`
+  - **DE:** Stress und Psyche
+  - **UK:** Стрес і психіка
+- [ ] `LONGEVITY_SAEULEN[3][1]`
+  - **DE:** Belastung
+  - **UK:** Навантаження
+- [ ] `LONGEVITY_SAEULEN[3][2]`
+  - **DE:** Chronische Belastung verändert Verlauf und Behandelbarkeit vieler Beschwerden.
+  - **UK:** Хронічне навантаження змінює ход і ліквідацію багатьох неприємностей.
+- [ ] `LONGEVITY_SAEULEN[4][0]`
+  - **DE:** Prävention und Früherkennung
+  - **UK:** Профілактика та раннє виявлення
+- [ ] `LONGEVITY_SAEULEN[4][1]`
+  - **DE:** Vorsorge
+  - **UK:** попередження
+- [ ] `LONGEVITY_SAEULEN[4][2]`
+  - **DE:** Die wirksamsten Maßnahmen sind seit Jahrzehnten bekannt. Sie kommen zuerst.
+  - **UK:** Найбільш ефективні заходи відомі десятиліттями, вони приходять першими.
+- [ ] `LONGEVITY_SAEULEN[5][0]`
+  - **DE:** Umwelt und Alltag
+  - **UK:** Екологія та повсякденне життя
+- [ ] `LONGEVITY_SAEULEN[5][1]`
+  - **DE:** Exposition
+  - **UK:** Експозиція
+- [ ] `LONGEVITY_SAEULEN[5][2]`
+  - **DE:** Arbeitsplatz, Wohnumfeld und Bewegungsmuster gehören zur Vorgeschichte.
+  - **UK:** Робочі місця, житловий простір і модифікація спостерігаються в історії.
+- [ ] `LONGEVITY_SAEULEN[6][0]`
+  - **DE:** Beziehungen und Sinn
+  - **UK:** Відносини та сенс
+- [ ] `LONGEVITY_SAEULEN[6][1]`
+  - **DE:** Soziale Faktoren
+  - **UK:** Соціальні фактори
+- [ ] `LONGEVITY_SAEULEN[6][2]`
+  - **DE:** Soziale Einbindung zählt zu den konsistentesten Gesundheitsfaktoren überhaupt.
+  - **UK:** Соціальна інтеграція є одним з найсумісніших факторів здоров'я в цілому.
+- [ ] `LONGEVITY_MESSEN[0][0]`
+  - **DE:** Kardiometabolisches Risiko
+  - **UK:** Кардіометаболічний ризик
+- [ ] `LONGEVITY_MESSEN[0][1]`
+  - **DE:** Blutdruck, Lipide, Blutzucker, Nieren- und Leberwerte, Blutbild: die belastbarste Datengrundlage.
+  - **UK:** Кров'яний тиск, ліпіди, цукор в крові, нирки і печінки, кров'яний проміжок: найпотужніша база даних.
+- [ ] `LONGEVITY_MESSEN[1][0]`
+  - **DE:** Körperzusammensetzung und Funktion
+  - **UK:** Структура і функція тіла
+- [ ] `LONGEVITY_MESSEN[1][1]`
+  - **DE:** Gewichtsverlauf, Kraft und Belastbarkeit sagen oft mehr aus als ein einzelner Laborwert.
+  - **UK:** Вага, потужність і навантаженість часто говорять більше, ніж одна лабораторна вартість.
+- [ ] `LONGEVITY_MESSEN[2][0]`
+  - **DE:** Entzündung und Mikronährstoffe
+  - **UK:** Запалення та мікрохвильові речовини
+- [ ] `LONGEVITY_MESSEN[2][1]`
+  - **DE:** Nur bei konkreter Fragestellung. Ein Wert ohne klinischen Bezug erzeugt Verunsicherung.
+  - **UK:** Вважається, що ціна без клінічного посилання викликає занепокоєння.
+- [ ] `LONGEVITY_MESSEN[3][0]`
+  - **DE:** Verlauf statt Momentaufnahme
+  - **UK:** Проходження замість моменту
+- [ ] `LONGEVITY_MESSEN[3][1]`
+  - **DE:** Aussagekraft entsteht durch Wiederholung unter vergleichbaren Bedingungen.
+  - **UK:** Повторне повторення відбувається за подібних умов.
+- [ ] `LONGEVITY_NICHT[0][0]`
+  - **DE:** Kein Anti-Aging-Versprechen
+  - **UK:** Без анти-старіння обіцянок
+- [ ] `LONGEVITY_NICHT[0][1]`
+  - **DE:** Keine ärztliche Maßnahme kann eine Verlängerung der Lebenszeit im Einzelfall zusichern.
+  - **UK:** Ніякі медичні заходи не можуть забезпечити продовження терміну життя в окремих випадках.
+- [ ] `LONGEVITY_NICHT[1][0]`
+  - **DE:** Keine Deutung des „biologischen Alters“
+  - **UK:** Немає пояснення «біологічного віку»
+- [ ] `LONGEVITY_NICHT[1][1]`
+  - **DE:** Epigenetische Uhren sind für individuelle Behandlungsentscheidungen nicht validiert.
+  - **UK:** Епігенетичні годинники не підтверджуються для індивідуальних рішень щодо лікування.
+- [ ] `LONGEVITY_NICHT[2][0]`
+  - **DE:** Keine Longevity-Medikamente ohne Indikation
+  - **UK:** Без лікувальних препаратів без індикацій
+- [ ] `LONGEVITY_NICHT[2][1]`
+  - **DE:** Verordnet wird nur bei bestätigter Indikation und nach Nutzen-Risiko-Abwägung.
+  - **UK:** Призначається тільки за підтвердженою індикацією і за корисною оцінкою ризику.
+- [ ] `LONGEVITY_NICHT[3][0]`
+  - **DE:** Keine Hochdosis-Programme auf Verdacht
+  - **UK:** Програми високої дози не підозрюються
+- [ ] `LONGEVITY_NICHT[3][1]`
+  - **DE:** Infusionen und Supplement-Protokolle ohne nachgewiesenen Mangel sind nicht begründet.
+  - **UK:** Інфузії та протоколи доповнення без доведених недоліків не є обґрунтованими.
+- [ ] `FAQ_LONGEVITY[0][0]`
+  - **DE:** Was bedeutet Longevity in der Medizin?
+  - **UK:** Що означає Longevity в медицині?
+- [ ] `FAQ_LONGEVITY[0][1]`
+  - **DE:** Longevity-Medizin richtet den Blick auf die Gesundheitsspanne, also auf die Jahre, die man funktionsfähig und selbstbestimmt verbringt, und nicht allein auf die Lebensdauer. Praktisch bedeutet das: Risikofaktoren früh erkennen, Funktion erhalten und Prävention konsequent umsetzen.
+  - **UK:** Довговічна медицина зосереджує увагу на сфері здоров'я, тобто на роки, які ви проводите функціонально і самостійно, а не тільки на тривалість життя. Практично це означає: раннє розпізнавання факторів ризику, функціонування і постійне впровадження профілактики.
+- [ ] `FAQ_LONGEVITY[1][0]`
+  - **DE:** Kann eine Longevity-Sprechstunde mein Leben verlängern?
+  - **UK:** Чи може довговічний час розмови продовжити моє життя?
+- [ ] `FAQ_LONGEVITY[1][1]`
+  - **DE:** Eine solche Zusage wäre unseriös. Für einzelne Maßnahmen (etwa Blutdruck- und Lipidkontrolle, Nikotinverzicht, körperliche Aktivität und Krebsfrüherkennung) gibt es belastbare Daten auf Bevölkerungsebene. Ein individueller Verlauf lässt sich daraus nicht vorhersagen.
+  - **UK:** Для окремих заходів (наприклад, контролю артеріального тиску і ліпідів, відмови від нікотину, фізичної активності та раннього виявлення раку) є навантажені дані на рівні населення.
+- [ ] `FAQ_LONGEVITY[2][0]`
+  - **DE:** Wird mein biologisches Alter bestimmt?
+  - **UK:** Чи визначається вік біології?
+- [ ] `FAQ_LONGEVITY[2][1]`
+  - **DE:** Nein. Kommerzielle Tests zum biologischen Alter oder epigenetische Uhren sind für individuelle Behandlungsentscheidungen nicht ausreichend validiert und werden hier nicht als Therapiegrundlage verwendet.
+  - **UK:** Комерційні тести на біологічний вік або епігенетичні годинники не є достатньо валізованими для індивідуальних рішень щодо лікування і тут не використовуються як терапевтична основа.
+- [ ] `FAQ_LONGEVITY[3][0]`
+  - **DE:** Bekomme ich Infusionen oder hoch dosierte Vitamine?
+  - **UK:** Чи можна отримувати інфузії або високодозовані вітаміни?
+- [ ] `FAQ_LONGEVITY[3][1]`
+  - **DE:** Nur bei bestätigter medizinischer Indikation. Ein nachgewiesener Mangel kann gezielt behandelt werden. Daraus folgt kein allgemeiner Nutzen hoher Dosierungen; je nach Substanz sind Überdosierung und Wechselwirkungen möglich.
+  - **UK:** Тільки за підтвердженою медичною індикацією. Доказаний дефект може бути цілеспрямовано лікуватися. Це не означає загальної користі високих доз; залежно від речовини, передозування і взаємодії можливі.
+- [ ] `FAQ_LONGEVITY[4][0]`
+  - **DE:** Wie unterscheidet sich das von einem Check-up?
+  - **UK:** Як це відрізняється від перевірки?
+- [ ] `FAQ_LONGEVITY[4][1]`
+  - **DE:** Ein Check-up ist eine Momentaufnahme. Die Longevity-Sprechstunde ergänzt die Basisvorsorge um die funktionelle Vorgeschichte, um Funktion und Belastbarkeit sowie um einen Verlauf mit wenigen, überprüfbaren Zielen. Die gesetzlichen Vorsorge- und Früherkennungsangebote werden dadurch nicht ersetzt.
+  - **UK:** Чек-уп - це хвилини запису. довговічний час розмови доповнює базову попередження функціональною історією, функціонуванням і навантажувальністю, а також ходом з небагатьма перевіреними цілями.
+- [ ] `FAQ_LONGEVITY[5][0]`
+  - **DE:** Für wen ist die Sprechstunde nicht geeignet?
+  - **UK:** Для кого час не підходить?
+- [ ] `FAQ_LONGEVITY[5][1]`
+  - **DE:** Bei akuten Beschwerden, Warnzeichen oder einer ungeklärten Erkrankung steht zuerst die reguläre Abklärung. Prävention ersetzt keine Diagnostik und darf sie nicht verzögern.
+  - **UK:** У разі гострих неприємностей, попереджувальних знаків або невиявленого захворювання в першу чергу стоїть регулярне виявлення. профілактика не замінює діагнозу і не повинна затримувати її.
+
+## leistungen.html
+
+- [ ] `leist.title`
+  - **DE:** Leistungen der Privatpraxis Dr. Muhle | Baden-Baden
+  - **UK:** Послуги приватної практики Dr. Muhle | Baden-Baden
+- [ ] `leist.desc`
+  - **DE:** Leistungen der Privatpraxis Dr. Hildegard Muhle in Baden-Baden: sechs Schwerpunkte und das gesamte Spektrum mit Ablauf, Grenzen und Risiken je Verfahren.
+  - **UK:** Допомога приватної практики Dr. Hildegard Muhle в Baden-BadenШість ключових пунктів і весь спектр з ходом, межами і ризиками за процедурою.
+- [ ] `leist.h1`
+  - **DE:** Leistungen der Privatpraxis
+  - **UK:** Допомога приватної практики
+- [ ] `leist.lede`
+  - **DE:** Sechs Schwerpunkte und das gesamte Spektrum, jeweils mit offen benannten Grenzen.
+  - **UK:** Шість ключових пунктів і весь спектр, кожен з відкритими обмеженнями.
+- [ ] `leist.sp_h`
+  - **DE:** Sechs Schwerpunkte
+  - **UK:** 6 Основні пункти
+- [ ] `leist.sp_p`
+  - **DE:** Welcher Schwerpunkt im Vordergrund steht, entscheidet sich nach Anamnese und Befund.
+  - **UK:** Які основні напрямки визначаються за історією та відкриттям.
+- [ ] `leist.mehr`
+  - **DE:** Mehr erfahren
+  - **UK:** Більше дізнатися
+- [ ] `leist.mehr_aria`
+  - **DE:** {name}: mehr erfahren
+  - **UK:** Дізнатися більше про {name}
+- [ ] `leist.ges_h`
+  - **DE:** Das gesamte Spektrum
+  - **UK:** Все спектр
+- [ ] `leist.ges_p`
+  - **DE:** Jedes Verfahren mit Ablauf, Grenzen und Risiken. Angewendet wird nur, was nach ärztlicher Beurteilung begründet ist.
+  - **UK:** Кожна процедура, яка має тривалість, межі і ризики. застосовується тільки те, що підкреслюється медичною оцінкою.
+- [ ] `leist.med`
+  - **DE:** Die Beschreibungen dienen der Orientierung und ersetzen keine Untersuchung, Diagnose oder persönliche Behandlungsempfehlung. Leitliniengerechte Medizin wird durch ergänzende Verfahren weder ersetzt noch verzögert.
+  - **UK:** Опис використовується для орієнтації і не замінює дослідження, діагнозу або особистих рекомендацій щодо лікування. лікувальна медицина не замінюється або відкладається додатковими процедурами.
+
+## alle Schwerpunktseiten
+
+- [ ] `det.einordnung_h`
+  - **DE:** Einordnung
+  - **UK:** Встановлення
+- [ ] `det.sicherheit_h`
+  - **DE:** Sicherheit und Grenzen
+  - **UK:** Безпека і кордони
+- [ ] `det.sicherheit_p`
+  - **DE:** Risiken, Gegenanzeigen und der Stand der Wissenschaft – vollständig, zum Aufklappen.
+  - **UK:** Ризики, протипоказання і стан науки – повністю, для розкриття.
+- [ ] `det.quellen_h`
+  - **DE:** Quellen zur Einordnung
+  - **UK:** Джерела для обробки
+
+## ueber-mich.html
+
+- [ ] `ueber.title`
+  - **DE:** Dr. med. Hildegard Muhle – Werdegang | Baden-Baden
+  - **UK:** Dr. med. Hildegard Muhle | Професійний шлях
+- [ ] `ueber.desc`
+  - **DE:** Dr. med. Hildegard Muhle, Fachärztin für Allgemeinmedizin: Werdegang von der RWTH Aachen und LMU München über das NIH in Washington bis zur Privatpraxis in Baden-Baden.
+  - **UK:** Dr. med. Hildegard MuhleМедичний фахівець: перехід від RWTH Aachen і LMU München Про це NIH У Вашингтоні до приватної практики Baden-Baden.
+- [ ] `ueber.lede`
+  - **DE:** Fachärztin für Allgemeinmedizin. Schulmedizin, funktionelle Ursachensuche und ärztliche Naturheilverfahren in einer Privatpraxis in Baden-Baden.
+  - **UK:** Шкільна медицина, функціональні пошуки причин і медичні процедури природної медицини в приватній практиці Baden-Baden.
+- [ ] `ueber.haltung_h`
+  - **DE:** Haltung
+  - **UK:** Позиція
+- [ ] `ueber.haltung_lede`
+  - **DE:** Wer lange in Klinik, Notarztdienst und Praxis gearbeitet hat, kennt beide Erfahrungen: die Medizin, die Leben rettet, und die Sprechstunde, in der alle Befunde unauffällig sind und der Mensch trotzdem nicht gesund ist.
+  - **UK:** Ті, хто довго працював в клініці, медсестри і практиці, знають обидва досвіди: медикаментозну, яка врятує життя, і час розмови, в якому всі висновки невідомі, а людина все ж нездорова.
+- [ ] `ueber.haltung_p`
+  - **DE:** Für die zweite Situation braucht es keinen neuen Glauben, sondern mehr Systematik.
+  - **UK:** Для другої ситуації потрібна не нова віра, а більше систематика.
+- [ ] `ueber.werdegang_h`
+  - **DE:** Werdegang
+  - **UK:** Перехід
+- [ ] `ueber.werdegang_p`
+  - **DE:** Von Aachen über Washington nach Baden-Baden.
+  - **UK:** Від Аакена до Вашингтона Baden-Baden.
+- [ ] `ueber.stationen[0][0]`
+  - **DE:** Studium und Promotion
+  - **UK:** Навчання та пропаганда
+- [ ] `ueber.stationen[0][1]`
+  - **DE:** Medizinstudium an der RWTH Aachen und der LMU München, Promotion am Klinikum Großhadern in der Gynäkologie und Geburtshilfe.
+  - **UK:** Медична освіта в RWTH Aachen І той, LMU MünchenПромоція на Klinikum Großhadern У гінекології та дитячому садочку.
+- [ ] `ueber.stationen[1][0]`
+  - **DE:** Naturheilkunde
+  - **UK:** Природний терапевт
+- [ ] `ueber.stationen[1][1]`
+  - **DE:** Im Münchener Modell von TU und LMU früh zur Naturheilkunde gekommen, später selbst Dozentin für Naturheilverfahren.
+  - **UK:** У Мюнхенському моделі TU і LMU рано прийшов до природної медицини, пізніше сам доцент природних процедур.
+- [ ] `ueber.stationen[2][0]`
+  - **DE:** NIH, Washington
+  - **UK:** NIH, Вашингтон
+- [ ] `ueber.stationen[2][1]`
+  - **DE:** Mitarbeit in einer Expertenkommission zur Fiebertherapie des Krebses.
+  - **UK:** Співробітництво в експертній комісії з лікування раку.
+- [ ] `ueber.stationen[3][0]`
+  - **DE:** Memorial Sloan-Kettering, New York
+  - **UK:** Memorial Sloan-Kettering, Нью-Йорк
+- [ ] `ueber.stationen[3][1]`
+  - **DE:** Station an einem großen onkologischen Zentrum der USA.
+  - **UK:** Станція на великому онкологічному центрі США.
+- [ ] `ueber.stationen[4][0]`
+  - **DE:** Indien und China
+  - **UK:** Індія і Китай
+- [ ] `ueber.stationen[4][1]`
+  - **DE:** Studienaufenthalte zu traditionellen Medizinsystemen.
+  - **UK:** Дослідження традиційних медичних систем.
+- [ ] `ueber.stationen[5][0]`
+  - **DE:** Klinik und Notarztdienst
+  - **UK:** Клініка та нотаріальна служба
+- [ ] `ueber.stationen[5][1]`
+  - **DE:** Chirurgie und Orthopädie, Notarztdienst und Klinik für Naturheilverfahren, zuletzt als Oberärztin an der Max Grundig Klinik Bühlerhöhe.
+  - **UK:** Хірургія і ортопедія, нотаріальна служба та клініка для процедур природного лікування, останній з яких є вищою лікарем Max Grundig Klinik Bühlerhöhe.
+- [ ] `ueber.stationen[6][0]`
+  - **DE:** Privatpraxis in Baden-Baden
+  - **UK:** Приватна практика в Baden-Baden
+- [ ] `ueber.stationen[6][1]`
+  - **DE:** Schulmedizin, funktionelle Ursachensuche und Naturheilverfahren unter einem Dach.
+  - **UK:** Шкільна медицина, функціональні пошуки причин і процедури природного лікування під одним дахом.
+- [ ] `ueber.quali_h`
+  - **DE:** Qualifikationen
+  - **UK:** Кваліфікація
+- [ ] `ueber.quali[0][0]`
+  - **DE:** Fachärztin für Allgemeinmedizin
+  - **UK:** Спеціаліст з загальної медицини
+- [ ] `ueber.quali[1][0]`
+  - **DE:** Zusatzbezeichnungen
+  - **UK:** Додаткові назви
+- [ ] `ueber.quali[1][1]`
+  - **DE:** Naturheilverfahren, Homöopathie, Akupunktur, Sportmedizin, Chirotherapie
+  - **UK:** Природні методи лікування, гомеопатія, акупунктура, спортивна медицина, хіротерапія
+- [ ] `ueber.quali[2][0]`
+  - **DE:** Osteopathie
+  - **UK:** Остеопатія
+- [ ] `ueber.quali[2][1]`
+  - **DE:** Diplom der DAAO, auch Kinderosteopathie
+  - **UK:** Диплом з DAAOТакож дитяча остеопатия.
+- [ ] `ueber.quali[3][0]`
+  - **DE:** Akupunktur
+  - **UK:** Акупунктура
+- [ ] `ueber.quali[3][1]`
+  - **DE:** B-Diplom der DÄGfA
+  - **UK:** Диплом Б DÄGfA
+- [ ] `ueber.knows[0]`
+  - **DE:** Funktionelle Medizin
+  - **UK:** Функціональна медицина
+- [ ] `ueber.knows[1]`
+  - **DE:** Longevity
+  - **UK:** Довголіття
+- [ ] `ueber.knows[2]`
+  - **DE:** Naturheilverfahren
+  - **UK:** Природні процедури
+- [ ] `ueber.knows[3]`
+  - **DE:** Osteopathie
+  - **UK:** Остеопатія
+- [ ] `ueber.knows[4]`
+  - **DE:** Akupunktur
+  - **UK:** Акупунктура
+- [ ] `ueber.knows[5]`
+  - **DE:** Flugmedizin
+  - **UK:** Авіаційна медицина
+
+## kontakt.html
+
+- [ ] `kontakt.notfall_h`
+  - **DE:** Im Notfall
+  - **UK:** У надзвичайному випадку
+- [ ] `kontakt.notfall_p`
+  - **DE:** Rufen Sie bei lebensbedrohlichen Beschwerden sofort 112. Außerhalb der Sprechzeiten erreichen Sie den ärztlichen Bereitschaftsdienst unter 116117.
+  - **UK:** У разі симптомів, що загрожують життю, негайно телефонуйте 112. Поза годинами прийому телефонуйте до чергової медичної служби за номером 116117.
+
+## flugmedizin.html
+
+- [ ] `flug.title`
+  - **DE:** Fliegerarzt Baden-Baden | Flugmedizin Dr. Muhle
+  - **UK:** Авіаційна медицина в Baden-Baden | Dr. Muhle
+- [ ] `flug.desc`
+  - **DE:** Flugmedizin in Baden-Baden: fliegerärztliche Untersuchung, Medical verlängern oder erneuern, Ablauf, mitzubringende Unterlagen und Formulare zum Herunterladen.
+  - **UK:** Лікарські літаки в Baden-BadenАвіаційне обстеження, медичне продовження або оновлення, закінчення, супроводжуючі документи та форми для завантаження.
+- [ ] `flug.h1`
+  - **DE:** Flugmedizin in Baden-Baden
+  - **UK:** Лікарські літаки в Baden-Baden
+- [ ] `flug.lede`
+  - **DE:** Fliegerärztliche Untersuchungen und Beratung für die Tauglichkeitsklassen:
+  - **UK:** Авіаційні обстеження та консультації для класів реабілітації:
+- [ ] `flug.klassen_aria`
+  - **DE:** Tauglichkeitsklassen
+  - **UK:** Класиці дійсності
+- [ ] `flug.klassen[0]`
+  - **DE:** Klasse 1
+  - **UK:** Клас 1
+- [ ] `flug.klassen[1]`
+  - **DE:** Klasse 2
+  - **UK:** Клас 2
+- [ ] `flug.klassen[2]`
+  - **DE:** LAPL
+  - **UK:** LAPL
+- [ ] `flug.klassen[3]`
+  - **DE:** Kabinenpersonal
+  - **UK:** Кабінетний персонал
+- [ ] `flug.trust_h`
+  - **DE:** Anerkennung beim Luftfahrt-Bundesamt
+  - **UK:** Признання в Luftfahrt-Bundesamt
+- [ ] `flug.trust_p`
+  - **DE:** Flugmedizinische Sachverständige (AME),
+  - **UK:** Експерти з авіаційної медицини (AME)
+- [ ] `flug.unt_h`
+  - **DE:** Untersuchungen
+  - **UK:** дослідження
+- [ ] `flug.unt_p`
+  - **DE:** Art und Umfang richten sich nach Klasse und Anlass.
+  - **UK:** Вид і масштаби визначаються за класом і приводом.
+- [ ] `flug.unters[0][0]`
+  - **DE:** Erstuntersuchung
+  - **UK:** Перші розслідування
+- [ ] `flug.unters[0][1]`
+  - **DE:** Erste Tauglichkeitsuntersuchung für eine Klasse, auch beim Wechsel in eine höhere Klasse, etwa von LAPL auf Klasse 2.
+  - **UK:** Перший іспит на кваліфікацію для класу, в тому числі при переході до вищого класу, наприклад, LAPL У класі 2.
+- [ ] `flug.unters[1][0]`
+  - **DE:** Verlängerung
+  - **UK:** Продовження
+- [ ] `flug.unters[1][1]`
+  - **DE:** Untersuchung, solange das Tauglichkeitszeugnis der gleichen Klasse noch gültig ist.
+  - **UK:** Проведення перевірки, поки сертифікат дійсності того ж класу залишається чинним.
+- [ ] `flug.unters[2][0]`
+  - **DE:** Erneuerung
+  - **UK:** Відновлення
+- [ ] `flug.unters[2][1]`
+  - **DE:** Untersuchung, wenn die Gültigkeit des Tauglichkeitszeugnisses bereits abgelaufen ist.
+  - **UK:** Перевірка, якщо дійсність сертифікату вже закінчилася.
+- [ ] `flug.unters[3][0]`
+  - **DE:** Beratung bei Veränderungen
+  - **UK:** Консультації щодо змін
+- [ ] `flug.unters[3][1]`
+  - **DE:** Neue Befunde, Medikamente oder Operationen werden flugmedizinisch eingeordnet.
+  - **UK:** Нові виявлення, ліки або операції призначаються літаючою медициною.
+- [ ] `flug.ablauf_h`
+  - **DE:** Ablauf eines Termins
+  - **UK:** Вихід терміну
+- [ ] `flug.ablauf_p`
+  - **DE:** In drei Etappen vom Antrag zum Befund.
+  - **UK:** Три етапи з моменту подання заявки.
+- [ ] `flug.steps[0][0]`
+  - **DE:** Termin und Antrag
+  - **UK:** Термін і заявка
+- [ ] `flug.steps[0][1]`
+  - **DE:** Termin vereinbaren und den Antrag auf ein Tauglichkeitszeugnis vorab ausfüllen.
+  - **UK:** Визначити термін і заздалегідь заповнити заявку на сертифікат.
+- [ ] `flug.steps[1][0]`
+  - **DE:** Untersuchung
+  - **UK:** дослідження
+- [ ] `flug.steps[1][1]`
+  - **DE:** Gespräch, körperliche Untersuchung und Sehtest; der Umfang richtet sich nach Klasse und Anlass.
+  - **UK:** Розмова, фізичне обстеження та тест на зір; діапазон визначається за класом і випадком.
+- [ ] `flug.steps[2][0]`
+  - **DE:** Befund und nächste Schritte
+  - **UK:** Визначення та наступні кроки
+- [ ] `flug.steps[2][1]`
+  - **DE:** Das Ergebnis wird besprochen. Ob weitere fachärztliche Unterlagen nötig sind, wird gemeinsam geklärt.
+  - **UK:** Висновок обговорюється. чи потрібні додаткові спеціалізовані документи, буде розглянуто спільно.
+- [ ] `flug.mitbringen_h`
+  - **DE:** Mitzubringen
+  - **UK:** Змішувати
+- [ ] `flug.unterlagen[0]`
+  - **DE:** Gültiger Personalausweis oder Reisepass
+  - **UK:** Важливий паспорт або паспорт
+- [ ] `flug.unterlagen[1]`
+  - **DE:** Das zuletzt ausgestellte Tauglichkeitszeugnis (Medical) und die Lizenz, falls vorhanden
+  - **UK:** Останнє видане сертифікат (медичне) та ліцензія, якщо є
+- [ ] `flug.unterlagen[2]`
+  - **DE:** Aktuelle Medikamentenliste sowie relevante Befunde und Arztberichte
+  - **UK:** Останні списки лікарських препаратів, а також відповідні висновки та доповіді лікарів
+- [ ] `flug.unterlagen[3]`
+  - **DE:** Brille oder Kontaktlinsen und, wenn vorhanden, die aktuelle Brillenverordnung
+  - **UK:** окуляри або контактні лінзи, а також, якщо є, оглядові регламенти
+- [ ] `flug.unterlagen[4]`
+  - **DE:** Den vorab ausgefüllten Antrag (Download unten)
+  - **UK:** Заявка, яка була заздалегідь заповнена (завантажити)
+- [ ] `flug.formulare_h`
+  - **DE:** Formulare zum Herunterladen
+  - **UK:** Формули для завантаження
+- [ ] `flug.downloads[0][0]`
+  - **DE:** Antrag
+  - **UK:** Заявка
+- [ ] `flug.downloads[0][1]`
+  - **DE:** Antrag auf ein Tauglichkeitszeugnis
+  - **UK:** Заявка на отримання сертифікату
+- [ ] `flug.downloads[0][2]`
+  - **DE:** 1 Seite
+  - **UK:** 1 Сторінка
+- [ ] `flug.downloads[1][0]`
+  - **DE:** Fragebogen
+  - **UK:** Питання
+- [ ] `flug.downloads[1][1]`
+  - **DE:** „Mental Health“-Fragebogen
+  - **UK:** «Питання про психічне здоров'я»
+- [ ] `flug.downloads[1][2]`
+  - **DE:** 2 Seiten
+  - **UK:** 2 Сторінки
+- [ ] `flug.downloads[2][0]`
+  - **DE:** Anleitung
+  - **UK:** Інструкція
+- [ ] `flug.downloads[2][1]`
+  - **DE:** Augenärztlicher Untersuchungsbericht
+  - **UK:** Доповідь очного лікаря
+- [ ] `flug.downloads[2][2]`
+  - **DE:** 1 Seite
+  - **UK:** 1 Сторінка
+- [ ] `flug.stand`
+  - **DE:** Stand: {datum}
+  - **UK:** Станом на {datum}
+- [ ] `flug.oeffnen`
+  - **DE:** Öffnen
+  - **UK:** Відкрити
+- [ ] `flug.pdf_neu`
+  - **DE:** (PDF, neues Fenster)
+  - **UK:** (PDF, нове вікно)
+- [ ] `flug.faqs[0][0]`
+  - **DE:** Gibt es einen Fliegerarzt in Baden-Baden?
+  - **UK:** Чи існує літак у Baden-Baden?
+- [ ] `flug.faqs[0][1]`
+  - **DE:** Die Privatpraxis Dr. Muhle am Ludwig-Wilhelm-Platz 7 bietet eine flugmedizinische Sprechstunde an. Welche Tauglichkeitsklassen untersucht werden, steht oben auf dieser Seite.
+  - **UK:** Приватна практика Dr. Muhle АМ Ludwig-Wilhelm-Platz 7 Пропонуємо літаючу медичну лекцію. які класи дійсності будуть розглянуті, описується в верхній частині цієї сторінки.
+- [ ] `flug.faqs[1][0]`
+  - **DE:** Wie verlängere ich mein Medical Klasse 2?
+  - **UK:** Як продовжити медичний клас 2?
+- [ ] `flug.faqs[1][1]`
+  - **DE:** Vereinbaren Sie rechtzeitig vor Ablauf einen Termin. Bringen Sie das aktuelle Medical, die Lizenz, eine Medikamentenliste und gegebenenfalls Ihre Sehhilfe mit. Die Verlängerungsuntersuchung erfolgt, solange das Zeugnis der gleichen Klasse noch gültig ist.
+  - **UK:** Зверніть увагу на термін до закінчення терміну. принесіть теперішню медичну ліцензію, ліцензію, список лікарських препаратів і, якщо це необхідно, вашу офтальмологію. Продовження обстеження проводиться, поки свідчення того ж класу залишається чинним.
+- [ ] `flug.faqs[2][0]`
+  - **DE:** Was ist der Unterschied zwischen Verlängerung und Erneuerung?
+  - **UK:** Яка різниця між продовженням і відновленням?
+- [ ] `flug.faqs[2][1]`
+  - **DE:** Eine Verlängerung erfolgt bei einem noch gültigen Tauglichkeitszeugnis der gleichen Klasse, eine Erneuerung nach Ablauf der Gültigkeit.
+  - **UK:** Продовження відбувається за ще діючим свідоцтвом про дійсність того ж класу, оновлення після закінчення терміну дії.
+- [ ] `flug.faqs[3][0]`
+  - **DE:** Was gilt beim Wechsel in eine höhere Klasse?
+  - **UK:** Що робити, якщо перейти до вищої категорії?
+- [ ] `flug.faqs[3][1]`
+  - **DE:** Wird erstmals ein Tauglichkeitszeugnis einer höheren Klasse beantragt, etwa von LAPL auf Klasse 2, gilt das als Erstuntersuchung für diese Klasse.
+  - **UK:** В першу чергу, у разі необхідності подати заявку на отримання вищої кваліфікації, наприклад, LAPL У класі 2 це вважається першим випробуванням для цього класу.
+- [ ] `flug.faqs[4][0]`
+  - **DE:** Welche Formulare sollte ich vorab ausfüllen?
+  - **UK:** Які форми потрібно заповнити заздалегідь?
+- [ ] `flug.faqs[4][1]`
+  - **DE:** Den Antrag auf ein Tauglichkeitszeugnis und, falls angefordert, den „Mental Health“-Fragebogen. Beide stehen oben als PDF bereit.
+  - **UK:** Заявка на сертифікат та, якщо це необхідно, анкету «Ментал-Здоров'я». обидві з них доступні в форматі PDF.
+- [ ] `flug.faqs[5][0]`
+  - **DE:** Darf ich mit neuen Medikamenten oder nach einer Operation fliegen?
+  - **UK:** Чи можна літати з новими препаратами або після операції?
+- [ ] `flug.faqs[5][1]`
+  - **DE:** Das lässt sich nur individuell beurteilen. Bringen Sie Befunde und Medikamentenliste mit; die Einordnung erfolgt in der Sprechstunde.
+  - **UK:** Це можна оцінити тільки індивідуально. принесіть висновки та список лікарських препаратів; введення відбувається в час розмови.
+- [ ] `flug.abb_h2`
+  - **DE:** Termin für die flugmedizinische Sprechstunde.
+  - **UK:** Термін проведення літаючої медичної лекції.
+- [ ] `flug.abb_text`
+  - **DE:** Vereinbaren Sie den Termin rechtzeitig vor Ablauf Ihres Medicals. Bei Fragen zum passenden Termin hilft die Praxis telefonisch weiter.
+  - **UK:** Зверніть увагу на те, що у вас є відповідний термін, і якщо у вас є питання про відповідний термін, практика допоможе продовжити телефонний зв'язок.
+- [ ] `flug.ame_platzhalter`
+  - **DE:** Anerkennungsnummer und Umfang
+  - **UK:** Номер і сфера дії дозволу
+- [ ] `flug.datum_platzhalter`
+  - **DE:** MM/JJJJ
+  - **UK:** ММ/РРРР
+
+## Alternativtexte der Bilder
+
+- [ ] `ALT.gespraech`
+  - **DE:** Ärztliches Gespräch in der Praxis
+  - **UK:** Медична розмова в практиці
+- [ ] `ALT.praxis-raum`
+  - **DE:** Behandlungsraum der Praxis
+  - **UK:** Лікувальна зона практики
+- [ ] `ALT.empfang`
+  - **DE:** Empfang der Praxis
+  - **UK:** Прийняття практики
+- [ ] `ALT.detail`
+  - **DE:** Detail der Praxisräume
+  - **UK:** Детальніше про практику
+- [ ] `ALT.labor`
+  - **DE:** Blutprobe im Labor
+  - **UK:** Дослідження крові в лабораторії
+- [ ] `ALT.labor2`
+  - **DE:** Laborarbeitsplatz
+  - **UK:** Лабораторія робочого місця
+- [ ] `ALT.mikrobiom`
+  - **DE:** Frische Lebensmittel auf einem Tisch
+  - **UK:** Продукти харчування на одному столі
+- [ ] `ALT.ernaehrung`
+  - **DE:** Ausgewogene Mahlzeit
+  - **UK:** Збалансовані страви
+- [ ] `ALT.mayr`
+  - **DE:** Frisches Gemüse
+  - **UK:** Свіжі овочі
+- [ ] `ALT.kraeuter`
+  - **DE:** Getrocknete Heilkräuter
+  - **UK:** Засушливі лікувальні трави
+- [ ] `ALT.wasser`
+  - **DE:** Ruhige Wasseroberfläche
+  - **UK:** Тихий поверхня води
+- [ ] `ALT.haende`
+  - **DE:** Hände bei einer manuellen Untersuchung
+  - **UK:** Руки під час ручного обстеження
+- [ ] `ALT.akupunktur`
+  - **DE:** Akupunkturnadeln in sterilen Verpackungen
+  - **UK:** Акупунктура в стерильних упаковках
+- [ ] `ALT.schmerz`
+  - **DE:** Ruhige Behandlungssituation
+  - **UK:** Тиха ситуація лікування
+- [ ] `ALT.onko`
+  - **DE:** Mistelzweig
+  - **UK:** Містиль
+- [ ] `ALT.hormone`
+  - **DE:** Laborröhrchen für die Hormondiagnostik
+  - **UK:** Лабораторні препарати для гормональної діагностики
+- [ ] `ALT.bewegung`
+  - **DE:** Spaziergang in der Natur
+  - **UK:** Прогулянка по природі
+- [ ] `ALT.schlaf`
+  - **DE:** Ruhiger Rückzugsort mit Leinen
+  - **UK:** Тихий прийом з лінією
+- [ ] `ALT.wald`
+  - **DE:** Lichtdurchfluteter Schwarzwald
+  - **UK:** Чорний ліс світла
+- [ ] `ALT.wald2`
+  - **DE:** Nebel über den Schwarzwaldhügeln
+  - **UK:** Небеса над Чорноморськими кутами
+- [ ] `ALT.allee`
+  - **DE:** Lichtentaler Allee im Herbst
+  - **UK:** Lichtentaler Allee У осінь
+- [ ] `ALT.portrait`
+  - **DE:** Dr. Hildegard Muhle
+  - **UK:** Dr. Hildegard Muhle
+- [ ] `ALT.portrait2`
+  - **DE:** Dr. Hildegard Muhle im Gespräch
+  - **UK:** Dr. Hildegard Muhle У розмові
+- [ ] `ALT.team1`
+  - **DE:** Mitarbeiterin der Praxis
+  - **UK:** Працівниця практики
+- [ ] `ALT.team2`
+  - **DE:** Mitarbeiterin der Praxis
+  - **UK:** Працівниця практики
+- [ ] `ALT.team3`
+  - **DE:** Mitarbeiterin der Praxis
+  - **UK:** Працівниця практики
+- [ ] `ALT.flug`
+  - **DE:** Flugzeug über den Wolken
+  - **UK:** Літак над хмарами
+- [ ] `ALT.cockpit`
+  - **DE:** Blick aus dem Cockpit
+  - **UK:** Погляд з коктейлю
+- [ ] `ALT.fliegerarzt`
+  - **DE:** Flugmedizinische Untersuchung
+  - **UK:** Лікувальний аналіз
+- [ ] `ALT.stadt`
+  - **DE:** Baden-Baden aus der Luft
+  - **UK:** Baden-Baden З повітря
+- [ ] `ALT.stadt2`
+  - **DE:** Blick über die Dächer von Baden-Baden
+  - **UK:** Подивіться на дахи Baden-Baden
+- [ ] `ALT.stadt3`
+  - **DE:** Baden-Baden zwischen den Schwarzwaldhügeln
+  - **UK:** Baden-Baden Між чорним лісом
+- [ ] `ALT.stadt4`
+  - **DE:** Baden-Baden mit Stiftskirche
+  - **UK:** Baden-Baden З фондовим церквою
+
+## leistungen.html, funktionelle-medizin.html
+
+- [ ] `SPEKTRUM[0][0]`
+  - **DE:** Diagnostik & Einordnung
+  - **UK:** Диагностика та розпорядження
+- [ ] `SPEKTRUM[0][1][0][0]`
+  - **DE:** Funktionelle Anamnese
+  - **UK:** Функціональна анамнез
+- [ ] `SPEKTRUM[0][1][0][1]`
+  - **DE:** Am Anfang steht eine ausführliche Vorgeschichte: Verlauf der Beschwerden über die Zeit, Auslöser, Lebensphasen, Vorerkrankungen, Operationen, Medikamente, Nahrungsergänzungsmittel, Ernährung, Schlaf, Bewegung und Belastungen. Vorhandene Befunde werden gesichtet und eingeordnet. Diese Anamnese ist der wichtigste diagnostische Baustein und ersetzt keine körperliche Untersuchung oder apparative Diagnostik.
+  - **UK:** На початку стоїть детальний прогноз: проходження неприємностей протягом часу, викликів, життєвих етапів, попередніх захворювань, операцій, лікарських засобів, харчових добавок, дієти, сну, тренування та навантажень. Наявність розглядається і вводиться. Ця анамнеза є найважливішою діагностичною структурою і не замінює фізичний огляд або апаративну діагностику.
+- [ ] `SPEKTRUM[0][1][1][0]`
+  - **DE:** Gezielte Labordiagnostik
+  - **UK:** Методи лабораторної діагностики
+- [ ] `SPEKTRUM[0][1][1][1]`
+  - **DE:** Laboruntersuchungen werden begründet ausgewählt und auf die Fragestellung bezogen. Ein einzelner Wert erlaubt selten eine Entscheidung: Messzeitpunkt, natürliche Schwankungen, Medikamente und klinische Beschwerden beeinflussen seine Bedeutung. Pauschale Testpakete erzeugen häufig Befunde ohne Behandlungskonsequenz. Nicht validierte Testverfahren werden nicht als Diagnosegrundlage verwendet.
+  - **UK:** Лабораторні дослідження вибираються на підставі обґрунтованого і пов'язані з питанням. індивідуальна вартість рідко дозволяє прийняти рішення: час вимірювання, природні коливання, ліки і клінічні розлади впливають на його значення. Пакутні тестові пакети часто виробляють висновки без послідовності лікування. Невалювані тестові процедури не використовуються як основу для діагностики.
+- [ ] `SPEKTRUM[0][1][2][0]`
+  - **DE:** Ernährungs- und Nährstoffstatus
+  - **UK:** Статус харчових і харчових речовин
+- [ ] `SPEKTRUM[0][1][2][1]`
+  - **DE:** Erfasst werden Essgewohnheiten, Verträglichkeiten, Gewichtsverlauf und mögliche Hinweise auf eine unzureichende Versorgung. Ein nachgewiesener Mangel kann gezielt behandelt werden. Daraus folgt kein allgemeiner Nutzen hoher Dosierungen, und auch frei verkäufliche Präparate können Nebenwirkungen und Wechselwirkungen verursachen.
+  - **UK:** Зібрані харчові звички, стійкість, курс ваги і можливі ознаки недостатньої постачання. Доказаний дефіцит може бути об'єктивно лікуватися. Це не означає загальну користь високих доз, а також вільно продавані препарати можуть викликати побічні ефекти і взаємодії.
+- [ ] `SPEKTRUM[0][1][3][0]`
+  - **DE:** Umweltmedizinische Einordnung
+  - **UK:** Екологічна медична система
+- [ ] `SPEKTRUM[0][1][3][1]`
+  - **DE:** Umweltmedizin untersucht, ob Beschwerden mit Einflüssen aus Wohnumfeld, Arbeitsplatz oder anderen Expositionen zusammenhängen könnten. Die Beratung umfasst eine genaue Krankheits- und Expositionsgeschichte, vorhandene Befunde und eine allgemeine medizinische Ursachenprüfung. Ursache und Wirkung lassen sich nicht immer eindeutig zuordnen. Nicht validierte Tests und pauschale Entgiftungsmaßnahmen sind kein Ersatz für nachvollziehbare Diagnostik.
+  - **UK:** Екологічна медицина вивчає, чи можуть скарги бути пов'язані з впливом з житлового середовища, робочого місця або іншої експозиції. Консультація включає точну історію захворювання і експозиції, існуючі висновки та загальний медичний аналіз причин. Причина і наслідки не завжди можна чітко визначити. Невадифіковані тести і періодичні детоксикаційні заходи не є заміною зрозумілої діагностики.
+- [ ] `SPEKTRUM[1][0]`
+  - **DE:** Ernährung, Verdauung & Regulation
+  - **UK:** Продукти харчування, харчування та регулювання
+- [ ] `SPEKTRUM[1][1][0][0]`
+  - **DE:** Ernährungstherapie
+  - **UK:** Дієтична терапія
+- [ ] `SPEKTRUM[1][1][0][1]`
+  - **DE:** Ernährungstherapie ist eine medizinisch begründete, individuell angepasste Beratung bei Erkrankungen, die durch Ernährung beeinflusst werden oder besondere Kostformen erfordern. Zu Beginn werden Diagnose, Essgewohnheiten, Beschwerden, Medikamente und vorhandene Befunde erfasst. Ernährung kann eine ärztliche Behandlung sinnvoll ergänzen, aber nicht jede Erkrankung heilen. Einseitige Diäten, nicht begründete Verbote und pauschale Unverträglichkeitstests sind zu vermeiden.
+  - **UK:** Дієтна терапія - це медично обґрунтована, індивідуально адаптована консультація з питань захворювань, які впливають на дієту або вимагають особливих форм харчування. Спочатку діагноз, харчові звички, дискомфорти, ліки і існуючі висновки охоплюються. Дієта може сенсово доповнити медичну терапію, але не лікувати будь-яке захворювання. Єдиносторонні дієти, необґрунтовані заборони і періодичні тести непереносимості повинні бути уникнені.
+- [ ] `SPEKTRUM[1][1][1][0]`
+  - **DE:** F.X. Mayr-Medizin und Fastenbegleitung
+  - **UK:** Ф. К. Мейр Медицина та Експозиція
+- [ ] `SPEKTRUM[1][1][1][1]`
+  - **DE:** Konzepte nach F.X. Mayr befassen sich unter anderem mit Essverhalten, Verdauung und zeitweise angepasster Ernährung. Vor einer möglichen Ernährungsumstellung werden Beschwerden, Vorerkrankungen und Medikamente geprüft. Strenges Fasten kann Kreislauf, Nährstoffversorgung, Elektrolyte und Arzneimittelwirkungen beeinflussen. Für eine pauschale Entfernung angeblicher Giftstoffe gibt es keine überzeugende wissenschaftliche Grundlage.
+  - **UK:** Концепції F.X. Mayr розглядають, серед іншого, поведінку їжі, травлення та тимчасово адаптовану дієту. Перед можливою зміною харчування перевіряються неприємності, передумови і ліки. Стійка пристрасть може вплинути на циркуляцію, поживні речовини, електроліти і фармацевтичні ефекти. Для періодичного видалення нібито токсичних речовин немає переконливої наукової основи.
+- [ ] `SPEKTRUM[1][1][2][0]`
+  - **DE:** Darmgesundheit und Mikrobiom
+  - **UK:** Здоров'я та мікробіологія
+- [ ] `SPEKTRUM[1][1][2][1]`
+  - **DE:** Der Begriff „Darmsanierung“ ist medizinisch nicht einheitlich definiert. Anhaltende Verdauungsbeschwerden benötigen zunächst eine ärztliche Ursachenklärung. Für allgemeine Reinigungs- oder Entgiftungsversprechen fehlt eine belastbare Evidenz. Kommerzielle Mikrobiom-Tests liefern häufig Werte ohne klare Behandlungskonsequenz; ob eine Untersuchung sinnvoll ist, hängt von der konkreten Fragestellung ab.
+  - **UK:** Термін «редагування кишечника» медично не є однорідно визначений. тривалий травний розлад спочатку потребує медичного пояснення причини. для загальних обіцянок очищення або детоксикації відсутній навантажений довідка. комерційні мікробіомічні тести часто дають значення без чіткого послідовності лікування; чи має сенс дослідження, залежить від конкретного питання.
+- [ ] `SPEKTRUM[1][1][3][0]`
+  - **DE:** Colon-Hydro-Therapie
+  - **UK:** Колонна гідротерапія
+- [ ] `SPEKTRUM[1][1][3][1]`
+  - **DE:** Die Colon-Hydro-Therapie ist eine Darmspülung, bei der Flüssigkeit über den Enddarm eingebracht und wieder abgeleitet wird. Darmspülungen können Krämpfe, Kreislaufprobleme, Infektionen, Elektrolytverschiebungen und selten Verletzungen verursachen. Bei Darmerkrankungen, früheren Operationen sowie Herz- oder Nierenerkrankungen kann das Risiko erhöht sein.
+  - **UK:** Колонна гідротерапія - це потіння кишечника, при якому рідина вводиться через кінцевий кишечник і відправляється. потіння кишечника може викликати спазми, проблеми з циркуляцією, інфекції, переміщення електролітів і рідкісні травми. При захворюваннях кишечника, попередніх операціях, а також серцево-судинних захворюваннях ризик може бути підвищений.
+- [ ] `SPEKTRUM[1][1][4][0]`
+  - **DE:** Orthomolekulare Medizin
+  - **UK:** ортомолекулярна медицина
+- [ ] `SPEKTRUM[1][1][4][1]`
+  - **DE:** Die orthomolekulare Medizin beschäftigt sich mit Vitaminen, Mineralstoffen und anderen körpereigenen oder ernährungsbezogenen Substanzen. Eine seriöse Beratung beginnt mit Ernährungsanamnese, Beschwerden, Medikamenten und bei begründetem Verdacht geeigneter Diagnostik. Für breit angelegte Hochdosisprogramme zur Vorbeugung oder Behandlung verschiedenster Krankheiten ist die Evidenz begrenzt. Eine Einnahme nach dem Prinzip „viel hilft viel“ ist nicht medizinisch begründet.
+  - **UK:** Ортомолекулярна медицина займається вітамінами, мінералами та іншими речовинами, що належать тілу або харчуванню. Справжнє консультування починається з анамнезу харчування, дискомфортів, препаратів і при обґрунтованому підозрі на відповідну діагностику. Для широких програм високої дози для профілактики або лікування різних захворювань докази обмежені. Прийом за принципом «багато допомагає багато» не є медично обґрунтованим.
+- [ ] `SPEKTRUM[1][1][5][0]`
+  - **DE:** Hochdosierte Vitamintherapie
+  - **UK:** Високодозова вітамінова терапія
+- [ ] `SPEKTRUM[1][1][5][1]`
+  - **DE:** Eine hochdosierte Vitamintherapie führt einzelne Vitamine in Mengen zu, die über der üblichen Ernährung liegen können. Vor einer möglichen Anwendung sind Indikation, Ernährung, Laborwerte, Organfunktion, Medikamente und weitere Präparate zu prüfen. Je nach Vitamin sind Überdosierung, Nieren- oder Leberschäden, Blutungsrisiken und Wechselwirkungen möglich. Während einer Krebsbehandlung dürfen hochdosierte Präparate nur nach Abstimmung mit dem onkologischen Team eingesetzt werden.
+  - **UK:** Високодозова вітамінна терапія підвищує індивідуальні вітаміни в кількостях, які можуть перевищувати звичайну дієту. Перед можливим застосуванням слід перевірити індикацію, дієту, лабораторні знаки, функцію органів, ліки та інші препарати. Залежно від вітамінів можливі передози, пошкодження нирок або печінки, ризики кровотечі і взаємодії. Під час лікування раку високодозовані препарати можуть бути використані тільки після консультації з онкологічним командою.
+- [ ] `SPEKTRUM[2][0]`
+  - **DE:** Manuelle & regulative Verfahren
+  - **UK:** Ручні та регулярні процедури
+- [ ] `SPEKTRUM[2][1][0][0]`
+  - **DE:** Osteopathie
+  - **UK:** Остеопатія
+- [ ] `SPEKTRUM[2][1][0][1]`
+  - **DE:** Osteopathie umfasst manuelle Untersuchungs- und Behandlungstechniken, bei denen Beweglichkeit, Gewebe und funktionelle Zusammenhänge beurteilt werden. Ein Termin beginnt mit Anamnese und körperlicher Untersuchung; anschließend können passende Mobilisations- oder Weichteiltechniken erwogen werden. Mögliche Einsatzbereiche liegen vor allem bei ausgewählten Beschwerden des Bewegungsapparats. Akute Verletzungen, neurologische Ausfälle oder andere Warnzeichen müssen zuerst medizinisch abgeklärt werden.
+  - **UK:** Остеопатія включає в себе ручні методи обстеження і лікування, при яких оцінюється рухливість, тканини та функціональні зв'язки. Дата починається з анамнезу і фізичного обстеження; потім можуть бути прийняті відповідні методи мобілізації або м'якої алії. Можливі сфери застосування лежать, зокрема, у випадку вибраних розладів двигунного апарату. Акутні травми, нейрологічні збої або інші попереджувальні ознаки повинні спочатку бути медично розкриті.
+- [ ] `SPEKTRUM[2][1][1][0]`
+  - **DE:** Chirotherapie
+  - **UK:** Хіротерапія
+- [ ] `SPEKTRUM[2][1][1][1]`
+  - **DE:** Chirotherapie bezeichnet ärztliche manuelle Techniken zur Untersuchung und Behandlung bestimmter Funktionsstörungen des Bewegungsapparats. Nach Gespräch und Untersuchung können kontrollierte Mobilisationen oder, sofern medizinisch vertretbar, gezielte Impulse eingesetzt werden. Vor allem Manipulationen an der Wirbelsäule können selten ernste Komplikationen verursachen. Frakturen, schwere Osteoporose, Gefäßerkrankungen oder neue neurologische Symptome erfordern besondere Vorsicht beziehungsweise eine andere Abklärung.
+  - **UK:** Хіротерапія означає медичні ручні методи для вивчення і лікування певних розладів функціонування двигунного апарату. після розмови і обстеження можуть бути використані контрольовані мобілізації або, якщо медично представлені, цілеспрямовані імпульси. особливо, маніпуляції на хребті рідко можуть викликати серйозні ускладнення. фрактури, серйозна остеопороз, судинні захворювання або нові нейрологічні симптоми вимагають особливої обережності або іншої пояснення.
+- [ ] `SPEKTRUM[2][1][2][0]`
+  - **DE:** Akupunktur und TCM
+  - **UK:** Акупунктура і TCM
+- [ ] `SPEKTRUM[2][1][2][1]`
+  - **DE:** Bei der Akupunktur werden feine, sterile Nadeln an ausgewählten Körperstellen gesetzt. Akupunktur kann nach individueller ärztlicher Beurteilung beispielsweise bei bestimmten Schmerzsyndromen ergänzend erwogen werden. Die wissenschaftliche Evidenz ist je nach Beschwerdebild unterschiedlich und traditionelle TCM-Modelle sind nicht mit anatomisch bewiesenen Strukturen gleichzusetzen.
+  - **UK:** При акупунктурі на вибраних ділянках тіла встановлюються тонкі, стерильні олії. Акупунктура може бути доповненою за індивідуальною медичною оцінкою, наприклад, при певних синдромах болю. Наукові докази відрізняються в залежності від зображення дискомфорту, а традиційні моделі ТЦМ не можуть збігатися з анатомічно підтвердженими структурами.
+- [ ] `SPEKTRUM[2][1][3][0]`
+  - **DE:** Neuraltherapie nach Dr. Huneke
+  - **UK:** Нейротерапія доктора Хунке
+- [ ] `SPEKTRUM[2][1][3][1]`
+  - **DE:** Bei der Neuraltherapie werden örtliche Betäubungsmittel an ausgewählte Haut-, Muskel- oder Nervenbereiche injiziert. Vor jeder möglichen Anwendung sind Diagnose, Medikamente, Allergien, Blutungsrisiken und die genaue Injektionsstelle zu prüfen. Als invasives Verfahren kann es unter anderem Blutungen, Infektionen, allergische Reaktionen, Nerven- oder Gefäßverletzungen und selten eine systemische Reaktion auf das Lokalanästhetikum verursachen.
+  - **UK:** Під час нейротерапії місцеві інфекційні препарати вводяться в вибрані ділянки шкіри, м'язів або нервів. Перед будь-яким можливим застосуванням слід перевірити діагноз, ліки, алергії, ризики кровотечі і точне місце введення. Як інвазивна процедура, вона може викликати, серед іншого, кровотечі, інфекції, алергічні реакції, нервові або судинні порушення і рідко системну реакцію на локальну астетику.
+- [ ] `SPEKTRUM[2][1][4][0]`
+  - **DE:** Eigenbluttherapie
+  - **UK:** Сама кров'яна терапія
+- [ ] `SPEKTRUM[2][1][4][1]`
+  - **DE:** Bei Formen der Eigenbluttherapie wird Blut entnommen und anschließend unverändert oder aufbereitet wieder verabreicht. Welche Variante gemeint ist, muss vorab eindeutig geklärt werden. Für viele beworbene Einsatzgebiete ist ein verlässlicher Nutzen wissenschaftlich nicht belegt. Mögliche Risiken sind Schmerzen, Blutergüsse, Infektionen, Verunreinigungen und Reaktionen auf zusätzlich verwendete Stoffe.
+  - **UK:** У формах самокров'яної терапії кров приймається, а потім не змінюється або відновлюється. Яка варіант має бути передбачена, необхідно заздалегідь чітко уточнити. Для багатьох запропонованих областей застосування достовірна користь науково не підтверджена. Можливі ризики включають біль, кровотечі, інфекції, забруднення і реакції на додаткові використовувані речовини.
+- [ ] `SPEKTRUM[2][1][5][0]`
+  - **DE:** Ozon- und Sauerstofftherapie
+  - **UK:** Озонова і кислородна терапія
+- [ ] `SPEKTRUM[2][1][5][1]`
+  - **DE:** Unter Ozon- und Sauerstofftherapie werden unterschiedliche Anwendungen mit Sauerstoff oder einem Ozon-Sauerstoff-Gemisch zusammengefasst. Für pauschale Aussagen zur Behandlung chronischer Erkrankungen oder zur Leistungssteigerung fehlt eine belastbare wissenschaftliche Grundlage. Ozon darf nicht eingeatmet werden, und invasive Anwendungen können zusätzliche Risiken wie Infektion, Gefäßverletzung oder unerwünschte Reaktionen mit sich bringen.
+  - **UK:** Під озоновою та кислородною терапією різні застосування поєднуються з киснем або озоновою азотною сумішю. для періодичних заяв про лікування хронічних захворювань або підвищення ефективності відсутня навантажена наукова основа. озон не можна вдихати, а інвазивні застосування можуть принести додаткові ризики, такі як інфекція, травма судин або небажані реакції.
+- [ ] `SPEKTRUM[2][1][6][0]`
+  - **DE:** Homöopathie
+  - **UK:** Гомеопатія
+- [ ] `SPEKTRUM[2][1][6][1]`
+  - **DE:** Homöopathie beruht auf einem historischen Behandlungskonzept und verwendet meist stark verdünnte Zubereitungen, die nach einem ausführlichen Gespräch ausgewählt werden. Eine spezifische Wirksamkeit homöopathischer Mittel über Placeboeffekte hinaus ist wissenschaftlich nicht belegt. Homöopathie ersetzt weder Impfungen noch eine notwendige diagnostische, medikamentöse oder operative Behandlung.
+  - **UK:** Гомеопатія ґрунтується на історичній концепції лікування і зазвичай використовує сильно розчинні препарати, які вибираються після детального обговорення. Специфічна ефективність гомеопатичних засобів за межами плацебоефектів науково не підтверджена. Гомеопатия не замінює вакцинації або необхідного діагностичного, медикаментозного або оперативного лікування.
+- [ ] `SPEKTRUM[2][1][7][0]`
+  - **DE:** Hypnotherapie und mentale Medizin
+  - **UK:** Гіпнотерапія та психічна медицина
+- [ ] `SPEKTRUM[2][1][7][1]`
+  - **DE:** Hypnotherapie nutzt einen Zustand fokussierter Aufmerksamkeit, um Vorstellungen, Wahrnehmungen und eingeübte Reaktionen therapeutisch zu bearbeiten. Zu Beginn werden Anliegen, gesundheitliche Vorgeschichte, Ziel und Grenzen besprochen; die betroffene Person bleibt ansprechbar und behält die Kontrolle. Die Studienlage unterscheidet sich deutlich nach Anwendungsgebiet. Sie ersetzt keine notwendige psychiatrische, psychotherapeutische oder körpermedizinische Diagnostik und Behandlung.
+  - **UK:** Гіпнотерапія використовує стан зосередженої уваги для терапевтичного обробки уявлень, сприйняттів і практичних реакцій. Спочатку обговорюються занепокоєння, історія здоров'я, мета і межі; людина залишається зацікавленою і зберігає контроль. студійний стан різко відрізняється за сферою застосування. він не замінює необхідну психіатричну, психотерапевтичну або фізіотерапевтичну діагностику і лікування.
+- [ ] `SPEKTRUM[3][0]`
+  - **DE:** Spezialisierte Sprechstunden
+  - **UK:** Спеціалізовані розмови
+- [ ] `SPEKTRUM[3][1][0][0]`
+  - **DE:** Hormon- und Stoffwechselmedizin
+  - **UK:** Гормональна і метаболічна медицина
+- [ ] `SPEKTRUM[3][1][0][1]`
+  - **DE:** Bioidentische Hormone besitzen dieselbe molekulare Struktur wie entsprechende körpereigene Hormone. Vor einer möglichen Behandlung werden Beschwerden, Lebensphase, Vorerkrankungen, familiäre Risiken, Medikamente und geeignete Befunde eingeordnet. Eine Anwendung kommt nur bei bestätigter medizinischer Indikation und nach individueller Nutzen-Risiko-Abwägung infrage. „Bioidentisch“ oder „natürlich“ bedeutet nicht automatisch sicherer.
+  - **UK:** Біоідентичні гормони мають таку ж молекулярну структуру, як і відповідні органічні гормони. Перед можливим лікуванням призначаються дискомфорти, життєвий етап, хвороби, сімейні ризики, ліки та відповідні висновки. Використання запитується тільки за підтвердженими медичними ознаками і за індивідуальним корисним-рисковим оцінкою. «біоідентичний» або «природний» не означає автоматично безпечніше.
+- [ ] `SPEKTRUM[3][1][1][0]`
+  - **DE:** Begleitende integrative Onkologie
+  - **UK:** Інтегративна онкологія
+- [ ] `SPEKTRUM[3][1][1][1]`
+  - **DE:** Sammelbezeichnung für mögliche ergänzende Maßnahmen während oder nach einer Krebserkrankung. Ein Beratungsgespräch bezieht Diagnose, onkologischen Therapieplan, Beschwerden, Medikamente und sämtliche Nahrungsergänzungsmittel ein. Ergänzende Verfahren heilen Krebs nicht nachweislich und dürfen Operation, Bestrahlung oder medikamentöse Standardtherapie niemals ersetzen oder verzögern.
+  - **UK:** Консультативне спілкування включає в себе діагноз, план онкологічної терапії, неприємності, ліки та всі харчові добавки. Додаткові процедури не виліковують рак і ніколи не можуть замінити або затримати операцію, радіацію або стандартну медикаментозну терапію.
+- [ ] `SPEKTRUM[3][1][2][0]`
+  - **DE:** Misteltherapie
+  - **UK:** Містильна терапія
+- [ ] `SPEKTRUM[3][1][2][1]`
+  - **DE:** Bei der Misteltherapie werden Präparate aus Mistelextrakten meist durch Injektionen verabreicht. Vor einer möglichen ergänzenden Anwendung müssen Krebsart, Therapiephase, Blutwerte, Medikamente und besondere Risiken mit der behandelnden Onkologie abgestimmt werden. Die Studienlage zu Lebensqualität und Beschwerden ist uneinheitlich; eine krebsheilende oder tumorverkleinernde Wirkung ist nicht belegt.
+  - **UK:** Під час лікування містилью препарати з екстрактів містилью в основному даються за допомогою ін'єкцій. Перед можливим додатковим застосуванням, тип раку, стадія терапії, крові, ліки та особливі ризики повинні бути узгоджені з лікуючим онкологією. Статус дослідження якості життя і розладів є нерівним; не підтверджено рак-лікувальний або опухолерозний ефект.
+- [ ] `SPEKTRUM[3][1][3][0]`
+  - **DE:** Schmerzmedizin
+  - **UK:** Лікування болю
+- [ ] `SPEKTRUM[3][1][3][1]`
+  - **DE:** Schmerztherapie beginnt mit einer ausführlichen Anamnese, körperlichen Untersuchung und, falls erforderlich, weiterer Diagnostik. Nach ärztlicher Einordnung können medikamentöse und nichtmedikamentöse Bausteine sowie aktive Bewältigungsstrategien kombiniert werden. Ziele können bessere Funktion, Schlaf und Teilhabe sein, nicht zwingend vollständige Schmerzfreiheit. Neue Lähmungen, Brustschmerz, Atemnot oder andere Warnzeichen benötigen sofortige Abklärung.
+  - **UK:** Лікування болю починається з детальної анамнези, фізичного обстеження і, якщо це необхідно, подальшої діагностики. Після медичного призначення можна поєднувати медикаментозні та нелікарні будівлі, а також активні стратегії ліквідації. Цілі можуть бути кращою функцією, сном і участі, не обов'язково повна вільна від болю. Нові застуди, біль у грудях, дихання або інші ознаки попередження потребують негайного пояснення.
+- [ ] `SPEKTRUM[3][1][4][0]`
+  - **DE:** Reise- und Flugmedizin
+  - **UK:** Подорожі та літаюча медицина
+- [ ] `SPEKTRUM[3][1][4][1]`
+  - **DE:** Reise- und flugmedizinische Beratung richtet sich nach Reiseziel, Route, Dauer, Saison, geplanten Aktivitäten und individuellen Gesundheitsrisiken. Im persönlichen Gespräch werden Vorerkrankungen, Schwangerschaft, Medikamente, Allergien und der vollständige Impfstatus geprüft. Länderbestimmungen und medizinische Empfehlungen können sich ändern und werden jeweils aktuell geprüft.
+  - **UK:** Подорожі та літаючі медичні консультації спрямовані за напрямком поїздки, маршрутом, тривалістю, сезоном, запланованою діяльністю та індивідуальними ризиками для здоров'я. У особистому спілкуванні переглядаються попередні захворювання, вагітність, ліки, алергія та повний статус вакцинації. Регламенти країни та медичні рекомендації можуть змінюватися і розглядаються в будь-який момент.
+- [ ] `SPEKTRUM[3][1][5][0]`
+  - **DE:** Sportmedizinische Einordnung
+  - **UK:** Спортивні медичні заклади
+- [ ] `SPEKTRUM[3][1][5][1]`
+  - **DE:** Belastbarkeit, Regeneration, Trainingsverträglichkeit und Beschwerden am Bewegungsapparat werden gemeinsam mit dem übrigen Gesundheitsbild betrachtet. Ob eine spezielle Untersuchung sinnvoll oder erforderlich ist, hängt von Alter, Vorerkrankungen, Risikofaktoren und geplanter Belastung ab. Eine pauschale Freigabe zur sportlichen Belastung ist ohne persönliche Beurteilung nicht möglich.
+  - **UK:** Навантаженість, регенерація, стійкість до тренування і розлади на руховому апараті розглядаються разом з іншою картиною здоров'я. Чи має сенс або необхідність спеціальний огляд залежить від віку, попередніх захворювань, факторів ризику і запланованого навантаження. Постійне звільнення до спортивного навантаження неможливо без особистої оцінки.
+
+## ernaehrungsmedizin.html
+
+- [ ] `SERVICES.ernaehrungsmedizin.html.nav`
+  - **DE:** Ernährungs- & Mayr-Medizin
+  - **UK:** Медицина харчування й метод Майра
+- [ ] `SERVICES.ernaehrungsmedizin.html.subtitle`
+  - **DE:** Ernährung und Verdauung
+  - **UK:** Продукти харчування та травлення
+- [ ] `SERVICES.ernaehrungsmedizin.html.card`
+  - **DE:** Ernährung, Verdauung und Mikrobiom als eigenes System: ärztlich begleitet, ohne Entgiftungsversprechen.
+  - **UK:** Дієта, травлення і мікробіоми як власна система: медично супроводжується, без обіцянок детоксикації.
+- [ ] `SERVICES.ernaehrungsmedizin.html.title`
+  - **DE:** Ernährungs- & Mayr-Medizin in Baden-Baden | Dr. Muhle
+  - **UK:** Харчування й метод Майра | Dr. Muhle, Baden-Baden
+- [ ] `SERVICES.ernaehrungsmedizin.html.desc`
+  - **DE:** Ärztlich begleitete Ernährungs- und F.X. Mayr-Medizin in Baden-Baden: Verdauung, Mikrobiom und Nährstoffe funktionell einordnen, ohne Detox-Versprechen.
+  - **UK:** Дослідники з питань харчування та F.X. Mayr-медицина Baden-BadenПродукти харчування, мікробіоми і поживних речовин функціонально розпоряджаються без обіцянок детоксикації.
+- [ ] `SERVICES.ernaehrungsmedizin.html.h1`
+  - **DE:** Ernährungs- und Mayr-Medizin in Baden-Baden
+  - **UK:** Продукти харчування та медикаментозні Baden-Baden
+- [ ] `SERVICES.ernaehrungsmedizin.html.lede`
+  - **DE:** Eine ärztliche Begleitung ordnet Ernährung, Verdauung und persönliche Risiken ein. Eine garantierte Entgiftung oder Gewichtsabnahme lässt sich daraus nicht ableiten.
+  - **UK:** Медична допомога визначає дієту, травлення та особисті ризики. Гарантований детоксикація або втрата ваги не може бути вилучено з цього.
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[0][0]`
+  - **DE:** Verdauung als Kette
+  - **UK:** Свідомість як ланцюг
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[0][1]`
+  - **DE:** Essverhalten, Magensäure, Enzyme, Galle, Schleimhaut und Mikrobiom hängen zusammen. Der Blick auf die Kette hilft, gezielter zu fragen, welche Abklärung sinnvoll ist.
+  - **UK:** Їжа поведінка, кислота шлунка, ферменти, галлю, слизову шкіру і мікробіоми зв'язуються. Погляд на ланцюг допомагає більш цілеспрямовано запитати, яка пояснення має сенс.
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[1][0]`
+  - **DE:** „Detox“ ohne Versprechen
+  - **UK:** Детектив без обіцянок
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[1][1]`
+  - **DE:** „Detox“ ist kein definierter medizinischer Begriff. Für das pauschale Entfernen nicht benannter „Gifte“ gibt es keine belastbare Grundlage.
+  - **UK:** «Детокс» не є визначеним медичним терміном. для періодичного видалення неімених «токсинів» немає навантажувальної основи.
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[2][0]`
+  - **DE:** F.X. Mayr, ärztlich eingeordnet
+  - **UK:** Ф. К. Мейр, медично призначений
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[2][1]`
+  - **DE:** Das Konzept nach Franz Xaver Mayr richtet den Blick auf Essverhalten und eine zeitweise angepasste Ernährung. Welche Elemente sinnvoll und verträglich sind, wird individuell geprüft.
+  - **UK:** Концепція за Franz Xaver Mayr зосереджує погляд на поведінку їжі і тимчасово адаптовану дієту. які елементи є сенсаційними і терпимими, розглядаються індивідуально.
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf_h`
+  - **DE:** Ärztliche Untersuchung und möglicher Ablauf
+  - **UK:** Медичне обстеження та можливі результати
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf[0][0]`
+  - **DE:** Vorgespräch und Untersuchung
+  - **UK:** Прогноз та дослідження
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf[0][1]`
+  - **DE:** Vor einer stark veränderten Ernährung sollten Beschwerden, Vorerkrankungen, Gewichtsentwicklung, Essverhalten, Medikamente und vorhandene Befunde besprochen werden. Je nach Situation kann weitere Diagnostik erforderlich sein.
+  - **UK:** Перед сильно зміненою дієтою слід обговорювати дискомфорт, попередні захворювання, розвиток ваги, харчове поведінка, ліки і існуючі висновки. Залежно від ситуації може знадобитися подальша діагностика.
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf[1][0]`
+  - **DE:** Individuelle Planung
+  - **UK:** Індивідуальне планування
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf[1][1]`
+  - **DE:** Erst nach der medizinischen Einordnung kann entschieden werden, ob und in welcher Form eine Ernährungsumstellung vertretbar ist. Verlauf und Verträglichkeit müssen beobachtet werden. Ein pauschales Vorgehen ist nicht für alle Menschen geeignet.
+  - **UK:** Тільки після медичного введення можна вирішити, чи і в якій формі перетворення харчування є представленим. курс і стійкість повинні спостерігатися.
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung_h`
+  - **DE:** Rolle von Ernährung und Verdauung
+  - **UK:** Роль харчування та харчування
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung[0]`
+  - **DE:** Eine ausgewogene Ernährung, ausreichende Flüssigkeitszufuhr und ein angepasstes Essverhalten können die Gesundheit unterstützen. Beschwerden des Verdauungssystems können jedoch viele Ursachen haben und benötigen bei anhaltendem oder ungewöhnlichem Verlauf eine medizinische Abklärung.
+  - **UK:** Збалансована дієта, достатній запас рідини і належне харчове ставлення можуть сприяти здоров'ю. однак, розлади травного тракту можуть мати багато причин і потребують медичного пояснення при тривалому або незвичайному ході.
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung[1]`
+  - **DE:** Der Körper verfügt vor allem über Leber, Nieren, Lunge und Darm über eigene Stoffwechsel- und Ausscheidungsprozesse. Eine Ernährungskur kann diese Organe nicht pauschal „reinigen“ und ersetzt keine Behandlung einer Organerkrankung.
+  - **UK:** В основному, організм володіє печінкою, нирками, легенями і кишечником своїми метаболічними і вивільними процесами. Дієта не може постійно «чистити» ці органи і не замінює лікування хвороби органу.
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung_note[0]`
+  - **DE:** Realistische Einordnung
+  - **UK:** Реалістична організація
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung_note[1]`
+  - **DE:** Es gibt weder eine Garantie auf Gewichtsverlust noch auf eine Besserung chronischer Beschwerden. Ziele und Risiken müssen individuell besprochen werden.
+  - **UK:** Немає жодної гарантії на втрату ваги або на поліпшення хронічних захворювань. цілі і ризики повинні обговорюватися індивідуально.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep_h`
+  - **DE:** Vorbereitung und Nachsorge
+  - **UK:** Підготовка та догляд
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[0][0]`
+  - **DE:** Vor einer Ernährungsumstellung
+  - **UK:** Перед зміною харчування
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[0][1][0]`
+  - **DE:** Vorerkrankungen, Schwangerschaft, Essstörungen und frühere Kreislaufprobleme angeben.
+  - **UK:** Попередні захворювання, вагітність, порушення харчування та попередні проблеми циркуляції.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[0][1][1]`
+  - **DE:** Alle Medikamente und Nahrungsergänzungsmittel vollständig nennen.
+  - **UK:** Всі препарати і харчові добавки повністю назвати.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[0][1][2]`
+  - **DE:** Bei Diabetes oder Erkrankungen von Leber, Nieren oder Herz vorab ärztlichen Rat einholen.
+  - **UK:** У випадку діабету або захворювань печінки, нирок або серця заздалегідь звернутися до лікаря.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[1][0]`
+  - **DE:** Im Verlauf und danach
+  - **UK:** В ході та після
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[1][1][0]`
+  - **DE:** Ausreichendes Trinken und die vereinbarte Nährstoffzufuhr beachten.
+  - **UK:** Слідкуйте за достатньою кількістю напоїв і домовленим харчовим споживанням.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[1][1][1]`
+  - **DE:** Beschwerden und Kreislaufreaktionen beobachten und melden.
+  - **UK:** Використання та спостереження за циркуляційними реакціями.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[1][1][2]`
+  - **DE:** Eine eingeschränkte Ernährung nicht ohne Rücksprache verlängern oder verschärfen.
+  - **UK:** Не можна продовжувати або погіршувати обмежену дієту без консультації.
+- [ ] `SERVICES.ernaehrungsmedizin.html.risk_h`
+  - **DE:** Mögliche Risiken
+  - **UK:** Можливі ризики
+- [ ] `SERVICES.ernaehrungsmedizin.html.risks[0][0]`
+  - **DE:** Fasten und eingeschränkte Ernährung
+  - **UK:** Регулярне і обмежене харчування
+- [ ] `SERVICES.ernaehrungsmedizin.html.risks[0][1]`
+  - **DE:** Möglich sind Hunger, Kopfschmerz, Schwäche, Schwindel, Konzentrationsprobleme, Muskelabbau, Verstopfung oder Durchfall. Eine unzureichende Nährstoffzufuhr kann gesundheitlich relevant werden.
+  - **UK:** Можливі голод, головний біль, слабкість, застуда, проблеми з концентрацією, зниження м'язів, застуда або діарея. Недостатній попит на харчові речовини може стати важливим для здоров'я.
+- [ ] `SERVICES.ernaehrungsmedizin.html.risks[1][0]`
+  - **DE:** Kreislauf, Elektrolyte und Medikamente
+  - **UK:** Циркуляція, електроліти і ліки
+- [ ] `SERVICES.ernaehrungsmedizin.html.risks[1][1]`
+  - **DE:** Flüssigkeits- und Elektrolytverschiebungen können den Kreislauf belasten. Veränderte Nahrungsaufnahme und Gewichtsentwicklung können die Wirkung oder Dosierung von Medikamenten beeinflussen, besonders bei Diabetes oder Blutdruckerkrankungen.
+  - **UK:** Змінене вживання їжі і розвиток ваги можуть вплинути на ефект або дозування препаратів, особливо при діабеті або захворюваннях артеріального тиску.
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra_h`
+  - **DE:** Gegenanzeigen und besondere Vorsicht
+  - **UK:** Протидія та особлива обережність
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra[0]`
+  - **DE:** Strenges Fasten oder stark eingeschränkte Ernährung kann unter anderem bei Schwangerschaft und Stillzeit, im Kindes- und Jugendalter, bei Essstörungen, Untergewicht, Gebrechlichkeit sowie bestimmten Stoffwechsel-, Leber-, Nieren- oder Herzerkrankungen ungeeignet sein.
+  - **UK:** Строгий паст або сильно обмежена дієта може бути непридатним, в тому числі при вагітності і годуванні грудьми, у дитячому та підлітковому віці, при харчових розладах, недоїданні, знежиреності, а також при певних обмінних, печінкових, ниркових або серцевих захворюваннях.
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra[1]`
+  - **DE:** Ohnmacht, Verwirrtheit, anhaltendes Erbrechen, starke Schwäche, Herzrhythmusstörungen, Brustschmerz oder ausgeprägte Austrocknung erfordern eine rasche medizinische Abklärung.
+  - **UK:** Незручність, заплутаність, тривалий висип, сильна слабкість, порушення серцевого ритму, біль у грудях або виражена сухість вимагають швидкого медичного пояснення.
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra_note[0]`
+  - **DE:** Medikamente nicht selbst ändern
+  - **UK:** Ліки не змінюють самі
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra_note[1]`
+  - **DE:** Verordnete Arzneimittel dürfen wegen einer Kur weder abgesetzt noch eigenmächtig angepasst werden. Änderungen gehören in ärztliche Hand.
+  - **UK:** Написані препарати не можуть бути відкладені або самостійно адаптовані через лікування. зміни належать до лікаря.
+- [ ] `SERVICES.ernaehrungsmedizin.html.evidence_h`
+  - **DE:** Wissenschaftliche Grenzen
+  - **UK:** Наукові кордони
+- [ ] `SERVICES.ernaehrungsmedizin.html.evidence`
+  - **DE:** Für kommerzielle Detox- oder Reinigungsprogramme fehlen überzeugende Belege für die Entfernung angeblicher Giftstoffe. Kurzfristige Gewichtsveränderungen belegen keine Entgiftung und sind nicht automatisch dauerhaft. Eine medizinisch begründete Ernährungsintervention muss von allgemeinen Detox-Versprechen unterschieden werden.
+  - **UK:** Для комерційних програм детоксикації або очищення відсутні переконливі докази для видалення нібито токсичних речовин. короткострокові зміни ваги не свідчать про детоксикацію і не автоматично є постійними. Медично обґрунтована дієтна інтервенція повинна відрізнятися від загальних обіцянок детоксикації.
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[0][0]`
+  - **DE:** Entgiftet eine F.X. Mayr-Kur den Körper?
+  - **UK:** Чи може Ф.К. Мейр знешкодити тіло?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[0][1]`
+  - **DE:** Eine pauschale Entfernung nicht näher bezeichneter „Gifte“ ist wissenschaftlich nicht belegt. Der Körper besitzt eigene Stoffwechsel- und Ausscheidungsorgane.
+  - **UK:** Постійне відставання від неблизько відомих «токсиків» науково не підтверджено; організм володіє власними обмінними і виділяльними органами.
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[1][0]`
+  - **DE:** Ist Fasten für alle geeignet?
+  - **UK:** Чи подобається їдальня для всіх?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[1][1]`
+  - **DE:** Nein. Vorerkrankungen, Medikamente, Alter, Ernährungszustand und persönliche Risiken müssen berücksichtigt werden.
+  - **UK:** Необхідно враховувати попередні захворювання, ліки, вік, стан харчування та особисті ризики.
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[2][0]`
+  - **DE:** Kann ich damit sicher abnehmen?
+  - **UK:** Чи можу я в цьому безпечно знизитися?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[2][1]`
+  - **DE:** Nein. Eine Gewichtsabnahme und deren Dauerhaftigkeit können nicht garantiert werden.
+  - **UK:** Не можна гарантувати втрату ваги і її тривалість.
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[3][0]`
+  - **DE:** Brauche ich einen Mikrobiom-Test?
+  - **UK:** Чи потрібен тест на мікробіотики?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[3][1]`
+  - **DE:** Nicht automatisch. Kommerzielle Stuhltests liefern häufig Werte ohne klare Behandlungskonsequenz. Ob eine Untersuchung sinnvoll ist, hängt von der konkreten Fragestellung ab.
+  - **UK:** Не автоматично. комерційні тестові стільці часто дають цінності без чіткого послідовності лікування. Чи має сенс дослідження, залежить від конкретного питання.
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[4][0]`
+  - **DE:** Wie lange dauert die Kur?
+  - **UK:** Скільки триватиме лікування?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[4][1]`
+  - **DE:** Ohne bestätigtes Praxisangebot und individuelle medizinische Prüfung ist keine seriöse Zeitangabe möglich.
+  - **UK:** Без підтвердженої практичної пропозиції та індивідуального медичного огляду неможливо визначити термін.
+- [ ] `SERVICES.ernaehrungsmedizin.html.closing`
+  - **DE:** Diese Informationen ersetzen keine Untersuchung, Diagnose oder persönliche Ernährungs- und Behandlungsempfehlung. Stark eingeschränkte Ernährung sollte bei gesundheitlichen Risiken nur ärztlich begleitet erfolgen.
+  - **UK:** Ця інформація не замінює обстеження, діагноз або особисті рекомендації про дієту та лікування. Строго обмежена дієта повинна проводитися тільки за допомогою медичної допомоги при ризиках для здоров'я.
+
+## hormonmedizin.html
+
+- [ ] `SERVICES.hormonmedizin.html.nav`
+  - **DE:** Hormon- & Stoffwechselmedizin
+  - **UK:** Гормональна й метаболічна медицина
+- [ ] `SERVICES.hormonmedizin.html.subtitle`
+  - **DE:** Hormone und Stoffwechsel
+  - **UK:** Гормони та обмін речовин
+- [ ] `SERVICES.hormonmedizin.html.card`
+  - **DE:** Hormone wirken in Regelkreisen. Beurteilt wird das Zusammenspiel, nicht der Einzelwert.
+  - **UK:** Гормони діють в циклах правил. оцінюється взаємодія, а не індивідуальна вартість.
+- [ ] `SERVICES.hormonmedizin.html.title`
+  - **DE:** Hormon- & Stoffwechselmedizin Baden-Baden | Dr. Muhle
+  - **UK:** Гормональна й метаболічна медицина | Dr. Muhle
+- [ ] `SERVICES.hormonmedizin.html.desc`
+  - **DE:** Hormon- und Stoffwechselmedizin in Baden-Baden: Regelkreise verstehen, Laborwerte im Zusammenhang beurteilen, bioidentische Hormone nur bei klarer Indikation.
+  - **UK:** Гормональна та метаболічна медицина Baden-Baden: розуміти правила, оцінювати лабораторні значення в контексті, біоідентичні гормони тільки при чіткому показанні.
+- [ ] `SERVICES.hormonmedizin.html.h1`
+  - **DE:** Hormon- und Stoffwechselmedizin in Baden-Baden
+  - **UK:** Гормональна та метаболічна медицина Baden-Baden
+- [ ] `SERVICES.hormonmedizin.html.lede`
+  - **DE:** Hormone werden im Zusammenhang beurteilt: mit Beschwerden, Lebensphase und Risiken. „Bioidentisch“ sagt nichts über Notwendigkeit oder Sicherheit.
+  - **UK:** Гормони оцінюються у зв'язку: з неприємностями, життєвою стадією і ризиками. «біоідентичний» нічого не говорить про необхідність або безпеку.
+- [ ] `SERVICES.hormonmedizin.html.kurz[0][0]`
+  - **DE:** Regelkreise statt Einzelwerte
+  - **UK:** Регулярні цінності замість індивідуальних
+- [ ] `SERVICES.hormonmedizin.html.kurz[0][1]`
+  - **DE:** Schilddrüse, Nebenniere, Geschlechtshormone und Insulin wirken zusammen. Ein einzelner auffälliger Wert erlaubt selten eine Entscheidung.
+  - **UK:** Тиреоїди, нирки, статеві гормони і інсулін діють разом. індивідуальна помітна вартість рідко дозволяє прийняти рішення.
+- [ ] `SERVICES.hormonmedizin.html.kurz[1][0]`
+  - **DE:** Was „bioidentisch“ bedeutet
+  - **UK:** Що означає «біоідентичність»
+- [ ] `SERVICES.hormonmedizin.html.kurz[1][1]`
+  - **DE:** Bioidentische Hormone haben dieselbe Struktur wie körpereigene. „Bioidentisch“ oder „natürlich“ heißt nicht automatisch besser verträglich oder sicherer.
+  - **UK:** Біоідентичні гормони мають таку ж структуру, як і тілесні. «біоідентичні» або «природні» не автоматично означають більш толерантні або безпечні.
+- [ ] `SERVICES.hormonmedizin.html.kurz[2][0]`
+  - **DE:** Zulassung und Rezeptur
+  - **UK:** Дозвіл і рецепти
+- [ ] `SERVICES.hormonmedizin.html.kurz[2][1]`
+  - **DE:** Zugelassene Arzneimittel sind in einem geregelten Verfahren geprüft. Individuelle Rezepturen haben nicht automatisch dieselbe Datengrundlage.
+  - **UK:** Дозволені препарати перевіряються за регульованою процедурою. індивідуальні рецепти автоматично не мають тієї ж бази даних.
+- [ ] `SERVICES.hormonmedizin.html.ablauf_h`
+  - **DE:** Anamnese und geeignete Diagnostik
+  - **UK:** Аналіз і адекватна діагностика
+- [ ] `SERVICES.hormonmedizin.html.ablauf[0][0]`
+  - **DE:** Ärztliche Anamnese
+  - **UK:** Медична історія
+- [ ] `SERVICES.hormonmedizin.html.ablauf[0][1]`
+  - **DE:** Besprochen werden Beschwerden, Zyklus oder Menopause, Vorerkrankungen, Operationen, familiäre Risiken, bisherige Hormonbehandlungen und alle Medikamente. Besonders wichtig sind Angaben zu Thrombosen sowie Brust-, Gebärmutter-, Leber- und Herz-Kreislauf-Erkrankungen.
+  - **UK:** Обговорюються неприємності, цикл або менопауза, попередні захворювання, операції, сімейні ризики, попередні гормональні лікування і всі ліки. Особливо важливі дані про тромбози, а також хвороби грудей, матки, печінки та серцево-судинних захворювань.
+- [ ] `SERVICES.hormonmedizin.html.ablauf[1][0]`
+  - **DE:** Diagnostische Einordnung
+  - **UK:** Диагностична установка
+- [ ] `SERVICES.hormonmedizin.html.ablauf[1][1]`
+  - **DE:** Die notwendige Untersuchung richtet sich nach Beschwerden, Lebensphase und möglicher Indikation. Einzelne Laborwerte dürfen nicht isoliert behandelt werden. Messzeitpunkt, natürliche Schwankungen, Medikamente und klinische Beschwerden beeinflussen ihre Bedeutung.
+  - **UK:** Необхідний аналіз спрямований на розлади, життєвий етап і можливі показники. окремі лабораторні значення не повинні оброблятися ізольовано. час вимірювання, природні коливання, ліки і клінічні розлади впливають на їх значення.
+- [ ] `SERVICES.hormonmedizin.html.anwendung_h`
+  - **DE:** Mögliche Anwendung nur bei medizinischer Indikation
+  - **UK:** Можливе застосування тільки при медичних ознаках
+- [ ] `SERVICES.hormonmedizin.html.anwendung[0]`
+  - **DE:** Eine Hormontherapie kann bei bestimmten, ärztlich diagnostizierten Beschwerden oder Hormonausfällen erwogen werden. Ob sie geeignet ist, hängt von Nutzen, Risiken, Alter, Zeitpunkt, Begleiterkrankungen und persönlichen Präferenzen ab.
+  - **UK:** Гормональна терапія може проводитися при певних, медично діагностуваних розладах або гормональних розладах. чи підходить вона залежить від переваг, ризиків, віку, часу, супутникових захворювань і особистих улюбленців.
+- [ ] `SERVICES.hormonmedizin.html.anwendung[1]`
+  - **DE:** Es werden keine Wirkungen zur Verjüngung, sicheren Gewichtsabnahme, allgemeinen Leistungssteigerung oder Verbesserung der Sexualität versprochen.
+  - **UK:** Не обіцяють ніяких наслідків для омолодження, безпечного втрати ваги, загального підвищення продуктивності або поліпшення сексуальності.
+- [ ] `SERVICES.hormonmedizin.html.anwendung_note[0]`
+  - **DE:** Gemeinsame Entscheidung
+  - **UK:** Спільне рішення
+- [ ] `SERVICES.hormonmedizin.html.anwendung_note[1]`
+  - **DE:** Behandlungsziel, Alternativen, Darreichungsform, niedrigste geeignete Dosis und Dauer gehören in ein persönliches ärztliches Gespräch. Diese Seite gibt keine individuelle Empfehlung.
+  - **UK:** Мета лікування, альтернативи, форма дозування, найнижча відповідна доза і тривалість включають в себе особистий лікарський розмову.
+- [ ] `SERVICES.hormonmedizin.html.prep_h`
+  - **DE:** Vor dem Termin und im Verlauf
+  - **UK:** до і в ході терміну
+- [ ] `SERVICES.hormonmedizin.html.prep[0][0]`
+  - **DE:** Zum ersten Termin mitbringen
+  - **UK:** Привезення на перший термін
+- [ ] `SERVICES.hormonmedizin.html.prep[0][1][0]`
+  - **DE:** Aktuelle Befunde, Arztbriefe und frühere Hormonlaborwerte.
+  - **UK:** Теперішні висновки, листи лікарів та попередні норми гормональної лабораторії.
+- [ ] `SERVICES.hormonmedizin.html.prep[0][1][1]`
+  - **DE:** Vollständige Liste aller Medikamente und Nahrungsergänzungsmittel.
+  - **UK:** Повний список всіх препаратів та харчових добавок.
+- [ ] `SERVICES.hormonmedizin.html.prep[0][1][2]`
+  - **DE:** Angaben zu Thrombosen, Krebserkrankungen und familiären Risiken.
+  - **UK:** Інформація про тромбози, ракові захворювання та сімейні ризики.
+- [ ] `SERVICES.hormonmedizin.html.prep[1][0]`
+  - **DE:** Verlaufskontrollen
+  - **UK:** Контроль потоку
+- [ ] `SERVICES.hormonmedizin.html.prep[1][1][0]`
+  - **DE:** Wirksamkeit, Beschwerden und Nebenwirkungen regelmäßig neu bewerten.
+  - **UK:** Ефективність, неприємності та побічні ефекти регулярно переоцінюються.
+- [ ] `SERVICES.hormonmedizin.html.prep[1][1][1]`
+  - **DE:** Behandlungsziel und Dauer wiederholt überprüfen.
+  - **UK:** Метою і тривалість лікування неодноразово перевіряють.
+- [ ] `SERVICES.hormonmedizin.html.prep[1][1][2]`
+  - **DE:** Pauschale Testpakete ersetzen keine klinische Beurteilung.
+  - **UK:** Постійні пакети тестування не замінюють клінічну оцінку.
+- [ ] `SERVICES.hormonmedizin.html.risk_h`
+  - **DE:** Mögliche Nebenwirkungen und Risiken
+  - **UK:** Можливі побічні ефекти та ризики
+- [ ] `SERVICES.hormonmedizin.html.risks[0][0]`
+  - **DE:** Mögliche Beschwerden
+  - **UK:** Можливі скарги
+- [ ] `SERVICES.hormonmedizin.html.risks[0][1]`
+  - **DE:** Je nach Hormon und Anwendung können unter anderem Blutungen, Brustspannen, Kopfschmerz, Hautreaktionen, Stimmungsschwankungen, Flüssigkeitseinlagerungen oder Übelkeit auftreten.
+  - **UK:** Залежно від гормону і застосування можуть виникнути, в тому числі, кровотечі, грудні напруги, головні болі, шкірні реакції, зміни настрою, запаси рідини або неприємність.
+- [ ] `SERVICES.hormonmedizin.html.risks[1][0]`
+  - **DE:** Ernsthafte Risiken
+  - **UK:** Серйозні ризики
+- [ ] `SERVICES.hormonmedizin.html.risks[1][1]`
+  - **DE:** Abhängig von Präparat, Dosis, Darreichungsform und persönlichem Risikoprofil können etwa Thrombosen, Schlaganfall, Herz-Kreislauf-Ereignisse sowie Veränderungen des Brust- oder Gebärmutterkrebsrisikos relevant sein. Die Einordnung ist individuell.
+  - **UK:** Залежно від препарату, дози, форми дозування та особистого профілю ризику можуть бути актуальні такі тромбози, інсульти, серцево-судинні події, а також зміни ризику раку молочної залози або матки.
+- [ ] `SERVICES.hormonmedizin.html.contra_h`
+  - **DE:** Gegenanzeigen und besondere Vorsicht
+  - **UK:** Протидія та особлива обережність
+- [ ] `SERVICES.hormonmedizin.html.contra[0]`
+  - **DE:** Eine Hormonbehandlung kann unter anderem bei bestimmten hormonabhängigen Krebserkrankungen, ungeklärten Blutungen, früheren Thrombosen, schweren Lebererkrankungen oder bestimmten Herz-Kreislauf-Risiken ungeeignet sein. Welche Gegenanzeigen gelten, hängt vom konkreten Hormon und der Anwendungsform ab.
+  - **UK:** Гормональна терапія може бути неадекватною, в тому числі при певних гормонально-залежних ракових захворюваннях, нерозголошених кровотечах, попередніх тромбозах, тяжких захворюваннях печінки або певних серцево-судинних ризиках. які протипоказання застосовуються залежить від конкретного гормону і форми застосування.
+- [ ] `SERVICES.hormonmedizin.html.contra[1]`
+  - **DE:** Neue starke Kopfschmerzen, einseitige Beinschwellung, Atemnot, Brustschmerz, neurologische Ausfälle oder ungewöhnlich starke Blutungen müssen rasch medizinisch abgeklärt werden.
+  - **UK:** Нові сильні головні болі, одностороннє затримка ніг, запаморочення, біль у грудях, неврологічні розлади або надзвичайно сильні кровотечі повинні бути швидко медично виявлені.
+- [ ] `SERVICES.hormonmedizin.html.contra_note[0]`
+  - **DE:** Nicht selbst dosieren
+  - **UK:** Не дозуйте себе
+- [ ] `SERVICES.hormonmedizin.html.contra_note[1]`
+  - **DE:** Hormone dürfen nicht eigenmächtig begonnen, kombiniert, erhöht, reduziert oder abgesetzt werden. Auch individuell hergestellte Rezepturen benötigen eine ärztliche Verordnung und Kontrolle.
+  - **UK:** Гормони не можуть бути самостійно розпочаті, поєднуються, збільшуються, зменшуються або припиняються. також індивідуально виготовлені рецепти потребують медичного призначення і контролю.
+- [ ] `SERVICES.hormonmedizin.html.evidence_h`
+  - **DE:** Wissenschaftliche Grenzen
+  - **UK:** Наукові кордони
+- [ ] `SERVICES.hormonmedizin.html.evidence`
+  - **DE:** Für zugelassene Hormontherapien existieren je nach Indikation Leitlinien und geprüfte Produktinformationen. Für individuell gemischte Rezepturen fehlen häufig vergleichbare Daten zu Wirksamkeit, Dosierungsgenauigkeit und Langzeitsicherheit. Der Begriff „bioidentisch“ ist deshalb kein eigener Qualitäts- oder Sicherheitsnachweis.
+  - **UK:** Для затверджених гормональної терапії існують інструкції та перевірена інформація про продукт. Для індивідуальних змішаних рецептів часто відсутні порівняльні дані про ефективність, точність дозування і довготривалий рівень безпеки. Тому термін «біоідентичний» не є власними доказами якості або безпеки.
+- [ ] `SERVICES.hormonmedizin.html.faqs[0][0]`
+  - **DE:** Sind bioidentische Hormone grundsätzlich sicherer?
+  - **UK:** Чи є біоідентичні гормони більш безпечними?
+- [ ] `SERVICES.hormonmedizin.html.faqs[0][1]`
+  - **DE:** Nein. Sicherheit hängt von Wirkstoff, Dosis, Darreichungsform, Behandlungsdauer und persönlichem Risikoprofil ab.
+  - **UK:** Безпека залежить від активної речовини, дози, форми дозування, тривалості лікування та особистого профілю ризику.
+- [ ] `SERVICES.hormonmedizin.html.faqs[1][0]`
+  - **DE:** Reicht ein Hormontest für die Therapieentscheidung?
+  - **UK:** Чи достатньо гормонального тесту для прийняття рішення про лікування?
+- [ ] `SERVICES.hormonmedizin.html.faqs[1][1]`
+  - **DE:** Nein. Laborwerte sind nur ein Teil der Diagnostik und müssen zusammen mit Beschwerden, Lebensphase und medizinischen Risiken bewertet werden.
+  - **UK:** Лабораторні оцінки є лише частиною діагностики і повинні бути оцінені разом з дискомфортом, життєвою стадією та медичними ризиками.
+- [ ] `SERVICES.hormonmedizin.html.faqs[2][0]`
+  - **DE:** Sind individuell hergestellte Rezepturen besser?
+  - **UK:** Чи кращі індивідуальні рецепти?
+- [ ] `SERVICES.hormonmedizin.html.faqs[2][1]`
+  - **DE:** Das lässt sich nicht pauschal sagen. Sie sind nicht automatisch wirksamer oder sicherer als zugelassene Arzneimittel und benötigen eine klare medizinische Begründung.
+  - **UK:** Вони не автоматично є більш ефективними або безпечними, ніж дозволені препарати і потребують чіткого медичного обґрунтування.
+- [ ] `SERVICES.hormonmedizin.html.faqs[3][0]`
+  - **DE:** Wie lange wird behandelt?
+  - **UK:** Скільки часу лікується?
+- [ ] `SERVICES.hormonmedizin.html.faqs[3][1]`
+  - **DE:** Eine pauschale Dauer ist nicht seriös. Indikation, Nutzen und Risiken müssen regelmäßig neu beurteilt werden.
+  - **UK:** Постійний термін не є серйозним. ознаки, переваги і ризики необхідно регулярно переоцінювати.
+- [ ] `SERVICES.hormonmedizin.html.closing`
+  - **DE:** Diese Informationen ersetzen keine persönliche Untersuchung oder individuelle Therapieentscheidung. Eine Hormonbehandlung erfordert eine bestätigte medizinische Indikation, Aufklärung und regelmäßige Nutzen-Risiko-Abwägung.
+  - **UK:** Ця інформація не замінює особистий огляд або індивідуальне рішення терапії. Гормональна терапія вимагає підтвердженої медичної індикації, освітлення та регулярного переваг-ризик оцінки.
+
+## schmerzmedizin.html
+
+- [ ] `SERVICES.schmerzmedizin.html.nav`
+  - **DE:** Schmerzmedizin
+  - **UK:** Медицина болю
+- [ ] `SERVICES.schmerzmedizin.html.subtitle`
+  - **DE:** Schmerz verstehen
+  - **UK:** розуміння болю
+- [ ] `SERVICES.schmerzmedizin.html.card`
+  - **DE:** Sorgfältige Diagnostik, realistische Ziele und die Faktoren, die tatsächlich veränderbar sind.
+  - **UK:** Реалістична діагностика, реалістичні цілі та фактори, які насправді можуть змінюватися.
+- [ ] `SERVICES.schmerzmedizin.html.title`
+  - **DE:** Schmerzmedizin in Baden-Baden | Privatpraxis Dr. Muhle
+  - **UK:** Медицина болю в Baden-Baden | Dr. Muhle
+- [ ] `SERVICES.schmerzmedizin.html.desc`
+  - **DE:** Ärztliche Schmerzmedizin in Baden-Baden: sorgfältige Diagnostik, biopsychosoziale Einordnung und realistische Ziele statt Heilsversprechen.
+  - **UK:** Медична медицина болю в Baden-Baden- ретельна діагностика, біопсихосоціальний порядок і реалістичні цілі замість обіцянок спасіння.
+- [ ] `SERVICES.schmerzmedizin.html.h1`
+  - **DE:** Schmerzmedizin in Baden-Baden
+  - **UK:** Лікування болю в Baden-Baden
+- [ ] `SERVICES.schmerzmedizin.html.lede`
+  - **DE:** Schmerz hat viele mögliche Ursachen. Sorgfältige Diagnostik und realistische Ziele stehen vor jeder Behandlung.
+  - **UK:** Головний біль має багато можливих причин. ретельна діагностика і реалістичні цілі стоять перед кожним лікуванням.
+- [ ] `SERVICES.schmerzmedizin.html.kurz[0][0]`
+  - **DE:** Akut und chronisch
+  - **UK:** Акутні та хронічні
+- [ ] `SERVICES.schmerzmedizin.html.kurz[0][1]`
+  - **DE:** Akuter Schmerz hat oft eine Warnfunktion. Chronischer Schmerz besteht über die erwartete Heilungszeit hinaus, häufig länger als drei Monate.
+  - **UK:** Хронічна біль перевищує очікуваний термін лікування, часто протягом більш ніж трьох місяців.
+- [ ] `SERVICES.schmerzmedizin.html.kurz[1][0]`
+  - **DE:** Mehr als ein Befund
+  - **UK:** Більше, ніж відкриття
+- [ ] `SERVICES.schmerzmedizin.html.kurz[1][1]`
+  - **DE:** Bei chronischen Schmerzen wirken Körper, Nervensystem, Schlaf, Bewegung und Belastung zusammen. Das heißt nicht, Beschwerden seien „nur psychisch“.
+  - **UK:** При хронічній болі тіло, нервова система, сон, рух і навантаження діють разом. це не означає, що розлад є «лише психічним».
+- [ ] `SERVICES.schmerzmedizin.html.kurz[2][0]`
+  - **DE:** Der funktionelle Blick
+  - **UK:** Функціональний погляд
+- [ ] `SERVICES.schmerzmedizin.html.kurz[2][1]`
+  - **DE:** Schlaf, Bewegungsmuster, Ernährung, Stoffwechsel und Medikamentenwirkungen werden einbezogen, soweit sie für das Beschwerdebild überprüfbar relevant sind.
+  - **UK:** Спи, модифікація руху, дієта, обмін речовин та ефекти препаратів включаються в ті міри, в якій вони є перевіреними для зображення недуги.
+- [ ] `SERVICES.schmerzmedizin.html.ablauf_h`
+  - **DE:** Anamnese, Untersuchung und Diagnostik
+  - **UK:** Анамнеза, дослідження та діагностика
+- [ ] `SERVICES.schmerzmedizin.html.ablauf[0][0]`
+  - **DE:** Ausführliches Gespräch
+  - **UK:** Детальна розмова
+- [ ] `SERVICES.schmerzmedizin.html.ablauf[0][1]`
+  - **DE:** Erfasst werden Ort, Stärke, Qualität, zeitlicher Verlauf, Auslöser, Begleitsymptome und Auswirkungen auf Schlaf, Alltag und Bewegung. Frühere Diagnosen, Behandlungen, Medikamente und deren Nutzen oder Nebenwirkungen gehören ebenfalls dazu.
+  - **UK:** Розташуються місце, міцність, якість, час, провокатори, супутні симптоми і наслідки для сну, повсякденного життя і руху. Ранні діагностики, лікування, ліки та їх користь або побічні ефекти також включають в себе.
+- [ ] `SERVICES.schmerzmedizin.html.ablauf[1][0]`
+  - **DE:** Körperliche Untersuchung
+  - **UK:** Фізичне дослідження
+- [ ] `SERVICES.schmerzmedizin.html.ablauf[1][1]`
+  - **DE:** Die Untersuchung richtet sich nach dem Beschwerdebild und kann Beweglichkeit, Kraft, Gefühl, Reflexe und weitere Organ- oder Funktionsbefunde einbeziehen. Labor, Bildgebung oder fachärztliche Diagnostik werden gezielt und nicht automatisch eingesetzt.
+  - **UK:** Випробування спрямоване на зображення дискомфорту і може включати в себе рухливість, силу, почуття, рефлекс та інші функціональні або органові умови. лабораторія, зображення або спеціалізована діагностика застосовуються цілеспрямовано, а не автоматично.
+- [ ] `SERVICES.schmerzmedizin.html.anwendung_h`
+  - **DE:** Mögliche Behandlungsbausteine
+  - **UK:** Можливі лікувальні заклади
+- [ ] `SERVICES.schmerzmedizin.html.anwendung[0]`
+  - **DE:** Je nach gesicherter Diagnose können verständliche Aufklärung, angepasste Aktivität, Bewegungstherapie, Selbstmanagement, psychologische Verfahren sowie medikamentöse oder andere nichtmedikamentöse Maßnahmen erwogen werden. Nicht jeder Baustein ist für jede Person geeignet.
+  - **UK:** Залежно від надійної діагнозу, зрозумілою освітою, адаптованою діяльністю, фізичною терапією, самоуправлінням, психологічними процедурами, а також медикаментозними або іншими нелікарними заходами можуть бути прийняті.
+- [ ] `SERVICES.schmerzmedizin.html.anwendung[1]`
+  - **DE:** Ergänzende Methoden dürfen notwendige Diagnostik und Behandlung nicht ersetzen. Die konkrete Auswahl muss gemeinsam, nachvollziehbar und unter Berücksichtigung von Risiken erfolgen.
+  - **UK:** Додаткові методи не повинні замінювати необхідну діагностику і лікування. Конкретний вибір повинен проводитися спільно, зрозуміло і з урахуванням ризиків.
+- [ ] `SERVICES.schmerzmedizin.html.anwendung_note[0]`
+  - **DE:** Realistische Ziele
+  - **UK:** Реалістичні цілі
+- [ ] `SERVICES.schmerzmedizin.html.anwendung_note[1]`
+  - **DE:** Mögliche Ziele sind mehr Beweglichkeit, besserer Schlaf, sicherer Umgang mit Beschwerden und mehr Teilhabe am Alltag. Vollständige Schmerzfreiheit kann nicht garantiert werden.
+  - **UK:** Можливі цілі включають більшу мобільність, кращий сон, безпечне поводження з неприємностями і більшу участь у повсякденному житті.
+- [ ] `SERVICES.schmerzmedizin.html.prep_h`
+  - **DE:** Medikamentöse und nichtmedikamentöse Möglichkeiten
+  - **UK:** Медикаментозні та нелікарні можливості
+- [ ] `SERVICES.schmerzmedizin.html.prep[0][0]`
+  - **DE:** Medikamentöse Behandlung
+  - **UK:** Медикаментозне лікування
+- [ ] `SERVICES.schmerzmedizin.html.prep[0][1][0]`
+  - **DE:** Arzneimittel können je nach Schmerzart zeitweise oder längerfristig sinnvoll sein.
+  - **UK:** Ліки можуть бути корисними тимчасово або довгостроково, залежно від характеру болю.
+- [ ] `SERVICES.schmerzmedizin.html.prep[0][1][1]`
+  - **DE:** Nutzen, Nebenwirkungen, Wechselwirkungen und Abhängigkeitsrisiken werden regelmäßig geprüft.
+  - **UK:** Користь, побічні ефекти, взаємодії та ризики залежності регулярно перевіряються.
+- [ ] `SERVICES.schmerzmedizin.html.prep[0][1][2]`
+  - **DE:** Mehr oder stärker ist nicht automatisch besser.
+  - **UK:** Більше або більше не автоматично краще.
+- [ ] `SERVICES.schmerzmedizin.html.prep[1][0]`
+  - **DE:** Nichtmedikamentöse Behandlung
+  - **UK:** Нелікарне лікування
+- [ ] `SERVICES.schmerzmedizin.html.prep[1][1][0]`
+  - **DE:** Aktivität, Physiotherapie, Entspannungs- und psychologische Verfahren können eine Rolle spielen.
+  - **UK:** Діяльність, фізіотерапія, релаксаційні та психологічні процедури можуть грати роль.
+- [ ] `SERVICES.schmerzmedizin.html.prep[1][1][1]`
+  - **DE:** Eignung und Evidenz unterscheiden sich nach Beschwerdebild.
+  - **UK:** Довідка і довідка відрізняються за формою скарги.
+- [ ] `SERVICES.schmerzmedizin.html.prep[1][1][2]`
+  - **DE:** Schlaf, Belastung und Alltagsstruktur werden mitbetrachtet.
+  - **UK:** Спля, навантаження і повсякденна структура розглядаються.
+- [ ] `SERVICES.schmerzmedizin.html.risk_h`
+  - **DE:** Risiken und Grenzen
+  - **UK:** Ризики та кордони
+- [ ] `SERVICES.schmerzmedizin.html.risks[0][0]`
+  - **DE:** Risiken von Behandlungen
+  - **UK:** Ризики лікування
+- [ ] `SERVICES.schmerzmedizin.html.risks[0][1]`
+  - **DE:** Medikamente können Organfunktionen, Reaktionsfähigkeit und Abhängigkeit beeinflussen. Körperliche oder manuelle Verfahren können Beschwerden vorübergehend verstärken. Jede Maßnahme benötigt eine eigene Aufklärung.
+  - **UK:** Медикаменти можуть впливати на функції органів, реактивність і залежність. фізичні або ручні процедури можуть тимчасово посилити дискомфорт. Кожна місія потребує власного освітлення.
+- [ ] `SERVICES.schmerzmedizin.html.risks[1][0]`
+  - **DE:** Grenzen der Schmerztherapie
+  - **UK:** Границі болю в лікуванні
+- [ ] `SERVICES.schmerzmedizin.html.risks[1][1]`
+  - **DE:** Chronische Schmerzen lassen sich häufig nicht mit einer einzigen Ursache oder Methode erklären. Bleibt der Nutzen aus oder entstehen neue Symptome, müssen Diagnose und Behandlungsplan neu geprüft werden.
+  - **UK:** Хронічна біль часто не може бути пояснена однією причиною або методом. Якщо користь залишається або виникають нові симптоми, діагноз і план лікування повинні переглянути.
+- [ ] `SERVICES.schmerzmedizin.html.contra_h`
+  - **DE:** Warnzeichen für dringende Abklärung
+  - **UK:** Повідомлення про невідкладне пояснення
+- [ ] `SERVICES.schmerzmedizin.html.contra[0]`
+  - **DE:** Plötzlich stärkster Schmerz, Brustschmerz, Atemnot, Bewusstseinsstörung, neue Lähmung oder Sprachstörung, Taubheit im Schritt, Verlust der Blasen- oder Darmkontrolle, hohes Fieber, schwere Verletzung oder rasche Verschlechterung müssen sofort medizinisch abgeklärt werden.
+  - **UK:** Несподівана сильна біль, біль у грудях, задишка, порушення свідомості, нова затишок або розлад мови, глухота в кроці, втрата контролю за суглобами або кишечником, висока лихоманка, серйозні травми або швидке погіршення необхідно негайно вилучити медично.
+- [ ] `SERVICES.schmerzmedizin.html.contra[1]`
+  - **DE:** Auch neue Schmerzen bei bekannter Tumorerkrankung, ausgeprägtem Gewichtsverlust, Immunschwäche oder nächtlich zunehmenden Beschwerden benötigen eine zeitnahe ärztliche Einordnung.
+  - **UK:** Також нові болі при відомій туморній хворобі, різкій втраті ваги, імунній слабкості або ночі збільшуються неприємності потребують негайного медичного догляду.
+- [ ] `SERVICES.schmerzmedizin.html.contra_note[0]`
+  - **DE:** Im Notfall 112
+  - **UK:** У надзвичайному випадку 112
+- [ ] `SERVICES.schmerzmedizin.html.contra_note[1]`
+  - **DE:** Bei lebensbedrohlichen Symptomen rufen Sie 112. Verordnete Medikamente dürfen nicht selbstständig begonnen, erhöht, reduziert oder abgesetzt werden.
+  - **UK:** У разі загрозливих симптомів звертайтеся до 112Рекомендовані препарати не можуть бути самостійно розпочаті, збільшені, зменшені або припинені.
+- [ ] `SERVICES.schmerzmedizin.html.evidence_h`
+  - **DE:** Wissenschaftliche Orientierung
+  - **UK:** Наукова орієнтація
+- [ ] `SERVICES.schmerzmedizin.html.evidence`
+  - **DE:** Leitlinien empfehlen bei chronischen Schmerzen meist eine individuelle, aktive und bei Bedarf fachübergreifende Behandlung. Die Evidenz hängt von Schmerzursache und Maßnahme ab. Ziele, Wirkung und Nebenwirkungen sollten regelmäßig überprüft werden.
+  - **UK:** Управління зазвичай рекомендує індивідуальне, активне і, якщо це необхідно, міжпрофесійне лікування при хронічній болі. Докази залежить від причини і дії болю. Цілі, наслідки та побічні ефекти повинні регулярно перевірятися.
+- [ ] `SERVICES.schmerzmedizin.html.faqs[0][0]`
+  - **DE:** Bedeutet chronischer Schmerz, dass weiterhin Gewebe geschädigt wird?
+  - **UK:** Хронічна біль означає, що тканини продовжують пошкоджуватися?
+- [ ] `SERVICES.schmerzmedizin.html.faqs[0][1]`
+  - **DE:** Nicht immer. Schmerzintensität und Gewebeschaden können sich bei länger bestehenden Beschwerden voneinander lösen. Neue Warnzeichen müssen dennoch untersucht werden.
+  - **UK:** Інтенсивність болю і пошкодження тканин можуть вирішуватися один від одного при довготривалому тривозі. Нові попереджувальні ознаки, однак, повинні бути вивчені.
+- [ ] `SERVICES.schmerzmedizin.html.faqs[1][0]`
+  - **DE:** Ist Bewegung bei Schmerzen gefährlich?
+  - **UK:** Чи небезпечно займатися спортом під час болю?
+- [ ] `SERVICES.schmerzmedizin.html.faqs[1][1]`
+  - **DE:** Das hängt von Ursache und Situation ab. Nach ärztlicher Einordnung ist angepasste Aktivität bei vielen chronischen Beschwerden ein wichtiger Bestandteil, muss aber individuell dosiert werden.
+  - **UK:** Згідно з медичним призначенням, адаптована активність у багатьох хронічних захворюваннях є важливою компонентом, але її потрібно дозувати індивідуально.
+- [ ] `SERVICES.schmerzmedizin.html.faqs[2][0]`
+  - **DE:** Kann Schmerzfreiheit garantiert werden?
+  - **UK:** Чи можна гарантувати свободу болю?
+- [ ] `SERVICES.schmerzmedizin.html.faqs[2][1]`
+  - **DE:** Nein. Realistische Ziele werden gemeinsam festgelegt und können auch Funktion, Schlaf und Alltag betreffen.
+  - **UK:** Реалістичні цілі встановлюються спільно, а також можуть стосуватися функції, сну і повсякденного життя.
+- [ ] `SERVICES.schmerzmedizin.html.faqs[3][0]`
+  - **DE:** Darf ich Schmerzmittel selbst reduzieren?
+  - **UK:** Чи можу я самостійно знизити рівень болю?
+- [ ] `SERVICES.schmerzmedizin.html.faqs[3][1]`
+  - **DE:** Nein. Besonders länger eingenommene Medikamente müssen ärztlich überprüft und gegebenenfalls schrittweise angepasst werden.
+  - **UK:** Особливо довго приймати препарати необхідно перевірити лікарем і, якщо це необхідно, поступово адаптуватися.
+- [ ] `SERVICES.schmerzmedizin.html.closing`
+  - **DE:** Diese Seite stellt keine Diagnose und keine persönliche Behandlungsempfehlung dar. Neue, starke oder ungewöhnliche Schmerzen und neurologische Ausfälle benötigen eine zeitnahe oder notfallmäßige medizinische Abklärung.
+  - **UK:** Нова, сильна або незвичайна біль і нейрологічні недоліки потребують негайного або надзвичайного медичного пояснення.
+
+## osteopathie.html
+
+- [ ] `SERVICES.osteopathie.html.nav`
+  - **DE:** Osteopathie & manuelle Medizin
+  - **UK:** Остеопатія й мануальна медицина
+- [ ] `SERVICES.osteopathie.html.subtitle`
+  - **DE:** Manuelle Medizin
+  - **UK:** Мануальна медицина
+- [ ] `SERVICES.osteopathie.html.card`
+  - **DE:** Manuelle Untersuchung und Behandlung mit klarer Indikation und klaren Sicherheitsgrenzen.
+  - **UK:** Ручне обстеження та лікування з чіткою індикацією та чіткими межами безпеки.
+- [ ] `SERVICES.osteopathie.html.title`
+  - **DE:** Osteopathie & manuelle Medizin Baden-Baden | Dr. Muhle
+  - **UK:** Остеопатія й мануальна медицина | Dr. Muhle
+- [ ] `SERVICES.osteopathie.html.desc`
+  - **DE:** Ärztliche Osteopathie und manuelle Medizin in Baden-Baden: Untersuchung, Mobilisation und Chirotherapie mit klarer Indikation und Sicherheitsprüfung.
+  - **UK:** Медична остеопатия та ручна медицина Baden-BadenДослідження, мобілізація та хіротерапія з чіткою індикацією та перевіркою безпеки.
+- [ ] `SERVICES.osteopathie.html.h1`
+  - **DE:** Osteopathie und manuelle Medizin in Baden-Baden
+  - **UK:** Остеопатия і ручна медицина Baden-Baden
+- [ ] `SERVICES.osteopathie.html.lede`
+  - **DE:** Manuelle Verfahren brauchen eine medizinische Einordnung, realistische Ziele und klare Sicherheitsgrenzen.
+  - **UK:** Ручні процедури потребують медичної підготовки, реалістичних цілей і чітких обмежень безпеки.
+- [ ] `SERVICES.osteopathie.html.kurz[0][0]`
+  - **DE:** Was Osteopathie ist
+  - **UK:** Що таке остеопатия
+- [ ] `SERVICES.osteopathie.html.kurz[0][1]`
+  - **DE:** Manuelle Untersuchungs- und Behandlungsmethoden, mit denen Beweglichkeit und Gewebe beurteilt werden. Sie ersetzt keine notwendige Diagnostik.
+  - **UK:** Ручні методи обстеження і лікування, за допомогою яких оцінюється рухливість і тканини. вони не замінюють необхідну діагностику.
+- [ ] `SERVICES.osteopathie.html.kurz[1][0]`
+  - **DE:** Manuelle Techniken
+  - **UK:** Мануальні методи
+- [ ] `SERVICES.osteopathie.html.kurz[1][1]`
+  - **DE:** Sanfte Mobilisation, Weichteil- und Dehntechniken oder gezielte Impulse, ausgewählt nach Diagnose und persönlichem Risiko. Ein Geräusch ist kein Erfolgsnachweis.
+  - **UK:** М'яка мобілізація, м'яка і м'яка технології або цілеспрямовані імпульси, вибрані за діагнозом і особистим ризиком.
+- [ ] `SERVICES.osteopathie.html.kurz[2][0]`
+  - **DE:** Auch für Kinder
+  - **UK:** Також для дітей
+- [ ] `SERVICES.osteopathie.html.kurz[2][1]`
+  - **DE:** Kinder brauchen eine altersgerechte Diagnose, Einwilligung und Technik. Kinderärztliche Vorsorge und Behandlung werden nicht ersetzt.
+  - **UK:** Діти потребують відповідної діагностики, згоди та техніки. дитяча медична профілактика і лікування не замінюються.
+- [ ] `SERVICES.osteopathie.html.ablauf_h`
+  - **DE:** Vorgespräch, Untersuchung und Ablauf
+  - **UK:** Проведення, розслідування та проведення
+- [ ] `SERVICES.osteopathie.html.ablauf[0][0]`
+  - **DE:** Ärztliches Vorgespräch und Untersuchung
+  - **UK:** Медична консультація та обстеження
+- [ ] `SERVICES.osteopathie.html.ablauf[0][1]`
+  - **DE:** Besprochen werden Beginn und Verlauf der Beschwerden, Verletzungen, Operationen, Erkrankungen, Medikamente und vorhandene Befunde. Je nach Situation können Beweglichkeit, Kraft, Gefühl und weitere körperliche Befunde geprüft werden.
+  - **UK:** Розглянемо початок і курс розладів, травм, операцій, захворювань, ліків і існуючих висновків. Залежно від ситуації, мобільність, сила, почуття та інші фізичні висновки можуть бути перевірені.
+- [ ] `SERVICES.osteopathie.html.ablauf[1][0]`
+  - **DE:** Möglicher Behandlungsablauf
+  - **UK:** Можливий курс лікування
+- [ ] `SERVICES.osteopathie.html.ablauf[1][1]`
+  - **DE:** Nach Aufklärung und Einwilligung wird eine passende manuelle Technik ausgewählt. Reaktion und Verträglichkeit werden beobachtet. Dauer, Umfang und Wiederholung lassen sich nicht pauschal festlegen.
+  - **UK:** Після виявлення та згоди вибирається відповідна ручна техника. спостерігається реакція і стійкість. тривалість, обсяг і повторення не можуть бути встановлені парашутно.
+- [ ] `SERVICES.osteopathie.html.anwendung_h`
+  - **DE:** Mögliche Anwendungsbereiche
+  - **UK:** Можливі сфери застосування
+- [ ] `SERVICES.osteopathie.html.anwendung[0]`
+  - **DE:** Manuelle Verfahren werden vor allem bei ausgewählten Beschwerden des Bewegungsapparats untersucht, etwa bei bestimmten Formen von Rücken- oder Nackenschmerz. Ob eine osteopathische Behandlung geeignet ist, hängt von Diagnose, Verlauf und individuellen Risiken ab.
+  - **UK:** Ручні процедури вивчаються, особливо при вибраних розладах рухової системи, наприклад, при певних формах болю в спині або шиї. Чи підходить остеопатичне лікування залежить від діагнозу, ходу і індивідуальних ризиків.
+- [ ] `SERVICES.osteopathie.html.anwendung[1]`
+  - **DE:** Für Wirkungen auf innere Erkrankungen oder allgemeine Gesundheitsprobleme gibt es keine pauschal belastbare Grundlage. Heilung oder sicherer Behandlungserfolg werden nicht versprochen.
+  - **UK:** Для впливу на внутрішні захворювання або загальні проблеми зі здоров'ям не існує постійно завантаженої основи. лікування або безпечний успіх лікування не обіцяється.
+- [ ] `SERVICES.osteopathie.html.anwendung_note[0]`
+  - **DE:** Medizinische Grenze
+  - **UK:** Медичні кордони
+- [ ] `SERVICES.osteopathie.html.anwendung_note[1]`
+  - **DE:** Osteopathie ersetzt keine notwendige Bildgebung, Labordiagnostik, fachärztliche Beurteilung oder Akutbehandlung.
+  - **UK:** Остеопатія не замінює необхідну зображення, лабораторну діагностику, медичну оцінку або акутну терапію.
+- [ ] `SERVICES.osteopathie.html.prep_h`
+  - **DE:** Vorbereitung und Verhalten danach
+  - **UK:** Підготовка та поведінка після
+- [ ] `SERVICES.osteopathie.html.prep[0][0]`
+  - **DE:** Vor dem Termin
+  - **UK:** До дати
+- [ ] `SERVICES.osteopathie.html.prep[0][1][0]`
+  - **DE:** Aktuelle Befunde, Diagnosen und Medikamente vollständig angeben.
+  - **UK:** Повністю вкажіть актуальні висновки, діагностики та ліки.
+- [ ] `SERVICES.osteopathie.html.prep[0][1][1]`
+  - **DE:** Unfälle, Operationen, Osteoporose, Blutungsrisiken und Gefäßerkrankungen mitteilen.
+  - **UK:** Повідомлення про аварії, операції, остеопороз, ризики кровотечі та захворювання судин.
+- [ ] `SERVICES.osteopathie.html.prep[0][1][2]`
+  - **DE:** Neue oder rasch zunehmende Beschwerden vorab ärztlich abklären lassen.
+  - **UK:** Нові або швидко зростаючі захворювання повинні бути заздалегідь виявлені лікарем.
+- [ ] `SERVICES.osteopathie.html.prep[1][0]`
+  - **DE:** Nach der Behandlung
+  - **UK:** Після лікування
+- [ ] `SERVICES.osteopathie.html.prep[1][1][0]`
+  - **DE:** Vorübergehende Beschwerden und deren Verlauf beobachten.
+  - **UK:** Продовження та спостереження за тимчасовими скаргами.
+- [ ] `SERVICES.osteopathie.html.prep[1][1][1]`
+  - **DE:** Belastung entsprechend der persönlichen ärztlichen Empfehlung anpassen.
+  - **UK:** Змінювати навантаження відповідно до особистих рекомендацій лікаря.
+- [ ] `SERVICES.osteopathie.html.prep[1][1][2]`
+  - **DE:** Ungewöhnlich starke, anhaltende oder neurologische Symptome rasch abklären lassen.
+  - **UK:** Незвичайно сильні, тривалі або нейрологічні симптоми швидко виявляються.
+- [ ] `SERVICES.osteopathie.html.risk_h`
+  - **DE:** Nebenwirkungen und Risiken
+  - **UK:** Побічні ефекти та ризики
+- [ ] `SERVICES.osteopathie.html.risks[0][0]`
+  - **DE:** Vorübergehende Reaktionen
+  - **UK:** Тимчасові реакції
+- [ ] `SERVICES.osteopathie.html.risks[0][1]`
+  - **DE:** Möglich sind Schmerzen, Druckempfindlichkeit, Steifigkeit, Kopfschmerz, Müdigkeit oder Schwindel.
+  - **UK:** Можливі є біль, чутливість до тиску, щільність, головний біль, втома або затишок.
+- [ ] `SERVICES.osteopathie.html.risks[1][0]`
+  - **DE:** Seltene ernste Ereignisse
+  - **UK:** Рідкісні серйозні події
+- [ ] `SERVICES.osteopathie.html.risks[1][1]`
+  - **DE:** Bei Wirbelsäulenmanipulation wurden selten neurologische, knöcherne oder gefäßbezogene Komplikationen beschrieben. Das persönliche Risiko muss vorab geprüft werden.
+  - **UK:** При маніпуляції хребта рідко описуються нейрологічні, суглобові або суглобові ускладнення. особистий ризик потрібно переглянути заздалегідь.
+- [ ] `SERVICES.osteopathie.html.contra_h`
+  - **DE:** Gegenanzeigen und Warnzeichen
+  - **UK:** Протипоказання та попередження
+- [ ] `SERVICES.osteopathie.html.contra[0]`
+  - **DE:** Akute Verletzungen, Frakturen, schwere Osteoporose, Infektionen, Tumorerkrankungen im Behandlungsgebiet, erhöhte Blutungsrisiken oder bestimmte Gefäßerkrankungen können manuelle Techniken ausschließen oder verändern.
+  - **UK:** Акутні травми, розриви, серйозна остеопороза, інфекції, туморні захворювання в області лікування, підвищений ризик кровотечі або певні судинні захворювання можуть виключати або змінювати ручні методи.
+- [ ] `SERVICES.osteopathie.html.contra[1]`
+  - **DE:** Neue Lähmungen, Taubheit im Schritt, Verlust der Blasen- oder Darmkontrolle, Brustschmerz, Atemnot, Bewusstseinsstörung, hohes Fieber oder Beschwerden nach einem schweren Unfall müssen zuerst dringend medizinisch abgeklärt werden.
+  - **UK:** Нові застуди, глухота в кроці, втрата контролю за міхуром або кишечником, біль у грудях, дихання, порушення свідомості, висока лихоманка або дискомфорт після серйозної аварії, перш за все, необхідно терміново медично вияснити.
+- [ ] `SERVICES.osteopathie.html.contra_note[0]`
+  - **DE:** Osteopathie bei Kindern
+  - **UK:** Остеопатія у дітей
+- [ ] `SERVICES.osteopathie.html.contra_note[1]`
+  - **DE:** Kinder sind keine kleinen Erwachsenen. Diagnose, Einwilligung und manuelle Technik müssen altersgerecht sein. Für viele Anwendungen bei Kindern ist die Datenlage zu Wirksamkeit und Sicherheit begrenzt. Kinderärztliche Diagnostik, Vorsorge und notwendige Behandlung dürfen nicht ersetzt oder verzögert werden.
+  - **UK:** Діти не є маленькими дорослими. діагноз, згода і ручна техніка повинні бути відповідно до віку. для багатьох застосувань у дітей дані обмежені ефективністю і безпекою. дитяча діагностика, профілактика і необхідне лікування не можуть бути замінені або відкладені.
+- [ ] `SERVICES.osteopathie.html.evidence_h`
+  - **DE:** Wissenschaftliche Evidenz und Grenzen
+  - **UK:** Наукові докази та межі
+- [ ] `SERVICES.osteopathie.html.evidence`
+  - **DE:** Die Evidenz unterscheidet sich nach Beschwerdebild und angewendeter Technik. Für einige muskuloskelettale Beschwerden gibt es Hinweise auf mögliche Vorteile. Viele weitergehende Erklärungen und Anwendungsversprechen sind nicht ausreichend belegt.
+  - **UK:** Докази відрізняються за зображенням скарги і застосованою технікою. Для деяких м'язово-скелетних проблем є ознаки можливих переваг. Багато подальших пояснень і обіцянок застосування недостатньо підтверджено.
+- [ ] `SERVICES.osteopathie.html.faqs[0][0]`
+  - **DE:** Ist Osteopathie für jede Art von Schmerz geeignet?
+  - **UK:** Чи підходить остеопатия для будь-якого типу болю?
+- [ ] `SERVICES.osteopathie.html.faqs[0][1]`
+  - **DE:** Nein. Schmerzen haben unterschiedliche Ursachen. Erst die medizinische Einordnung entscheidet, ob eine manuelle Behandlung sinnvoll und vertretbar ist.
+  - **UK:** Болі мають різні причини. тільки медична допомога вирішує, чи є ручне лікування розумним і прийнятним.
+- [ ] `SERVICES.osteopathie.html.faqs[1][0]`
+  - **DE:** Muss eine Behandlung knacken?
+  - **UK:** Чи потрібно проводити лікування?
+- [ ] `SERVICES.osteopathie.html.faqs[1][1]`
+  - **DE:** Nein. Es gibt unterschiedliche manuelle Techniken. Ein Geräusch belegt keinen Behandlungserfolg.
+  - **UK:** Існують різні ручні методи. шум не підтверджує успіху лікування.
+- [ ] `SERVICES.osteopathie.html.faqs[2][0]`
+  - **DE:** Wie viele Termine sind nötig?
+  - **UK:** Скільки термінів потрібно?
+- [ ] `SERVICES.osteopathie.html.faqs[2][1]`
+  - **DE:** Eine pauschale Zahl ist nicht seriös. Diagnose, Verlauf und Reaktion müssen individuell bewertet werden.
+  - **UK:** Диагноз, курс і реакція повинні бути оцінені індивідуально.
+- [ ] `SERVICES.osteopathie.html.faqs[3][0]`
+  - **DE:** Kann Osteopathie eine Facharztbehandlung ersetzen?
+  - **UK:** Чи може остеопатия замінити медичну терапію?
+- [ ] `SERVICES.osteopathie.html.faqs[3][1]`
+  - **DE:** Nein. Erforderliche Diagnostik und Behandlung dürfen nicht verzögert oder ersetzt werden.
+  - **UK:** Необхідна діагностика і лікування не можуть бути відкладені або замінені.
+- [ ] `SERVICES.osteopathie.html.closing`
+  - **DE:** Diese Informationen ersetzen keine Untersuchung, Diagnose oder persönliche Behandlungsempfehlung. Bei akuten Warnzeichen ist sofort medizinische Hilfe erforderlich.
+  - **UK:** Ця інформація не замінює обстеження, діагноз або особисті рекомендації щодо лікування. При гострому попередженні потрібна негайна медична допомога.
+
+## akupunktur-tcm.html
+
+- [ ] `SERVICES.akupunktur-tcm.html.nav`
+  - **DE:** Akupunktur & TCM
+  - **UK:** Акупунктура й ТКМ
+- [ ] `SERVICES.akupunktur-tcm.html.subtitle`
+  - **DE:** Akupunktur ärztlich
+  - **UK:** Акупунктура медична
+- [ ] `SERVICES.akupunktur-tcm.html.card`
+  - **DE:** Ein ärztlich eingeordnetes ergänzendes Verfahren mit offen benannten Grenzen.
+  - **UK:** Додаткова процедура з відкритими обмеженнями.
+- [ ] `SERVICES.akupunktur-tcm.html.title`
+  - **DE:** Akupunktur & TCM in Baden-Baden | Privatpraxis Dr. Muhle
+  - **UK:** Акупунктура й ТКМ | Dr. Muhle, Baden-Baden
+- [ ] `SERVICES.akupunktur-tcm.html.desc`
+  - **DE:** Ärztliche Akupunktur und TCM in Baden-Baden als ergänzendes Verfahren: Ablauf, Anwendungsbereiche, Risiken und die wissenschaftliche Einordnung.
+  - **UK:** Медична акупунктура та TCM Baden-Baden як доповнення до процедури: проходження, сфери застосування, ризики та науковий порядок.
+- [ ] `SERVICES.akupunktur-tcm.html.h1`
+  - **DE:** Akupunktur und TCM in Baden-Baden
+  - **UK:** Акупунктура і TCM Baden-Baden
+- [ ] `SERVICES.akupunktur-tcm.html.lede`
+  - **DE:** Akupunktur kann bei ausgewählten Beschwerden ergänzend erwogen werden. Nutzen, Risiken und Grenzen werden vorab besprochen.
+  - **UK:** Акупунктура може бути доповнена у вибраних неприємностей. переваги, ризики і межі обговорюються заздалегідь.
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[0][0]`
+  - **DE:** Was Akupunktur ist
+  - **UK:** Що таке акупунктура
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[0][1]`
+  - **DE:** Feine, sterile Einmalnadeln an ausgewählten Körperstellen. Die genauen Wirkmechanismen sind nicht vollständig geklärt.
+  - **UK:** Тонкі, стерильні одноразові ноги на вибраних ділянках тіла. Точні механізми дії не повністю розкриті.
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[1][0]`
+  - **DE:** Was TCM bedeutet
+  - **UK:** Що означає TCM
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[1][1]`
+  - **DE:** Ein historisch gewachsenes Medizinsystem. Begriffe wie Qi oder Meridiane gehören zu seinem Erklärungsmodell, nicht zur bestätigten Anatomie.
+  - **UK:** Терміни, такі як Qi або Meridiane, належать до його пояснення, а не до підтвердженої анатомії.
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[2][0]`
+  - **DE:** Ergänzend, nach Diagnostik
+  - **UK:** Додаткові, після діагностики
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[2][1]`
+  - **DE:** Akupunktur kann innerhalb eines ärztlich begründeten Plans ergänzend erwogen werden: nach der Diagnostik, nie an ihrer Stelle.
+  - **UK:** Акупунктура може бути доповнено в медично обґрунтованому плані: після діагнозу, ніколи на своєму місці.
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf_h`
+  - **DE:** Wie läuft ein Termin ab?
+  - **UK:** Як відбувається термін?
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf[0][0]`
+  - **DE:** Ärztliches Vorgespräch und Untersuchung
+  - **UK:** Медична консультація та обстеження
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf[0][1]`
+  - **DE:** Besprochen werden Beschwerden, Vorerkrankungen, Medikamente, frühere Behandlungen und vorhandene Befunde. Eine Untersuchung hilft zu klären, ob weitere Diagnostik notwendig ist und ob Akupunktur medizinisch vertretbar erscheint.
+  - **UK:** Обговорюються неприємності, попередні захворювання, ліки, попередні лікування і існуючі висновки. Огляд допомагає з'ясувати, чи потрібна подальша діагностика, і чи акупунктура здається медично представленою.
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf[1][0]`
+  - **DE:** Durchführung der Behandlung
+  - **UK:** Виконання лікування
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf[1][1]`
+  - **DE:** Nach Aufklärung und Einwilligung werden geeignete Punkte individuell ausgewählt. Fachgerechte Akupunktur verwendet sterile Einmalnadeln. Dauer und Häufigkeit werden nicht pauschal festgelegt.
+  - **UK:** Після розв'язання і згоди відповідні пункти вибираються індивідуально. спеціалізована акупунктура використовує стерильні одноразові нодули. тривалість і частота не встановлюються парашутно.
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung_h`
+  - **DE:** Mögliche medizinische Anwendungsbereiche
+  - **UK:** Можливі медичні застосування
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung[0]`
+  - **DE:** Für einige Formen chronischer Schmerzen, etwa bestimmte Rücken-, Nacken- oder Knieschmerzen, sowie für Spannungskopfschmerz und die Vorbeugung von Migräne gibt es Hinweise auf einen möglichen Nutzen. Stärke und Sicherheit der Evidenz unterscheiden sich je nach Beschwerdebild.
+  - **UK:** Для деяких форм хронічної болю, наприклад, певних болів в спині, шиї або нігті, а також для напруженої головного болю і запобігання мігрені є ознаки можливої користі.
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung[1]`
+  - **DE:** Ob Akupunktur im Einzelfall sinnvoll ist, lässt sich erst nach medizinischer Einordnung beurteilen. Ein Behandlungserfolg kann nicht vorhergesagt oder garantiert werden.
+  - **UK:** Чи є акупунктура корисною в окремих випадках, можна оцінити тільки після медичного призначення. успіх лікування не може бути передбачений або гарантований.
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung_note[0]`
+  - **DE:** Ergänzend, nicht ersetzend
+  - **UK:** Додатковий, не замінюючий
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung_note[1]`
+  - **DE:** Akupunktur ersetzt keine notwendige leitliniengerechte Diagnostik oder Behandlung und darf diese nicht verzögern.
+  - **UK:** Акупунктура не замінює необхідну лінію діагностики або лікування і не повинна затримувати їх.
+- [ ] `SERVICES.akupunktur-tcm.html.prep_h`
+  - **DE:** Vor und nach der Behandlung
+  - **UK:** До і після лікування
+- [ ] `SERVICES.akupunktur-tcm.html.prep[0][0]`
+  - **DE:** Vorbereitung auf den Termin
+  - **UK:** Підготовка до терміну
+- [ ] `SERVICES.akupunktur-tcm.html.prep[0][1][0]`
+  - **DE:** Aktuelle Diagnosen, Befunde und Medikamente vollständig angeben.
+  - **UK:** Повністю вкажіть актуальні діагнози, виявлення та ліки.
+- [ ] `SERVICES.akupunktur-tcm.html.prep[0][1][1]`
+  - **DE:** Blutungsneigung, gerinnungshemmende Medikamente, Schwangerschaft, Infektionen oder Kreislaufprobleme mitteilen.
+  - **UK:** Повідомляти про схильність до кровотечі, протизаплідні препарати, вагітність, інфекції або проблеми з циркуляцією.
+- [ ] `SERVICES.akupunktur-tcm.html.prep[0][1][2]`
+  - **DE:** Bei Unsicherheit zur persönlichen Vorbereitung vorab die Praxis fragen.
+  - **UK:** У разі невизначеності особистий підготовка заздалегідь запитуйте практику.
+- [ ] `SERVICES.akupunktur-tcm.html.prep[1][0]`
+  - **DE:** Verhalten nach der Behandlung
+  - **UK:** поведінка після лікування
+- [ ] `SERVICES.akupunktur-tcm.html.prep[1][1][0]`
+  - **DE:** Auf ungewöhnlich starke oder anhaltende Beschwerden achten.
+  - **UK:** Зверніть увагу на незвичайно сильні або тривалі скарги.
+- [ ] `SERVICES.akupunktur-tcm.html.prep[1][1][1]`
+  - **DE:** Bei Schwindel zunächst hinsetzen oder hinlegen und nicht sofort am Straßenverkehr teilnehmen.
+  - **UK:** У разі занепокоєння спочатку сидіти або лежати і не відразу брати участь у дорожньому транспорті.
+- [ ] `SERVICES.akupunktur-tcm.html.prep[1][1][2]`
+  - **DE:** Bei Atemnot, Brustschmerz, Lähmungszeichen oder schwerem Krankheitsgefühl sofort medizinische Hilfe suchen.
+  - **UK:** У разі дихання, болю в грудях, ознак застуди або серйозного відчуття хвороби негайно звернутися за медичною допомогою.
+- [ ] `SERVICES.akupunktur-tcm.html.risk_h`
+  - **DE:** Mögliche Nebenwirkungen und Risiken
+  - **UK:** Можливі побічні ефекти та ризики
+- [ ] `SERVICES.akupunktur-tcm.html.risks[0][0]`
+  - **DE:** Häufiger und meist vorübergehend
+  - **UK:** Часто і тимчасово
+- [ ] `SERVICES.akupunktur-tcm.html.risks[0][1]`
+  - **DE:** Möglich sind Schmerzen an der Einstichstelle, kleine Blutungen, Blutergüsse, Müdigkeit, Schwindel oder Kreislaufreaktionen.
+  - **UK:** Можливі болі в місці наступу, невеликі кровотечі, кровотечі, втома, застуда або циркуляційні реакції.
+- [ ] `SERVICES.akupunktur-tcm.html.risks[1][0]`
+  - **DE:** Selten, aber ernst
+  - **UK:** Рідко, але серйозно
+- [ ] `SERVICES.akupunktur-tcm.html.risks[1][1]`
+  - **DE:** Bei unsachgemäßer Durchführung können Infektionen sowie Verletzungen von Nerven, Gefäßen oder Organen auftreten. Atemnot oder Brustschmerz nach einer Behandlung müssen sofort abgeklärt werden.
+  - **UK:** При неправильному виконанні можуть з'явитися інфекції, а також травми нервів, судин або органів. дихання або біль у грудях після лікування необхідно негайно вилікувати.
+- [ ] `SERVICES.akupunktur-tcm.html.contra_h`
+  - **DE:** Gegenanzeigen und besondere Vorsicht
+  - **UK:** Протидія та особлива обережність
+- [ ] `SERVICES.akupunktur-tcm.html.contra[0]`
+  - **DE:** Eine individuelle Nutzen-Risiko-Prüfung ist besonders wichtig bei Blutgerinnungsstörungen, gerinnungshemmenden Medikamenten, akuten Infektionen, Hautveränderungen im Behandlungsgebiet, Schwangerschaft, ausgeprägter Kreislaufinstabilität oder schweren Grunderkrankungen.
+  - **UK:** Індивідуальний аналіз користі-ризику особливо важливий у випадках порушення кровообігу, протизаплідні препарати, гострих інфекцій, шкірних змін в області лікування, вагітності, вираженої циркуляційної нестабільності або серйозних основних захворювань.
+- [ ] `SERVICES.akupunktur-tcm.html.contra[1]`
+  - **DE:** Akute Warnzeichen, rasch zunehmende Beschwerden oder neue neurologische Ausfälle gehören in die sofortige medizinische Abklärung.
+  - **UK:** Акутні попереджувальні ознаки, швидко зростаючі неприємності або нові нейрологічні недоліки належать до негайного медичного виявлення.
+- [ ] `SERVICES.akupunktur-tcm.html.contra_note[0]`
+  - **DE:** Im Notfall
+  - **UK:** У надзвичайному випадку
+- [ ] `SERVICES.akupunktur-tcm.html.contra_note[1]`
+  - **DE:** Bei lebensbedrohlichen Beschwerden rufen Sie 112. Für dringende, nicht lebensbedrohliche Beschwerden ist der ärztliche Bereitschaftsdienst unter 116117 erreichbar.
+  - **UK:** У разі загрози життю зверніться до 112У разі невідкладної, не життєво небезпечної хвороби медична готовність 116117 Доступний .
+- [ ] `SERVICES.akupunktur-tcm.html.evidence_h`
+  - **DE:** Wissenschaftliche Grenzen
+  - **UK:** Наукові кордони
+- [ ] `SERVICES.akupunktur-tcm.html.evidence`
+  - **DE:** Studien zeigen je nach Erkrankung unterschiedliche Ergebnisse. Im Vergleich mit Scheinakupunktur sind die Unterschiede teilweise klein. Daraus lässt sich weder eine allgemeine Wirksamkeit noch ein sicherer persönlicher Nutzen ableiten. Traditionelle TCM-Konzepte sind nicht mit naturwissenschaftlich bestätigten Wirkmechanismen gleichzusetzen.
+  - **UK:** Дослідження показують різноманітні результати залежно від захворювання. У порівнянні з яскравою пухлиною, відмінності в деяких випадках невеликі. Від цього не випливає ні загальна ефективність, ні безпечна особиста користь. Традиційні концепції TCM не можуть бути збігані з природничо підтвердженими механізмами дії.
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[0][0]`
+  - **DE:** Ist Akupunktur für jede Art von Schmerz geeignet?
+  - **UK:** Чи підходить акупунктура для будь-якого типу болю?
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[0][1]`
+  - **DE:** Nein. Schmerzen können unterschiedliche Ursachen haben. Vor einer ergänzenden Behandlung müssen Diagnose, Warnzeichen und mögliche Alternativen berücksichtigt werden.
+  - **UK:** Біль може мати різні причини. до додаткового лікування необхідно враховувати діагноз, попереджувальні ознаки і можливі альтернативи.
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[1][0]`
+  - **DE:** Hilft Akupunktur garantiert?
+  - **UK:** Чи гарантується акупунктура?
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[1][1]`
+  - **DE:** Nein. Für ausgewählte Beschwerden gibt es Hinweise auf einen möglichen Nutzen, aber keine Erfolgsgarantie.
+  - **UK:** Для вибраних скарг є ознаки можливої користі, але не гарантія успіху.
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[2][0]`
+  - **DE:** Wie viele Termine sind nötig?
+  - **UK:** Скільки термінів потрібно?
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[2][1]`
+  - **DE:** Eine pauschale Zahl ist ohne persönliche Beurteilung nicht seriös. Umfang und Verlauf werden individuell besprochen.
+  - **UK:** Постійне число без особистої оцінки не є серйозним. обсяг і курс обговорюються індивідуально.
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[3][0]`
+  - **DE:** Darf ich Medikamente absetzen?
+  - **UK:** Чи можна відмовитися від медикаментів?
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[3][1]`
+  - **DE:** Nein. Verordnete Medikamente dürfen nicht eigenständig verändert oder abgesetzt werden.
+  - **UK:** Рекомендовані препарати не можуть бути самостійно змінені або скасовані.
+- [ ] `SERVICES.akupunktur-tcm.html.closing`
+  - **DE:** Diese Informationen dienen der allgemeinen Orientierung. Sie ersetzen keine ärztliche Untersuchung, Diagnose oder individuelle Behandlungsempfehlung. Bei neuen, starken oder unklaren Beschwerden ist eine persönliche medizinische Abklärung erforderlich.
+  - **UK:** Ця інформація використовується для загальної орієнтації. вона не замінює медичного обстеження, діагнозу або індивідуальних рекомендацій щодо лікування. У разі нових, сильних або незрозумілих захворювань потрібна особиста медична декларація.
+
+## integrative-onkologie.html
+
+- [ ] `SERVICES.integrative-onkologie.html.nav`
+  - **DE:** Integrative Onkologie
+  - **UK:** Інтегративна онкологія
+- [ ] `SERVICES.integrative-onkologie.html.subtitle`
+  - **DE:** Begleitung in der Onkologie
+  - **UK:** Допомога в онкології
+- [ ] `SERVICES.integrative-onkologie.html.card`
+  - **DE:** Ergänzende Begleitung während und nach einer Krebserkrankung, abgestimmt mit der Onkologie.
+  - **UK:** Додаткове супроводження під час і після раку, відповідно до онкології.
+- [ ] `SERVICES.integrative-onkologie.html.title`
+  - **DE:** Integrative Onkologie in Baden-Baden | Dr. Muhle
+  - **UK:** Інтегративна онкологія в Baden-Baden | Dr. Muhle
+- [ ] `SERVICES.integrative-onkologie.html.desc`
+  - **DE:** Ergänzende ärztliche Begleitung bei Krebs in Baden-Baden: Lebensqualität, Ernährung und Sicherheitsprüfung, stets abgestimmt mit dem onkologischen Team.
+  - **UK:** Додаткова медична допомога при раку Baden-BadenКваліфікація життя, харчування та перевірка безпеки завжди збігаються з онкологічним командою.
+- [ ] `SERVICES.integrative-onkologie.html.h1`
+  - **DE:** Integrative Onkologie in Baden-Baden
+  - **UK:** Інтегральна онкологія Baden-Baden
+- [ ] `SERVICES.integrative-onkologie.html.lede`
+  - **DE:** Ergänzende Begleitung nimmt Beschwerden und Lebensqualität in den Blick. Sie ist nie eine Alternative zur onkologischen Behandlung.
+  - **UK:** Додаткова супровода враховує дискомфорт і якість життя. вона ніколи не є альтернативою онкологічному лікуванню.
+- [ ] `SERVICES.integrative-onkologie.html.kurz[0][0]`
+  - **DE:** Ergänzende Begleitung
+  - **UK:** Додаткове супроводження
+- [ ] `SERVICES.integrative-onkologie.html.kurz[0][1]`
+  - **DE:** Mögliche Ziele sind der Umgang mit Beschwerden, Unterstützung im Alltag und Lebensqualität, abhängig von Krebsart und Therapiephase.
+  - **UK:** Можливі цілі включають в себе вирішення неприємностей, підтримку в повсякденному житті та якість життя, залежно від типу раку і стадії лікування.
+- [ ] `SERVICES.integrative-onkologie.html.kurz[1][0]`
+  - **DE:** Keine Alternative
+  - **UK:** Немає альтернативи
+- [ ] `SERVICES.integrative-onkologie.html.kurz[1][1]`
+  - **DE:** Verfahren, die eine wirksame onkologische Behandlung ersetzen sollen, können Chancen verschlechtern. Heilung oder Tumorverkleinerung werden nicht versprochen.
+  - **UK:** Процедури, спрямовані на заміну ефективного онкологічного лікування, можуть погіршити шанси. Лікування або опухолеві ліквідації не обіцяються.
+- [ ] `SERVICES.integrative-onkologie.html.kurz[2][0]`
+  - **DE:** Abgestimmt mit der Onkologie
+  - **UK:** Згідно з онкологією
+- [ ] `SERVICES.integrative-onkologie.html.kurz[2][1]`
+  - **DE:** Jede ergänzende Maßnahme, auch frei verkäufliche Produkte und hoch dosierte Vitamine, wird vorab mit dem onkologischen Team abgestimmt.
+  - **UK:** Будь-яка доповнення, в тому числі вільні продукти і високодозовані вітаміни, заздалегідь узгоджується з онкологічною командою.
+- [ ] `SERVICES.integrative-onkologie.html.ablauf_h`
+  - **DE:** Abstimmung und ärztliche Einordnung
+  - **UK:** Голосування та медична допомога
+- [ ] `SERVICES.integrative-onkologie.html.ablauf[0][0]`
+  - **DE:** Onkologische Behandlung bleibt maßgeblich
+  - **UK:** Лікування онкології залишається важливим.
+- [ ] `SERVICES.integrative-onkologie.html.ablauf[0][1]`
+  - **DE:** Diagnose, Therapieplan und Verlaufskontrollen gehören in die Hände des behandelnden onkologischen Teams. Befunde, Medikamente, Bestrahlung, Operationen und aktuelle Beschwerden müssen für eine ergänzende Beratung bekannt sein.
+  - **UK:** Діагноз, план лікування та перевірки ходу належать до рук лікуючої онкологічної команди. виявлення, ліки, випромінювання, операції та поточні неприємності повинні бути відомі для додаткової консультації.
+- [ ] `SERVICES.integrative-onkologie.html.ablauf[1][0]`
+  - **DE:** Gemeinsame Sicherheitsprüfung
+  - **UK:** Спільний огляд безпеки
+- [ ] `SERVICES.integrative-onkologie.html.ablauf[1][1]`
+  - **DE:** Jede ergänzende Maßnahme sollte vor Beginn mit der behandelnden Onkologie abgestimmt werden. Das gilt auch für frei verkäufliche Produkte, pflanzliche Mittel, hoch dosierte Vitamine und besondere Ernährungsformen.
+  - **UK:** Будь-які додаткові заходи повинні бути узгоджені до початку з лікувальною онкологією. Це стосується і вільних продуктів, рослинних засобів, високодозованих вітамінів і спеціальних видів харчування.
+- [ ] `SERVICES.integrative-onkologie.html.anwendung_h`
+  - **DE:** Mögliche unterstützende Ziele
+  - **UK:** Можливі цілі підтримки
+- [ ] `SERVICES.integrative-onkologie.html.anwendung[0]`
+  - **DE:** Je nach Situation können unterstützende Maßnahmen darauf ausgerichtet sein, Symptome und Nebenwirkungen besser einzuordnen, Bewegung und Ernährung passend zu gestalten oder den Umgang mit Belastungen zu unterstützen.
+  - **UK:** В залежності від ситуації, підтримка може бути спрямована на кращу класифікацію симптомів і побічних ефектів, а також на правильну формування фізичної активності та дієти або на підтримку боротьби з навантаженнями.
+- [ ] `SERVICES.integrative-onkologie.html.anwendung[1]`
+  - **DE:** Solche Ziele betreffen unterstützende Versorgung und Lebensqualität. Sie erlauben keine Aussage über Tumorwachstum, Heilung oder Überlebenszeit.
+  - **UK:** Такі цілі стосуються підтримки догляду і якості життя. вони не дозволяють заяву про зростання пухлини, лікування або термін виживання.
+- [ ] `SERVICES.integrative-onkologie.html.anwendung_note[0]`
+  - **DE:** Individuelle Entscheidung
+  - **UK:** Індивідуальне рішення
+- [ ] `SERVICES.integrative-onkologie.html.anwendung_note[1]`
+  - **DE:** Auch eine gut gemeinte ergänzende Maßnahme kann ungeeignet sein. Nutzen, Risiken, Aufwand und mögliche Wechselwirkungen müssen für die konkrete Situation abgewogen werden.
+  - **UK:** Додаткові дії також можуть бути непридатними. користь, ризики, витрати і можливі взаємодії повинні бути збалансовані для конкретної ситуації.
+- [ ] `SERVICES.integrative-onkologie.html.prep_h`
+  - **DE:** Zum Gespräch mitbringen
+  - **UK:** Приведіть до розмови
+- [ ] `SERVICES.integrative-onkologie.html.prep[0][0]`
+  - **DE:** Unterlagen
+  - **UK:** Документи
+- [ ] `SERVICES.integrative-onkologie.html.prep[0][1][0]`
+  - **DE:** Aktuelle Arztbriefe und den onkologischen Therapieplan.
+  - **UK:** Дослідження та план онкотерапії.
+- [ ] `SERVICES.integrative-onkologie.html.prep[0][1][1]`
+  - **DE:** Vollständige Medikamentenliste inklusive Bedarfsmedikation.
+  - **UK:** Повний список лікарських препаратів, включаючи медикаментозні препарати.
+- [ ] `SERVICES.integrative-onkologie.html.prep[0][1][2]`
+  - **DE:** Liste aller Nahrungsergänzungsmittel und Pflanzenprodukte.
+  - **UK:** Список всіх продуктів харчування та рослинних продуктів.
+- [ ] `SERVICES.integrative-onkologie.html.prep[1][0]`
+  - **DE:** Fragen, die helfen
+  - **UK:** Питання, які допомагають
+- [ ] `SERVICES.integrative-onkologie.html.prep[1][1][0]`
+  - **DE:** Welche Beschwerden belasten im Alltag am meisten?
+  - **UK:** Які проблеми найчастіше виникають в повсякденному житті?
+- [ ] `SERVICES.integrative-onkologie.html.prep[1][1][1]`
+  - **DE:** Welche Ziele sind realistisch und persönlich wichtig?
+  - **UK:** Які цілі є реалістичними і особистими?
+- [ ] `SERVICES.integrative-onkologie.html.prep[1][1][2]`
+  - **DE:** Welche Maßnahmen sind mit dem onkologischen Team bereits besprochen?
+  - **UK:** Які заходи вже обговорюються з онкологічною командою?
+- [ ] `SERVICES.integrative-onkologie.html.risk_h`
+  - **DE:** Wechselwirkungen und besondere Risiken
+  - **UK:** Взаємодія та особливі ризики
+- [ ] `SERVICES.integrative-onkologie.html.risks[0][0]`
+  - **DE:** Krebsmedikamente und andere Therapien
+  - **UK:** Ракові препарати та інші терапії
+- [ ] `SERVICES.integrative-onkologie.html.risks[0][1]`
+  - **DE:** Pflanzenstoffe, Nahrungsergänzungsmittel oder hohe Vitaminmengen können Aufnahme, Abbau oder Wirkung von Krebsmedikamenten beeinflussen. Manche Produkte können auch Blutungsrisiken, Leberwerte oder die Wirkung einer Bestrahlung verändern.
+  - **UK:** рослинні речовини, харчові добавки або високі кількості вітамінів можуть впливати на вживання, зниження або дію ракових препаратів. Деякі продукти також можуть змінювати ризики кровотечі, рівня печінки або дію випромінювання.
+- [ ] `SERVICES.integrative-onkologie.html.risks[1][0]`
+  - **DE:** „Natürlich“ bedeutet nicht risikofrei
+  - **UK:** «Звичайно» не означає ризику.
+- [ ] `SERVICES.integrative-onkologie.html.risks[1][1]`
+  - **DE:** Zusammensetzung und Dosierung können schwanken. Verunreinigungen, Nebenwirkungen und Wechselwirkungen sind möglich. Ein Produkt ist nicht allein deshalb sicher, weil es pflanzlich oder frei verkäuflich ist.
+  - **UK:** Склад і доза можуть змінюватися. забруднення, побічні ефекти і взаємодії можливі. Продукт не є безпечним тільки тому, що він рослинний або вільно продається.
+- [ ] `SERVICES.integrative-onkologie.html.contra_h`
+  - **DE:** Sicherheitsgrenzen und Warnzeichen
+  - **UK:** Ограничення безпеки та попереджувальні знаки
+- [ ] `SERVICES.integrative-onkologie.html.contra[0]`
+  - **DE:** Eine ergänzende Maßnahme kann bei Organfunktionsstörungen, Blutbildveränderungen, erhöhter Blutungsgefahr, Infektionen oder rund um Operationen ungeeignet sein. Die onkologische Einschätzung hat Vorrang.
+  - **UK:** Додаткова міра може бути непридатною при порушеннях функції органів, змінах кровообігу, підвищеному ризику кровотечі, інфекціях або навколо операцій.
+- [ ] `SERVICES.integrative-onkologie.html.contra[1]`
+  - **DE:** Fieber während einer Krebsbehandlung, Atemnot, Brustschmerz, Bewusstseinsstörung, starke Blutung, neue Lähmung, ausgeprägte Schwäche oder eine rasche Verschlechterung erfordern unverzügliche medizinische Hilfe.
+  - **UK:** Температура під час лікування раку, дихання, біль у грудях, розлад свідомості, сильне кровотеча, нове застуда, виражена слабкість або швидке погіршення вимагають негайної медичної допомоги.
+- [ ] `SERVICES.integrative-onkologie.html.contra_note[0]`
+  - **DE:** Krebstherapie nie eigenmächtig ändern
+  - **UK:** Лікування раку ніколи не змінюється
+- [ ] `SERVICES.integrative-onkologie.html.contra_note[1]`
+  - **DE:** Eine verordnete Operation, Bestrahlung oder medikamentöse Krebstherapie darf nicht wegen eines ergänzenden Verfahrens abgesetzt, verschoben oder verändert werden. Bei Notfällen gilt 112.
+  - **UK:** Написана операція, радіація або медикаментозна терапія раку не можуть бути припинені, відкладені або змінені внаслідок додаткової процедури. 112.
+- [ ] `SERVICES.integrative-onkologie.html.evidence_h`
+  - **DE:** Wissenschaftliche Evidenz und Grenzen
+  - **UK:** Наукові докази та межі
+- [ ] `SERVICES.integrative-onkologie.html.evidence`
+  - **DE:** Die Datenlage unterscheidet sich je nach Verfahren und Behandlungsziel erheblich. Für einzelne unterstützende Maßnahmen können Empfehlungen oder Hinweise bestehen. Daraus folgt keine allgemeine Wirksamkeit gegen Krebs. Aussagen müssen immer auf die konkrete Maßnahme, Erkrankung und Therapiephase bezogen werden.
+  - **UK:** Статус даних значно відрізняється залежно від процедури і мети лікування. для окремих підтримуючих заходів можуть існувати рекомендації або вказівки. це не означає загальної ефективності проти раку. вказівки завжди повинні бути пов'язані з конкретною діяльністю, хворобою і стадією лікування.
+- [ ] `SERVICES.integrative-onkologie.html.faqs[0][0]`
+  - **DE:** Kann die Begleitung meine Krebstherapie ersetzen?
+  - **UK:** Чи можна замінити лікування раку?
+- [ ] `SERVICES.integrative-onkologie.html.faqs[0][1]`
+  - **DE:** Nein. Sie darf eine notwendige onkologische Diagnostik oder Behandlung weder ersetzen noch verzögern.
+  - **UK:** Вона не може замінювати або затримувати необхідну онкологічну діагностику або лікування.
+- [ ] `SERVICES.integrative-onkologie.html.faqs[1][0]`
+  - **DE:** Sind Nahrungsergänzungsmittel während der Therapie unbedenklich?
+  - **UK:** Чи є харчові добавки небезпечними під час лікування?
+- [ ] `SERVICES.integrative-onkologie.html.faqs[1][1]`
+  - **DE:** Nein. Auch frei verkäufliche Produkte können Neben- und Wechselwirkungen haben. Das onkologische Team sollte sie vorab prüfen.
+  - **UK:** Також вільно продавані продукти можуть мати побічні та взаємодію. команда онкології повинна переглянути їх заздалегідь.
+- [ ] `SERVICES.integrative-onkologie.html.faqs[2][0]`
+  - **DE:** Wird mein Immunsystem dadurch gegen den Tumor aktiviert?
+  - **UK:** Чи активується імунна система проти тумора?
+- [ ] `SERVICES.integrative-onkologie.html.faqs[2][1]`
+  - **DE:** Eine solche pauschale Wirkung darf nicht behauptet werden. Das Immunsystem und moderne Krebstherapien sind komplex; belastbare Aussagen müssen sich auf eine konkrete, geprüfte Maßnahme beziehen.
+  - **UK:** Імунна система і сучасні ракові терапії є складними; навантажені заяви повинні відноситися до конкретної, перевіреної дії.
+- [ ] `SERVICES.integrative-onkologie.html.faqs[3][0]`
+  - **DE:** Was soll ich zum Gespräch mitbringen?
+  - **UK:** Що я можу принести до розмови?
+- [ ] `SERVICES.integrative-onkologie.html.faqs[3][1]`
+  - **DE:** Aktuelle Arztbriefe, Therapieplan, Medikamentenliste sowie eine Liste aller Nahrungsergänzungsmittel und Pflanzenprodukte helfen bei der Sicherheitsprüfung.
+  - **UK:** Теперішні лікарські листи, план лікування, список лікарських препаратів, а також список всіх харчових добавок і рослинних продуктів допомагають в перевірці безпеки.
+- [ ] `SERVICES.integrative-onkologie.html.closing`
+  - **DE:** Diese Informationen sind keine individuelle Krebsberatung. Die ergänzende Begleitung ersetzt oder verzögert niemals eine notwendige onkologische Diagnostik oder leitliniengerechte Behandlung. Alle Maßnahmen müssen mit der behandelnden Onkologie abgestimmt werden.
+  - **UK:** Ця інформація не є індивідуальною раковою консультацією. Додаткова супровода ніколи не замінює або не затягує необхідну онкологічну діагностику або ліцензійну терапію. Всі заходи повинні бути узгоджені з лікувальною онкологією.
+

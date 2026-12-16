@@ -1,0 +1,2279 @@
+# Prüfliste 中文 (zh): medizinische Texte
+
+Automatisch erzeugt von `_build/build.py`. Je Textstelle: Schlüssel, deutsches Original, Übersetzung.
+Korrekturen bitte in `_build/i18n/zh.py` beim angegebenen Schlüssel eintragen.
+
+## Navigation, Fußzeile, Leistungen
+
+- [ ] `SCHWERPUNKTE.ernaehrungsmedizin.html`
+  - **DE:** Ernährungs- & Mayr-Medizin
+  - **ZH:** 营养医学与 Mayr 医学
+- [ ] `SCHWERPUNKTE.hormonmedizin.html`
+  - **DE:** Hormon- & Stoffwechselmedizin
+  - **ZH:** 激素与代谢医学
+- [ ] `SCHWERPUNKTE.schmerzmedizin.html`
+  - **DE:** Schmerzmedizin
+  - **ZH:** 疼痛医学
+- [ ] `SCHWERPUNKTE.osteopathie.html`
+  - **DE:** Osteopathie & manuelle Medizin
+  - **ZH:** 整骨疗法与手法医学
+- [ ] `SCHWERPUNKTE.akupunktur-tcm.html`
+  - **DE:** Akupunktur & TCM
+  - **ZH:** 针灸与中医
+- [ ] `SCHWERPUNKTE.integrative-onkologie.html`
+  - **DE:** Begleitende integrative Onkologie
+  - **ZH:** 整合肿瘤辅助照护
+
+## Fußzeile
+
+- [ ] `foot.notfall`
+  - **DE:** Im Notfall: 112 · Ärztlicher Bereitschaftsdienst: 116117
+  - **ZH:** 紧急情况：112 · 值班医疗服务：116117
+
+## alle Seiten (Abschluss)
+
+- [ ] `abb.h2`
+  - **DE:** Ein Termin beginnt mit einem Gespräch.
+  - **ZH:** 就诊从交流开始。
+- [ ] `abb.text`
+  - **DE:** Die Praxis vereinbart Termine telefonisch, per E-Mail oder über den Praxis-Assistenten. Für das Erstgespräch wird ausreichend Zeit eingeplant.
+  - **ZH:** 您可通过电话、电子邮件或诊所助手预约。诊所会为初诊预留充足时间。
+
+## alle Seiten mit medizinischem Hinweis
+
+- [ ] `med.h`
+  - **DE:** Medizinischer Hinweis
+  - **ZH:** 医疗提示
+- [ ] `med.notfall`
+  - **DE:** Im Notfall rufen Sie 112. Den ärztlichen Bereitschaftsdienst erreichen Sie unter 116117.
+  - **ZH:** 紧急情况下请拨打 112。联系值班医疗服务请拨打 116117。
+
+## Praxis-Assistent (chat.js)
+
+- [ ] `js.chat_title`
+  - **DE:** Praxis-Assistent
+  - **ZH:** 诊所助手
+- [ ] `js.chat_sub`
+  - **DE:** Fragen zur Praxis und Terminwünsche
+  - **ZH:** 诊所咨询与预约申请
+- [ ] `js.chat_close`
+  - **DE:** Assistent schließen
+  - **ZH:** 关闭助手
+- [ ] `js.chat_consent_h`
+  - **DE:** Bevor es losgeht
+  - **ZH:** 开始前请阅读
+- [ ] `js.chat_consent[0]`
+  - **DE:** Ihre Nachrichten werden zur Beantwortung an den KI-Anbieter Anthropic übermittelt.
+  - **ZH:** 您的消息将发送给人工智能服务提供商 Anthropic，以便生成回复。
+- [ ] `js.chat_consent[1]`
+  - **DE:** Bitte geben Sie keine Gesundheitsdetails ein. Ein Stichwort zum Anliegen genügt.
+  - **ZH:** 请勿填写详细健康信息。简要说明来意即可。
+- [ ] `js.chat_consent[2]`
+  - **DE:** Der Assistent gibt keine medizinischen Ratschläge und bucht keine Termine selbst; die Praxis bestätigt jeden Termin.
+  - **ZH:** 助手不提供医疗建议，也不会自行安排预约。每次预约均由诊所确认。
+- [ ] `js.chat_consent[3]`
+  - **DE:** Im Notfall rufen Sie 112.
+  - **ZH:** 紧急情况下请拨打 112。
+- [ ] `js.chat_more`
+  - **DE:** Mehr dazu in der Datenschutzerklärung.
+  - **ZH:** 详情请参阅隐私声明。
+- [ ] `js.chat_ok`
+  - **DE:** Ich habe den Hinweis gelesen und bin einverstanden.
+  - **ZH:** 我已阅读提示并同意。
+- [ ] `js.chat_start`
+  - **DE:** Assistent starten
+  - **ZH:** 启动助手
+- [ ] `js.chat_log`
+  - **DE:** Gesprächsverlauf
+  - **ZH:** 对话记录
+- [ ] `js.chat_label`
+  - **DE:** Ihre Nachricht
+  - **ZH:** 您的消息
+- [ ] `js.chat_send`
+  - **DE:** Senden
+  - **ZH:** 发送
+- [ ] `js.chat_hint`
+  - **DE:** Enter sendet, Umschalt + Enter macht eine neue Zeile.
+  - **ZH:** 按 Enter 发送，按 Shift + Enter 换行。
+- [ ] `js.chat_you`
+  - **DE:** Sie:
+  - **ZH:** 您：
+- [ ] `js.chat_bot`
+  - **DE:** Assistent:
+  - **ZH:** 助手：
+- [ ] `js.chat_hello`
+  - **DE:** Guten Tag. Ich beantworte Fragen zur Praxis, etwa zu Sprechzeiten, Anfahrt oder Leistungen, und nehme Ihren Terminwunsch auf. Wie kann ich helfen?
+  - **ZH:** 您好。我可以回答有关门诊时间、路线和诊疗服务等问题，并记录您的预约申请。请问有什么可以帮您？
+- [ ] `js.chat_fail`
+  - **DE:** Das hat gerade nicht geklappt. Bitte versuchen Sie es später erneut oder rufen Sie die Praxis an: {tel}.
+  - **ZH:** 暂时无法处理您的消息。请稍后重试，或致电诊所 {tel}。
+- [ ] `js.chat_empty`
+  - **DE:** Bitte geben Sie eine Nachricht ein.
+  - **ZH:** 请输入消息。
+- [ ] `js.chat_offline`
+  - **DE:** Der Assistent ist noch nicht mit dem Praxis-Server verbunden. Bitte rufen Sie die Praxis an ({tel}) oder schreiben Sie an {mail}.
+  - **ZH:** 助手尚未连接诊所服务器。请致电 {tel} 或发送电子邮件至 {mail}。
+- [ ] `js.chat_wait`
+  - **DE:** Antwort wird geschrieben …
+  - **ZH:** 正在生成回复…
+
+## index.html
+
+- [ ] `home.modi[0][0]`
+  - **DE:** Funktionelle Medizin
+  - **ZH:** 功能医学
+- [ ] `home.modi[0][1]`
+  - **DE:** Ursache, System, Zeit.
+  - **ZH:** 原因、系统、时间。
+- [ ] `home.modi[0][2]`
+  - **DE:** Funktionelle Medizin in Baden-Baden
+  - **ZH:** Baden-Baden 功能医学
+- [ ] `home.modi[1][0]`
+  - **DE:** Longevity
+  - **ZH:** 长寿医学
+- [ ] `home.modi[1][1]`
+  - **DE:** Kraft, Schlaf, Stoffwechsel.
+  - **ZH:** 睡眠、力量、代谢。
+- [ ] `home.modi[1][2]`
+  - **DE:** Longevity-Medizin in Baden-Baden
+  - **ZH:** Baden-Baden 长寿医学
+- [ ] `home.kapitel[0][0]`
+  - **DE:** Ansatz
+  - **ZH:** 方法
+- [ ] `home.kapitel[0][1]`
+  - **DE:** Funktionelle Medizin
+  - **ZH:** 功能医学
+- [ ] `home.kapitel[0][2]`
+  - **DE:** Beschwerden werden im Zusammenspiel von Ernährung, Hormonen, Stoffwechsel, Schlaf und Belastung betrachtet.
+  - **ZH:** 麻烦在营养,荷尔蒙,代谢,睡眠和负担的相互作用中被视为。
+- [ ] `home.kapitel[1][0]`
+  - **DE:** Vorsorge
+  - **ZH:** 预防
+- [ ] `home.kapitel[1][1]`
+  - **DE:** Longevity
+  - **ZH:** 长寿医学
+- [ ] `home.kapitel[1][2]`
+  - **DE:** Im Mittelpunkt stehen die Jahre, die man belastbar und selbstbestimmt verbringt.
+  - **ZH:** 这是一个可以负担和自定义的年份。
+- [ ] `home.kapitel[2][0]`
+  - **DE:** Behandlung
+  - **ZH:** 治疗
+- [ ] `home.kapitel[2][1]`
+  - **DE:** Leistungen
+  - **ZH:** 诊疗服务
+- [ ] `home.kapitel[2][2]`
+  - **DE:** Sechs Schwerpunkte, von der Ernährungsmedizin bis zur begleitenden Onkologie.
+  - **ZH:** 六个重点,从营养医学到伴随肿瘤学。
+- [ ] `home.kapitel[3][0]`
+  - **DE:** Ärztin
+  - **ZH:** 医生
+- [ ] `home.kapitel[3][1]`
+  - **DE:** Dr. Hildegard Muhle
+  - **ZH:** Dr. Hildegard Muhle
+- [ ] `home.kapitel[3][2]`
+  - **DE:** Studium in Aachen und München, Stationen am NIH in Washington, heute Privatpraxis in Baden-Baden.
+  - **ZH:** 学习在阿根廷和慕尼黑,站 NIH 在华盛顿,今天的私人实践 Baden-Baden.
+- [ ] `home.kapitel[4][0]`
+  - **DE:** Fliegerärztliche Sprechstunde
+  - **ZH:** 航空医学讲话
+- [ ] `home.kapitel[4][1]`
+  - **DE:** Flugmedizin
+  - **ZH:** 航空医学
+- [ ] `home.kapitel[4][2]`
+  - **DE:** Gesundheitliche Fragen rund ums Fliegen, persönlich und mit den passenden Unterlagen geklärt.
+  - **ZH:** 关于飞行的健康问题,个人和适当的文件解释。
+- [ ] `home.kapitel[5][0]`
+  - **DE:** Anfahrt
+  - **ZH:** 到达
+- [ ] `home.kapitel[5][1]`
+  - **DE:** Ludwig-Wilhelm-Platz 7
+  - **ZH:** Ludwig-Wilhelm-Platz 7
+- [ ] `home.kapitel[5][2]`
+  - **DE:** Mitten in Baden-Baden, zwei Parkhäuser in wenigen Gehminuten.
+  - **ZH:** 中间的 Baden-Baden公交车在几分钟的步行路程。
+- [ ] `home.quali_h`
+  - **DE:** Qualifikationen
+  - **ZH:** 资格
+- [ ] `home.quali[0]`
+  - **DE:** Fachärztin für Allgemeinmedizin
+  - **ZH:** 一般医学专家
+- [ ] `home.quali[1]`
+  - **DE:** Naturheilverfahren
+  - **ZH:** 自然治疗方法
+- [ ] `home.quali[2]`
+  - **DE:** Akupunktur
+  - **ZH:** 针灸
+- [ ] `home.quali[3]`
+  - **DE:** Chirotherapie
+  - **ZH:** 外科治疗
+- [ ] `home.quali[4]`
+  - **DE:** Sportmedizin
+  - **ZH:** 体育医学
+- [ ] `home.quali[5]`
+  - **DE:** Osteopathie
+  - **ZH:** 奥斯特病
+
+## funktionelle-medizin.html
+
+- [ ] `fm.title`
+  - **DE:** Funktionelle Medizin in Baden-Baden | Dr. Muhle
+  - **ZH:** 功能医学｜Baden-Baden｜Dr. Muhle
+- [ ] `fm.desc`
+  - **DE:** Funktionelle Medizin in der Privatpraxis Dr. Muhle, Baden-Baden: Ursache vor Symptom, System vor Organ, begründete Diagnostik statt pauschaler Testpakete.
+  - **ZH:** 在私人实践中的功能医学 Dr. Muhle, Baden-Baden: 症状前的原因,器官前的系统,准确的诊断而不是固定测试包。
+- [ ] `fm.h1`
+  - **DE:** Funktionelle Medizin in Baden-Baden
+  - **ZH:** Baden-Baden 功能医学
+- [ ] `fm.lede`
+  - **DE:** Beschwerden werden im Zusammenspiel betrachtet: Ernährung, Verdauung, Hormone, Stoffwechsel, Entzündung, Schlaf und Belastung.
+  - **ZH:** 麻烦被视为相互作用:饮食,消化,荷尔蒙,代谢,炎症,睡眠和压力。
+- [ ] `fm.prinz_h`
+  - **DE:** Sechs Prinzipien
+  - **ZH:** 六个原则
+- [ ] `fm.prinz_p`
+  - **DE:** Keine Weltanschauung, sondern eine Arbeitsweise.
+  - **ZH:** 不是世界观,而是工作方式。
+- [ ] `fm.sys_h`
+  - **DE:** Sieben Systeme
+  - **ZH:** 七个系统
+- [ ] `fm.sys_p`
+  - **DE:** Beschwerden werden nach Funktionen des Körpers geordnet, nicht nach Fachgebieten.
+  - **ZH:** 麻烦按身体的功能排序,而不是专业领域。
+- [ ] `fm.ablauf_h`
+  - **DE:** Ablauf
+  - **ZH:** 流程
+- [ ] `fm.ablauf_p`
+  - **DE:** Vom Erstgespräch bis zur Verlaufskontrolle, in Ruhe und nachvollziehbar.
+  - **ZH:** 从第一次谈话到进程检查,平静和可理解。
+- [ ] `fm.diag_h`
+  - **DE:** Diagnostik mit Begründung
+  - **ZH:** 诊断有理由
+- [ ] `fm.diag_p`
+  - **DE:** Untersucht wird, was eine Frage beantwortet. Pauschale Testpakete erzeugen oft Befunde ohne Konsequenz.
+  - **ZH:** 研究什么是答案一个问题 单次测试包经常产生没有后果的发现。
+- [ ] `fm.grenzen_h`
+  - **DE:** Grenzen
+  - **ZH:** 边界
+- [ ] `fm.grenzen_p`
+  - **DE:** Was funktionelle Medizin ist, zeigt sich auch daran, was sie nicht ist.
+  - **ZH:** 什么是功能医学,也表明它不是什么。
+- [ ] `fm.grenzen[0][0]`
+  - **DE:** Keine Facharztbezeichnung
+  - **ZH:** 没有专家名称
+- [ ] `fm.grenzen[0][1]`
+  - **DE:** „Funktionelle Medizin“ ist keine geschützte Bezeichnung. Sie beschreibt hier eine Arbeitsweise, keine Zusatzqualifikation.
+  - **ZH:** “功能医学”不是一个受保护的名称,它在这里描述了一种工作方式,而不是额外的资格。
+- [ ] `fm.grenzen[1][0]`
+  - **DE:** Kein Ersatz
+  - **ZH:** 没有替代
+- [ ] `fm.grenzen[1][1]`
+  - **DE:** Leitliniengerechte Diagnostik und Behandlung bleiben vorrangig und werden weder ersetzt noch verzögert.
+  - **ZH:** 诊断和治疗的指导权仍然是优先事项,并且不会被取代或延迟。
+- [ ] `fm.grenzen[2][0]`
+  - **DE:** Kein Heilversprechen
+  - **ZH:** 没有治愈的承诺
+- [ ] `fm.grenzen[2][1]`
+  - **DE:** Die Qualität der Evidenz unterscheidet sich je nach Verfahren und wird im Gespräch offen benannt.
+  - **ZH:** 证据的质量因程序而异,并在谈话中公开命名。
+- [ ] `fm.grenzen[3][0]`
+  - **DE:** Keine Selbstbehandlung
+  - **ZH:** 没有自我治疗
+- [ ] `fm.grenzen[3][1]`
+  - **DE:** Verordnete Medikamente werden nicht eigenmächtig verändert oder abgesetzt.
+  - **ZH:** 处方的药物不会自行修改或取消。
+- [ ] `SYSTEME[0][0]`
+  - **DE:** Assimilation
+  - **ZH:** 吸收
+- [ ] `SYSTEME[0][1]`
+  - **DE:** Verdauung, Aufnahme, Mikrobiom
+  - **ZH:** 消化、吸收、微生物
+- [ ] `SYSTEME[0][2]`
+  - **DE:** Was der Körper aufnimmt und verwertet, entscheidet mit über alles Weitere.
+  - **ZH:** 身体所收集和利用的,决定了其他一切。
+- [ ] `SYSTEME[1][0]`
+  - **DE:** Energie
+  - **ZH:** 能量
+- [ ] `SYSTEME[1][1]`
+  - **DE:** Zellstoffwechsel, Belastbarkeit, Erschöpfung
+  - **ZH:** 细胞代谢、负担、疲劳
+- [ ] `SYSTEME[1][2]`
+  - **DE:** Anhaltende Erschöpfung ist ein Symptom, keine Diagnose.
+  - **ZH:** 持续的疲劳是一种症状,而不是诊断。
+- [ ] `SYSTEME[2][0]`
+  - **DE:** Abwehr & Entzündung
+  - **ZH:** 防御与炎症
+- [ ] `SYSTEME[2][1]`
+  - **DE:** Immunsystem, stille Entzündung, Allergie
+  - **ZH:** 免疫系统,静静的炎症,过敏
+- [ ] `SYSTEME[2][2]`
+  - **DE:** Entzündung ist eine sinnvolle Reaktion, bis sie bleibt.
+  - **ZH:** 炎症是一种有意义的反应,直到它留下来。
+- [ ] `SYSTEME[3][0]`
+  - **DE:** Biotransformation
+  - **ZH:** 生物转型
+- [ ] `SYSTEME[3][1]`
+  - **DE:** Leber, Nieren, Ausscheidung, Umwelt
+  - **ZH:** 肝脏、肾脏、排泄、环境
+- [ ] `SYSTEME[3][2]`
+  - **DE:** Leber und Nieren verarbeiten und scheiden selbst aus. Die Frage ist, was sie dabei stört.
+  - **ZH:** 肝脏和肾脏正在处理并分离自己,问题在于它们在干扰什么。
+- [ ] `SYSTEME[4][0]`
+  - **DE:** Kommunikation
+  - **ZH:** 通讯
+- [ ] `SYSTEME[4][1]`
+  - **DE:** Hormone, Botenstoffe, Regelkreise
+  - **ZH:** 荷尔蒙、肥料、规则
+- [ ] `SYSTEME[4][2]`
+  - **DE:** Hormone wirken in Regelkreisen, nie als Einzelwert.
+  - **ZH:** 荷尔蒙在规则循环中工作,从来没有作为单一值。
+- [ ] `SYSTEME[5][0]`
+  - **DE:** Transport
+  - **ZH:** 运输
+- [ ] `SYSTEME[5][1]`
+  - **DE:** Herz, Kreislauf, Gefäße, Lymphe
+  - **ZH:** 心脏,循环,血管,淋巴
+- [ ] `SYSTEME[5][2]`
+  - **DE:** Blutdruck, Lipide und Blutzucker bleiben die Basis jeder Beurteilung.
+  - **ZH:** 血压、脂肪和血糖仍然是任何评估的基础。
+- [ ] `SYSTEME[6][0]`
+  - **DE:** Struktur & Psyche
+  - **ZH:** 结构与心理
+- [ ] `SYSTEME[6][1]`
+  - **DE:** Bewegungsapparat, Schlaf, Stress
+  - **ZH:** 运动,睡眠,压力
+- [ ] `SYSTEME[6][2]`
+  - **DE:** Körper, Schlaf und Belastung lassen sich nicht getrennt behandeln.
+  - **ZH:** 身体、睡眠和负担不能分开处理。
+- [ ] `PRINZIPIEN[0][0]`
+  - **DE:** Ursache vor Symptom
+  - **ZH:** 症状前的原因
+- [ ] `PRINZIPIEN[0][1]`
+  - **DE:** Ein Symptom ist ein Hinweis, keine Erklärung.
+  - **ZH:** 一个症状是一个迹象,没有解释。
+- [ ] `PRINZIPIEN[1][0]`
+  - **DE:** System vor Organ
+  - **ZH:** 器官前系统
+- [ ] `PRINZIPIEN[1][1]`
+  - **DE:** Beschwerden halten sich selten an Fachgebietsgrenzen.
+  - **ZH:** 很少在专业范围内提出投诉。
+- [ ] `PRINZIPIEN[2][0]`
+  - **DE:** Zeit vor Takt
+  - **ZH:** 时间在塔克特
+- [ ] `PRINZIPIEN[2][1]`
+  - **DE:** Die ausführliche Vorgeschichte ist der wichtigste Befund.
+  - **ZH:** 详细的预测是最重要的发现。
+- [ ] `PRINZIPIEN[3][0]`
+  - **DE:** Messen vor Vermuten
+  - **ZH:** ⁇ ⁇ ⁇ ⁇ ⁇
+- [ ] `PRINZIPIEN[3][1]`
+  - **DE:** Diagnostik wird begründet ausgewählt, nicht als Paket.
+  - **ZH:** 诊断是合理选择的,而不是作为包。
+- [ ] `PRINZIPIEN[4][0]`
+  - **DE:** Ergänzen statt ersetzen
+  - **ZH:** 补充代替补充
+- [ ] `PRINZIPIEN[4][1]`
+  - **DE:** Leitliniengerechte Medizin bleibt vorrangig.
+  - **ZH:** 医学的优先事项仍然存在。
+- [ ] `PRINZIPIEN[5][0]`
+  - **DE:** Beteiligung statt Verordnung
+  - **ZH:** 规则而不是规则
+- [ ] `PRINZIPIEN[5][1]`
+  - **DE:** Ziele werden gemeinsam festgelegt und überprüft.
+  - **ZH:** 目标将共同设定和审查。
+- [ ] `ABLAUF[0][0]`
+  - **DE:** Erstgespräch
+  - **ZH:** 第一次面试
+- [ ] `ABLAUF[0][1]`
+  - **DE:** Verlauf, Vorgeschichte, Medikamente und vorhandene Befunde, ausführlich und in Ruhe.
+  - **ZH:** 进程,预告片,药物和现有发现,详细和安静。
+- [ ] `ABLAUF[0][2][0]`
+  - **DE:** Zeitachse
+  - **ZH:** 时间
+- [ ] `ABLAUF[0][2][1]`
+  - **DE:** Vorbefunde
+  - **ZH:** 预定
+- [ ] `ABLAUF[0][2][2]`
+  - **DE:** Medikamente
+  - **ZH:** 药物
+- [ ] `ABLAUF[0][2][3]`
+  - **DE:** Ziele
+  - **ZH:** 目标
+- [ ] `ABLAUF[1][0]`
+  - **DE:** Untersuchung und Diagnostik
+  - **ZH:** 研究与诊断
+- [ ] `ABLAUF[1][1]`
+  - **DE:** Untersuchung nach Beschwerdebild, Labor und weitere Abklärung nur mit klarer Fragestellung.
+  - **ZH:** 根据投诉图,实验室和进一步的解释,仅以明确的问题进行调查。
+- [ ] `ABLAUF[1][2][0]`
+  - **DE:** Untersuchung
+  - **ZH:** 研究
+- [ ] `ABLAUF[1][2][1]`
+  - **DE:** Begründetes Labor
+  - **ZH:** 合理的实验室
+- [ ] `ABLAUF[1][2][2]`
+  - **DE:** Warnzeichen ausschließen
+  - **ZH:** 排除警告
+- [ ] `ABLAUF[2][0]`
+  - **DE:** Befundbesprechung
+  - **ZH:** 发现会议
+- [ ] `ABLAUF[2][1]`
+  - **DE:** Was die Ergebnisse zeigen, was sie nicht zeigen und wie sicher die Aussage ist.
+  - **ZH:** 结果表明什么,他们不表明什么以及声明是多么安全。
+- [ ] `ABLAUF[2][2][0]`
+  - **DE:** Befunde im Kontext
+  - **ZH:** 背景中的发现
+- [ ] `ABLAUF[2][2][1]`
+  - **DE:** Offene Fragen
+  - **ZH:** 开放问题
+- [ ] `ABLAUF[3][0]`
+  - **DE:** Behandlungsplan
+  - **ZH:** 治疗计划
+- [ ] `ABLAUF[3][1]`
+  - **DE:** Wenige, überprüfbare Schritte, mit Nutzen, Risiken und Alternativen vorab besprochen.
+  - **ZH:** 一些可验证的步骤,有益处,风险和替代方案提前讨论。
+- [ ] `ABLAUF[3][2][0]`
+  - **DE:** Klare Schritte
+  - **ZH:** 明确的步骤
+- [ ] `ABLAUF[3][2][1]`
+  - **DE:** Nutzen-Risiko
+  - **ZH:** 益处风险
+- [ ] `ABLAUF[3][2][2]`
+  - **DE:** Alltagstauglich
+  - **ZH:** 日常可用
+- [ ] `ABLAUF[4][0]`
+  - **DE:** Verlauf
+  - **ZH:** 进程
+- [ ] `ABLAUF[4][1]`
+  - **DE:** Wirkung und Ziel werden regelmäßig neu bewertet, notfalls auch die Diagnose.
+  - **ZH:** 结果和目标定期重新评估,必要时也进行诊断。
+- [ ] `ABLAUF[4][2][0]`
+  - **DE:** Kontrolle
+  - **ZH:** 控制
+- [ ] `ABLAUF[4][2][1]`
+  - **DE:** Anpassung
+  - **ZH:** 调整
+- [ ] `FAQ_HOME[0][0]`
+  - **DE:** Was ist funktionelle Medizin, und was ist sie nicht?
+  - **ZH:** 什么是功能医学,什么不是?
+- [ ] `FAQ_HOME[0][1]`
+  - **DE:** Funktionelle Medizin ist ein systemorientierter Arbeitsansatz: Beschwerden werden nicht nur einem Organ zugeordnet, sondern im Zusammenspiel von Ernährung, Verdauung, Hormonen, Stoffwechsel, Entzündung, Schlaf, Bewegung und Belastung betrachtet.Sie ist keine eigene Facharztbezeichnung, kein Ersatz für leitliniengerechte Medizin und kein Heilversprechen. Die Qualität der Evidenz unterscheidet sich je nach Fragestellung und Verfahren erheblich und wird im Gespräch offen benannt.
+  - **ZH:** 功能医学是一种系统化的工作方法:不适不仅归因于一个器官,而且在营养,消化,荷尔蒙,代谢,炎症,睡眠,运动和负担的相互作用中被视为。它不是自己的专业医生的名称,没有替代引导的医学,也没有治疗的承诺。 证据的质量根据问题和程序显著不同,并在谈话中公开命名。
+- [ ] `FAQ_HOME[1][0]`
+  - **DE:** Ist die Praxis eine Privatpraxis?
+  - **ZH:** 实践是私人实践吗?
+- [ ] `FAQ_HOME[1][1]`
+  - **DE:** Ja. Die Abrechnung erfolgt nach der Gebührenordnung für Ärzte (GOÄ) für Privatversicherte, Beihilfeberechtigte und Selbstzahler. Ob und in welchem Umfang ein Kostenträger erstattet, hängt vom jeweiligen Vertrag ab und sollte vorab geklärt werden.
+  - **ZH:** 根据《医学法》的规定(GOÄ对于私人保险人、受益人和自支付者,是否和在何种程度上退款的费用承担者,取决于相关合同,并应提前澄清。
+- [ ] `FAQ_HOME[2][0]`
+  - **DE:** Wie lange dauert ein Erstgespräch?
+  - **ZH:** 第一次面试需要多长时间?
+- [ ] `FAQ_HOME[2][1]`
+  - **DE:** Eine funktionelle Anamnese braucht deutlich mehr Zeit als ein Routinetermin. Der konkrete Zeitrahmen wird bei der Terminvereinbarung besprochen, damit Vorgeschichte, Befunde und Ziele vollständig Platz haben.
+  - **ZH:** 一个功能的历史记录需要比一个常规时间更长的时间,具体时间框架在日期协议中进行讨论,以便预言、发现和目标完全有空间。
+- [ ] `FAQ_HOME[3][0]`
+  - **DE:** Welche Unterlagen sollte ich mitbringen?
+  - **ZH:** 我应该带什么文件?
+- [ ] `FAQ_HOME[3][1]`
+  - **DE:** Aktuelle Arztbriefe und Befunde, frühere Laborwerte, eine vollständige Medikamentenliste sowie eine Liste aller Nahrungsergänzungsmittel und pflanzlichen Präparate. Je vollständiger die Vorgeschichte, desto gezielter kann die weitere Diagnostik ausfallen.
+  - **ZH:** 目前的医学信件和发现,以前的实验室值,完整的药物列表以及所有补充剂和植物制品的列表。
+- [ ] `FAQ_HOME[4][0]`
+  - **DE:** Ersetzt funktionelle Medizin meine bisherige Behandlung?
+  - **ZH:** 功能医学是否会取代我以前的治疗?
+- [ ] `FAQ_HOME[4][1]`
+  - **DE:** Nein. Notwendige Diagnostik und leitliniengerechte Behandlung dürfen weder ersetzt noch verzögert werden. Verordnete Medikamente dürfen nicht eigenmächtig verändert oder abgesetzt werden. Ergänzende Maßnahmen werden mit den behandelnden Ärztinnen und Ärzten abgestimmt.
+  - **ZH:** 不. 必要的诊断和指导性治疗不得取代或延迟; 处方药不能自愿更改或暂停; 补充措施应与接受治疗的医生协调。
+- [ ] `FAQ_HOME[5][0]`
+  - **DE:** Werden Laborwerte pauschal in großen Paketen bestimmt?
+  - **ZH:** 实验室值在大型包中是否会被固定?
+- [ ] `FAQ_HOME[5][1]`
+  - **DE:** Nein. Diagnostik wird begründet und auf die Fragestellung bezogen ausgewählt. Pauschale Testpakete erzeugen häufig Befunde ohne Behandlungskonsequenz und neue Verunsicherung. Nicht validierte Testverfahren werden nicht als Diagnosegrundlage verwendet.
+  - **ZH:** 不. 诊断是基于并根据问题选择的. 常规测试包经常产生没有治疗后续和新的不确定性的发现. 未经验证的测试程序不会被用作诊断基础。
+
+## longevity.html
+
+- [ ] `lon.title`
+  - **DE:** Longevity-Medizin in Baden-Baden | Privatpraxis Dr. Muhle
+  - **ZH:** 长寿医学｜Baden-Baden｜Dr. Muhle
+- [ ] `lon.desc`
+  - **DE:** Longevity-Sprechstunde in Baden-Baden: Gesundheitsspanne, Prävention und begründete Diagnostik – ohne Anti-Aging-Versprechen und ohne Deutung des biologischen Alters.
+  - **ZH:** Longevity 演讲 Baden-Baden健康范围,预防和合理的诊断 - 没有抗衰老承诺,没有生物年龄的解释。
+- [ ] `lon.h1`
+  - **DE:** Longevity-Medizin in Baden-Baden
+  - **ZH:** Baden-Baden 长寿医学
+- [ ] `lon.lede`
+  - **DE:** Im Mittelpunkt steht die Gesundheitsspanne: die Jahre, die man funktionsfähig und selbstbestimmt verbringt.
+  - **ZH:** 健康的重点是:你能活跃和自定义的岁月。
+- [ ] `lon.saeulen_h`
+  - **DE:** Sieben Säulen
+  - **ZH:** 七个柱子
+- [ ] `lon.saeulen_p`
+  - **DE:** Die belastbarsten Einflussgrößen auf gesunde Jahre sind seit Langem bekannt. Sie kommen zuerst.
+  - **ZH:** 健康的年份最负担得起的影响尺寸已经很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久很久。
+- [ ] `lon.diag_h`
+  - **DE:** Diagnostik
+  - **ZH:** 诊断
+- [ ] `lon.diag_p`
+  - **DE:** Gemessen wird, was eine Entscheidung trägt. Aussagekraft entsteht durch den Verlauf.
+  - **ZH:** 要做什么,要做什么,要做什么,要做什么,要做什么,要做什么,要做什么。
+- [ ] `lon.abgr_h`
+  - **DE:** Klare Abgrenzung
+  - **ZH:** 清晰的排斥
+- [ ] `lon.abgr_p`
+  - **DE:** Longevity-Medizin verspricht keine Lebensjahre. Sie arbeitet an den Faktoren, die sich belegen lassen.
+  - **ZH:** Longevity 医学不会承诺寿命,它正在研究可以证明的因素。
+- [ ] `lon.med`
+  - **DE:** Die Longevity-Sprechstunde ergänzt die gesetzlichen Vorsorge- und Früherkennungsangebote und ersetzt sie nicht. Bei akuten Beschwerden steht zuerst die reguläre Abklärung.
+  - **ZH:** Longevity 演讲时间补充了法律预防和早期识别的报价,并不会取代它们。
+- [ ] `LONGEVITY_SAEULEN[0][0]`
+  - **DE:** Kraft und Ausdauer
+  - **ZH:** 力量和耐力
+- [ ] `LONGEVITY_SAEULEN[0][1]`
+  - **DE:** Bewegung
+  - **ZH:** 运动
+- [ ] `LONGEVITY_SAEULEN[0][2]`
+  - **DE:** Muskelkraft und Ausdauer gehören zu den bestuntersuchten Einflussgrößen auf die Jahre danach.
+  - **ZH:** 肌肉强度和耐力是对随后的几年最受影响的尺寸之一。
+- [ ] `LONGEVITY_SAEULEN[1][0]`
+  - **DE:** Stoffwechsel und Ernährung
+  - **ZH:** 代谢与营养
+- [ ] `LONGEVITY_SAEULEN[1][1]`
+  - **DE:** Metabolik
+  - **ZH:** 代谢
+- [ ] `LONGEVITY_SAEULEN[1][2]`
+  - **DE:** Blutdruck, Blutzucker und Fettstoffwechsel entscheiden mehr als jedes Nahrungsergänzungsmittel.
+  - **ZH:** 血压、血糖和脂肪代谢比任何补充剂都更重要。
+- [ ] `LONGEVITY_SAEULEN[2][0]`
+  - **DE:** Schlaf und Regeneration
+  - **ZH:** 睡眠与恢复
+- [ ] `LONGEVITY_SAEULEN[2][1]`
+  - **DE:** Erholung
+  - **ZH:** 康复
+- [ ] `LONGEVITY_SAEULEN[2][2]`
+  - **DE:** Schlaf ist keine Restgröße, sondern ein eigener medizinischer Faktor.
+  - **ZH:** 睡眠不是剩余的尺寸,而是自己的医疗因素。
+- [ ] `LONGEVITY_SAEULEN[3][0]`
+  - **DE:** Stress und Psyche
+  - **ZH:** 压力与心理
+- [ ] `LONGEVITY_SAEULEN[3][1]`
+  - **DE:** Belastung
+  - **ZH:** 负担
+- [ ] `LONGEVITY_SAEULEN[3][2]`
+  - **DE:** Chronische Belastung verändert Verlauf und Behandelbarkeit vieler Beschwerden.
+  - **ZH:** 慢性负担改变了许多疾病的进程和可治疗性。
+- [ ] `LONGEVITY_SAEULEN[4][0]`
+  - **DE:** Prävention und Früherkennung
+  - **ZH:** 预防和早期检测
+- [ ] `LONGEVITY_SAEULEN[4][1]`
+  - **DE:** Vorsorge
+  - **ZH:** 预防
+- [ ] `LONGEVITY_SAEULEN[4][2]`
+  - **DE:** Die wirksamsten Maßnahmen sind seit Jahrzehnten bekannt. Sie kommen zuerst.
+  - **ZH:** 几十年来,最有效的措施已知,他们首先来。
+- [ ] `LONGEVITY_SAEULEN[5][0]`
+  - **DE:** Umwelt und Alltag
+  - **ZH:** 环境与日常生活
+- [ ] `LONGEVITY_SAEULEN[5][1]`
+  - **DE:** Exposition
+  - **ZH:** 展览
+- [ ] `LONGEVITY_SAEULEN[5][2]`
+  - **DE:** Arbeitsplatz, Wohnumfeld und Bewegungsmuster gehören zur Vorgeschichte.
+  - **ZH:** 工作场所、居住地和运动模式是历史的先例。
+- [ ] `LONGEVITY_SAEULEN[6][0]`
+  - **DE:** Beziehungen und Sinn
+  - **ZH:** 关系与意义
+- [ ] `LONGEVITY_SAEULEN[6][1]`
+  - **DE:** Soziale Faktoren
+  - **ZH:** 社会因素
+- [ ] `LONGEVITY_SAEULEN[6][2]`
+  - **DE:** Soziale Einbindung zählt zu den konsistentesten Gesundheitsfaktoren überhaupt.
+  - **ZH:** 社会融入是健康方面最一致的因素之一。
+- [ ] `LONGEVITY_MESSEN[0][0]`
+  - **DE:** Kardiometabolisches Risiko
+  - **ZH:** 心血管风险
+- [ ] `LONGEVITY_MESSEN[0][1]`
+  - **DE:** Blutdruck, Lipide, Blutzucker, Nieren- und Leberwerte, Blutbild: die belastbarste Datengrundlage.
+  - **ZH:** 血压,脂肪,血糖,肾和肝水平,血液:最负担的数据库。
+- [ ] `LONGEVITY_MESSEN[1][0]`
+  - **DE:** Körperzusammensetzung und Funktion
+  - **ZH:** 身体组成与功能
+- [ ] `LONGEVITY_MESSEN[1][1]`
+  - **DE:** Gewichtsverlauf, Kraft und Belastbarkeit sagen oft mehr aus als ein einzelner Laborwert.
+  - **ZH:** 体重流量、强度和负载力往往比单一的实验室值多。
+- [ ] `LONGEVITY_MESSEN[2][0]`
+  - **DE:** Entzündung und Mikronährstoffe
+  - **ZH:** 炎症和微生物
+- [ ] `LONGEVITY_MESSEN[2][1]`
+  - **DE:** Nur bei konkreter Fragestellung. Ein Wert ohne klinischen Bezug erzeugt Verunsicherung.
+  - **ZH:** 只有在具体问题上,一个没有临床参考的价值产生不确定性。
+- [ ] `LONGEVITY_MESSEN[3][0]`
+  - **DE:** Verlauf statt Momentaufnahme
+  - **ZH:** 时刻而不是时间
+- [ ] `LONGEVITY_MESSEN[3][1]`
+  - **DE:** Aussagekraft entsteht durch Wiederholung unter vergleichbaren Bedingungen.
+  - **ZH:** 重复性在相似的条件下产生。
+- [ ] `LONGEVITY_NICHT[0][0]`
+  - **DE:** Kein Anti-Aging-Versprechen
+  - **ZH:** 没有反衰老的承诺
+- [ ] `LONGEVITY_NICHT[0][1]`
+  - **DE:** Keine ärztliche Maßnahme kann eine Verlängerung der Lebenszeit im Einzelfall zusichern.
+  - **ZH:** 没有任何医疗措施可以保证延长寿命的单一情况。
+- [ ] `LONGEVITY_NICHT[1][0]`
+  - **DE:** Keine Deutung des „biologischen Alters“
+  - **ZH:** 没有“生物年龄”的解释
+- [ ] `LONGEVITY_NICHT[1][1]`
+  - **DE:** Epigenetische Uhren sind für individuelle Behandlungsentscheidungen nicht validiert.
+  - **ZH:** 癫痫手表不适用于个人治疗决策。
+- [ ] `LONGEVITY_NICHT[2][0]`
+  - **DE:** Keine Longevity-Medikamente ohne Indikation
+  - **ZH:** 没有长寿药物没有指示
+- [ ] `LONGEVITY_NICHT[2][1]`
+  - **DE:** Verordnet wird nur bei bestätigter Indikation und nach Nutzen-Risiko-Abwägung.
+  - **ZH:** 只有在确认的指示和益处风险评估后才会进行。
+- [ ] `LONGEVITY_NICHT[3][0]`
+  - **DE:** Keine Hochdosis-Programme auf Verdacht
+  - **ZH:** 没有高剂量计划可疑
+- [ ] `LONGEVITY_NICHT[3][1]`
+  - **DE:** Infusionen und Supplement-Protokolle ohne nachgewiesenen Mangel sind nicht begründet.
+  - **ZH:** 注射和补充协议没有证明的缺陷是不合理的。
+- [ ] `FAQ_LONGEVITY[0][0]`
+  - **DE:** Was bedeutet Longevity in der Medizin?
+  - **ZH:** 医学中的长寿是什么意思?
+- [ ] `FAQ_LONGEVITY[0][1]`
+  - **DE:** Longevity-Medizin richtet den Blick auf die Gesundheitsspanne, also auf die Jahre, die man funktionsfähig und selbstbestimmt verbringt, und nicht allein auf die Lebensdauer. Praktisch bedeutet das: Risikofaktoren früh erkennen, Funktion erhalten und Prävention konsequent umsetzen.
+  - **ZH:** Longevity 医学的目光是针对健康范围,也就是说,你花费的年份是有效和自定义的,而不是单独的寿命。
+- [ ] `FAQ_LONGEVITY[1][0]`
+  - **DE:** Kann eine Longevity-Sprechstunde mein Leben verlängern?
+  - **ZH:** 长寿会延长我的生活吗?
+- [ ] `FAQ_LONGEVITY[1][1]`
+  - **DE:** Eine solche Zusage wäre unseriös. Für einzelne Maßnahmen (etwa Blutdruck- und Lipidkontrolle, Nikotinverzicht, körperliche Aktivität und Krebsfrüherkennung) gibt es belastbare Daten auf Bevölkerungsebene. Ein individueller Verlauf lässt sich daraus nicht vorhersagen.
+  - **ZH:** 这种承诺将是不可思议的,对于单一措施(如血压和脂肪控制,尼古丁放弃,身体活动和癌症早期检测)的人口水平上有负担得起的数据,从中无法预测个别的进程。
+- [ ] `FAQ_LONGEVITY[2][0]`
+  - **DE:** Wird mein biologisches Alter bestimmt?
+  - **ZH:** 我的生物年龄会被确定吗?
+- [ ] `FAQ_LONGEVITY[2][1]`
+  - **DE:** Nein. Kommerzielle Tests zum biologischen Alter oder epigenetische Uhren sind für individuelle Behandlungsentscheidungen nicht ausreichend validiert und werden hier nicht als Therapiegrundlage verwendet.
+  - **ZH:** 不.生物年龄或流行病时钟的商业测试不足以适用于个人治疗决策,并且不被用作治疗基础。
+- [ ] `FAQ_LONGEVITY[3][0]`
+  - **DE:** Bekomme ich Infusionen oder hoch dosierte Vitamine?
+  - **ZH:** 我是否接受注射或高剂量的维生素?
+- [ ] `FAQ_LONGEVITY[3][1]`
+  - **DE:** Nur bei bestätigter medizinischer Indikation. Ein nachgewiesener Mangel kann gezielt behandelt werden. Daraus folgt kein allgemeiner Nutzen hoher Dosierungen; je nach Substanz sind Überdosierung und Wechselwirkungen möglich.
+  - **ZH:** 只有在确认的医学指示. 一个已证明的缺陷可以被针对性治疗. 因此,没有高剂量的普遍好处; 根据物质,过量剂量和相互作用是可能的。
+- [ ] `FAQ_LONGEVITY[4][0]`
+  - **DE:** Wie unterscheidet sich das von einem Check-up?
+  - **ZH:** 这与检查有什么区别?
+- [ ] `FAQ_LONGEVITY[4][1]`
+  - **DE:** Ein Check-up ist eine Momentaufnahme. Die Longevity-Sprechstunde ergänzt die Basisvorsorge um die funktionelle Vorgeschichte, um Funktion und Belastbarkeit sowie um einen Verlauf mit wenigen, überprüfbaren Zielen. Die gesetzlichen Vorsorge- und Früherkennungsangebote werden dadurch nicht ersetzt.
+  - **ZH:** 查询是瞬间记录,长寿的谈话时间补充了基本预防功能前景,功能和负载性以及几个可验证的目标的进程,法律预防和早期识别的报价不会被取代。
+- [ ] `FAQ_LONGEVITY[5][0]`
+  - **DE:** Für wen ist die Sprechstunde nicht geeignet?
+  - **ZH:** 谁不适合讲话?
+- [ ] `FAQ_LONGEVITY[5][1]`
+  - **DE:** Bei akuten Beschwerden, Warnzeichen oder einer ungeklärten Erkrankung steht zuerst die reguläre Abklärung. Prävention ersetzt keine Diagnostik und darf sie nicht verzögern.
+  - **ZH:** 急性麻烦、警告或未解释的疾病,首先是正常的诊断,预防不会取代诊断,也不应延迟。
+
+## leistungen.html
+
+- [ ] `leist.title`
+  - **DE:** Leistungen der Privatpraxis Dr. Muhle | Baden-Baden
+  - **ZH:** 诊疗服务｜Baden-Baden Dr. Muhle 诊所
+- [ ] `leist.desc`
+  - **DE:** Leistungen der Privatpraxis Dr. Hildegard Muhle in Baden-Baden: sechs Schwerpunkte und das gesamte Spektrum mit Ablauf, Grenzen und Risiken je Verfahren.
+  - **ZH:** 个人实践的成果 Dr. Hildegard Muhle 在 Baden-Baden六个重点和整个范围,每个过程的进程,边界和风险。
+- [ ] `leist.h1`
+  - **DE:** Leistungen der Privatpraxis
+  - **ZH:** 个人实践的成果
+- [ ] `leist.lede`
+  - **DE:** Sechs Schwerpunkte und das gesamte Spektrum, jeweils mit offen benannten Grenzen.
+  - **ZH:** 六个重点点和整个频谱,每一个开放指定的边界。
+- [ ] `leist.sp_h`
+  - **DE:** Sechs Schwerpunkte
+  - **ZH:** 六个重点
+- [ ] `leist.sp_p`
+  - **DE:** Welcher Schwerpunkt im Vordergrund steht, entscheidet sich nach Anamnese und Befund.
+  - **ZH:** 具体的重点是根据历史和发现而决定。
+- [ ] `leist.mehr`
+  - **DE:** Mehr erfahren
+  - **ZH:** 了解更多
+- [ ] `leist.mehr_aria`
+  - **DE:** {name}: mehr erfahren
+  - **ZH:** 进一步了解{name}
+- [ ] `leist.ges_h`
+  - **DE:** Das gesamte Spektrum
+  - **ZH:** 整个频谱
+- [ ] `leist.ges_p`
+  - **DE:** Jedes Verfahren mit Ablauf, Grenzen und Risiken. Angewendet wird nur, was nach ärztlicher Beurteilung begründet ist.
+  - **ZH:** 每個過程都具有過程、限制和風險,只適用於根據醫生的評估所合理的。
+- [ ] `leist.med`
+  - **DE:** Die Beschreibungen dienen der Orientierung und ersetzen keine Untersuchung, Diagnose oder persönliche Behandlungsempfehlung. Leitliniengerechte Medizin wird durch ergänzende Verfahren weder ersetzt noch verzögert.
+  - **ZH:** 描述是指向的,并不会取代检查,诊断或个人治疗建议。
+
+## alle Schwerpunktseiten
+
+- [ ] `det.einordnung_h`
+  - **DE:** Einordnung
+  - **ZH:** 安排
+- [ ] `det.sicherheit_h`
+  - **DE:** Sicherheit und Grenzen
+  - **ZH:** 安全与边界
+- [ ] `det.sicherheit_p`
+  - **DE:** Risiken, Gegenanzeigen und der Stand der Wissenschaft – vollständig, zum Aufklappen.
+  - **ZH:** 危险,反报和科学的状态 - 完全,要被揭露。
+- [ ] `det.quellen_h`
+  - **DE:** Quellen zur Einordnung
+  - **ZH:** 安排的来源
+
+## ueber-mich.html
+
+- [ ] `ueber.title`
+  - **DE:** Dr. med. Hildegard Muhle – Werdegang | Baden-Baden
+  - **ZH:** Dr. med. Hildegard Muhle｜职业经历
+- [ ] `ueber.desc`
+  - **DE:** Dr. med. Hildegard Muhle, Fachärztin für Allgemeinmedizin: Werdegang von der RWTH Aachen und LMU München über das NIH in Washington bis zur Privatpraxis in Baden-Baden.
+  - **ZH:** Dr. med. Hildegard Muhle一般医学专业:从 RWTH Aachen 和 LMU München 關於這 NIH 在华盛顿,在私人实践 Baden-Baden.
+- [ ] `ueber.lede`
+  - **DE:** Fachärztin für Allgemeinmedizin. Schulmedizin, funktionelle Ursachensuche und ärztliche Naturheilverfahren in einer Privatpraxis in Baden-Baden.
+  - **ZH:** 一般医学专业医生 学校医学,功能性因果查找和医学自然治疗程序在私人实践中 Baden-Baden.
+- [ ] `ueber.haltung_h`
+  - **DE:** Haltung
+  - **ZH:** 立场
+- [ ] `ueber.haltung_lede`
+  - **DE:** Wer lange in Klinik, Notarztdienst und Praxis gearbeitet hat, kennt beide Erfahrungen: die Medizin, die Leben rettet, und die Sprechstunde, in der alle Befunde unauffällig sind und der Mensch trotzdem nicht gesund ist.
+  - **ZH:** 长期在诊所、护理服务和实践工作的人,都知道两种经验:医学,拯救生命,以及所有发现都是不可思议的讲话时间,而人却不健康。
+- [ ] `ueber.haltung_p`
+  - **DE:** Für die zweite Situation braucht es keinen neuen Glauben, sondern mehr Systematik.
+  - **ZH:** 第二個情況不需要新的信仰,而是需要更多的系統性。
+- [ ] `ueber.werdegang_h`
+  - **DE:** Werdegang
+  - **ZH:** 转身
+- [ ] `ueber.werdegang_p`
+  - **DE:** Von Aachen über Washington nach Baden-Baden.
+  - **ZH:** 从阿根廷到华盛顿 Baden-Baden.
+- [ ] `ueber.stationen[0][0]`
+  - **DE:** Studium und Promotion
+  - **ZH:** 研究与促销
+- [ ] `ueber.stationen[0][1]`
+  - **DE:** Medizinstudium an der RWTH Aachen und der LMU München, Promotion am Klinikum Großhadern in der Gynäkologie und Geburtshilfe.
+  - **ZH:** 医学研究在 RWTH Aachen 而他 LMU München促销 Am Klinikum Großhadern 妇科和生育护理。
+- [ ] `ueber.stationen[1][0]`
+  - **DE:** Naturheilkunde
+  - **ZH:** 自然療法
+- [ ] `ueber.stationen[1][1]`
+  - **DE:** Im Münchener Modell von TU und LMU früh zur Naturheilkunde gekommen, später selbst Dozentin für Naturheilverfahren.
+  - **ZH:** 在慕尼黑的模型,TU和LMU早就进入了自然治疗,后来也成为自然治疗程序的教授。
+- [ ] `ueber.stationen[2][0]`
+  - **DE:** NIH, Washington
+  - **ZH:** NIH华盛顿
+- [ ] `ueber.stationen[2][1]`
+  - **DE:** Mitarbeit in einer Expertenkommission zur Fiebertherapie des Krebses.
+  - **ZH:** 与癌症热治疗专家委员会合作。
+- [ ] `ueber.stationen[3][0]`
+  - **DE:** Memorial Sloan-Kettering, New York
+  - **ZH:** Memorial Sloan-Kettering, 纽约
+- [ ] `ueber.stationen[3][1]`
+  - **DE:** Station an einem großen onkologischen Zentrum der USA.
+  - **ZH:** 美国一家大型肿瘤中心。
+- [ ] `ueber.stationen[4][0]`
+  - **DE:** Indien und China
+  - **ZH:** 印度和中国
+- [ ] `ueber.stationen[4][1]`
+  - **DE:** Studienaufenthalte zu traditionellen Medizinsystemen.
+  - **ZH:** 研究传统医学系统。
+- [ ] `ueber.stationen[5][0]`
+  - **DE:** Klinik und Notarztdienst
+  - **ZH:** 诊所和护理服务
+- [ ] `ueber.stationen[5][1]`
+  - **DE:** Chirurgie und Orthopädie, Notarztdienst und Klinik für Naturheilverfahren, zuletzt als Oberärztin an der Max Grundig Klinik Bühlerhöhe.
+  - **ZH:** 外科和骨科医学,紧急诊所和自然治疗手术的诊所,最后作为高级医生 Max Grundig Klinik Bühlerhöhe.
+- [ ] `ueber.stationen[6][0]`
+  - **DE:** Privatpraxis in Baden-Baden
+  - **ZH:** 个人实践 Baden-Baden
+- [ ] `ueber.stationen[6][1]`
+  - **DE:** Schulmedizin, funktionelle Ursachensuche und Naturheilverfahren unter einem Dach.
+  - **ZH:** 学校医学,功能性原因搜索和自然治疗程序在一个屋顶下。
+- [ ] `ueber.quali_h`
+  - **DE:** Qualifikationen
+  - **ZH:** 资格
+- [ ] `ueber.quali[0][0]`
+  - **DE:** Fachärztin für Allgemeinmedizin
+  - **ZH:** 一般医学专家
+- [ ] `ueber.quali[1][0]`
+  - **DE:** Zusatzbezeichnungen
+  - **ZH:** 附加名称
+- [ ] `ueber.quali[1][1]`
+  - **DE:** Naturheilverfahren, Homöopathie, Akupunktur, Sportmedizin, Chirotherapie
+  - **ZH:** 自然療法,家庭療法,疹,體育醫學,外科療法
+- [ ] `ueber.quali[2][0]`
+  - **DE:** Osteopathie
+  - **ZH:** 奥斯特病
+- [ ] `ueber.quali[2][1]`
+  - **DE:** Diplom der DAAO, auch Kinderosteopathie
+  - **ZH:** 文凭的 DAAO儿童骨质病也
+- [ ] `ueber.quali[3][0]`
+  - **DE:** Akupunktur
+  - **ZH:** 针灸
+- [ ] `ueber.quali[3][1]`
+  - **DE:** B-Diplom der DÄGfA
+  - **ZH:** B 文凭 DÄGfA
+- [ ] `ueber.knows[0]`
+  - **DE:** Funktionelle Medizin
+  - **ZH:** 功能医学
+- [ ] `ueber.knows[1]`
+  - **DE:** Longevity
+  - **ZH:** 长寿医学
+- [ ] `ueber.knows[2]`
+  - **DE:** Naturheilverfahren
+  - **ZH:** 自然治疗方法
+- [ ] `ueber.knows[3]`
+  - **DE:** Osteopathie
+  - **ZH:** 奥斯特病
+- [ ] `ueber.knows[4]`
+  - **DE:** Akupunktur
+  - **ZH:** 针灸
+- [ ] `ueber.knows[5]`
+  - **DE:** Flugmedizin
+  - **ZH:** 航空医学
+
+## kontakt.html
+
+- [ ] `kontakt.notfall_h`
+  - **DE:** Im Notfall
+  - **ZH:** 紧急情况下
+- [ ] `kontakt.notfall_p`
+  - **DE:** Rufen Sie bei lebensbedrohlichen Beschwerden sofort 112. Außerhalb der Sprechzeiten erreichen Sie den ärztlichen Bereitschaftsdienst unter 116117.
+  - **ZH:** 出现危及生命的症状时，请立即拨打 112。门诊时间以外，可拨打 116117 联系值班医疗服务。
+
+## flugmedizin.html
+
+- [ ] `flug.title`
+  - **DE:** Fliegerarzt Baden-Baden | Flugmedizin Dr. Muhle
+  - **ZH:** 航空医学｜Baden-Baden｜Dr. Muhle
+- [ ] `flug.desc`
+  - **DE:** Flugmedizin in Baden-Baden: fliegerärztliche Untersuchung, Medical verlängern oder erneuern, Ablauf, mitzubringende Unterlagen und Formulare zum Herunterladen.
+  - **ZH:** 飞机医学 Baden-Baden: 飞行医学检查,医疗延长或更新,结束,附带文件和表格下载。
+- [ ] `flug.h1`
+  - **DE:** Flugmedizin in Baden-Baden
+  - **ZH:** 飞机医学 Baden-Baden
+- [ ] `flug.lede`
+  - **DE:** Fliegerärztliche Untersuchungen und Beratung für die Tauglichkeitsklassen:
+  - **ZH:** 航空医学检查和可用性类的咨询:
+- [ ] `flug.klassen_aria`
+  - **DE:** Tauglichkeitsklassen
+  - **ZH:** 可用性类
+- [ ] `flug.klassen[0]`
+  - **DE:** Klasse 1
+  - **ZH:** 班级1
+- [ ] `flug.klassen[1]`
+  - **DE:** Klasse 2
+  - **ZH:** 班级2
+- [ ] `flug.klassen[2]`
+  - **DE:** LAPL
+  - **ZH:** LAPL
+- [ ] `flug.klassen[3]`
+  - **DE:** Kabinenpersonal
+  - **ZH:** 室内工作人员
+- [ ] `flug.trust_h`
+  - **DE:** Anerkennung beim Luftfahrt-Bundesamt
+  - **ZH:** 承认在 Luftfahrt-Bundesamt
+- [ ] `flug.trust_p`
+  - **DE:** Flugmedizinische Sachverständige (AME),
+  - **ZH:** 航空医学专家(AME)
+- [ ] `flug.unt_h`
+  - **DE:** Untersuchungen
+  - **ZH:** 研究
+- [ ] `flug.unt_p`
+  - **DE:** Art und Umfang richten sich nach Klasse und Anlass.
+  - **ZH:** 类型和范围取决于类型和情况。
+- [ ] `flug.unters[0][0]`
+  - **DE:** Erstuntersuchung
+  - **ZH:** 初步调查
+- [ ] `flug.unters[0][1]`
+  - **DE:** Erste Tauglichkeitsuntersuchung für eine Klasse, auch beim Wechsel in eine höhere Klasse, etwa von LAPL auf Klasse 2.
+  - **ZH:** 第一等级的可行性考试,即使在更高等级的转变时,例如 LAPL 到二级。
+- [ ] `flug.unters[1][0]`
+  - **DE:** Verlängerung
+  - **ZH:** 延长
+- [ ] `flug.unters[1][1]`
+  - **DE:** Untersuchung, solange das Tauglichkeitszeugnis der gleichen Klasse noch gültig ist.
+  - **ZH:** 检查,只要同一类的有效证书仍然有效。
+- [ ] `flug.unters[2][0]`
+  - **DE:** Erneuerung
+  - **ZH:** 更新
+- [ ] `flug.unters[2][1]`
+  - **DE:** Untersuchung, wenn die Gültigkeit des Tauglichkeitszeugnisses bereits abgelaufen ist.
+  - **ZH:** 审查,如果有效证已终止。
+- [ ] `flug.unters[3][0]`
+  - **DE:** Beratung bei Veränderungen
+  - **ZH:** 关于变革的咨询
+- [ ] `flug.unters[3][1]`
+  - **DE:** Neue Befunde, Medikamente oder Operationen werden flugmedizinisch eingeordnet.
+  - **ZH:** 新的发现,药物或手术将由飞行医学命令。
+- [ ] `flug.ablauf_h`
+  - **DE:** Ablauf eines Termins
+  - **ZH:** 期限结束
+- [ ] `flug.ablauf_p`
+  - **DE:** In drei Etappen vom Antrag zum Befund.
+  - **ZH:** 请求的三个步骤。
+- [ ] `flug.steps[0][0]`
+  - **DE:** Termin und Antrag
+  - **ZH:** 日期及申请
+- [ ] `flug.steps[0][1]`
+  - **DE:** Termin vereinbaren und den Antrag auf ein Tauglichkeitszeugnis vorab ausfüllen.
+  - **ZH:** 提前提交申请,并提前提交合格证。
+- [ ] `flug.steps[1][0]`
+  - **DE:** Untersuchung
+  - **ZH:** 研究
+- [ ] `flug.steps[1][1]`
+  - **DE:** Gespräch, körperliche Untersuchung und Sehtest; der Umfang richtet sich nach Klasse und Anlass.
+  - **ZH:** 对话,身体检查和视觉测试;范围根据类和场合。
+- [ ] `flug.steps[2][0]`
+  - **DE:** Befund und nächste Schritte
+  - **ZH:** 发现和下一步
+- [ ] `flug.steps[2][1]`
+  - **DE:** Das Ergebnis wird besprochen. Ob weitere fachärztliche Unterlagen nötig sind, wird gemeinsam geklärt.
+  - **ZH:** 结果是否需要进一步的专业文件,将共同澄清。
+- [ ] `flug.mitbringen_h`
+  - **DE:** Mitzubringen
+  - **ZH:** 混合
+- [ ] `flug.unterlagen[0]`
+  - **DE:** Gültiger Personalausweis oder Reisepass
+  - **ZH:** 有效身份证或护照
+- [ ] `flug.unterlagen[1]`
+  - **DE:** Das zuletzt ausgestellte Tauglichkeitszeugnis (Medical) und die Lizenz, falls vorhanden
+  - **ZH:** 最后发出的合格证书(医学证书)和许可证,如果有
+- [ ] `flug.unterlagen[2]`
+  - **DE:** Aktuelle Medikamentenliste sowie relevante Befunde und Arztberichte
+  - **ZH:** 目前的药物列表以及相关发现和医生的报告
+- [ ] `flug.unterlagen[3]`
+  - **DE:** Brille oder Kontaktlinsen und, wenn vorhanden, die aktuelle Brillenverordnung
+  - **ZH:** 眼镜或接触镜,如果有,现行眼镜规则
+- [ ] `flug.unterlagen[4]`
+  - **DE:** Den vorab ausgefüllten Antrag (Download unten)
+  - **ZH:** 提前填写的请求(下载)
+- [ ] `flug.formulare_h`
+  - **DE:** Formulare zum Herunterladen
+  - **ZH:** 下载的表格
+- [ ] `flug.downloads[0][0]`
+  - **DE:** Antrag
+  - **ZH:** 请求
+- [ ] `flug.downloads[0][1]`
+  - **DE:** Antrag auf ein Tauglichkeitszeugnis
+  - **ZH:** 申请合格证书
+- [ ] `flug.downloads[0][2]`
+  - **DE:** 1 Seite
+  - **ZH:** 1 页
+- [ ] `flug.downloads[1][0]`
+  - **DE:** Fragebogen
+  - **ZH:** 问卷
+- [ ] `flug.downloads[1][1]`
+  - **DE:** „Mental Health“-Fragebogen
+  - **ZH:** 《心理健康》问卷
+- [ ] `flug.downloads[1][2]`
+  - **DE:** 2 Seiten
+  - **ZH:** 2 页
+- [ ] `flug.downloads[2][0]`
+  - **DE:** Anleitung
+  - **ZH:** 指南
+- [ ] `flug.downloads[2][1]`
+  - **DE:** Augenärztlicher Untersuchungsbericht
+  - **ZH:** 眼科研究报告
+- [ ] `flug.downloads[2][2]`
+  - **DE:** 1 Seite
+  - **ZH:** 1 页
+- [ ] `flug.stand`
+  - **DE:** Stand: {datum}
+  - **ZH:** 更新日期：{datum}
+- [ ] `flug.oeffnen`
+  - **DE:** Öffnen
+  - **ZH:** 打开
+- [ ] `flug.pdf_neu`
+  - **DE:** (PDF, neues Fenster)
+  - **ZH:** （PDF，在新窗口打开）
+- [ ] `flug.faqs[0][0]`
+  - **DE:** Gibt es einen Fliegerarzt in Baden-Baden?
+  - **ZH:** 有没有飞机医生? Baden-Baden?
+- [ ] `flug.faqs[0][1]`
+  - **DE:** Die Privatpraxis Dr. Muhle am Ludwig-Wilhelm-Platz 7 bietet eine flugmedizinische Sprechstunde an. Welche Tauglichkeitsklassen untersucht werden, steht oben auf dieser Seite.
+  - **ZH:** 个人实践 Dr. Muhle 阿姆 Ludwig-Wilhelm-Platz 7 您提供飞行医学讲话课程 哪些可用性类别正在研究,该页面上方。
+- [ ] `flug.faqs[1][0]`
+  - **DE:** Wie verlängere ich mein Medical Klasse 2?
+  - **ZH:** 我如何延长我的医学2级?
+- [ ] `flug.faqs[1][1]`
+  - **DE:** Vereinbaren Sie rechtzeitig vor Ablauf einen Termin. Bringen Sie das aktuelle Medical, die Lizenz, eine Medikamentenliste und gegebenenfalls Ihre Sehhilfe mit. Die Verlängerungsuntersuchung erfolgt, solange das Zeugnis der gleichen Klasse noch gültig ist.
+  - **ZH:** 请提前提前约会,请提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前提前
+- [ ] `flug.faqs[2][0]`
+  - **DE:** Was ist der Unterschied zwischen Verlängerung und Erneuerung?
+  - **ZH:** 延长与更新有什么区别?
+- [ ] `flug.faqs[2][1]`
+  - **DE:** Eine Verlängerung erfolgt bei einem noch gültigen Tauglichkeitszeugnis der gleichen Klasse, eine Erneuerung nach Ablauf der Gültigkeit.
+  - **ZH:** 延长是由同一类的有效证书,延长是有效期结束后。
+- [ ] `flug.faqs[3][0]`
+  - **DE:** Was gilt beim Wechsel in eine höhere Klasse?
+  - **ZH:** 那么,如何转向更高级别呢?
+- [ ] `flug.faqs[3][1]`
+  - **DE:** Wird erstmals ein Tauglichkeitszeugnis einer höheren Klasse beantragt, etwa von LAPL auf Klasse 2, gilt das als Erstuntersuchung für diese Klasse.
+  - **ZH:** 首先,要申请高级别的合格证书,例如: LAPL 在二级,这将被视为该类的初步考试。
+- [ ] `flug.faqs[4][0]`
+  - **DE:** Welche Formulare sollte ich vorab ausfüllen?
+  - **ZH:** 我应该提前填写哪些表格?
+- [ ] `flug.faqs[4][1]`
+  - **DE:** Den Antrag auf ein Tauglichkeitszeugnis und, falls angefordert, den „Mental Health“-Fragebogen. Beide stehen oben als PDF bereit.
+  - **ZH:** 请求合格证书,如有要求,请求“心理健康”问卷,两者均为PDF。
+- [ ] `flug.faqs[5][0]`
+  - **DE:** Darf ich mit neuen Medikamenten oder nach einer Operation fliegen?
+  - **ZH:** 我可以用新药或手术后飞吗?
+- [ ] `flug.faqs[5][1]`
+  - **DE:** Das lässt sich nur individuell beurteilen. Bringen Sie Befunde und Medikamentenliste mit; die Einordnung erfolgt in der Sprechstunde.
+  - **ZH:** 您可以单独评估,并将发现和药物列表提交;在讲话时进行安排。
+- [ ] `flug.abb_h2`
+  - **DE:** Termin für die flugmedizinische Sprechstunde.
+  - **ZH:** 飞机医学讲话时间。
+- [ ] `flug.abb_text`
+  - **DE:** Vereinbaren Sie den Termin rechtzeitig vor Ablauf Ihres Medicals. Bei Fragen zum passenden Termin hilft die Praxis telefonisch weiter.
+  - **ZH:** 在您的医疗工作结束前,请及时安排约会,如果您有关于合适的约会的问题,实践将通过电话帮助您继续。
+- [ ] `flug.ame_platzhalter`
+  - **DE:** Anerkennungsnummer und Umfang
+  - **ZH:** 认可编号与范围
+- [ ] `flug.datum_platzhalter`
+  - **DE:** MM/JJJJ
+  - **ZH:** 月／年
+
+## Alternativtexte der Bilder
+
+- [ ] `ALT.gespraech`
+  - **DE:** Ärztliches Gespräch in der Praxis
+  - **ZH:** 实践中的医学对话
+- [ ] `ALT.praxis-raum`
+  - **DE:** Behandlungsraum der Praxis
+  - **ZH:** 实践的治疗空间
+- [ ] `ALT.empfang`
+  - **DE:** Empfang der Praxis
+  - **ZH:** 接受实践
+- [ ] `ALT.detail`
+  - **DE:** Detail der Praxisräume
+  - **ZH:** 实习室的细节
+- [ ] `ALT.labor`
+  - **DE:** Blutprobe im Labor
+  - **ZH:** 实验室血液测试
+- [ ] `ALT.labor2`
+  - **DE:** Laborarbeitsplatz
+  - **ZH:** 实验室工作场所
+- [ ] `ALT.mikrobiom`
+  - **DE:** Frische Lebensmittel auf einem Tisch
+  - **ZH:** 一张桌子上的新鲜食物
+- [ ] `ALT.ernaehrung`
+  - **DE:** Ausgewogene Mahlzeit
+  - **ZH:** 平衡的食物
+- [ ] `ALT.mayr`
+  - **DE:** Frisches Gemüse
+  - **ZH:** 新鲜蔬菜
+- [ ] `ALT.kraeuter`
+  - **DE:** Getrocknete Heilkräuter
+  - **ZH:** 干燥的治疗草
+- [ ] `ALT.wasser`
+  - **DE:** Ruhige Wasseroberfläche
+  - **ZH:** 平静的水面
+- [ ] `ALT.haende`
+  - **DE:** Hände bei einer manuellen Untersuchung
+  - **ZH:** 手工检查的手
+- [ ] `ALT.akupunktur`
+  - **DE:** Akupunkturnadeln in sterilen Verpackungen
+  - **ZH:** 无菌包装中的
+- [ ] `ALT.schmerz`
+  - **DE:** Ruhige Behandlungssituation
+  - **ZH:** 安静的治疗情况
+- [ ] `ALT.onko`
+  - **DE:** Mistelzweig
+  - **ZH:** 混合区
+- [ ] `ALT.hormone`
+  - **DE:** Laborröhrchen für die Hormondiagnostik
+  - **ZH:** 激素诊断的实验室
+- [ ] `ALT.bewegung`
+  - **DE:** Spaziergang in der Natur
+  - **ZH:** 散步在自然界
+- [ ] `ALT.schlaf`
+  - **DE:** Ruhiger Rückzugsort mit Leinen
+  - **ZH:** 安静的回归地点
+- [ ] `ALT.wald`
+  - **DE:** Lichtdurchfluteter Schwarzwald
+  - **ZH:** 黑森林光流
+- [ ] `ALT.wald2`
+  - **DE:** Nebel über den Schwarzwaldhügeln
+  - **ZH:** 黑森山上的云彩
+- [ ] `ALT.allee`
+  - **DE:** Lichtentaler Allee im Herbst
+  - **ZH:** Lichtentaler Allee 秋天
+- [ ] `ALT.portrait`
+  - **DE:** Dr. Hildegard Muhle
+  - **ZH:** Dr. Hildegard Muhle
+- [ ] `ALT.portrait2`
+  - **DE:** Dr. Hildegard Muhle im Gespräch
+  - **ZH:** Dr. Hildegard Muhle 在谈话中
+- [ ] `ALT.team1`
+  - **DE:** Mitarbeiterin der Praxis
+  - **ZH:** 实践员工
+- [ ] `ALT.team2`
+  - **DE:** Mitarbeiterin der Praxis
+  - **ZH:** 实践员工
+- [ ] `ALT.team3`
+  - **DE:** Mitarbeiterin der Praxis
+  - **ZH:** 实践员工
+- [ ] `ALT.flug`
+  - **DE:** Flugzeug über den Wolken
+  - **ZH:** 飞机超越云
+- [ ] `ALT.cockpit`
+  - **DE:** Blick aus dem Cockpit
+  - **ZH:** 从酒吧看
+- [ ] `ALT.fliegerarzt`
+  - **DE:** Flugmedizinische Untersuchung
+  - **ZH:** 飞行医疗检查
+- [ ] `ALT.stadt`
+  - **DE:** Baden-Baden aus der Luft
+  - **ZH:** Baden-Baden 从空气
+- [ ] `ALT.stadt2`
+  - **DE:** Blick über die Dächer von Baden-Baden
+  - **ZH:** 看上天花板 Baden-Baden
+- [ ] `ALT.stadt3`
+  - **DE:** Baden-Baden zwischen den Schwarzwaldhügeln
+  - **ZH:** Baden-Baden 黑森林之間
+- [ ] `ALT.stadt4`
+  - **DE:** Baden-Baden mit Stiftskirche
+  - **ZH:** Baden-Baden 与基督教
+
+## leistungen.html, funktionelle-medizin.html
+
+- [ ] `SPEKTRUM[0][0]`
+  - **DE:** Diagnostik & Einordnung
+  - **ZH:** 诊断与安排
+- [ ] `SPEKTRUM[0][1][0][0]`
+  - **DE:** Funktionelle Anamnese
+  - **ZH:** 功能史
+- [ ] `SPEKTRUM[0][1][0][1]`
+  - **DE:** Am Anfang steht eine ausführliche Vorgeschichte: Verlauf der Beschwerden über die Zeit, Auslöser, Lebensphasen, Vorerkrankungen, Operationen, Medikamente, Nahrungsergänzungsmittel, Ernährung, Schlaf, Bewegung und Belastungen. Vorhandene Befunde werden gesichtet und eingeordnet. Diese Anamnese ist der wichtigste diagnostische Baustein und ersetzt keine körperliche Untersuchung oder apparative Diagnostik.
+  - **ZH:** 首先,有一个详细的预告片:时间,发作,生命阶段,预病,手术,药物,补充剂,饮食,睡眠,运动和负担的麻烦的进程。
+- [ ] `SPEKTRUM[0][1][1][0]`
+  - **DE:** Gezielte Labordiagnostik
+  - **ZH:** 目标实验室诊断
+- [ ] `SPEKTRUM[0][1][1][1]`
+  - **DE:** Laboruntersuchungen werden begründet ausgewählt und auf die Fragestellung bezogen. Ein einzelner Wert erlaubt selten eine Entscheidung: Messzeitpunkt, natürliche Schwankungen, Medikamente und klinische Beschwerden beeinflussen seine Bedeutung. Pauschale Testpakete erzeugen häufig Befunde ohne Behandlungskonsequenz. Nicht validierte Testverfahren werden nicht als Diagnosegrundlage verwendet.
+  - **ZH:** 实验室检查是合理选择和提问。 一个单一的值很少允许一个决定:测量时间,自然波动,药物和临床疾病影响其意义. 单一的测试包经常产生没有治疗后果的发现. 未验证的测试程序不会被用作诊断基础。
+- [ ] `SPEKTRUM[0][1][2][0]`
+  - **DE:** Ernährungs- und Nährstoffstatus
+  - **ZH:** 营养和营养状态
+- [ ] `SPEKTRUM[0][1][2][1]`
+  - **DE:** Erfasst werden Essgewohnheiten, Verträglichkeiten, Gewichtsverlauf und mögliche Hinweise auf eine unzureichende Versorgung. Ein nachgewiesener Mangel kann gezielt behandelt werden. Daraus folgt kein allgemeiner Nutzen hoher Dosierungen, und auch frei verkäufliche Präparate können Nebenwirkungen und Wechselwirkungen verursachen.
+  - **ZH:** 食用习惯,耐用性,体重流程和可能的指示不足的供应。 一个已证明的缺陷可以被针对性处理. 因此,没有普遍的好处高剂量,甚至自由销售的制品可能会导致副作用和相互作用。
+- [ ] `SPEKTRUM[0][1][3][0]`
+  - **DE:** Umweltmedizinische Einordnung
+  - **ZH:** 环境医疗安排
+- [ ] `SPEKTRUM[0][1][3][1]`
+  - **DE:** Umweltmedizin untersucht, ob Beschwerden mit Einflüssen aus Wohnumfeld, Arbeitsplatz oder anderen Expositionen zusammenhängen könnten. Die Beratung umfasst eine genaue Krankheits- und Expositionsgeschichte, vorhandene Befunde und eine allgemeine medizinische Ursachenprüfung. Ursache und Wirkung lassen sich nicht immer eindeutig zuordnen. Nicht validierte Tests und pauschale Entgiftungsmaßnahmen sind kein Ersatz für nachvollziehbare Diagnostik.
+  - **ZH:** 环境医学研究是否可能与居住地、工作场所或其他曝光的影响有关。咨询包括一个准确的疾病和曝光史,现有发现和一般的医疗原因检查. 原因和影响并不总是可以明确地分类。
+- [ ] `SPEKTRUM[1][0]`
+  - **DE:** Ernährung, Verdauung & Regulation
+  - **ZH:** 营养、消化和监管
+- [ ] `SPEKTRUM[1][1][0][0]`
+  - **DE:** Ernährungstherapie
+  - **ZH:** 营养疗法
+- [ ] `SPEKTRUM[1][1][0][1]`
+  - **DE:** Ernährungstherapie ist eine medizinisch begründete, individuell angepasste Beratung bei Erkrankungen, die durch Ernährung beeinflusst werden oder besondere Kostformen erfordern. Zu Beginn werden Diagnose, Essgewohnheiten, Beschwerden, Medikamente und vorhandene Befunde erfasst. Ernährung kann eine ärztliche Behandlung sinnvoll ergänzen, aber nicht jede Erkrankung heilen. Einseitige Diäten, nicht begründete Verbote und pauschale Unverträglichkeitstests sind zu vermeiden.
+  - **ZH:** 营养治疗是一种医学上合理的,个性化咨询,在受饮食影响或需要特殊饮食形式的疾病。 首先,诊断,饮食习惯,麻烦,药物和现有发现被记录。 营养可以有意义地补充医学治疗,但不会治愈任何疾病。
+- [ ] `SPEKTRUM[1][1][1][0]`
+  - **DE:** F.X. Mayr-Medizin und Fastenbegleitung
+  - **ZH:** F.X. Mayr 医学与节日护理
+- [ ] `SPEKTRUM[1][1][1][1]`
+  - **DE:** Konzepte nach F.X. Mayr befassen sich unter anderem mit Essverhalten, Verdauung und zeitweise angepasster Ernährung. Vor einer möglichen Ernährungsumstellung werden Beschwerden, Vorerkrankungen und Medikamente geprüft. Strenges Fasten kann Kreislauf, Nährstoffversorgung, Elektrolyte und Arzneimittelwirkungen beeinflussen. Für eine pauschale Entfernung angeblicher Giftstoffe gibt es keine überzeugende wissenschaftliche Grundlage.
+  - **ZH:** 根据F.X. Mayr的概念包括饮食行为、消化和定期调整的饮食,在可能的饮食转变之前,麻烦、预病和药物被检查,严格的粘度可能会影响循环、营养供应、电解质和药物效应。
+- [ ] `SPEKTRUM[1][1][2][0]`
+  - **DE:** Darmgesundheit und Mikrobiom
+  - **ZH:** 肠道健康与微生物
+- [ ] `SPEKTRUM[1][1][2][1]`
+  - **DE:** Der Begriff „Darmsanierung“ ist medizinisch nicht einheitlich definiert. Anhaltende Verdauungsbeschwerden benötigen zunächst eine ärztliche Ursachenklärung. Für allgemeine Reinigungs- oder Entgiftungsversprechen fehlt eine belastbare Evidenz. Kommerzielle Mikrobiom-Tests liefern häufig Werte ohne klare Behandlungskonsequenz; ob eine Untersuchung sinnvoll ist, hängt von der konkreten Fragestellung ab.
+  - **ZH:** “肠道修复”这个术语在医学上是不统一的定义. 持续的消化障碍首先需要医学原因说明. 对于一般清洁或解毒承诺,缺乏负担得起的证据. 商业微生物检测往往提供没有明确的治疗后果的值; 是否有意义的检查取决于具体问题。
+- [ ] `SPEKTRUM[1][1][3][0]`
+  - **DE:** Colon-Hydro-Therapie
+  - **ZH:** 科隆水素治疗
+- [ ] `SPEKTRUM[1][1][3][1]`
+  - **DE:** Die Colon-Hydro-Therapie ist eine Darmspülung, bei der Flüssigkeit über den Enddarm eingebracht und wieder abgeleitet wird. Darmspülungen können Krämpfe, Kreislaufprobleme, Infektionen, Elektrolytverschiebungen und selten Verletzungen verursachen. Bei Darmerkrankungen, früheren Operationen sowie Herz- oder Nierenerkrankungen kann das Risiko erhöht sein.
+  - **ZH:** Colon Hydro Therapy 是一种肠道洗,液体通过末肠输入并重新导出。 肠道洗可以导致冲击,循环问题,感染,电解质转移和罕见的损伤. 在肠道疾病,以前的手术以及心脏或肾脏疾病中,风险可能会增加。
+- [ ] `SPEKTRUM[1][1][4][0]`
+  - **DE:** Orthomolekulare Medizin
+  - **ZH:** 甲状腺医学
+- [ ] `SPEKTRUM[1][1][4][1]`
+  - **DE:** Die orthomolekulare Medizin beschäftigt sich mit Vitaminen, Mineralstoffen und anderen körpereigenen oder ernährungsbezogenen Substanzen. Eine seriöse Beratung beginnt mit Ernährungsanamnese, Beschwerden, Medikamenten und bei begründetem Verdacht geeigneter Diagnostik. Für breit angelegte Hochdosisprogramme zur Vorbeugung oder Behandlung verschiedenster Krankheiten ist die Evidenz begrenzt. Eine Einnahme nach dem Prinzip „viel hilft viel“ ist nicht medizinisch begründet.
+  - **ZH:** 正分子医学涉及维生素,矿物质和其他身体或营养相关的物质. 严肃的咨询开始于营养史,麻烦,药物和合理怀疑适当的诊断。 对于广泛的高剂量预防或治疗各种疾病的计划,证据是有限的。 根据“很多帮助很多”的原则,服用不是医疗理由。
+- [ ] `SPEKTRUM[1][1][5][0]`
+  - **DE:** Hochdosierte Vitamintherapie
+  - **ZH:** 高剂量维生素治疗
+- [ ] `SPEKTRUM[1][1][5][1]`
+  - **DE:** Eine hochdosierte Vitamintherapie führt einzelne Vitamine in Mengen zu, die über der üblichen Ernährung liegen können. Vor einer möglichen Anwendung sind Indikation, Ernährung, Laborwerte, Organfunktion, Medikamente und weitere Präparate zu prüfen. Je nach Vitamin sind Überdosierung, Nieren- oder Leberschäden, Blutungsrisiken und Wechselwirkungen möglich. Während einer Krebsbehandlung dürfen hochdosierte Präparate nur nach Abstimmung mit dem onkologischen Team eingesetzt werden.
+  - **ZH:** 高剂量的维生素治疗会增加单个维生素的数量,可能超过正常的饮食。 在可能的应用之前,应检查指示、营养、实验室值、器官功能、药物和其他制剂. 根据维生素,过量剂量、肾脏或肝损伤、出血风险和相互作用是可能的。 在癌症治疗期间,高剂量的制剂只能在与肿瘤团队协商后使用。
+- [ ] `SPEKTRUM[2][0]`
+  - **DE:** Manuelle & regulative Verfahren
+  - **ZH:** 手动和监管程序
+- [ ] `SPEKTRUM[2][1][0][0]`
+  - **DE:** Osteopathie
+  - **ZH:** 奥斯特病
+- [ ] `SPEKTRUM[2][1][0][1]`
+  - **DE:** Osteopathie umfasst manuelle Untersuchungs- und Behandlungstechniken, bei denen Beweglichkeit, Gewebe und funktionelle Zusammenhänge beurteilt werden. Ein Termin beginnt mit Anamnese und körperlicher Untersuchung; anschließend können passende Mobilisations- oder Weichteiltechniken erwogen werden. Mögliche Einsatzbereiche liegen vor allem bei ausgewählten Beschwerden des Bewegungsapparats. Akute Verletzungen, neurologische Ausfälle oder andere Warnzeichen müssen zuerst medizinisch abgeklärt werden.
+  - **ZH:** 骨科治疗包括手动检查和治疗技术,评估移动性,组织和功能联系。 一个日期开始于历史和身体检查; 随后可以采取适当的动员或轻微的技术。 可能的应用领域主要是在运动器的选择不适的情况下。 急性伤害,神经故障或其他警告迹象必须首先由医学解释。
+- [ ] `SPEKTRUM[2][1][1][0]`
+  - **DE:** Chirotherapie
+  - **ZH:** 外科治疗
+- [ ] `SPEKTRUM[2][1][1][1]`
+  - **DE:** Chirotherapie bezeichnet ärztliche manuelle Techniken zur Untersuchung und Behandlung bestimmter Funktionsstörungen des Bewegungsapparats. Nach Gespräch und Untersuchung können kontrollierte Mobilisationen oder, sofern medizinisch vertretbar, gezielte Impulse eingesetzt werden. Vor allem Manipulationen an der Wirbelsäule können selten ernste Komplikationen verursachen. Frakturen, schwere Osteoporose, Gefäßerkrankungen oder neue neurologische Symptome erfordern besondere Vorsicht beziehungsweise eine andere Abklärung.
+  - **ZH:** 外科治疗是指医生的手动技术,以检查和治疗运动器官的某些功能障碍。在谈话和检查后,可以使用控制的动员或,如果医学上可见,针对性冲动. 特别是脊椎操纵很少会导致严重的并发症. 裂缝,严重的骨质疏松症,血管疾病或新的神经症状需要特别的谨慎或不同的解释。
+- [ ] `SPEKTRUM[2][1][2][0]`
+  - **DE:** Akupunktur und TCM
+  - **ZH:** 针灸和TCM
+- [ ] `SPEKTRUM[2][1][2][1]`
+  - **DE:** Bei der Akupunktur werden feine, sterile Nadeln an ausgewählten Körperstellen gesetzt. Akupunktur kann nach individueller ärztlicher Beurteilung beispielsweise bei bestimmten Schmerzsyndromen ergänzend erwogen werden. Die wissenschaftliche Evidenz ist je nach Beschwerdebild unterschiedlich und traditionelle TCM-Modelle sind nicht mit anatomisch bewiesenen Strukturen gleichzusetzen.
+  - **ZH:** 在疹中,精细、无菌的针被放置在身体的选择区域上,根据个人医生的判断,可以补充疹,例如,在某些疼痛症状中,科学证据因不良图像而有所不同,传统的TCM模型不能与解剖学证明的结构相匹配。
+- [ ] `SPEKTRUM[2][1][3][0]`
+  - **DE:** Neuraltherapie nach Dr. Huneke
+  - **ZH:** 神经疗法 由Huneke博士
+- [ ] `SPEKTRUM[2][1][3][1]`
+  - **DE:** Bei der Neuraltherapie werden örtliche Betäubungsmittel an ausgewählte Haut-, Muskel- oder Nervenbereiche injiziert. Vor jeder möglichen Anwendung sind Diagnose, Medikamente, Allergien, Blutungsrisiken und die genaue Injektionsstelle zu prüfen. Als invasives Verfahren kann es unter anderem Blutungen, Infektionen, allergische Reaktionen, Nerven- oder Gefäßverletzungen und selten eine systemische Reaktion auf das Lokalanästhetikum verursachen.
+  - **ZH:** 在神经疗法中,当地药物注射到皮肤、肌肉或神经区域的选择。在任何可能的应用之前,必须检查诊断、药物、过敏、出血风险和准确注射地点.作为侵入性程序,它可以导致出血、感染、过敏反应、神经或血管损伤以及对本地麻醉剂的系统反应很少。
+- [ ] `SPEKTRUM[2][1][4][0]`
+  - **DE:** Eigenbluttherapie
+  - **ZH:** 自己血液治疗
+- [ ] `SPEKTRUM[2][1][4][1]`
+  - **DE:** Bei Formen der Eigenbluttherapie wird Blut entnommen und anschließend unverändert oder aufbereitet wieder verabreicht. Welche Variante gemeint ist, muss vorab eindeutig geklärt werden. Für viele beworbene Einsatzgebiete ist ein verlässlicher Nutzen wissenschaftlich nicht belegt. Mögliche Risiken sind Schmerzen, Blutergüsse, Infektionen, Verunreinigungen und Reaktionen auf zusätzlich verwendete Stoffe.
+  - **ZH:** 在自我血液疗法的形式中,血液被取出,然后不变或改进,然后重新给予。 哪种类型是指定的,必须提前明确地解释. 对于许多被推荐的应用领域,科学上没有可靠的好处。 可能的风险包括疼痛,血管,感染,污染和对额外使用的物质的反应。
+- [ ] `SPEKTRUM[2][1][5][0]`
+  - **DE:** Ozon- und Sauerstofftherapie
+  - **ZH:** 臭氧和氧气治疗
+- [ ] `SPEKTRUM[2][1][5][1]`
+  - **DE:** Unter Ozon- und Sauerstofftherapie werden unterschiedliche Anwendungen mit Sauerstoff oder einem Ozon-Sauerstoff-Gemisch zusammengefasst. Für pauschale Aussagen zur Behandlung chronischer Erkrankungen oder zur Leistungssteigerung fehlt eine belastbare wissenschaftliche Grundlage. Ozon darf nicht eingeatmet werden, und invasive Anwendungen können zusätzliche Risiken wie Infektion, Gefäßverletzung oder unerwünschte Reaktionen mit sich bringen.
+  - **ZH:** 在臭氧和氧气治疗中,各种应用与氧气或臭氧酸混合物相结合,对于慢性疾病治疗或性能提高的常见声明,缺乏负担丰富的科学基础,臭氧不应吸入,侵入性应用可能带来额外的风险,如感染,血管损伤或不必要的反应。
+- [ ] `SPEKTRUM[2][1][6][0]`
+  - **DE:** Homöopathie
+  - **ZH:** 同性恋
+- [ ] `SPEKTRUM[2][1][6][1]`
+  - **DE:** Homöopathie beruht auf einem historischen Behandlungskonzept und verwendet meist stark verdünnte Zubereitungen, die nach einem ausführlichen Gespräch ausgewählt werden. Eine spezifische Wirksamkeit homöopathischer Mittel über Placeboeffekte hinaus ist wissenschaftlich nicht belegt. Homöopathie ersetzt weder Impfungen noch eine notwendige diagnostische, medikamentöse oder operative Behandlung.
+  - **ZH:** 家庭治疗是基于一个历史性的治疗概念,通常使用强烈溶解的制剂,经过详细的对话选择。 除了 placebo 效果之外,家庭治疗的具体有效性尚未科学证明. 家庭治疗不会取代疫苗或必要的诊断,药物或手术治疗。
+- [ ] `SPEKTRUM[2][1][7][0]`
+  - **DE:** Hypnotherapie und mentale Medizin
+  - **ZH:** 催眠疗法与精神医学
+- [ ] `SPEKTRUM[2][1][7][1]`
+  - **DE:** Hypnotherapie nutzt einen Zustand fokussierter Aufmerksamkeit, um Vorstellungen, Wahrnehmungen und eingeübte Reaktionen therapeutisch zu bearbeiten. Zu Beginn werden Anliegen, gesundheitliche Vorgeschichte, Ziel und Grenzen besprochen; die betroffene Person bleibt ansprechbar und behält die Kontrolle. Die Studienlage unterscheidet sich deutlich nach Anwendungsgebiet. Sie ersetzt keine notwendige psychiatrische, psychotherapeutische oder körpermedizinische Diagnostik und Behandlung.
+  - **ZH:** 催眠疗法使用一个集中注意力状态,以治疗观念、观念和实践反应。 首先讨论了担忧、健康史、目标和界限; 受影响的人仍然可接受,并保持控制。 研究设施根据应用范围显著不同. 它不会取代必要的精神病学、心理治疗或身体医学诊断和治疗。
+- [ ] `SPEKTRUM[3][0]`
+  - **DE:** Spezialisierte Sprechstunden
+  - **ZH:** 专门的演讲时间
+- [ ] `SPEKTRUM[3][1][0][0]`
+  - **DE:** Hormon- und Stoffwechselmedizin
+  - **ZH:** 荷尔蒙和代谢医学
+- [ ] `SPEKTRUM[3][1][0][1]`
+  - **DE:** Bioidentische Hormone besitzen dieselbe molekulare Struktur wie entsprechende körpereigene Hormone. Vor einer möglichen Behandlung werden Beschwerden, Lebensphase, Vorerkrankungen, familiäre Risiken, Medikamente und geeignete Befunde eingeordnet. Eine Anwendung kommt nur bei bestätigter medizinischer Indikation und nach individueller Nutzen-Risiko-Abwägung infrage. „Bioidentisch“ oder „natürlich“ bedeutet nicht automatisch sicherer.
+  - **ZH:** 生物身份激素具有相同的分子结构,与相应的身体性激素相同. 在可能的治疗之前,会出现麻烦、生命阶段、疾病、家庭风险、药物和适当的发现。 应用仅在确认的医疗指标和个体益处风险评估时进行。
+- [ ] `SPEKTRUM[3][1][1][0]`
+  - **DE:** Begleitende integrative Onkologie
+  - **ZH:** 综合肿瘤学
+- [ ] `SPEKTRUM[3][1][1][1]`
+  - **DE:** Sammelbezeichnung für mögliche ergänzende Maßnahmen während oder nach einer Krebserkrankung. Ein Beratungsgespräch bezieht Diagnose, onkologischen Therapieplan, Beschwerden, Medikamente und sämtliche Nahrungsergänzungsmittel ein. Ergänzende Verfahren heilen Krebs nicht nachweislich und dürfen Operation, Bestrahlung oder medikamentöse Standardtherapie niemals ersetzen oder verzögern.
+  - **ZH:** 关于癌症期间或之后的可能补充措施的集体名称 咨询面试包括诊断、肿瘤治疗计划、麻烦、药物和所有补充剂 补充程序不会被证明治愈癌症,并且不允许替代或延迟手术、辐射或药物标准治疗。
+- [ ] `SPEKTRUM[3][1][2][0]`
+  - **DE:** Misteltherapie
+  - **ZH:** 混合治疗
+- [ ] `SPEKTRUM[3][1][2][1]`
+  - **DE:** Bei der Misteltherapie werden Präparate aus Mistelextrakten meist durch Injektionen verabreicht. Vor einer möglichen ergänzenden Anwendung müssen Krebsart, Therapiephase, Blutwerte, Medikamente und besondere Risiken mit der behandelnden Onkologie abgestimmt werden. Die Studienlage zu Lebensqualität und Beschwerden ist uneinheitlich; eine krebsheilende oder tumorverkleinernde Wirkung ist nicht belegt.
+  - **ZH:** 在麻疹治疗中,麻疹提取物通常通过注射进行。在可能的补充应用之前,癌症类型、治疗阶段、血液值、药物和特殊风险必须与治疗肿瘤相关联。 生活质量和疾病的研究状况是不一致的; 癌症治疗或肿瘤缓解作用未被证明。
+- [ ] `SPEKTRUM[3][1][3][0]`
+  - **DE:** Schmerzmedizin
+  - **ZH:** 疼痛药
+- [ ] `SPEKTRUM[3][1][3][1]`
+  - **DE:** Schmerztherapie beginnt mit einer ausführlichen Anamnese, körperlichen Untersuchung und, falls erforderlich, weiterer Diagnostik. Nach ärztlicher Einordnung können medikamentöse und nichtmedikamentöse Bausteine sowie aktive Bewältigungsstrategien kombiniert werden. Ziele können bessere Funktion, Schlaf und Teilhabe sein, nicht zwingend vollständige Schmerzfreiheit. Neue Lähmungen, Brustschmerz, Atemnot oder andere Warnzeichen benötigen sofortige Abklärung.
+  - **ZH:** 疼痛治疗开始了一个详细的历史学,身体检查和必要时进一步的诊断. 医生命令后,可以结合药物和非药物的结构,以及活跃的控制策略. 目标可以是更好的功能,睡眠和参与,不一定是完全的疼痛自由。 新发作,乳房疼痛,呼吸或其他警告迹象需要立即解释。
+- [ ] `SPEKTRUM[3][1][4][0]`
+  - **DE:** Reise- und Flugmedizin
+  - **ZH:** 旅行和飞行医学
+- [ ] `SPEKTRUM[3][1][4][1]`
+  - **DE:** Reise- und flugmedizinische Beratung richtet sich nach Reiseziel, Route, Dauer, Saison, geplanten Aktivitäten und individuellen Gesundheitsrisiken. Im persönlichen Gespräch werden Vorerkrankungen, Schwangerschaft, Medikamente, Allergien und der vollständige Impfstatus geprüft. Länderbestimmungen und medizinische Empfehlungen können sich ändern und werden jeweils aktuell geprüft.
+  - **ZH:** 旅行和飞行医疗咨询是根据目的地,路线,时间,季节,计划活动和个人健康风险进行的。在个人对话中,预病,怀孕,药物,过敏和疫苗的完整状态进行审查。
+- [ ] `SPEKTRUM[3][1][5][0]`
+  - **DE:** Sportmedizinische Einordnung
+  - **ZH:** 体育医疗安排
+- [ ] `SPEKTRUM[3][1][5][1]`
+  - **DE:** Belastbarkeit, Regeneration, Trainingsverträglichkeit und Beschwerden am Bewegungsapparat werden gemeinsam mit dem übrigen Gesundheitsbild betrachtet. Ob eine spezielle Untersuchung sinnvoll oder erforderlich ist, hängt von Alter, Vorerkrankungen, Risikofaktoren und geplanter Belastung ab. Eine pauschale Freigabe zur sportlichen Belastung ist ohne persönliche Beurteilung nicht möglich.
+  - **ZH:** 负担、重生、运动耐受性和运动器的疾病与其余的健康形象相结合,具体检查是否有意义或需要,取决于年龄、预病、风险因素和计划的负担。
+
+## ernaehrungsmedizin.html
+
+- [ ] `SERVICES.ernaehrungsmedizin.html.nav`
+  - **DE:** Ernährungs- & Mayr-Medizin
+  - **ZH:** 营养医学与 Mayr 医学
+- [ ] `SERVICES.ernaehrungsmedizin.html.subtitle`
+  - **DE:** Ernährung und Verdauung
+  - **ZH:** 营养与消化
+- [ ] `SERVICES.ernaehrungsmedizin.html.card`
+  - **DE:** Ernährung, Verdauung und Mikrobiom als eigenes System: ärztlich begleitet, ohne Entgiftungsversprechen.
+  - **ZH:** 营养,消化和微生物作为自己的系统:医生陪同,没有解毒承诺。
+- [ ] `SERVICES.ernaehrungsmedizin.html.title`
+  - **DE:** Ernährungs- & Mayr-Medizin in Baden-Baden | Dr. Muhle
+  - **ZH:** 营养与 Mayr 医学｜Baden-Baden｜Dr. Muhle
+- [ ] `SERVICES.ernaehrungsmedizin.html.desc`
+  - **DE:** Ärztlich begleitete Ernährungs- und F.X. Mayr-Medizin in Baden-Baden: Verdauung, Mikrobiom und Nährstoffe funktionell einordnen, ohne Detox-Versprechen.
+  - **ZH:** 医学伴随的营养和F.X. Mayr医学 Baden-Baden: 消化,微生物和营养物质功能性排序,没有解毒承诺。
+- [ ] `SERVICES.ernaehrungsmedizin.html.h1`
+  - **DE:** Ernährungs- und Mayr-Medizin in Baden-Baden
+  - **ZH:** 营养和梅尔医学 Baden-Baden
+- [ ] `SERVICES.ernaehrungsmedizin.html.lede`
+  - **DE:** Eine ärztliche Begleitung ordnet Ernährung, Verdauung und persönliche Risiken ein. Eine garantierte Entgiftung oder Gewichtsabnahme lässt sich daraus nicht ableiten.
+  - **ZH:** 医生的陪同安排了营养、消化和个人风险,保证的解毒或减肥是不可能的。
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[0][0]`
+  - **DE:** Verdauung als Kette
+  - **ZH:** 消化作为链条
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[0][1]`
+  - **DE:** Essverhalten, Magensäure, Enzyme, Galle, Schleimhaut und Mikrobiom hängen zusammen. Der Blick auf die Kette hilft, gezielter zu fragen, welche Abklärung sinnvoll ist.
+  - **ZH:** 食用行为,胃酸,酶,,粘膜和微生物都相互关联,看链条有助于更准确地询问什么解释是有意义的。
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[1][0]`
+  - **DE:** „Detox“ ohne Versprechen
+  - **ZH:** 无承诺的“Detox”
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[1][1]`
+  - **DE:** „Detox“ ist kein definierter medizinischer Begriff. Für das pauschale Entfernen nicht benannter „Gifte“ gibt es keine belastbare Grundlage.
+  - **ZH:** “Detox”不是一个定义的医学术语,没有任何负担的依据可以为不被称为“毒品”的单一排除。
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[2][0]`
+  - **DE:** F.X. Mayr, ärztlich eingeordnet
+  - **ZH:** 福克斯·梅尔(F.X. Mayr) 医务人员
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[2][1]`
+  - **DE:** Das Konzept nach Franz Xaver Mayr richtet den Blick auf Essverhalten und eine zeitweise angepasste Ernährung. Welche Elemente sinnvoll und verträglich sind, wird individuell geprüft.
+  - **ZH:** 根据Franz Xaver Mayr的概念,重点是对饮食行为和定期调整的饮食。
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf_h`
+  - **DE:** Ärztliche Untersuchung und möglicher Ablauf
+  - **ZH:** 医学检查及可能的进程
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf[0][0]`
+  - **DE:** Vorgespräch und Untersuchung
+  - **ZH:** 预测和调查
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf[0][1]`
+  - **DE:** Vor einer stark veränderten Ernährung sollten Beschwerden, Vorerkrankungen, Gewichtsentwicklung, Essverhalten, Medikamente und vorhandene Befunde besprochen werden. Je nach Situation kann weitere Diagnostik erforderlich sein.
+  - **ZH:** 在饮食发生严重变化之前,应讨论麻烦、预先疾病、体重发展、饮食行为、药物和现有发现,根据情况可能需要进一步诊断。
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf[1][0]`
+  - **DE:** Individuelle Planung
+  - **ZH:** 个人规划
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf[1][1]`
+  - **DE:** Erst nach der medizinischen Einordnung kann entschieden werden, ob und in welcher Form eine Ernährungsumstellung vertretbar ist. Verlauf und Verträglichkeit müssen beobachtet werden. Ein pauschales Vorgehen ist nicht für alle Menschen geeignet.
+  - **ZH:** 只有在医疗安排后才可以决定是否和什么形式的营养转变是可行的,需要观察进程和宽容性。
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung_h`
+  - **DE:** Rolle von Ernährung und Verdauung
+  - **ZH:** 营养与消化作用
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung[0]`
+  - **DE:** Eine ausgewogene Ernährung, ausreichende Flüssigkeitszufuhr und ein angepasstes Essverhalten können die Gesundheit unterstützen. Beschwerden des Verdauungssystems können jedoch viele Ursachen haben und benötigen bei anhaltendem oder ungewöhnlichem Verlauf eine medizinische Abklärung.
+  - **ZH:** 平衡的饮食,足够的液体摄入量和适当的饮食行为可以帮助健康,但消化系统的疾病可能有很多原因,需要在持续或不寻常的过程中进行医疗解释。
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung[1]`
+  - **DE:** Der Körper verfügt vor allem über Leber, Nieren, Lunge und Darm über eigene Stoffwechsel- und Ausscheidungsprozesse. Eine Ernährungskur kann diese Organe nicht pauschal „reinigen“ und ersetzt keine Behandlung einer Organerkrankung.
+  - **ZH:** 身体主要拥有肝脏、肾脏、肺和肠道,有自己的代谢和排泄过程,饮食课程不能单独“清洁”这些器官,也不会替代器官疾病的治疗。
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung_note[0]`
+  - **DE:** Realistische Einordnung
+  - **ZH:** 现实主义安排
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung_note[1]`
+  - **DE:** Es gibt weder eine Garantie auf Gewichtsverlust noch auf eine Besserung chronischer Beschwerden. Ziele und Risiken müssen individuell besprochen werden.
+  - **ZH:** 没有保证减肥或慢性疾病的改善,目标和风险必须单独讨论。
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep_h`
+  - **DE:** Vorbereitung und Nachsorge
+  - **ZH:** 准备和护理
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[0][0]`
+  - **DE:** Vor einer Ernährungsumstellung
+  - **ZH:** 食物交换前
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[0][1][0]`
+  - **DE:** Vorerkrankungen, Schwangerschaft, Essstörungen und frühere Kreislaufprobleme angeben.
+  - **ZH:** 提前疾病,怀孕,饮食障碍和以前的循环问题。
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[0][1][1]`
+  - **DE:** Alle Medikamente und Nahrungsergänzungsmittel vollständig nennen.
+  - **ZH:** 所有的药物和补充剂完全提到。
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[0][1][2]`
+  - **DE:** Bei Diabetes oder Erkrankungen von Leber, Nieren oder Herz vorab ärztlichen Rat einholen.
+  - **ZH:** 在糖尿病或肝脏、肾脏或心脏疾病的情况下,请提前咨询医生。
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[1][0]`
+  - **DE:** Im Verlauf und danach
+  - **ZH:** 在此期间和之后
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[1][1][0]`
+  - **DE:** Ausreichendes Trinken und die vereinbarte Nährstoffzufuhr beachten.
+  - **ZH:** 要注意饮用量和合意的营养量。
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[1][1][1]`
+  - **DE:** Beschwerden und Kreislaufreaktionen beobachten und melden.
+  - **ZH:** 观察和报告不满和循环反应。
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[1][1][2]`
+  - **DE:** Eine eingeschränkte Ernährung nicht ohne Rücksprache verlängern oder verschärfen.
+  - **ZH:** 不要在没有谈话的情况下延长或加重有限的饮食。
+- [ ] `SERVICES.ernaehrungsmedizin.html.risk_h`
+  - **DE:** Mögliche Risiken
+  - **ZH:** 可能的风险
+- [ ] `SERVICES.ernaehrungsmedizin.html.risks[0][0]`
+  - **DE:** Fasten und eingeschränkte Ernährung
+  - **ZH:** 早餐和有限的饮食
+- [ ] `SERVICES.ernaehrungsmedizin.html.risks[0][1]`
+  - **DE:** Möglich sind Hunger, Kopfschmerz, Schwäche, Schwindel, Konzentrationsprobleme, Muskelabbau, Verstopfung oder Durchfall. Eine unzureichende Nährstoffzufuhr kann gesundheitlich relevant werden.
+  - **ZH:** 可能是饥饿,头痛,弱点,疲劳,集中问题,肌肉衰退,堵塞或腹泻。
+- [ ] `SERVICES.ernaehrungsmedizin.html.risks[1][0]`
+  - **DE:** Kreislauf, Elektrolyte und Medikamente
+  - **ZH:** 循环、电解质和药物
+- [ ] `SERVICES.ernaehrungsmedizin.html.risks[1][1]`
+  - **DE:** Flüssigkeits- und Elektrolytverschiebungen können den Kreislauf belasten. Veränderte Nahrungsaufnahme und Gewichtsentwicklung können die Wirkung oder Dosierung von Medikamenten beeinflussen, besonders bei Diabetes oder Blutdruckerkrankungen.
+  - **ZH:** 液体和电解质转移可以负担循环,改变饮食和体重发展可能会影响药物的作用或剂量,尤其是糖尿病或血压疾病。
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra_h`
+  - **DE:** Gegenanzeigen und besondere Vorsicht
+  - **ZH:** 警告和特殊警惕
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra[0]`
+  - **DE:** Strenges Fasten oder stark eingeschränkte Ernährung kann unter anderem bei Schwangerschaft und Stillzeit, im Kindes- und Jugendalter, bei Essstörungen, Untergewicht, Gebrechlichkeit sowie bestimmten Stoffwechsel-, Leber-, Nieren- oder Herzerkrankungen ungeeignet sein.
+  - **ZH:** 严格的禁食或严重限制的饮食可能不适合,包括怀孕和哺乳期,幼儿和青春期,饮食障碍,低体重,麻烦,以及某些代谢,肝脏,肾脏或心脏疾病。
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra[1]`
+  - **DE:** Ohnmacht, Verwirrtheit, anhaltendes Erbrechen, starke Schwäche, Herzrhythmusstörungen, Brustschmerz oder ausgeprägte Austrocknung erfordern eine rasche medizinische Abklärung.
+  - **ZH:** 无力,混乱,持续的呕吐,强烈的弱点,心率障碍,乳房疼痛或明显的脱发需要快速的医疗解释。
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra_note[0]`
+  - **DE:** Medikamente nicht selbst ändern
+  - **ZH:** 药物不能自己改变
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra_note[1]`
+  - **DE:** Verordnete Arzneimittel dürfen wegen einer Kur weder abgesetzt noch eigenmächtig angepasst werden. Änderungen gehören in ärztliche Hand.
+  - **ZH:** 指示的药物不能因治疗而被暂停或自制调整,改变属于医生的手。
+- [ ] `SERVICES.ernaehrungsmedizin.html.evidence_h`
+  - **DE:** Wissenschaftliche Grenzen
+  - **ZH:** 科学界限
+- [ ] `SERVICES.ernaehrungsmedizin.html.evidence`
+  - **DE:** Für kommerzielle Detox- oder Reinigungsprogramme fehlen überzeugende Belege für die Entfernung angeblicher Giftstoffe. Kurzfristige Gewichtsveränderungen belegen keine Entgiftung und sind nicht automatisch dauerhaft. Eine medizinisch begründete Ernährungsintervention muss von allgemeinen Detox-Versprechen unterschieden werden.
+  - **ZH:** 对于商业的解毒或清洁程序,缺乏令人信服的证据来消除假设的毒素. 短期体重变化不会证明解毒,并且不会自动持久。
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[0][0]`
+  - **DE:** Entgiftet eine F.X. Mayr-Kur den Körper?
+  - **ZH:** F.X. Mayr 能否消毒身体?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[0][1]`
+  - **DE:** Eine pauschale Entfernung nicht näher bezeichneter „Gifte“ ist wissenschaftlich nicht belegt. Der Körper besitzt eigene Stoffwechsel- und Ausscheidungsorgane.
+  - **ZH:** 未接近所称的“毒品”的暂时距离是科学上没有证明的,身体拥有自己的代谢和排泄器官。
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[1][0]`
+  - **DE:** Ist Fasten für alle geeignet?
+  - **ZH:** 假期适合所有人吗?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[1][1]`
+  - **DE:** Nein. Vorerkrankungen, Medikamente, Alter, Ernährungszustand und persönliche Risiken müssen berücksichtigt werden.
+  - **ZH:** 不,需要考虑的疾病,药物,年龄,饮食状况和个人风险。
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[2][0]`
+  - **DE:** Kann ich damit sicher abnehmen?
+  - **ZH:** 我可以安全地减肥吗?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[2][1]`
+  - **DE:** Nein. Eine Gewichtsabnahme und deren Dauerhaftigkeit können nicht garantiert werden.
+  - **ZH:** 体重减肥和其持久性不能保证。
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[3][0]`
+  - **DE:** Brauche ich einen Mikrobiom-Test?
+  - **ZH:** 我需要微生物测试吗?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[3][1]`
+  - **DE:** Nicht automatisch. Kommerzielle Stuhltests liefern häufig Werte ohne klare Behandlungskonsequenz. Ob eine Untersuchung sinnvoll ist, hängt von der konkreten Fragestellung ab.
+  - **ZH:** 商用椅子测试通常提供没有明确的治疗后果的值,是否有意义的检查取决于具体问题。
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[4][0]`
+  - **DE:** Wie lange dauert die Kur?
+  - **ZH:** 治疗需要多长时间?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[4][1]`
+  - **DE:** Ohne bestätigtes Praxisangebot und individuelle medizinische Prüfung ist keine seriöse Zeitangabe möglich.
+  - **ZH:** 没有确认的实习报价和个人医疗检查,没有确定的时间表是不可能的。
+- [ ] `SERVICES.ernaehrungsmedizin.html.closing`
+  - **DE:** Diese Informationen ersetzen keine Untersuchung, Diagnose oder persönliche Ernährungs- und Behandlungsempfehlung. Stark eingeschränkte Ernährung sollte bei gesundheitlichen Risiken nur ärztlich begleitet erfolgen.
+  - **ZH:** 这些信息不会取代检查、诊断或个人饮食和治疗建议,严格限制的饮食应在健康风险的情况下仅由医生陪同。
+
+## hormonmedizin.html
+
+- [ ] `SERVICES.hormonmedizin.html.nav`
+  - **DE:** Hormon- & Stoffwechselmedizin
+  - **ZH:** 激素与代谢医学
+- [ ] `SERVICES.hormonmedizin.html.subtitle`
+  - **DE:** Hormone und Stoffwechsel
+  - **ZH:** 荷尔蒙和代谢
+- [ ] `SERVICES.hormonmedizin.html.card`
+  - **DE:** Hormone wirken in Regelkreisen. Beurteilt wird das Zusammenspiel, nicht der Einzelwert.
+  - **ZH:** 荷尔蒙在规则循环中发挥作用,对相互作用进行评估,而不是单一价值。
+- [ ] `SERVICES.hormonmedizin.html.title`
+  - **DE:** Hormon- & Stoffwechselmedizin Baden-Baden | Dr. Muhle
+  - **ZH:** 激素与代谢医学｜Baden-Baden｜Dr. Muhle
+- [ ] `SERVICES.hormonmedizin.html.desc`
+  - **DE:** Hormon- und Stoffwechselmedizin in Baden-Baden: Regelkreise verstehen, Laborwerte im Zusammenhang beurteilen, bioidentische Hormone nur bei klarer Indikation.
+  - **ZH:** 荷尔蒙和代谢医学 Baden-Baden理解规则,评估相关的实验室值,生物认同的荷尔蒙只有在明确的指示。
+- [ ] `SERVICES.hormonmedizin.html.h1`
+  - **DE:** Hormon- und Stoffwechselmedizin in Baden-Baden
+  - **ZH:** 荷尔蒙和代谢医学 Baden-Baden
+- [ ] `SERVICES.hormonmedizin.html.lede`
+  - **DE:** Hormone werden im Zusammenhang beurteilt: mit Beschwerden, Lebensphase und Risiken. „Bioidentisch“ sagt nichts über Notwendigkeit oder Sicherheit.
+  - **ZH:** 荷尔蒙被评估的关系:与麻烦,生命阶段和风险. “生物身份” 说什么都没有关于需要或安全。
+- [ ] `SERVICES.hormonmedizin.html.kurz[0][0]`
+  - **DE:** Regelkreise statt Einzelwerte
+  - **ZH:** 单元代替单元值
+- [ ] `SERVICES.hormonmedizin.html.kurz[0][1]`
+  - **DE:** Schilddrüse, Nebenniere, Geschlechtshormone und Insulin wirken zusammen. Ein einzelner auffälliger Wert erlaubt selten eine Entscheidung.
+  - **ZH:** 甲状腺,副肠道,性荷尔蒙和胰岛素相互作用,单一的显著值很少允许做出决定。
+- [ ] `SERVICES.hormonmedizin.html.kurz[1][0]`
+  - **DE:** Was „bioidentisch“ bedeutet
+  - **ZH:** 什么是“生物”
+- [ ] `SERVICES.hormonmedizin.html.kurz[1][1]`
+  - **DE:** Bioidentische Hormone haben dieselbe Struktur wie körpereigene. „Bioidentisch“ oder „natürlich“ heißt nicht automatisch besser verträglich oder sicherer.
+  - **ZH:** 生物认同的荷尔蒙具有与身体认同的结构,而“生物认同”或“自然”并不自动称之为更容易忍受或更安全。
+- [ ] `SERVICES.hormonmedizin.html.kurz[2][0]`
+  - **DE:** Zulassung und Rezeptur
+  - **ZH:** 许可与接收
+- [ ] `SERVICES.hormonmedizin.html.kurz[2][1]`
+  - **DE:** Zugelassene Arzneimittel sind in einem geregelten Verfahren geprüft. Individuelle Rezepturen haben nicht automatisch dieselbe Datengrundlage.
+  - **ZH:** 被允许的药物在规定的程序中进行检查,个人处方不会自动具有相同的数据库。
+- [ ] `SERVICES.hormonmedizin.html.ablauf_h`
+  - **DE:** Anamnese und geeignete Diagnostik
+  - **ZH:** 历史学与适当的诊断
+- [ ] `SERVICES.hormonmedizin.html.ablauf[0][0]`
+  - **DE:** Ärztliche Anamnese
+  - **ZH:** 医学史
+- [ ] `SERVICES.hormonmedizin.html.ablauf[0][1]`
+  - **DE:** Besprochen werden Beschwerden, Zyklus oder Menopause, Vorerkrankungen, Operationen, familiäre Risiken, bisherige Hormonbehandlungen und alle Medikamente. Besonders wichtig sind Angaben zu Thrombosen sowie Brust-, Gebärmutter-, Leber- und Herz-Kreislauf-Erkrankungen.
+  - **ZH:** 讨论的疾病,周期或更年期,预病,手术,家庭风险,以前的荷尔蒙治疗和所有药物。特别重要的是关于血管肿瘤以及乳房,子宫,肝脏和心血管疾病的信息。
+- [ ] `SERVICES.hormonmedizin.html.ablauf[1][0]`
+  - **DE:** Diagnostische Einordnung
+  - **ZH:** 诊断安排
+- [ ] `SERVICES.hormonmedizin.html.ablauf[1][1]`
+  - **DE:** Die notwendige Untersuchung richtet sich nach Beschwerden, Lebensphase und möglicher Indikation. Einzelne Laborwerte dürfen nicht isoliert behandelt werden. Messzeitpunkt, natürliche Schwankungen, Medikamente und klinische Beschwerden beeinflussen ihre Bedeutung.
+  - **ZH:** 必要的检查是根据疾病,生命阶段和可能的指示进行的,个人实验室值不应单独处理,测量时间,自然波动,药物和临床疾病影响其重要性。
+- [ ] `SERVICES.hormonmedizin.html.anwendung_h`
+  - **DE:** Mögliche Anwendung nur bei medizinischer Indikation
+  - **ZH:** 可用于仅在医学指示下
+- [ ] `SERVICES.hormonmedizin.html.anwendung[0]`
+  - **DE:** Eine Hormontherapie kann bei bestimmten, ärztlich diagnostizierten Beschwerden oder Hormonausfällen erwogen werden. Ob sie geeignet ist, hängt von Nutzen, Risiken, Alter, Zeitpunkt, Begleiterkrankungen und persönlichen Präferenzen ab.
+  - **ZH:** 荷尔蒙治疗可以用于某些医学诊断的疾病或荷尔蒙缺陷,是否适合,取决于好处,风险,年龄,时间,伴侣疾病和个人偏好。
+- [ ] `SERVICES.hormonmedizin.html.anwendung[1]`
+  - **DE:** Es werden keine Wirkungen zur Verjüngung, sicheren Gewichtsabnahme, allgemeinen Leistungssteigerung oder Verbesserung der Sexualität versprochen.
+  - **ZH:** 没有对减肥、安全减肥、整体性能提高或性改善的影响被承诺。
+- [ ] `SERVICES.hormonmedizin.html.anwendung_note[0]`
+  - **DE:** Gemeinsame Entscheidung
+  - **ZH:** 共同决策
+- [ ] `SERVICES.hormonmedizin.html.anwendung_note[1]`
+  - **DE:** Behandlungsziel, Alternativen, Darreichungsform, niedrigste geeignete Dosis und Dauer gehören in ein persönliches ärztliches Gespräch. Diese Seite gibt keine individuelle Empfehlung.
+  - **ZH:** 治疗的目的,替代品,剂量形式,最低适当的剂量和持续时间属于个人医生对话。
+- [ ] `SERVICES.hormonmedizin.html.prep_h`
+  - **DE:** Vor dem Termin und im Verlauf
+  - **ZH:** 在日期及时间内
+- [ ] `SERVICES.hormonmedizin.html.prep[0][0]`
+  - **DE:** Zum ersten Termin mitbringen
+  - **ZH:** 带上第一次约会
+- [ ] `SERVICES.hormonmedizin.html.prep[0][1][0]`
+  - **DE:** Aktuelle Befunde, Arztbriefe und frühere Hormonlaborwerte.
+  - **ZH:** 目前的发现,医生的信件和以前的荷尔蒙实验室值。
+- [ ] `SERVICES.hormonmedizin.html.prep[0][1][1]`
+  - **DE:** Vollständige Liste aller Medikamente und Nahrungsergänzungsmittel.
+  - **ZH:** 所有药物和补充剂的完整列表。
+- [ ] `SERVICES.hormonmedizin.html.prep[0][1][2]`
+  - **DE:** Angaben zu Thrombosen, Krebserkrankungen und familiären Risiken.
+  - **ZH:** 关于血管肿瘤、癌症和家庭风险的信息。
+- [ ] `SERVICES.hormonmedizin.html.prep[1][0]`
+  - **DE:** Verlaufskontrollen
+  - **ZH:** 进程检查
+- [ ] `SERVICES.hormonmedizin.html.prep[1][1][0]`
+  - **DE:** Wirksamkeit, Beschwerden und Nebenwirkungen regelmäßig neu bewerten.
+  - **ZH:** 定期重新评估其效益、不良和副作用。
+- [ ] `SERVICES.hormonmedizin.html.prep[1][1][1]`
+  - **DE:** Behandlungsziel und Dauer wiederholt überprüfen.
+  - **ZH:** 经常检查治疗的目的和持续时间。
+- [ ] `SERVICES.hormonmedizin.html.prep[1][1][2]`
+  - **DE:** Pauschale Testpakete ersetzen keine klinische Beurteilung.
+  - **ZH:** 单次测试包不会取代临床评估。
+- [ ] `SERVICES.hormonmedizin.html.risk_h`
+  - **DE:** Mögliche Nebenwirkungen und Risiken
+  - **ZH:** 可能的副作用和风险
+- [ ] `SERVICES.hormonmedizin.html.risks[0][0]`
+  - **DE:** Mögliche Beschwerden
+  - **ZH:** 可能的投诉
+- [ ] `SERVICES.hormonmedizin.html.risks[0][1]`
+  - **DE:** Je nach Hormon und Anwendung können unter anderem Blutungen, Brustspannen, Kopfschmerz, Hautreaktionen, Stimmungsschwankungen, Flüssigkeitseinlagerungen oder Übelkeit auftreten.
+  - **ZH:** 根據荷爾蒙和應用,可以發生出血,乳房緊張,頭痛,皮膚反應,情緒變化,液體儲存或不舒服。
+- [ ] `SERVICES.hormonmedizin.html.risks[1][0]`
+  - **DE:** Ernsthafte Risiken
+  - **ZH:** 严重的风险
+- [ ] `SERVICES.hormonmedizin.html.risks[1][1]`
+  - **DE:** Abhängig von Präparat, Dosis, Darreichungsform und persönlichem Risikoprofil können etwa Thrombosen, Schlaganfall, Herz-Kreislauf-Ereignisse sowie Veränderungen des Brust- oder Gebärmutterkrebsrisikos relevant sein. Die Einordnung ist individuell.
+  - **ZH:** 根据药物,剂量,剂量形式和个人风险资料,如血管肿瘤,中风,心血管事件以及乳房或子宫癌风险的变化可能有意义。
+- [ ] `SERVICES.hormonmedizin.html.contra_h`
+  - **DE:** Gegenanzeigen und besondere Vorsicht
+  - **ZH:** 警告和特殊警惕
+- [ ] `SERVICES.hormonmedizin.html.contra[0]`
+  - **DE:** Eine Hormonbehandlung kann unter anderem bei bestimmten hormonabhängigen Krebserkrankungen, ungeklärten Blutungen, früheren Thrombosen, schweren Lebererkrankungen oder bestimmten Herz-Kreislauf-Risiken ungeeignet sein. Welche Gegenanzeigen gelten, hängt vom konkreten Hormon und der Anwendungsform ab.
+  - **ZH:** 荷尔蒙治疗可能不适用于某些基于荷尔蒙的癌症,未透露的出血,以前的血栓,严重的肝脏疾病或某些心血管风险,其中一些对抗症状取决于具体的荷尔蒙和应用方式。
+- [ ] `SERVICES.hormonmedizin.html.contra[1]`
+  - **DE:** Neue starke Kopfschmerzen, einseitige Beinschwellung, Atemnot, Brustschmerz, neurologische Ausfälle oder ungewöhnlich starke Blutungen müssen rasch medizinisch abgeklärt werden.
+  - **ZH:** 新的严重的头痛,单侧脚堵塞,呼吸不良,乳房疼痛,神经学缺陷或异常强烈的出血需要迅速的医学解释。
+- [ ] `SERVICES.hormonmedizin.html.contra_note[0]`
+  - **DE:** Nicht selbst dosieren
+  - **ZH:** 不要自己服用
+- [ ] `SERVICES.hormonmedizin.html.contra_note[1]`
+  - **DE:** Hormone dürfen nicht eigenmächtig begonnen, kombiniert, erhöht, reduziert oder abgesetzt werden. Auch individuell hergestellte Rezepturen benötigen eine ärztliche Verordnung und Kontrolle.
+  - **ZH:** 荷尔蒙不能自愿开始、结合、增加、减少或停止;个人制作的食谱也需要医生的处方和监督。
+- [ ] `SERVICES.hormonmedizin.html.evidence_h`
+  - **DE:** Wissenschaftliche Grenzen
+  - **ZH:** 科学界限
+- [ ] `SERVICES.hormonmedizin.html.evidence`
+  - **DE:** Für zugelassene Hormontherapien existieren je nach Indikation Leitlinien und geprüfte Produktinformationen. Für individuell gemischte Rezepturen fehlen häufig vergleichbare Daten zu Wirksamkeit, Dosierungsgenauigkeit und Langzeitsicherheit. Der Begriff „bioidentisch“ ist deshalb kein eigener Qualitäts- oder Sicherheitsnachweis.
+  - **ZH:** 对于被批准的荷尔蒙疗法,根据指示,有指示和检查的产品信息。 对于个别的混合剂量,经常缺乏对有效性、剂量准确性和长期安全性的相似数据. 因此,“生物身份”一词不是自己的质量或安全性证据。
+- [ ] `SERVICES.hormonmedizin.html.faqs[0][0]`
+  - **DE:** Sind bioidentische Hormone grundsätzlich sicherer?
+  - **ZH:** 生物同性激素基本上更安全吗?
+- [ ] `SERVICES.hormonmedizin.html.faqs[0][1]`
+  - **DE:** Nein. Sicherheit hängt von Wirkstoff, Dosis, Darreichungsform, Behandlungsdauer und persönlichem Risikoprofil ab.
+  - **ZH:** 安全性取决于活性物质、剂量、剂量形式、治疗时间和个人风险资料。
+- [ ] `SERVICES.hormonmedizin.html.faqs[1][0]`
+  - **DE:** Reicht ein Hormontest für die Therapieentscheidung?
+  - **ZH:** 激素测试是否足以治疗?
+- [ ] `SERVICES.hormonmedizin.html.faqs[1][1]`
+  - **DE:** Nein. Laborwerte sind nur ein Teil der Diagnostik und müssen zusammen mit Beschwerden, Lebensphase und medizinischen Risiken bewertet werden.
+  - **ZH:** 实验室值只是诊断的一部分,必须与疾病、生命阶段和医疗风险一起进行评估。
+- [ ] `SERVICES.hormonmedizin.html.faqs[2][0]`
+  - **DE:** Sind individuell hergestellte Rezepturen besser?
+  - **ZH:** 个人制作的食谱更好吗?
+- [ ] `SERVICES.hormonmedizin.html.faqs[2][1]`
+  - **DE:** Das lässt sich nicht pauschal sagen. Sie sind nicht automatisch wirksamer oder sicherer als zugelassene Arzneimittel und benötigen eine klare medizinische Begründung.
+  - **ZH:** 它們不自動比被允許的藥物更有效或安全,並且需要明確的醫療理由。
+- [ ] `SERVICES.hormonmedizin.html.faqs[3][0]`
+  - **DE:** Wie lange wird behandelt?
+  - **ZH:** 治疗多久?
+- [ ] `SERVICES.hormonmedizin.html.faqs[3][1]`
+  - **DE:** Eine pauschale Dauer ist nicht seriös. Indikation, Nutzen und Risiken müssen regelmäßig neu beurteilt werden.
+  - **ZH:** 固定期限并不严重 指标、好处和风险必须定期重新评估。
+- [ ] `SERVICES.hormonmedizin.html.closing`
+  - **DE:** Diese Informationen ersetzen keine persönliche Untersuchung oder individuelle Therapieentscheidung. Eine Hormonbehandlung erfordert eine bestätigte medizinische Indikation, Aufklärung und regelmäßige Nutzen-Risiko-Abwägung.
+  - **ZH:** 这些信息不会取代个人检查或个别治疗的决定. 荷尔蒙治疗需要确认的医疗指示,信息和定期的好处风险评估。
+
+## schmerzmedizin.html
+
+- [ ] `SERVICES.schmerzmedizin.html.nav`
+  - **DE:** Schmerzmedizin
+  - **ZH:** 疼痛医学
+- [ ] `SERVICES.schmerzmedizin.html.subtitle`
+  - **DE:** Schmerz verstehen
+  - **ZH:** 理解疼痛
+- [ ] `SERVICES.schmerzmedizin.html.card`
+  - **DE:** Sorgfältige Diagnostik, realistische Ziele und die Faktoren, die tatsächlich veränderbar sind.
+  - **ZH:** 仔细的诊断,现实的目标和实际上可以改变的因素。
+- [ ] `SERVICES.schmerzmedizin.html.title`
+  - **DE:** Schmerzmedizin in Baden-Baden | Privatpraxis Dr. Muhle
+  - **ZH:** 疼痛医学｜Baden-Baden｜Dr. Muhle
+- [ ] `SERVICES.schmerzmedizin.html.desc`
+  - **DE:** Ärztliche Schmerzmedizin in Baden-Baden: sorgfältige Diagnostik, biopsychosoziale Einordnung und realistische Ziele statt Heilsversprechen.
+  - **ZH:** 医学疼痛医学 Baden-Baden仔细的诊断,生物心理社会安排和现实的目标而不是救恩的承诺。
+- [ ] `SERVICES.schmerzmedizin.html.h1`
+  - **DE:** Schmerzmedizin in Baden-Baden
+  - **ZH:** 疼痛医学 Baden-Baden
+- [ ] `SERVICES.schmerzmedizin.html.lede`
+  - **DE:** Schmerz hat viele mögliche Ursachen. Sorgfältige Diagnostik und realistische Ziele stehen vor jeder Behandlung.
+  - **ZH:** 疼痛有很多可能的原因,仔细的诊断和现实的目标在任何治疗前面。
+- [ ] `SERVICES.schmerzmedizin.html.kurz[0][0]`
+  - **DE:** Akut und chronisch
+  - **ZH:** 急性和慢性
+- [ ] `SERVICES.schmerzmedizin.html.kurz[0][1]`
+  - **DE:** Akuter Schmerz hat oft eine Warnfunktion. Chronischer Schmerz besteht über die erwartete Heilungszeit hinaus, häufig länger als drei Monate.
+  - **ZH:** 慢性疼痛超过预期的治疗时间,通常超过三个月。
+- [ ] `SERVICES.schmerzmedizin.html.kurz[1][0]`
+  - **DE:** Mehr als ein Befund
+  - **ZH:** 超過一個發現
+- [ ] `SERVICES.schmerzmedizin.html.kurz[1][1]`
+  - **DE:** Bei chronischen Schmerzen wirken Körper, Nervensystem, Schlaf, Bewegung und Belastung zusammen. Das heißt nicht, Beschwerden seien „nur psychisch“.
+  - **ZH:** 在慢性疼痛中,身体、神经系统、睡眠、运动和压力都相互作用,这并不意味着不舒服是“仅仅是精神的”。
+- [ ] `SERVICES.schmerzmedizin.html.kurz[2][0]`
+  - **DE:** Der funktionelle Blick
+  - **ZH:** 功能性视角
+- [ ] `SERVICES.schmerzmedizin.html.kurz[2][1]`
+  - **DE:** Schlaf, Bewegungsmuster, Ernährung, Stoffwechsel und Medikamentenwirkungen werden einbezogen, soweit sie für das Beschwerdebild überprüfbar relevant sind.
+  - **ZH:** 睡眠、运动模式、饮食、代谢和药物效应应应包括在可验证的情况下对不良形象有相关性。
+- [ ] `SERVICES.schmerzmedizin.html.ablauf_h`
+  - **DE:** Anamnese, Untersuchung und Diagnostik
+  - **ZH:** 史,研究和诊断
+- [ ] `SERVICES.schmerzmedizin.html.ablauf[0][0]`
+  - **DE:** Ausführliches Gespräch
+  - **ZH:** 详细的谈话
+- [ ] `SERVICES.schmerzmedizin.html.ablauf[0][1]`
+  - **DE:** Erfasst werden Ort, Stärke, Qualität, zeitlicher Verlauf, Auslöser, Begleitsymptome und Auswirkungen auf Schlaf, Alltag und Bewegung. Frühere Diagnosen, Behandlungen, Medikamente und deren Nutzen oder Nebenwirkungen gehören ebenfalls dazu.
+  - **ZH:** 记录了位置、强度、质量、时间流程、发动机、伴随症状以及对睡眠、日常生活和运动的影响。早期诊断、治疗、药物及其好处或副作用也包括在其中。
+- [ ] `SERVICES.schmerzmedizin.html.ablauf[1][0]`
+  - **DE:** Körperliche Untersuchung
+  - **ZH:** 身体检查
+- [ ] `SERVICES.schmerzmedizin.html.ablauf[1][1]`
+  - **DE:** Die Untersuchung richtet sich nach dem Beschwerdebild und kann Beweglichkeit, Kraft, Gefühl, Reflexe und weitere Organ- oder Funktionsbefunde einbeziehen. Labor, Bildgebung oder fachärztliche Diagnostik werden gezielt und nicht automatisch eingesetzt.
+  - **ZH:** 检查是根据麻烦图像进行的,可以包括动态,力量,感觉,反射和其他器官或功能状态。实验室,图像或专业诊断是针对性的,而不是自动使用。
+- [ ] `SERVICES.schmerzmedizin.html.anwendung_h`
+  - **DE:** Mögliche Behandlungsbausteine
+  - **ZH:** 可能的治疗方法
+- [ ] `SERVICES.schmerzmedizin.html.anwendung[0]`
+  - **DE:** Je nach gesicherter Diagnose können verständliche Aufklärung, angepasste Aktivität, Bewegungstherapie, Selbstmanagement, psychologische Verfahren sowie medikamentöse oder andere nichtmedikamentöse Maßnahmen erwogen werden. Nicht jeder Baustein ist für jede Person geeignet.
+  - **ZH:** 根据安全的诊断,可以获得理解的启示,适应的活动,运动治疗,自我管理,心理程序以及药物或其他非药物措施。
+- [ ] `SERVICES.schmerzmedizin.html.anwendung[1]`
+  - **DE:** Ergänzende Methoden dürfen notwendige Diagnostik und Behandlung nicht ersetzen. Die konkrete Auswahl muss gemeinsam, nachvollziehbar und unter Berücksichtigung von Risiken erfolgen.
+  - **ZH:** 补充方法不应取代必要的诊断和治疗;具体选择必须共同,可理解,并考虑到风险。
+- [ ] `SERVICES.schmerzmedizin.html.anwendung_note[0]`
+  - **DE:** Realistische Ziele
+  - **ZH:** 现实目标
+- [ ] `SERVICES.schmerzmedizin.html.anwendung_note[1]`
+  - **DE:** Mögliche Ziele sind mehr Beweglichkeit, besserer Schlaf, sicherer Umgang mit Beschwerden und mehr Teilhabe am Alltag. Vollständige Schmerzfreiheit kann nicht garantiert werden.
+  - **ZH:** 可能的目标包括更多的移动性,更好的睡眠,安全处理麻烦和更多的参与日常生活。
+- [ ] `SERVICES.schmerzmedizin.html.prep_h`
+  - **DE:** Medikamentöse und nichtmedikamentöse Möglichkeiten
+  - **ZH:** 药物和非药物的可能性
+- [ ] `SERVICES.schmerzmedizin.html.prep[0][0]`
+  - **DE:** Medikamentöse Behandlung
+  - **ZH:** 药物治疗
+- [ ] `SERVICES.schmerzmedizin.html.prep[0][1][0]`
+  - **DE:** Arzneimittel können je nach Schmerzart zeitweise oder längerfristig sinnvoll sein.
+  - **ZH:** 药物可以根据疼痛,暂时或长期有意义。
+- [ ] `SERVICES.schmerzmedizin.html.prep[0][1][1]`
+  - **DE:** Nutzen, Nebenwirkungen, Wechselwirkungen und Abhängigkeitsrisiken werden regelmäßig geprüft.
+  - **ZH:** 益处、副作用、相互作用和依赖风险定期进行检查。
+- [ ] `SERVICES.schmerzmedizin.html.prep[0][1][2]`
+  - **DE:** Mehr oder stärker ist nicht automatisch besser.
+  - **ZH:** 更多或更强大,不会自动更好。
+- [ ] `SERVICES.schmerzmedizin.html.prep[1][0]`
+  - **DE:** Nichtmedikamentöse Behandlung
+  - **ZH:** 非药物治疗
+- [ ] `SERVICES.schmerzmedizin.html.prep[1][1][0]`
+  - **DE:** Aktivität, Physiotherapie, Entspannungs- und psychologische Verfahren können eine Rolle spielen.
+  - **ZH:** 活动,生理疗法,放松和心理程序可以发挥作用。
+- [ ] `SERVICES.schmerzmedizin.html.prep[1][1][1]`
+  - **DE:** Eignung und Evidenz unterscheiden sich nach Beschwerdebild.
+  - **ZH:** 证据和证据因投诉而有所不同。
+- [ ] `SERVICES.schmerzmedizin.html.prep[1][1][2]`
+  - **DE:** Schlaf, Belastung und Alltagsstruktur werden mitbetrachtet.
+  - **ZH:** 睡眠,压力和日常结构被考虑。
+- [ ] `SERVICES.schmerzmedizin.html.risk_h`
+  - **DE:** Risiken und Grenzen
+  - **ZH:** 危险与边界
+- [ ] `SERVICES.schmerzmedizin.html.risks[0][0]`
+  - **DE:** Risiken von Behandlungen
+  - **ZH:** 治疗的风险
+- [ ] `SERVICES.schmerzmedizin.html.risks[0][1]`
+  - **DE:** Medikamente können Organfunktionen, Reaktionsfähigkeit und Abhängigkeit beeinflussen. Körperliche oder manuelle Verfahren können Beschwerden vorübergehend verstärken. Jede Maßnahme benötigt eine eigene Aufklärung.
+  - **ZH:** 药物可以影响器官功能、反应能力和依赖性,身体或手动程序可以暂时加剧不适,每个措施都需要自己的启示。
+- [ ] `SERVICES.schmerzmedizin.html.risks[1][0]`
+  - **DE:** Grenzen der Schmerztherapie
+  - **ZH:** 疼痛治疗的边界
+- [ ] `SERVICES.schmerzmedizin.html.risks[1][1]`
+  - **DE:** Chronische Schmerzen lassen sich häufig nicht mit einer einzigen Ursache oder Methode erklären. Bleibt der Nutzen aus oder entstehen neue Symptome, müssen Diagnose und Behandlungsplan neu geprüft werden.
+  - **ZH:** 慢性疼痛通常无法用一个原因或方法来解释,如果有益或新症状出现,则需要重新审查诊断和治疗计划。
+- [ ] `SERVICES.schmerzmedizin.html.contra_h`
+  - **DE:** Warnzeichen für dringende Abklärung
+  - **ZH:** 警告紧急解释
+- [ ] `SERVICES.schmerzmedizin.html.contra[0]`
+  - **DE:** Plötzlich stärkster Schmerz, Brustschmerz, Atemnot, Bewusstseinsstörung, neue Lähmung oder Sprachstörung, Taubheit im Schritt, Verlust der Blasen- oder Darmkontrolle, hohes Fieber, schwere Verletzung oder rasche Verschlechterung müssen sofort medizinisch abgeklärt werden.
+  - **ZH:** 突然最强的疼痛,乳房疼痛,呼吸不良,意识障碍,新模糊或语音障碍,步骤中的深度,粘膜或肠道控制的损失,高发烧,严重的伤害或快速恶化必须立即医学解释。
+- [ ] `SERVICES.schmerzmedizin.html.contra[1]`
+  - **DE:** Auch neue Schmerzen bei bekannter Tumorerkrankung, ausgeprägtem Gewichtsverlust, Immunschwäche oder nächtlich zunehmenden Beschwerden benötigen eine zeitnahe ärztliche Einordnung.
+  - **ZH:** 即使是已知肿瘤疾病、显著的体重损失、免疫衰弱或夜间增加的痛苦的新疼痛也需要及时的医疗咨询。
+- [ ] `SERVICES.schmerzmedizin.html.contra_note[0]`
+  - **DE:** Im Notfall 112
+  - **ZH:** 紧急情况下 112
+- [ ] `SERVICES.schmerzmedizin.html.contra_note[1]`
+  - **DE:** Bei lebensbedrohlichen Symptomen rufen Sie 112. Verordnete Medikamente dürfen nicht selbstständig begonnen, erhöht, reduziert oder abgesetzt werden.
+  - **ZH:** 危及生命的症状,请联系 112处方的药物不得独立开始、增加、减少或停止。
+- [ ] `SERVICES.schmerzmedizin.html.evidence_h`
+  - **DE:** Wissenschaftliche Orientierung
+  - **ZH:** 科学方向
+- [ ] `SERVICES.schmerzmedizin.html.evidence`
+  - **DE:** Leitlinien empfehlen bei chronischen Schmerzen meist eine individuelle, aktive und bei Bedarf fachübergreifende Behandlung. Die Evidenz hängt von Schmerzursache und Maßnahme ab. Ziele, Wirkung und Nebenwirkungen sollten regelmäßig überprüft werden.
+  - **ZH:** 在慢性疼痛的情况下,指导方针通常建议进行个性化、活跃和必要时跨专业的治疗,证据取决于疼痛的原因和措施,目标、效果和副作用应定期进行检查。
+- [ ] `SERVICES.schmerzmedizin.html.faqs[0][0]`
+  - **DE:** Bedeutet chronischer Schmerz, dass weiterhin Gewebe geschädigt wird?
+  - **ZH:** 慢性疼痛是否意味着组织仍然受到损害?
+- [ ] `SERVICES.schmerzmedizin.html.faqs[0][1]`
+  - **DE:** Nicht immer. Schmerzintensität und Gewebeschaden können sich bei länger bestehenden Beschwerden voneinander lösen. Neue Warnzeichen müssen dennoch untersucht werden.
+  - **ZH:** 疼痛强度和组织损伤可能在长期存在的麻烦中相互解决,但需要研究新的警告迹象。
+- [ ] `SERVICES.schmerzmedizin.html.faqs[1][0]`
+  - **DE:** Ist Bewegung bei Schmerzen gefährlich?
+  - **ZH:** 运动有疼痛危险吗?
+- [ ] `SERVICES.schmerzmedizin.html.faqs[1][1]`
+  - **DE:** Das hängt von Ursache und Situation ab. Nach ärztlicher Einordnung ist angepasste Aktivität bei vielen chronischen Beschwerden ein wichtiger Bestandteil, muss aber individuell dosiert werden.
+  - **ZH:** 根据医生的指示,适应的活动在许多慢性疾病中是一个重要的组成部分,但必须单独剂量。
+- [ ] `SERVICES.schmerzmedizin.html.faqs[2][0]`
+  - **DE:** Kann Schmerzfreiheit garantiert werden?
+  - **ZH:** 疼痛自由可以保证吗?
+- [ ] `SERVICES.schmerzmedizin.html.faqs[2][1]`
+  - **DE:** Nein. Realistische Ziele werden gemeinsam festgelegt und können auch Funktion, Schlaf und Alltag betreffen.
+  - **ZH:** 现实主义的目标是共同设定的,也可能涉及功能、睡眠和日常生活。
+- [ ] `SERVICES.schmerzmedizin.html.faqs[3][0]`
+  - **DE:** Darf ich Schmerzmittel selbst reduzieren?
+  - **ZH:** 我可以自己减轻疼痛吗?
+- [ ] `SERVICES.schmerzmedizin.html.faqs[3][1]`
+  - **DE:** Nein. Besonders länger eingenommene Medikamente müssen ärztlich überprüft und gegebenenfalls schrittweise angepasst werden.
+  - **ZH:** 特别长时间服用的药物需要医生的检查,并在必要时逐步调整。
+- [ ] `SERVICES.schmerzmedizin.html.closing`
+  - **DE:** Diese Seite stellt keine Diagnose und keine persönliche Behandlungsempfehlung dar. Neue, starke oder ungewöhnliche Schmerzen und neurologische Ausfälle benötigen eine zeitnahe oder notfallmäßige medizinische Abklärung.
+  - **ZH:** 此页面不提供任何诊断,也不提供任何个人治疗建议,新的、严重或异常的疼痛和神经学缺陷需要及时或紧急的医疗解释。
+
+## osteopathie.html
+
+- [ ] `SERVICES.osteopathie.html.nav`
+  - **DE:** Osteopathie & manuelle Medizin
+  - **ZH:** 整骨疗法与手法医学
+- [ ] `SERVICES.osteopathie.html.subtitle`
+  - **DE:** Manuelle Medizin
+  - **ZH:** 手动医学
+- [ ] `SERVICES.osteopathie.html.card`
+  - **DE:** Manuelle Untersuchung und Behandlung mit klarer Indikation und klaren Sicherheitsgrenzen.
+  - **ZH:** 手动检查和处理,明确的指示和明确的安全限制。
+- [ ] `SERVICES.osteopathie.html.title`
+  - **DE:** Osteopathie & manuelle Medizin Baden-Baden | Dr. Muhle
+  - **ZH:** 整骨疗法与手法医学｜Baden-Baden｜Dr. Muhle
+- [ ] `SERVICES.osteopathie.html.desc`
+  - **DE:** Ärztliche Osteopathie und manuelle Medizin in Baden-Baden: Untersuchung, Mobilisation und Chirotherapie mit klarer Indikation und Sicherheitsprüfung.
+  - **ZH:** 医学骨质病和手动医学 Baden-Baden检查、动员和外科治疗,具有明确的指示和安全检查。
+- [ ] `SERVICES.osteopathie.html.h1`
+  - **DE:** Osteopathie und manuelle Medizin in Baden-Baden
+  - **ZH:** 手术和手术医学 Baden-Baden
+- [ ] `SERVICES.osteopathie.html.lede`
+  - **DE:** Manuelle Verfahren brauchen eine medizinische Einordnung, realistische Ziele und klare Sicherheitsgrenzen.
+  - **ZH:** 手动程序需要医疗安排,现实目标和清晰的安全限制。
+- [ ] `SERVICES.osteopathie.html.kurz[0][0]`
+  - **DE:** Was Osteopathie ist
+  - **ZH:** 什么是骨质病
+- [ ] `SERVICES.osteopathie.html.kurz[0][1]`
+  - **DE:** Manuelle Untersuchungs- und Behandlungsmethoden, mit denen Beweglichkeit und Gewebe beurteilt werden. Sie ersetzt keine notwendige Diagnostik.
+  - **ZH:** 手动检查和治疗方法,以评估移动性和组织,它不会取代必要的诊断。
+- [ ] `SERVICES.osteopathie.html.kurz[1][0]`
+  - **DE:** Manuelle Techniken
+  - **ZH:** 手动技术
+- [ ] `SERVICES.osteopathie.html.kurz[1][1]`
+  - **DE:** Sanfte Mobilisation, Weichteil- und Dehntechniken oder gezielte Impulse, ausgewählt nach Diagnose und persönlichem Risiko. Ein Geräusch ist kein Erfolgsnachweis.
+  - **ZH:** 轻微的动员,轻微的和薄的技术或针对性冲动,根据诊断和个人风险选择。
+- [ ] `SERVICES.osteopathie.html.kurz[2][0]`
+  - **DE:** Auch für Kinder
+  - **ZH:** 也为孩子们
+- [ ] `SERVICES.osteopathie.html.kurz[2][1]`
+  - **DE:** Kinder brauchen eine altersgerechte Diagnose, Einwilligung und Technik. Kinderärztliche Vorsorge und Behandlung werden nicht ersetzt.
+  - **ZH:** 儿童需要根据年龄的诊断、同意和技术,儿童医疗预防和治疗不会被替换。
+- [ ] `SERVICES.osteopathie.html.ablauf_h`
+  - **DE:** Vorgespräch, Untersuchung und Ablauf
+  - **ZH:** 审查、审查和进程
+- [ ] `SERVICES.osteopathie.html.ablauf[0][0]`
+  - **DE:** Ärztliches Vorgespräch und Untersuchung
+  - **ZH:** 医学预测和检查
+- [ ] `SERVICES.osteopathie.html.ablauf[0][1]`
+  - **DE:** Besprochen werden Beginn und Verlauf der Beschwerden, Verletzungen, Operationen, Erkrankungen, Medikamente und vorhandene Befunde. Je nach Situation können Beweglichkeit, Kraft, Gefühl und weitere körperliche Befunde geprüft werden.
+  - **ZH:** 讨论了疾病,伤害,手术,疾病,药物和现有发现的开始和进程,根据情况,运动性,力量,感觉和其他身体发现可以被检查。
+- [ ] `SERVICES.osteopathie.html.ablauf[1][0]`
+  - **DE:** Möglicher Behandlungsablauf
+  - **ZH:** 可能的治疗过程
+- [ ] `SERVICES.osteopathie.html.ablauf[1][1]`
+  - **DE:** Nach Aufklärung und Einwilligung wird eine passende manuelle Technik ausgewählt. Reaktion und Verträglichkeit werden beobachtet. Dauer, Umfang und Wiederholung lassen sich nicht pauschal festlegen.
+  - **ZH:** 经过了解和同意后,选择适当的手动技术;反应和耐用性被观察;持续时间、范围和重复不能单独确定。
+- [ ] `SERVICES.osteopathie.html.anwendung_h`
+  - **DE:** Mögliche Anwendungsbereiche
+  - **ZH:** 可能的应用范围
+- [ ] `SERVICES.osteopathie.html.anwendung[0]`
+  - **DE:** Manuelle Verfahren werden vor allem bei ausgewählten Beschwerden des Bewegungsapparats untersucht, etwa bei bestimmten Formen von Rücken- oder Nackenschmerz. Ob eine osteopathische Behandlung geeignet ist, hängt von Diagnose, Verlauf und individuellen Risiken ab.
+  - **ZH:** 手动手术主要是在运动器的选择不适的情况下进行研究,例如背部或脖子疼痛的某些形式。 是否适合骨科治疗,这取决于诊断,进程和个人风险。
+- [ ] `SERVICES.osteopathie.html.anwendung[1]`
+  - **DE:** Für Wirkungen auf innere Erkrankungen oder allgemeine Gesundheitsprobleme gibt es keine pauschal belastbare Grundlage. Heilung oder sicherer Behandlungserfolg werden nicht versprochen.
+  - **ZH:** 对于对内部疾病或一般健康问题的影响,没有固定负担的依据,治疗或安全的治疗结果不会被承诺。
+- [ ] `SERVICES.osteopathie.html.anwendung_note[0]`
+  - **DE:** Medizinische Grenze
+  - **ZH:** 医学界限
+- [ ] `SERVICES.osteopathie.html.anwendung_note[1]`
+  - **DE:** Osteopathie ersetzt keine notwendige Bildgebung, Labordiagnostik, fachärztliche Beurteilung oder Akutbehandlung.
+  - **ZH:** 骨质病不会取代必要的图像,实验室诊断,专业评估或急性治疗。
+- [ ] `SERVICES.osteopathie.html.prep_h`
+  - **DE:** Vorbereitung und Verhalten danach
+  - **ZH:** 接下来的准备和行为
+- [ ] `SERVICES.osteopathie.html.prep[0][0]`
+  - **DE:** Vor dem Termin
+  - **ZH:** 在日期之前
+- [ ] `SERVICES.osteopathie.html.prep[0][1][0]`
+  - **DE:** Aktuelle Befunde, Diagnosen und Medikamente vollständig angeben.
+  - **ZH:** 目前的发现,诊断和药物完全说明。
+- [ ] `SERVICES.osteopathie.html.prep[0][1][1]`
+  - **DE:** Unfälle, Operationen, Osteoporose, Blutungsrisiken und Gefäßerkrankungen mitteilen.
+  - **ZH:** 报告事故,手术,骨质疏松症,出血风险和血管疾病。
+- [ ] `SERVICES.osteopathie.html.prep[0][1][2]`
+  - **DE:** Neue oder rasch zunehmende Beschwerden vorab ärztlich abklären lassen.
+  - **ZH:** 新或快速增加的疾病可以先由医生预先解释。
+- [ ] `SERVICES.osteopathie.html.prep[1][0]`
+  - **DE:** Nach der Behandlung
+  - **ZH:** 治疗后
+- [ ] `SERVICES.osteopathie.html.prep[1][1][0]`
+  - **DE:** Vorübergehende Beschwerden und deren Verlauf beobachten.
+  - **ZH:** 临时投诉和其进程的监测。
+- [ ] `SERVICES.osteopathie.html.prep[1][1][1]`
+  - **DE:** Belastung entsprechend der persönlichen ärztlichen Empfehlung anpassen.
+  - **ZH:** 按个人医生的建议调整负担。
+- [ ] `SERVICES.osteopathie.html.prep[1][1][2]`
+  - **DE:** Ungewöhnlich starke, anhaltende oder neurologische Symptome rasch abklären lassen.
+  - **ZH:** 不寻常强烈、持久或神经学症状的快速解释。
+- [ ] `SERVICES.osteopathie.html.risk_h`
+  - **DE:** Nebenwirkungen und Risiken
+  - **ZH:** 副作用及风险
+- [ ] `SERVICES.osteopathie.html.risks[0][0]`
+  - **DE:** Vorübergehende Reaktionen
+  - **ZH:** 临时反应
+- [ ] `SERVICES.osteopathie.html.risks[0][1]`
+  - **DE:** Möglich sind Schmerzen, Druckempfindlichkeit, Steifigkeit, Kopfschmerz, Müdigkeit oder Schwindel.
+  - **ZH:** 可能有疼痛,压力敏感性,硬度,头痛,疲劳或疲劳。
+- [ ] `SERVICES.osteopathie.html.risks[1][0]`
+  - **DE:** Seltene ernste Ereignisse
+  - **ZH:** 罕见严重事件
+- [ ] `SERVICES.osteopathie.html.risks[1][1]`
+  - **DE:** Bei Wirbelsäulenmanipulation wurden selten neurologische, knöcherne oder gefäßbezogene Komplikationen beschrieben. Das persönliche Risiko muss vorab geprüft werden.
+  - **ZH:** 在脊椎操纵中,神经学、骨折或阴道相关的并发症很少被描述,个人风险必须提前进行检查。
+- [ ] `SERVICES.osteopathie.html.contra_h`
+  - **DE:** Gegenanzeigen und Warnzeichen
+  - **ZH:** 警告和警告
+- [ ] `SERVICES.osteopathie.html.contra[0]`
+  - **DE:** Akute Verletzungen, Frakturen, schwere Osteoporose, Infektionen, Tumorerkrankungen im Behandlungsgebiet, erhöhte Blutungsrisiken oder bestimmte Gefäßerkrankungen können manuelle Techniken ausschließen oder verändern.
+  - **ZH:** 急性伤害、裂缝、严重的骨质疏松症、感染、治疗区域肿瘤疾病、血液出血风险增加或某些血管疾病可能会排除或改变手动技术。
+- [ ] `SERVICES.osteopathie.html.contra[1]`
+  - **DE:** Neue Lähmungen, Taubheit im Schritt, Verlust der Blasen- oder Darmkontrolle, Brustschmerz, Atemnot, Bewusstseinsstörung, hohes Fieber oder Beschwerden nach einem schweren Unfall müssen zuerst dringend medizinisch abgeklärt werden.
+  - **ZH:** 新的麻烦,步骤的深度,失去粘膜或肠道控制,乳房疼痛,呼吸不良,意识障碍,高发烧或严重事故后的焦虑,首先需要紧急的医疗解释。
+- [ ] `SERVICES.osteopathie.html.contra_note[0]`
+  - **DE:** Osteopathie bei Kindern
+  - **ZH:** 儿童骨质病
+- [ ] `SERVICES.osteopathie.html.contra_note[1]`
+  - **DE:** Kinder sind keine kleinen Erwachsenen. Diagnose, Einwilligung und manuelle Technik müssen altersgerecht sein. Für viele Anwendungen bei Kindern ist die Datenlage zu Wirksamkeit und Sicherheit begrenzt. Kinderärztliche Diagnostik, Vorsorge und notwendige Behandlung dürfen nicht ersetzt oder verzögert werden.
+  - **ZH:** 儿童不是小成年人. 诊断、同意和手动技术必须符合年龄。 对于许多儿童应用,数据库仅限于有效性和安全性. 儿童诊断、预防和必要的治疗不应被替换或延迟。
+- [ ] `SERVICES.osteopathie.html.evidence_h`
+  - **DE:** Wissenschaftliche Evidenz und Grenzen
+  - **ZH:** 科学证据与界限
+- [ ] `SERVICES.osteopathie.html.evidence`
+  - **DE:** Die Evidenz unterscheidet sich nach Beschwerdebild und angewendeter Technik. Für einige muskuloskelettale Beschwerden gibt es Hinweise auf mögliche Vorteile. Viele weitergehende Erklärungen und Anwendungsversprechen sind nicht ausreichend belegt.
+  - **ZH:** 证据根据投诉图像和应用的技术有所不同. 对于某些肌肉骨骼疾病,有可能有好处的迹象. 许多进一步的解释和应用承诺不够被证明。
+- [ ] `SERVICES.osteopathie.html.faqs[0][0]`
+  - **DE:** Ist Osteopathie für jede Art von Schmerz geeignet?
+  - **ZH:** 甲状腺炎是否适合任何类型的疼痛?
+- [ ] `SERVICES.osteopathie.html.faqs[0][1]`
+  - **DE:** Nein. Schmerzen haben unterschiedliche Ursachen. Erst die medizinische Einordnung entscheidet, ob eine manuelle Behandlung sinnvoll und vertretbar ist.
+  - **ZH:** 不,疼痛有不同的原因,首先,医疗安排决定手动治疗是否有意义和可接受。
+- [ ] `SERVICES.osteopathie.html.faqs[1][0]`
+  - **DE:** Muss eine Behandlung knacken?
+  - **ZH:** 需要治疗吗?
+- [ ] `SERVICES.osteopathie.html.faqs[1][1]`
+  - **DE:** Nein. Es gibt unterschiedliche manuelle Techniken. Ein Geräusch belegt keinen Behandlungserfolg.
+  - **ZH:** 没有,有不同的手动技术,一个噪音不会证明治疗的成功。
+- [ ] `SERVICES.osteopathie.html.faqs[2][0]`
+  - **DE:** Wie viele Termine sind nötig?
+  - **ZH:** 需要多少日期?
+- [ ] `SERVICES.osteopathie.html.faqs[2][1]`
+  - **DE:** Eine pauschale Zahl ist nicht seriös. Diagnose, Verlauf und Reaktion müssen individuell bewertet werden.
+  - **ZH:** 一个单数不是严重的,诊断、进程和反应必须个别评估。
+- [ ] `SERVICES.osteopathie.html.faqs[3][0]`
+  - **DE:** Kann Osteopathie eine Facharztbehandlung ersetzen?
+  - **ZH:** 甲状腺炎能否取代医生的治疗?
+- [ ] `SERVICES.osteopathie.html.faqs[3][1]`
+  - **DE:** Nein. Erforderliche Diagnostik und Behandlung dürfen nicht verzögert oder ersetzt werden.
+  - **ZH:** 必要的诊断和治疗不应延迟或取代。
+- [ ] `SERVICES.osteopathie.html.closing`
+  - **DE:** Diese Informationen ersetzen keine Untersuchung, Diagnose oder persönliche Behandlungsempfehlung. Bei akuten Warnzeichen ist sofort medizinische Hilfe erforderlich.
+  - **ZH:** 这些信息不会取代检查、诊断或个人治疗建议,急性警告迹象需要立即医疗帮助。
+
+## akupunktur-tcm.html
+
+- [ ] `SERVICES.akupunktur-tcm.html.nav`
+  - **DE:** Akupunktur & TCM
+  - **ZH:** 针灸与中医
+- [ ] `SERVICES.akupunktur-tcm.html.subtitle`
+  - **DE:** Akupunktur ärztlich
+  - **ZH:** 急性医学
+- [ ] `SERVICES.akupunktur-tcm.html.card`
+  - **DE:** Ein ärztlich eingeordnetes ergänzendes Verfahren mit offen benannten Grenzen.
+  - **ZH:** 医学指示的补充程序,具有明确的限制。
+- [ ] `SERVICES.akupunktur-tcm.html.title`
+  - **DE:** Akupunktur & TCM in Baden-Baden | Privatpraxis Dr. Muhle
+  - **ZH:** 针灸与中医｜Baden-Baden｜Dr. Muhle
+- [ ] `SERVICES.akupunktur-tcm.html.desc`
+  - **DE:** Ärztliche Akupunktur und TCM in Baden-Baden als ergänzendes Verfahren: Ablauf, Anwendungsbereiche, Risiken und die wissenschaftliche Einordnung.
+  - **ZH:** 医学 ⁇ 和TCM Baden-Baden 作为补充程序:进程、应用范围、风险和科学定位。
+- [ ] `SERVICES.akupunktur-tcm.html.h1`
+  - **DE:** Akupunktur und TCM in Baden-Baden
+  - **ZH:** TCM 和 Akupunktur Baden-Baden
+- [ ] `SERVICES.akupunktur-tcm.html.lede`
+  - **DE:** Akupunktur kann bei ausgewählten Beschwerden ergänzend erwogen werden. Nutzen, Risiken und Grenzen werden vorab besprochen.
+  - **ZH:** 在选择的麻烦中,可以补充怀孕,益处、风险和限制将提前讨论。
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[0][0]`
+  - **DE:** Was Akupunktur ist
+  - **ZH:** 什么是针灸
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[0][1]`
+  - **DE:** Feine, sterile Einmalnadeln an ausgewählten Körperstellen. Die genauen Wirkmechanismen sind nicht vollständig geklärt.
+  - **ZH:** 精致、无菌的单身斑点在身体所选择的位置,准确的作用机制尚未完全清晰。
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[1][0]`
+  - **DE:** Was TCM bedeutet
+  - **ZH:** TCM 是什么意思
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[1][1]`
+  - **DE:** Ein historisch gewachsenes Medizinsystem. Begriffe wie Qi oder Meridiane gehören zu seinem Erklärungsmodell, nicht zur bestätigten Anatomie.
+  - **ZH:** Qi 或 Meridiane 等术语属于其解释模型,而不是确认的解剖学。
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[2][0]`
+  - **DE:** Ergänzend, nach Diagnostik
+  - **ZH:** 补充,诊断后
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[2][1]`
+  - **DE:** Akupunktur kann innerhalb eines ärztlich begründeten Plans ergänzend erwogen werden: nach der Diagnostik, nie an ihrer Stelle.
+  - **ZH:** 腹泻可以在医学上合理的计划内进行补充:诊断后,从来没有在其位置。
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf_h`
+  - **DE:** Wie läuft ein Termin ab?
+  - **ZH:** 什么是约会?
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf[0][0]`
+  - **DE:** Ärztliches Vorgespräch und Untersuchung
+  - **ZH:** 医学预测和检查
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf[0][1]`
+  - **DE:** Besprochen werden Beschwerden, Vorerkrankungen, Medikamente, frühere Behandlungen und vorhandene Befunde. Eine Untersuchung hilft zu klären, ob weitere Diagnostik notwendig ist und ob Akupunktur medizinisch vertretbar erscheint.
+  - **ZH:** 讨论的麻烦,预病,药物,以前的治疗和现有发现. 一项检查有助于确定是否需要进一步的诊断,以及是否看起来针灸是医学代表性的。
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf[1][0]`
+  - **DE:** Durchführung der Behandlung
+  - **ZH:** 进行治疗
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf[1][1]`
+  - **DE:** Nach Aufklärung und Einwilligung werden geeignete Punkte individuell ausgewählt. Fachgerechte Akupunktur verwendet sterile Einmalnadeln. Dauer und Häufigkeit werden nicht pauschal festgelegt.
+  - **ZH:** 经过启示和同意,适当的点是单独选择的。 专门适当的针灸使用无菌的一次性子. 时间和频率不按顺序确定。
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung_h`
+  - **DE:** Mögliche medizinische Anwendungsbereiche
+  - **ZH:** 可能的医学应用
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung[0]`
+  - **DE:** Für einige Formen chronischer Schmerzen, etwa bestimmte Rücken-, Nacken- oder Knieschmerzen, sowie für Spannungskopfschmerz und die Vorbeugung von Migräne gibt es Hinweise auf einen möglichen Nutzen. Stärke und Sicherheit der Evidenz unterscheiden sich je nach Beschwerdebild.
+  - **ZH:** 对于某些形式的慢性疼痛,如某些背部、脖子或膝盖疼痛,以及紧张头痛和预防 migraine 有可能有益的迹象。
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung[1]`
+  - **DE:** Ob Akupunktur im Einzelfall sinnvoll ist, lässt sich erst nach medizinischer Einordnung beurteilen. Ein Behandlungserfolg kann nicht vorhergesagt oder garantiert werden.
+  - **ZH:** 是否在个人情况下有意义,只能根据医生的命令来判断,治疗的成功不能预测或保证。
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung_note[0]`
+  - **DE:** Ergänzend, nicht ersetzend
+  - **ZH:** 补充,不替代
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung_note[1]`
+  - **DE:** Akupunktur ersetzt keine notwendige leitliniengerechte Diagnostik oder Behandlung und darf diese nicht verzögern.
+  - **ZH:** 阴道不取代必要的指导诊断或治疗,并且不应延迟。
+- [ ] `SERVICES.akupunktur-tcm.html.prep_h`
+  - **DE:** Vor und nach der Behandlung
+  - **ZH:** 治疗前和治疗后
+- [ ] `SERVICES.akupunktur-tcm.html.prep[0][0]`
+  - **DE:** Vorbereitung auf den Termin
+  - **ZH:** 准备日期
+- [ ] `SERVICES.akupunktur-tcm.html.prep[0][1][0]`
+  - **DE:** Aktuelle Diagnosen, Befunde und Medikamente vollständig angeben.
+  - **ZH:** 目前的诊断,发现和药物完全说明。
+- [ ] `SERVICES.akupunktur-tcm.html.prep[0][1][1]`
+  - **DE:** Blutungsneigung, gerinnungshemmende Medikamente, Schwangerschaft, Infektionen oder Kreislaufprobleme mitteilen.
+  - **ZH:** 报告出血倾向,抑制药物,怀孕,感染或循环问题。
+- [ ] `SERVICES.akupunktur-tcm.html.prep[0][1][2]`
+  - **DE:** Bei Unsicherheit zur persönlichen Vorbereitung vorab die Praxis fragen.
+  - **ZH:** 如果不确定个人准备,请提前询问实践。
+- [ ] `SERVICES.akupunktur-tcm.html.prep[1][0]`
+  - **DE:** Verhalten nach der Behandlung
+  - **ZH:** 治疗后的行为
+- [ ] `SERVICES.akupunktur-tcm.html.prep[1][1][0]`
+  - **DE:** Auf ungewöhnlich starke oder anhaltende Beschwerden achten.
+  - **ZH:** 注意不寻常强烈或持续的投诉。
+- [ ] `SERVICES.akupunktur-tcm.html.prep[1][1][1]`
+  - **DE:** Bei Schwindel zunächst hinsetzen oder hinlegen und nicht sofort am Straßenverkehr teilnehmen.
+  - **ZH:** 首先要坐下或躺下,不要立即参加道路交通。
+- [ ] `SERVICES.akupunktur-tcm.html.prep[1][1][2]`
+  - **DE:** Bei Atemnot, Brustschmerz, Lähmungszeichen oder schwerem Krankheitsgefühl sofort medizinische Hilfe suchen.
+  - **ZH:** 呼吸不良、乳房疼痛、肿胀或严重的疾病感,立即寻求医疗援助。
+- [ ] `SERVICES.akupunktur-tcm.html.risk_h`
+  - **DE:** Mögliche Nebenwirkungen und Risiken
+  - **ZH:** 可能的副作用和风险
+- [ ] `SERVICES.akupunktur-tcm.html.risks[0][0]`
+  - **DE:** Häufiger und meist vorübergehend
+  - **ZH:** 常见,常常暂时。
+- [ ] `SERVICES.akupunktur-tcm.html.risks[0][1]`
+  - **DE:** Möglich sind Schmerzen an der Einstichstelle, kleine Blutungen, Blutergüsse, Müdigkeit, Schwindel oder Kreislaufreaktionen.
+  - **ZH:** 可能有入口点的疼痛,小出血,血栓,疲劳,麻烦或循环反应。
+- [ ] `SERVICES.akupunktur-tcm.html.risks[1][0]`
+  - **DE:** Selten, aber ernst
+  - **ZH:** 很少,但很严重
+- [ ] `SERVICES.akupunktur-tcm.html.risks[1][1]`
+  - **DE:** Bei unsachgemäßer Durchführung können Infektionen sowie Verletzungen von Nerven, Gefäßen oder Organen auftreten. Atemnot oder Brustschmerz nach einer Behandlung müssen sofort abgeklärt werden.
+  - **ZH:** 不适当执行的情况下,可能会出现感染以及神经、血管或器官的损伤,在治疗后呼吸不良或胸部疼痛必须立即清除。
+- [ ] `SERVICES.akupunktur-tcm.html.contra_h`
+  - **DE:** Gegenanzeigen und besondere Vorsicht
+  - **ZH:** 警告和特殊警惕
+- [ ] `SERVICES.akupunktur-tcm.html.contra[0]`
+  - **DE:** Eine individuelle Nutzen-Risiko-Prüfung ist besonders wichtig bei Blutgerinnungsstörungen, gerinnungshemmenden Medikamenten, akuten Infektionen, Hautveränderungen im Behandlungsgebiet, Schwangerschaft, ausgeprägter Kreislaufinstabilität oder schweren Grunderkrankungen.
+  - **ZH:** 个人益处风险检查特别重要的是血液凝固障碍、抑制药物、急性感染、治疗区域皮肤变化、怀孕、明显的循环不稳定或严重的基本疾病。
+- [ ] `SERVICES.akupunktur-tcm.html.contra[1]`
+  - **DE:** Akute Warnzeichen, rasch zunehmende Beschwerden oder neue neurologische Ausfälle gehören in die sofortige medizinische Abklärung.
+  - **ZH:** 急性警告,急剧增加的疾病或新的神经学缺陷是即时医疗解释的一部分。
+- [ ] `SERVICES.akupunktur-tcm.html.contra_note[0]`
+  - **DE:** Im Notfall
+  - **ZH:** 紧急情况下
+- [ ] `SERVICES.akupunktur-tcm.html.contra_note[1]`
+  - **DE:** Bei lebensbedrohlichen Beschwerden rufen Sie 112. Für dringende, nicht lebensbedrohliche Beschwerden ist der ärztliche Bereitschaftsdienst unter 116117 erreichbar.
+  - **ZH:** 危及生命的抱怨 112急性,不危及生命的疾病,医疗准备服务 116117 可达的。
+- [ ] `SERVICES.akupunktur-tcm.html.evidence_h`
+  - **DE:** Wissenschaftliche Grenzen
+  - **ZH:** 科学界限
+- [ ] `SERVICES.akupunktur-tcm.html.evidence`
+  - **DE:** Studien zeigen je nach Erkrankung unterschiedliche Ergebnisse. Im Vergleich mit Scheinakupunktur sind die Unterschiede teilweise klein. Daraus lässt sich weder eine allgemeine Wirksamkeit noch ein sicherer persönlicher Nutzen ableiten. Traditionelle TCM-Konzepte sind nicht mit naturwissenschaftlich bestätigten Wirkmechanismen gleichzusetzen.
+  - **ZH:** 根据疾病,研究表明不同的结果,与阴道肿瘤相比,差异部分很小,从中不能产生总体效益或安全的个人好处,传统的TCM概念不能与科学证实的作用机制相匹配。
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[0][0]`
+  - **DE:** Ist Akupunktur für jede Art von Schmerz geeignet?
+  - **ZH:** 这种痛苦是否适合任何类型的疼痛?
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[0][1]`
+  - **DE:** Nein. Schmerzen können unterschiedliche Ursachen haben. Vor einer ergänzenden Behandlung müssen Diagnose, Warnzeichen und mögliche Alternativen berücksichtigt werden.
+  - **ZH:** 疼痛可能有不同的原因,在进行补充治疗之前,必须考虑诊断、警告和可能的替代方案。
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[1][0]`
+  - **DE:** Hilft Akupunktur garantiert?
+  - **ZH:** 是否有助于保修?
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[1][1]`
+  - **DE:** Nein. Für ausgewählte Beschwerden gibt es Hinweise auf einen möglichen Nutzen, aber keine Erfolgsgarantie.
+  - **ZH:** 对于选择的投诉,有可能有好处的迹象,但没有成功的保证。
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[2][0]`
+  - **DE:** Wie viele Termine sind nötig?
+  - **ZH:** 需要多少日期?
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[2][1]`
+  - **DE:** Eine pauschale Zahl ist ohne persönliche Beurteilung nicht seriös. Umfang und Verlauf werden individuell besprochen.
+  - **ZH:** 没有个人评估,一个单一数字是不真实的,范围和进程将被个别讨论。
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[3][0]`
+  - **DE:** Darf ich Medikamente absetzen?
+  - **ZH:** 我可以放弃药物吗?
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[3][1]`
+  - **DE:** Nein. Verordnete Medikamente dürfen nicht eigenständig verändert oder abgesetzt werden.
+  - **ZH:** 未经处方的药物不得单独修改或取消。
+- [ ] `SERVICES.akupunktur-tcm.html.closing`
+  - **DE:** Diese Informationen dienen der allgemeinen Orientierung. Sie ersetzen keine ärztliche Untersuchung, Diagnose oder individuelle Behandlungsempfehlung. Bei neuen, starken oder unklaren Beschwerden ist eine persönliche medizinische Abklärung erforderlich.
+  - **ZH:** 这些信息是通用指导的,它们不会取代医生的检查,诊断或个别的治疗建议,如果有新的,严重或不明确的疾病,需要个人医疗证明。
+
+## integrative-onkologie.html
+
+- [ ] `SERVICES.integrative-onkologie.html.nav`
+  - **DE:** Integrative Onkologie
+  - **ZH:** 综合肿瘤学
+- [ ] `SERVICES.integrative-onkologie.html.subtitle`
+  - **DE:** Begleitung in der Onkologie
+  - **ZH:** 在肿瘤学的陪同
+- [ ] `SERVICES.integrative-onkologie.html.card`
+  - **DE:** Ergänzende Begleitung während und nach einer Krebserkrankung, abgestimmt mit der Onkologie.
+  - **ZH:** 在癌症期间和之后的补充伴随,与肿瘤学相匹配。
+- [ ] `SERVICES.integrative-onkologie.html.title`
+  - **DE:** Integrative Onkologie in Baden-Baden | Dr. Muhle
+  - **ZH:** 整合肿瘤医学｜Baden-Baden｜Dr. Muhle
+- [ ] `SERVICES.integrative-onkologie.html.desc`
+  - **DE:** Ergänzende ärztliche Begleitung bei Krebs in Baden-Baden: Lebensqualität, Ernährung und Sicherheitsprüfung, stets abgestimmt mit dem onkologischen Team.
+  - **ZH:** 癌症的补充医学护理 Baden-Baden生活质量、营养和安全检查,始终与肿瘤团队一致。
+- [ ] `SERVICES.integrative-onkologie.html.h1`
+  - **DE:** Integrative Onkologie in Baden-Baden
+  - **ZH:** 综合肿瘤学 Baden-Baden
+- [ ] `SERVICES.integrative-onkologie.html.lede`
+  - **DE:** Ergänzende Begleitung nimmt Beschwerden und Lebensqualität in den Blick. Sie ist nie eine Alternative zur onkologischen Behandlung.
+  - **ZH:** 补充伴随会注意到麻烦和生活质量,它从来不是肿瘤治疗的替代品。
+- [ ] `SERVICES.integrative-onkologie.html.kurz[0][0]`
+  - **DE:** Ergänzende Begleitung
+  - **ZH:** 附加伴随
+- [ ] `SERVICES.integrative-onkologie.html.kurz[0][1]`
+  - **DE:** Mögliche Ziele sind der Umgang mit Beschwerden, Unterstützung im Alltag und Lebensqualität, abhängig von Krebsart und Therapiephase.
+  - **ZH:** 可能的目标是应对麻烦,支持日常生活和生活质量,取决于癌症类型和治疗阶段。
+- [ ] `SERVICES.integrative-onkologie.html.kurz[1][0]`
+  - **DE:** Keine Alternative
+  - **ZH:** 没有替代品
+- [ ] `SERVICES.integrative-onkologie.html.kurz[1][1]`
+  - **DE:** Verfahren, die eine wirksame onkologische Behandlung ersetzen sollen, können Chancen verschlechtern. Heilung oder Tumorverkleinerung werden nicht versprochen.
+  - **ZH:** 旨在取代有效的肿瘤治疗的程序可能会恶化机会,治疗或肿瘤缓解不会被承诺。
+- [ ] `SERVICES.integrative-onkologie.html.kurz[2][0]`
+  - **DE:** Abgestimmt mit der Onkologie
+  - **ZH:** 与肿瘤相匹配
+- [ ] `SERVICES.integrative-onkologie.html.kurz[2][1]`
+  - **DE:** Jede ergänzende Maßnahme, auch frei verkäufliche Produkte und hoch dosierte Vitamine, wird vorab mit dem onkologischen Team abgestimmt.
+  - **ZH:** 任何补充措施,包括免费销售的产品和高剂量的维生素,都提前与肿瘤团队进行调整。
+- [ ] `SERVICES.integrative-onkologie.html.ablauf_h`
+  - **DE:** Abstimmung und ärztliche Einordnung
+  - **ZH:** 投票和医务招聘
+- [ ] `SERVICES.integrative-onkologie.html.ablauf[0][0]`
+  - **DE:** Onkologische Behandlung bleibt maßgeblich
+  - **ZH:** 肿瘤治疗仍然至关重要
+- [ ] `SERVICES.integrative-onkologie.html.ablauf[0][1]`
+  - **DE:** Diagnose, Therapieplan und Verlaufskontrollen gehören in die Hände des behandelnden onkologischen Teams. Befunde, Medikamente, Bestrahlung, Operationen und aktuelle Beschwerden müssen für eine ergänzende Beratung bekannt sein.
+  - **ZH:** 诊断,治疗计划和进程检查属于治疗肿瘤团队的手中,发现,药物,辐射,手术和当前的麻烦必须知道,以获得补充咨询。
+- [ ] `SERVICES.integrative-onkologie.html.ablauf[1][0]`
+  - **DE:** Gemeinsame Sicherheitsprüfung
+  - **ZH:** 联合安全检查
+- [ ] `SERVICES.integrative-onkologie.html.ablauf[1][1]`
+  - **DE:** Jede ergänzende Maßnahme sollte vor Beginn mit der behandelnden Onkologie abgestimmt werden. Das gilt auch für frei verkäufliche Produkte, pflanzliche Mittel, hoch dosierte Vitamine und besondere Ernährungsformen.
+  - **ZH:** 任何补充措施应在开始之前与治疗肿瘤学进行调整,这也适用于自由销售的产品、植物药物、高剂量的维生素和特殊饮食形式。
+- [ ] `SERVICES.integrative-onkologie.html.anwendung_h`
+  - **DE:** Mögliche unterstützende Ziele
+  - **ZH:** 可能的支持目标
+- [ ] `SERVICES.integrative-onkologie.html.anwendung[0]`
+  - **DE:** Je nach Situation können unterstützende Maßnahmen darauf ausgerichtet sein, Symptome und Nebenwirkungen besser einzuordnen, Bewegung und Ernährung passend zu gestalten oder den Umgang mit Belastungen zu unterstützen.
+  - **ZH:** 根据情况,支持措施可能旨在更好地排序症状和副作用,调整运动和饮食,或支持应对压力。
+- [ ] `SERVICES.integrative-onkologie.html.anwendung[1]`
+  - **DE:** Solche Ziele betreffen unterstützende Versorgung und Lebensqualität. Sie erlauben keine Aussage über Tumorwachstum, Heilung oder Überlebenszeit.
+  - **ZH:** 这些目标涉及支持的护理和生活质量,他们不允许关于肿瘤生长,治疗或生存时间的声明。
+- [ ] `SERVICES.integrative-onkologie.html.anwendung_note[0]`
+  - **DE:** Individuelle Entscheidung
+  - **ZH:** 个人决策
+- [ ] `SERVICES.integrative-onkologie.html.anwendung_note[1]`
+  - **DE:** Auch eine gut gemeinte ergänzende Maßnahme kann ungeeignet sein. Nutzen, Risiken, Aufwand und mögliche Wechselwirkungen müssen für die konkrete Situation abgewogen werden.
+  - **ZH:** 也可能是一个有意义的补充措施是不合适的,需要对具体情况进行平衡的好处、风险、努力和可能的相互作用。
+- [ ] `SERVICES.integrative-onkologie.html.prep_h`
+  - **DE:** Zum Gespräch mitbringen
+  - **ZH:** 带到谈话
+- [ ] `SERVICES.integrative-onkologie.html.prep[0][0]`
+  - **DE:** Unterlagen
+  - **ZH:** 文件
+- [ ] `SERVICES.integrative-onkologie.html.prep[0][1][0]`
+  - **DE:** Aktuelle Arztbriefe und den onkologischen Therapieplan.
+  - **ZH:** 目前的医学信件和肿瘤治疗计划。
+- [ ] `SERVICES.integrative-onkologie.html.prep[0][1][1]`
+  - **DE:** Vollständige Medikamentenliste inklusive Bedarfsmedikation.
+  - **ZH:** 完整的药物列表,包括需要药物。
+- [ ] `SERVICES.integrative-onkologie.html.prep[0][1][2]`
+  - **DE:** Liste aller Nahrungsergänzungsmittel und Pflanzenprodukte.
+  - **ZH:** 所有食品补充剂和植物产品列表。
+- [ ] `SERVICES.integrative-onkologie.html.prep[1][0]`
+  - **DE:** Fragen, die helfen
+  - **ZH:** 有助于的问题
+- [ ] `SERVICES.integrative-onkologie.html.prep[1][1][0]`
+  - **DE:** Welche Beschwerden belasten im Alltag am meisten?
+  - **ZH:** 日常生活中最受苦的是什么?
+- [ ] `SERVICES.integrative-onkologie.html.prep[1][1][1]`
+  - **DE:** Welche Ziele sind realistisch und persönlich wichtig?
+  - **ZH:** 哪些目标是现实和个人重要?
+- [ ] `SERVICES.integrative-onkologie.html.prep[1][1][2]`
+  - **DE:** Welche Maßnahmen sind mit dem onkologischen Team bereits besprochen?
+  - **ZH:** 与肿瘤学团队已经讨论了哪些措施?
+- [ ] `SERVICES.integrative-onkologie.html.risk_h`
+  - **DE:** Wechselwirkungen und besondere Risiken
+  - **ZH:** 相互作用和特殊风险
+- [ ] `SERVICES.integrative-onkologie.html.risks[0][0]`
+  - **DE:** Krebsmedikamente und andere Therapien
+  - **ZH:** 癌症和其他治疗方法
+- [ ] `SERVICES.integrative-onkologie.html.risks[0][1]`
+  - **DE:** Pflanzenstoffe, Nahrungsergänzungsmittel oder hohe Vitaminmengen können Aufnahme, Abbau oder Wirkung von Krebsmedikamenten beeinflussen. Manche Produkte können auch Blutungsrisiken, Leberwerte oder die Wirkung einer Bestrahlung verändern.
+  - **ZH:** 植物物质、补充剂或高维生素含量可能会影响癌症药物的吸收、消化或作用,有些产品也会改变出血风险、肝值或辐射的作用。
+- [ ] `SERVICES.integrative-onkologie.html.risks[1][0]`
+  - **DE:** „Natürlich“ bedeutet nicht risikofrei
+  - **ZH:** “当然”并不意味着无风险。
+- [ ] `SERVICES.integrative-onkologie.html.risks[1][1]`
+  - **DE:** Zusammensetzung und Dosierung können schwanken. Verunreinigungen, Nebenwirkungen und Wechselwirkungen sind möglich. Ein Produkt ist nicht allein deshalb sicher, weil es pflanzlich oder frei verkäuflich ist.
+  - **ZH:** 成分和剂量可能有所不同,污染,副作用和相互作用是可能的,产品不只是安全,因为它是植物性或可自由销售的。
+- [ ] `SERVICES.integrative-onkologie.html.contra_h`
+  - **DE:** Sicherheitsgrenzen und Warnzeichen
+  - **ZH:** 安全限制和警告
+- [ ] `SERVICES.integrative-onkologie.html.contra[0]`
+  - **DE:** Eine ergänzende Maßnahme kann bei Organfunktionsstörungen, Blutbildveränderungen, erhöhter Blutungsgefahr, Infektionen oder rund um Operationen ungeeignet sein. Die onkologische Einschätzung hat Vorrang.
+  - **ZH:** 补充措施可能不适用于器官功能障碍,血液形成变化,出血风险增加,感染或周围手术。
+- [ ] `SERVICES.integrative-onkologie.html.contra[1]`
+  - **DE:** Fieber während einer Krebsbehandlung, Atemnot, Brustschmerz, Bewusstseinsstörung, starke Blutung, neue Lähmung, ausgeprägte Schwäche oder eine rasche Verschlechterung erfordern unverzügliche medizinische Hilfe.
+  - **ZH:** 癌症治疗期间的发烧,呼吸不良,乳房疼痛,意识障碍,强烈的出血,新肿胀,明显的弱点或急剧的恶化需要立即医疗帮助。
+- [ ] `SERVICES.integrative-onkologie.html.contra_note[0]`
+  - **DE:** Krebstherapie nie eigenmächtig ändern
+  - **ZH:** 癌症治疗永远不会改变
+- [ ] `SERVICES.integrative-onkologie.html.contra_note[1]`
+  - **DE:** Eine verordnete Operation, Bestrahlung oder medikamentöse Krebstherapie darf nicht wegen eines ergänzenden Verfahrens abgesetzt, verschoben oder verändert werden. Bei Notfällen gilt 112.
+  - **ZH:** 指示的手术、辐射或无药性癌症治疗不得因补充程序而被暂停、延迟或修改。 112.
+- [ ] `SERVICES.integrative-onkologie.html.evidence_h`
+  - **DE:** Wissenschaftliche Evidenz und Grenzen
+  - **ZH:** 科学证据与界限
+- [ ] `SERVICES.integrative-onkologie.html.evidence`
+  - **DE:** Die Datenlage unterscheidet sich je nach Verfahren und Behandlungsziel erheblich. Für einzelne unterstützende Maßnahmen können Empfehlungen oder Hinweise bestehen. Daraus folgt keine allgemeine Wirksamkeit gegen Krebs. Aussagen müssen immer auf die konkrete Maßnahme, Erkrankung und Therapiephase bezogen werden.
+  - **ZH:** 数据库因治疗方法和目的而异,可能有建议或指示,对于单一的支持措施,这并不意味着对癌症的普遍有效性,指示必须始终涉及到具体措施、疾病和治疗阶段。
+- [ ] `SERVICES.integrative-onkologie.html.faqs[0][0]`
+  - **DE:** Kann die Begleitung meine Krebstherapie ersetzen?
+  - **ZH:** 护理可以替代我的癌症治疗吗?
+- [ ] `SERVICES.integrative-onkologie.html.faqs[0][1]`
+  - **DE:** Nein. Sie darf eine notwendige onkologische Diagnostik oder Behandlung weder ersetzen noch verzögern.
+  - **ZH:** 它不得取代或延迟必要的肿瘤诊断或治疗。
+- [ ] `SERVICES.integrative-onkologie.html.faqs[1][0]`
+  - **DE:** Sind Nahrungsergänzungsmittel während der Therapie unbedenklich?
+  - **ZH:** 饮食补充剂在治疗期间是安全的吗?
+- [ ] `SERVICES.integrative-onkologie.html.faqs[1][1]`
+  - **DE:** Nein. Auch frei verkäufliche Produkte können Neben- und Wechselwirkungen haben. Das onkologische Team sollte sie vorab prüfen.
+  - **ZH:** 不. 自由销售的产品也可能有副作用和相互作用. 肿瘤团队应该提前检查它们。
+- [ ] `SERVICES.integrative-onkologie.html.faqs[2][0]`
+  - **DE:** Wird mein Immunsystem dadurch gegen den Tumor aktiviert?
+  - **ZH:** 免疫系统是否会被激活对抗肿瘤?
+- [ ] `SERVICES.integrative-onkologie.html.faqs[2][1]`
+  - **DE:** Eine solche pauschale Wirkung darf nicht behauptet werden. Das Immunsystem und moderne Krebstherapien sind komplex; belastbare Aussagen müssen sich auf eine konkrete, geprüfte Maßnahme beziehen.
+  - **ZH:** 免疫系统和现代癌症治疗是复杂的;负担得起的说法必须涉及到具体的,经过审查的措施。
+- [ ] `SERVICES.integrative-onkologie.html.faqs[3][0]`
+  - **DE:** Was soll ich zum Gespräch mitbringen?
+  - **ZH:** 我要带什么来谈话?
+- [ ] `SERVICES.integrative-onkologie.html.faqs[3][1]`
+  - **DE:** Aktuelle Arztbriefe, Therapieplan, Medikamentenliste sowie eine Liste aller Nahrungsergänzungsmittel und Pflanzenprodukte helfen bei der Sicherheitsprüfung.
+  - **ZH:** 目前的医学信、治疗计划、药物列表以及所有食品补充剂和植物产品列表,有助于安全检查。
+- [ ] `SERVICES.integrative-onkologie.html.closing`
+  - **DE:** Diese Informationen sind keine individuelle Krebsberatung. Die ergänzende Begleitung ersetzt oder verzögert niemals eine notwendige onkologische Diagnostik oder leitliniengerechte Behandlung. Alle Maßnahmen müssen mit der behandelnden Onkologie abgestimmt werden.
+  - **ZH:** 这些信息不是个别的癌症咨询,补充伴随永远不会取代或延迟必要的肿瘤诊断或指导性治疗,所有措施都必须与治疗肿瘤学一致。
+

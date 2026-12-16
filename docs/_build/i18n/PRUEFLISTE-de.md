@@ -1,0 +1,1542 @@
+# Prüfliste Deutsch (de): medizinische Texte
+
+Automatisch erzeugt von `_build/build.py`. Je Textstelle: Schlüssel, deutsches Original, Übersetzung.
+Korrekturen bitte in `_build/i18n/de.py` beim angegebenen Schlüssel eintragen.
+
+## Navigation, Fußzeile, Leistungen
+
+- [ ] `SCHWERPUNKTE.ernaehrungsmedizin.html`
+  - **DE:** Ernährungs- & Mayr-Medizin
+- [ ] `SCHWERPUNKTE.hormonmedizin.html`
+  - **DE:** Hormon- & Stoffwechselmedizin
+- [ ] `SCHWERPUNKTE.schmerzmedizin.html`
+  - **DE:** Schmerzmedizin
+- [ ] `SCHWERPUNKTE.osteopathie.html`
+  - **DE:** Osteopathie & manuelle Medizin
+- [ ] `SCHWERPUNKTE.akupunktur-tcm.html`
+  - **DE:** Akupunktur & TCM
+- [ ] `SCHWERPUNKTE.integrative-onkologie.html`
+  - **DE:** Begleitende integrative Onkologie
+
+## Fußzeile
+
+- [ ] `foot.notfall`
+  - **DE:** Im Notfall: 112 · Ärztlicher Bereitschaftsdienst: 116117
+
+## alle Seiten (Abschluss)
+
+- [ ] `abb.h2`
+  - **DE:** Ein Termin beginnt mit einem Gespräch.
+- [ ] `abb.text`
+  - **DE:** Die Praxis vereinbart Termine telefonisch, per E-Mail oder über den Praxis-Assistenten. Für das Erstgespräch wird ausreichend Zeit eingeplant.
+
+## alle Seiten mit medizinischem Hinweis
+
+- [ ] `med.h`
+  - **DE:** Medizinischer Hinweis
+- [ ] `med.notfall`
+  - **DE:** Im Notfall rufen Sie 112. Den ärztlichen Bereitschaftsdienst erreichen Sie unter 116117.
+
+## Praxis-Assistent (chat.js)
+
+- [ ] `js.chat_title`
+  - **DE:** Praxis-Assistent
+- [ ] `js.chat_sub`
+  - **DE:** Fragen zur Praxis und Terminwünsche
+- [ ] `js.chat_close`
+  - **DE:** Assistent schließen
+- [ ] `js.chat_consent_h`
+  - **DE:** Bevor es losgeht
+- [ ] `js.chat_consent[0]`
+  - **DE:** Ihre Nachrichten werden zur Beantwortung an den KI-Anbieter Anthropic übermittelt.
+- [ ] `js.chat_consent[1]`
+  - **DE:** Bitte geben Sie keine Gesundheitsdetails ein. Ein Stichwort zum Anliegen genügt.
+- [ ] `js.chat_consent[2]`
+  - **DE:** Der Assistent gibt keine medizinischen Ratschläge und bucht keine Termine selbst; die Praxis bestätigt jeden Termin.
+- [ ] `js.chat_consent[3]`
+  - **DE:** Im Notfall rufen Sie 112.
+- [ ] `js.chat_more`
+  - **DE:** Mehr dazu in der Datenschutzerklärung.
+- [ ] `js.chat_ok`
+  - **DE:** Ich habe den Hinweis gelesen und bin einverstanden.
+- [ ] `js.chat_start`
+  - **DE:** Assistent starten
+- [ ] `js.chat_log`
+  - **DE:** Gesprächsverlauf
+- [ ] `js.chat_label`
+  - **DE:** Ihre Nachricht
+- [ ] `js.chat_send`
+  - **DE:** Senden
+- [ ] `js.chat_hint`
+  - **DE:** Enter sendet, Umschalt + Enter macht eine neue Zeile.
+- [ ] `js.chat_you`
+  - **DE:** Sie:
+- [ ] `js.chat_bot`
+  - **DE:** Assistent:
+- [ ] `js.chat_hello`
+  - **DE:** Guten Tag. Ich beantworte Fragen zur Praxis, etwa zu Sprechzeiten, Anfahrt oder Leistungen, und nehme Ihren Terminwunsch auf. Wie kann ich helfen?
+- [ ] `js.chat_fail`
+  - **DE:** Das hat gerade nicht geklappt. Bitte versuchen Sie es später erneut oder rufen Sie die Praxis an: {tel}.
+- [ ] `js.chat_empty`
+  - **DE:** Bitte geben Sie eine Nachricht ein.
+- [ ] `js.chat_offline`
+  - **DE:** Der Assistent ist noch nicht mit dem Praxis-Server verbunden. Bitte rufen Sie die Praxis an ({tel}) oder schreiben Sie an {mail}.
+- [ ] `js.chat_wait`
+  - **DE:** Antwort wird geschrieben …
+
+## index.html
+
+- [ ] `home.modi[0][0]`
+  - **DE:** Funktionelle Medizin
+- [ ] `home.modi[0][1]`
+  - **DE:** Ursache, System, Zeit.
+- [ ] `home.modi[0][2]`
+  - **DE:** Funktionelle Medizin in Baden-Baden
+- [ ] `home.modi[1][0]`
+  - **DE:** Longevity
+- [ ] `home.modi[1][1]`
+  - **DE:** Kraft, Schlaf, Stoffwechsel.
+- [ ] `home.modi[1][2]`
+  - **DE:** Longevity-Medizin in Baden-Baden
+- [ ] `home.kapitel[0][0]`
+  - **DE:** Ansatz
+- [ ] `home.kapitel[0][1]`
+  - **DE:** Funktionelle Medizin
+- [ ] `home.kapitel[0][2]`
+  - **DE:** Beschwerden werden im Zusammenspiel von Ernährung, Hormonen, Stoffwechsel, Schlaf und Belastung betrachtet.
+- [ ] `home.kapitel[1][0]`
+  - **DE:** Vorsorge
+- [ ] `home.kapitel[1][1]`
+  - **DE:** Longevity
+- [ ] `home.kapitel[1][2]`
+  - **DE:** Im Mittelpunkt stehen die Jahre, die man belastbar und selbstbestimmt verbringt.
+- [ ] `home.kapitel[2][0]`
+  - **DE:** Behandlung
+- [ ] `home.kapitel[2][1]`
+  - **DE:** Leistungen
+- [ ] `home.kapitel[2][2]`
+  - **DE:** Sechs Schwerpunkte, von der Ernährungsmedizin bis zur begleitenden Onkologie.
+- [ ] `home.kapitel[3][0]`
+  - **DE:** Ärztin
+- [ ] `home.kapitel[3][1]`
+  - **DE:** Dr. Hildegard Muhle
+- [ ] `home.kapitel[3][2]`
+  - **DE:** Studium in Aachen und München, Stationen am NIH in Washington, heute Privatpraxis in Baden-Baden.
+- [ ] `home.kapitel[4][0]`
+  - **DE:** Fliegerärztliche Sprechstunde
+- [ ] `home.kapitel[4][1]`
+  - **DE:** Flugmedizin
+- [ ] `home.kapitel[4][2]`
+  - **DE:** Gesundheitliche Fragen rund ums Fliegen, persönlich und mit den passenden Unterlagen geklärt.
+- [ ] `home.kapitel[5][0]`
+  - **DE:** Anfahrt
+- [ ] `home.kapitel[5][1]`
+  - **DE:** Ludwig-Wilhelm-Platz 7
+- [ ] `home.kapitel[5][2]`
+  - **DE:** Mitten in Baden-Baden, zwei Parkhäuser in wenigen Gehminuten.
+- [ ] `home.quali_h`
+  - **DE:** Qualifikationen
+- [ ] `home.quali[0]`
+  - **DE:** Fachärztin für Allgemeinmedizin
+- [ ] `home.quali[1]`
+  - **DE:** Naturheilverfahren
+- [ ] `home.quali[2]`
+  - **DE:** Akupunktur
+- [ ] `home.quali[3]`
+  - **DE:** Chirotherapie
+- [ ] `home.quali[4]`
+  - **DE:** Sportmedizin
+- [ ] `home.quali[5]`
+  - **DE:** Osteopathie
+
+## funktionelle-medizin.html
+
+- [ ] `fm.title`
+  - **DE:** Funktionelle Medizin in Baden-Baden | Dr. Muhle
+- [ ] `fm.desc`
+  - **DE:** Funktionelle Medizin in der Privatpraxis Dr. Muhle, Baden-Baden: Ursache vor Symptom, System vor Organ, begründete Diagnostik statt pauschaler Testpakete.
+- [ ] `fm.h1`
+  - **DE:** Funktionelle Medizin in Baden-Baden
+- [ ] `fm.lede`
+  - **DE:** Beschwerden werden im Zusammenspiel betrachtet: Ernährung, Verdauung, Hormone, Stoffwechsel, Entzündung, Schlaf und Belastung.
+- [ ] `fm.prinz_h`
+  - **DE:** Sechs Prinzipien
+- [ ] `fm.prinz_p`
+  - **DE:** Keine Weltanschauung, sondern eine Arbeitsweise.
+- [ ] `fm.sys_h`
+  - **DE:** Sieben Systeme
+- [ ] `fm.sys_p`
+  - **DE:** Beschwerden werden nach Funktionen des Körpers geordnet, nicht nach Fachgebieten.
+- [ ] `fm.ablauf_h`
+  - **DE:** Ablauf
+- [ ] `fm.ablauf_p`
+  - **DE:** Vom Erstgespräch bis zur Verlaufskontrolle, in Ruhe und nachvollziehbar.
+- [ ] `fm.diag_h`
+  - **DE:** Diagnostik mit Begründung
+- [ ] `fm.diag_p`
+  - **DE:** Untersucht wird, was eine Frage beantwortet. Pauschale Testpakete erzeugen oft Befunde ohne Konsequenz.
+- [ ] `fm.grenzen_h`
+  - **DE:** Grenzen
+- [ ] `fm.grenzen_p`
+  - **DE:** Was funktionelle Medizin ist, zeigt sich auch daran, was sie nicht ist.
+- [ ] `fm.grenzen[0][0]`
+  - **DE:** Keine Facharztbezeichnung
+- [ ] `fm.grenzen[0][1]`
+  - **DE:** „Funktionelle Medizin“ ist keine geschützte Bezeichnung. Sie beschreibt hier eine Arbeitsweise, keine Zusatzqualifikation.
+- [ ] `fm.grenzen[1][0]`
+  - **DE:** Kein Ersatz
+- [ ] `fm.grenzen[1][1]`
+  - **DE:** Leitliniengerechte Diagnostik und Behandlung bleiben vorrangig und werden weder ersetzt noch verzögert.
+- [ ] `fm.grenzen[2][0]`
+  - **DE:** Kein Heilversprechen
+- [ ] `fm.grenzen[2][1]`
+  - **DE:** Die Qualität der Evidenz unterscheidet sich je nach Verfahren und wird im Gespräch offen benannt.
+- [ ] `fm.grenzen[3][0]`
+  - **DE:** Keine Selbstbehandlung
+- [ ] `fm.grenzen[3][1]`
+  - **DE:** Verordnete Medikamente werden nicht eigenmächtig verändert oder abgesetzt.
+- [ ] `SYSTEME[0][0]`
+  - **DE:** Assimilation
+- [ ] `SYSTEME[0][1]`
+  - **DE:** Verdauung, Aufnahme, Mikrobiom
+- [ ] `SYSTEME[0][2]`
+  - **DE:** Was der Körper aufnimmt und verwertet, entscheidet mit über alles Weitere.
+- [ ] `SYSTEME[1][0]`
+  - **DE:** Energie
+- [ ] `SYSTEME[1][1]`
+  - **DE:** Zellstoffwechsel, Belastbarkeit, Erschöpfung
+- [ ] `SYSTEME[1][2]`
+  - **DE:** Anhaltende Erschöpfung ist ein Symptom, keine Diagnose.
+- [ ] `SYSTEME[2][0]`
+  - **DE:** Abwehr & Entzündung
+- [ ] `SYSTEME[2][1]`
+  - **DE:** Immunsystem, stille Entzündung, Allergie
+- [ ] `SYSTEME[2][2]`
+  - **DE:** Entzündung ist eine sinnvolle Reaktion, bis sie bleibt.
+- [ ] `SYSTEME[3][0]`
+  - **DE:** Biotransformation
+- [ ] `SYSTEME[3][1]`
+  - **DE:** Leber, Nieren, Ausscheidung, Umwelt
+- [ ] `SYSTEME[3][2]`
+  - **DE:** Leber und Nieren verarbeiten und scheiden selbst aus. Die Frage ist, was sie dabei stört.
+- [ ] `SYSTEME[4][0]`
+  - **DE:** Kommunikation
+- [ ] `SYSTEME[4][1]`
+  - **DE:** Hormone, Botenstoffe, Regelkreise
+- [ ] `SYSTEME[4][2]`
+  - **DE:** Hormone wirken in Regelkreisen, nie als Einzelwert.
+- [ ] `SYSTEME[5][0]`
+  - **DE:** Transport
+- [ ] `SYSTEME[5][1]`
+  - **DE:** Herz, Kreislauf, Gefäße, Lymphe
+- [ ] `SYSTEME[5][2]`
+  - **DE:** Blutdruck, Lipide und Blutzucker bleiben die Basis jeder Beurteilung.
+- [ ] `SYSTEME[6][0]`
+  - **DE:** Struktur & Psyche
+- [ ] `SYSTEME[6][1]`
+  - **DE:** Bewegungsapparat, Schlaf, Stress
+- [ ] `SYSTEME[6][2]`
+  - **DE:** Körper, Schlaf und Belastung lassen sich nicht getrennt behandeln.
+- [ ] `PRINZIPIEN[0][0]`
+  - **DE:** Ursache vor Symptom
+- [ ] `PRINZIPIEN[0][1]`
+  - **DE:** Ein Symptom ist ein Hinweis, keine Erklärung.
+- [ ] `PRINZIPIEN[1][0]`
+  - **DE:** System vor Organ
+- [ ] `PRINZIPIEN[1][1]`
+  - **DE:** Beschwerden halten sich selten an Fachgebietsgrenzen.
+- [ ] `PRINZIPIEN[2][0]`
+  - **DE:** Zeit vor Takt
+- [ ] `PRINZIPIEN[2][1]`
+  - **DE:** Die ausführliche Vorgeschichte ist der wichtigste Befund.
+- [ ] `PRINZIPIEN[3][0]`
+  - **DE:** Messen vor Vermuten
+- [ ] `PRINZIPIEN[3][1]`
+  - **DE:** Diagnostik wird begründet ausgewählt, nicht als Paket.
+- [ ] `PRINZIPIEN[4][0]`
+  - **DE:** Ergänzen statt ersetzen
+- [ ] `PRINZIPIEN[4][1]`
+  - **DE:** Leitliniengerechte Medizin bleibt vorrangig.
+- [ ] `PRINZIPIEN[5][0]`
+  - **DE:** Beteiligung statt Verordnung
+- [ ] `PRINZIPIEN[5][1]`
+  - **DE:** Ziele werden gemeinsam festgelegt und überprüft.
+- [ ] `ABLAUF[0][0]`
+  - **DE:** Erstgespräch
+- [ ] `ABLAUF[0][1]`
+  - **DE:** Verlauf, Vorgeschichte, Medikamente und vorhandene Befunde, ausführlich und in Ruhe.
+- [ ] `ABLAUF[0][2][0]`
+  - **DE:** Zeitachse
+- [ ] `ABLAUF[0][2][1]`
+  - **DE:** Vorbefunde
+- [ ] `ABLAUF[0][2][2]`
+  - **DE:** Medikamente
+- [ ] `ABLAUF[0][2][3]`
+  - **DE:** Ziele
+- [ ] `ABLAUF[1][0]`
+  - **DE:** Untersuchung und Diagnostik
+- [ ] `ABLAUF[1][1]`
+  - **DE:** Untersuchung nach Beschwerdebild, Labor und weitere Abklärung nur mit klarer Fragestellung.
+- [ ] `ABLAUF[1][2][0]`
+  - **DE:** Untersuchung
+- [ ] `ABLAUF[1][2][1]`
+  - **DE:** Begründetes Labor
+- [ ] `ABLAUF[1][2][2]`
+  - **DE:** Warnzeichen ausschließen
+- [ ] `ABLAUF[2][0]`
+  - **DE:** Befundbesprechung
+- [ ] `ABLAUF[2][1]`
+  - **DE:** Was die Ergebnisse zeigen, was sie nicht zeigen und wie sicher die Aussage ist.
+- [ ] `ABLAUF[2][2][0]`
+  - **DE:** Befunde im Kontext
+- [ ] `ABLAUF[2][2][1]`
+  - **DE:** Offene Fragen
+- [ ] `ABLAUF[3][0]`
+  - **DE:** Behandlungsplan
+- [ ] `ABLAUF[3][1]`
+  - **DE:** Wenige, überprüfbare Schritte, mit Nutzen, Risiken und Alternativen vorab besprochen.
+- [ ] `ABLAUF[3][2][0]`
+  - **DE:** Klare Schritte
+- [ ] `ABLAUF[3][2][1]`
+  - **DE:** Nutzen-Risiko
+- [ ] `ABLAUF[3][2][2]`
+  - **DE:** Alltagstauglich
+- [ ] `ABLAUF[4][0]`
+  - **DE:** Verlauf
+- [ ] `ABLAUF[4][1]`
+  - **DE:** Wirkung und Ziel werden regelmäßig neu bewertet, notfalls auch die Diagnose.
+- [ ] `ABLAUF[4][2][0]`
+  - **DE:** Kontrolle
+- [ ] `ABLAUF[4][2][1]`
+  - **DE:** Anpassung
+- [ ] `FAQ_HOME[0][0]`
+  - **DE:** Was ist funktionelle Medizin, und was ist sie nicht?
+- [ ] `FAQ_HOME[0][1]`
+  - **DE:** Funktionelle Medizin ist ein systemorientierter Arbeitsansatz: Beschwerden werden nicht nur einem Organ zugeordnet, sondern im Zusammenspiel von Ernährung, Verdauung, Hormonen, Stoffwechsel, Entzündung, Schlaf, Bewegung und Belastung betrachtet.Sie ist keine eigene Facharztbezeichnung, kein Ersatz für leitliniengerechte Medizin und kein Heilversprechen. Die Qualität der Evidenz unterscheidet sich je nach Fragestellung und Verfahren erheblich und wird im Gespräch offen benannt.
+- [ ] `FAQ_HOME[1][0]`
+  - **DE:** Ist die Praxis eine Privatpraxis?
+- [ ] `FAQ_HOME[1][1]`
+  - **DE:** Ja. Die Abrechnung erfolgt nach der Gebührenordnung für Ärzte (GOÄ) für Privatversicherte, Beihilfeberechtigte und Selbstzahler. Ob und in welchem Umfang ein Kostenträger erstattet, hängt vom jeweiligen Vertrag ab und sollte vorab geklärt werden.
+- [ ] `FAQ_HOME[2][0]`
+  - **DE:** Wie lange dauert ein Erstgespräch?
+- [ ] `FAQ_HOME[2][1]`
+  - **DE:** Eine funktionelle Anamnese braucht deutlich mehr Zeit als ein Routinetermin. Der konkrete Zeitrahmen wird bei der Terminvereinbarung besprochen, damit Vorgeschichte, Befunde und Ziele vollständig Platz haben.
+- [ ] `FAQ_HOME[3][0]`
+  - **DE:** Welche Unterlagen sollte ich mitbringen?
+- [ ] `FAQ_HOME[3][1]`
+  - **DE:** Aktuelle Arztbriefe und Befunde, frühere Laborwerte, eine vollständige Medikamentenliste sowie eine Liste aller Nahrungsergänzungsmittel und pflanzlichen Präparate. Je vollständiger die Vorgeschichte, desto gezielter kann die weitere Diagnostik ausfallen.
+- [ ] `FAQ_HOME[4][0]`
+  - **DE:** Ersetzt funktionelle Medizin meine bisherige Behandlung?
+- [ ] `FAQ_HOME[4][1]`
+  - **DE:** Nein. Notwendige Diagnostik und leitliniengerechte Behandlung dürfen weder ersetzt noch verzögert werden. Verordnete Medikamente dürfen nicht eigenmächtig verändert oder abgesetzt werden. Ergänzende Maßnahmen werden mit den behandelnden Ärztinnen und Ärzten abgestimmt.
+- [ ] `FAQ_HOME[5][0]`
+  - **DE:** Werden Laborwerte pauschal in großen Paketen bestimmt?
+- [ ] `FAQ_HOME[5][1]`
+  - **DE:** Nein. Diagnostik wird begründet und auf die Fragestellung bezogen ausgewählt. Pauschale Testpakete erzeugen häufig Befunde ohne Behandlungskonsequenz und neue Verunsicherung. Nicht validierte Testverfahren werden nicht als Diagnosegrundlage verwendet.
+
+## longevity.html
+
+- [ ] `lon.title`
+  - **DE:** Longevity-Medizin in Baden-Baden | Privatpraxis Dr. Muhle
+- [ ] `lon.desc`
+  - **DE:** Longevity-Sprechstunde in Baden-Baden: Gesundheitsspanne, Prävention und begründete Diagnostik – ohne Anti-Aging-Versprechen und ohne Deutung des biologischen Alters.
+- [ ] `lon.h1`
+  - **DE:** Longevity-Medizin in Baden-Baden
+- [ ] `lon.lede`
+  - **DE:** Im Mittelpunkt steht die Gesundheitsspanne: die Jahre, die man funktionsfähig und selbstbestimmt verbringt.
+- [ ] `lon.saeulen_h`
+  - **DE:** Sieben Säulen
+- [ ] `lon.saeulen_p`
+  - **DE:** Die belastbarsten Einflussgrößen auf gesunde Jahre sind seit Langem bekannt. Sie kommen zuerst.
+- [ ] `lon.diag_h`
+  - **DE:** Diagnostik
+- [ ] `lon.diag_p`
+  - **DE:** Gemessen wird, was eine Entscheidung trägt. Aussagekraft entsteht durch den Verlauf.
+- [ ] `lon.abgr_h`
+  - **DE:** Klare Abgrenzung
+- [ ] `lon.abgr_p`
+  - **DE:** Longevity-Medizin verspricht keine Lebensjahre. Sie arbeitet an den Faktoren, die sich belegen lassen.
+- [ ] `lon.med`
+  - **DE:** Die Longevity-Sprechstunde ergänzt die gesetzlichen Vorsorge- und Früherkennungsangebote und ersetzt sie nicht. Bei akuten Beschwerden steht zuerst die reguläre Abklärung.
+- [ ] `LONGEVITY_SAEULEN[0][0]`
+  - **DE:** Kraft und Ausdauer
+- [ ] `LONGEVITY_SAEULEN[0][1]`
+  - **DE:** Bewegung
+- [ ] `LONGEVITY_SAEULEN[0][2]`
+  - **DE:** Muskelkraft und Ausdauer gehören zu den bestuntersuchten Einflussgrößen auf die Jahre danach.
+- [ ] `LONGEVITY_SAEULEN[1][0]`
+  - **DE:** Stoffwechsel und Ernährung
+- [ ] `LONGEVITY_SAEULEN[1][1]`
+  - **DE:** Metabolik
+- [ ] `LONGEVITY_SAEULEN[1][2]`
+  - **DE:** Blutdruck, Blutzucker und Fettstoffwechsel entscheiden mehr als jedes Nahrungsergänzungsmittel.
+- [ ] `LONGEVITY_SAEULEN[2][0]`
+  - **DE:** Schlaf und Regeneration
+- [ ] `LONGEVITY_SAEULEN[2][1]`
+  - **DE:** Erholung
+- [ ] `LONGEVITY_SAEULEN[2][2]`
+  - **DE:** Schlaf ist keine Restgröße, sondern ein eigener medizinischer Faktor.
+- [ ] `LONGEVITY_SAEULEN[3][0]`
+  - **DE:** Stress und Psyche
+- [ ] `LONGEVITY_SAEULEN[3][1]`
+  - **DE:** Belastung
+- [ ] `LONGEVITY_SAEULEN[3][2]`
+  - **DE:** Chronische Belastung verändert Verlauf und Behandelbarkeit vieler Beschwerden.
+- [ ] `LONGEVITY_SAEULEN[4][0]`
+  - **DE:** Prävention und Früherkennung
+- [ ] `LONGEVITY_SAEULEN[4][1]`
+  - **DE:** Vorsorge
+- [ ] `LONGEVITY_SAEULEN[4][2]`
+  - **DE:** Die wirksamsten Maßnahmen sind seit Jahrzehnten bekannt. Sie kommen zuerst.
+- [ ] `LONGEVITY_SAEULEN[5][0]`
+  - **DE:** Umwelt und Alltag
+- [ ] `LONGEVITY_SAEULEN[5][1]`
+  - **DE:** Exposition
+- [ ] `LONGEVITY_SAEULEN[5][2]`
+  - **DE:** Arbeitsplatz, Wohnumfeld und Bewegungsmuster gehören zur Vorgeschichte.
+- [ ] `LONGEVITY_SAEULEN[6][0]`
+  - **DE:** Beziehungen und Sinn
+- [ ] `LONGEVITY_SAEULEN[6][1]`
+  - **DE:** Soziale Faktoren
+- [ ] `LONGEVITY_SAEULEN[6][2]`
+  - **DE:** Soziale Einbindung zählt zu den konsistentesten Gesundheitsfaktoren überhaupt.
+- [ ] `LONGEVITY_MESSEN[0][0]`
+  - **DE:** Kardiometabolisches Risiko
+- [ ] `LONGEVITY_MESSEN[0][1]`
+  - **DE:** Blutdruck, Lipide, Blutzucker, Nieren- und Leberwerte, Blutbild: die belastbarste Datengrundlage.
+- [ ] `LONGEVITY_MESSEN[1][0]`
+  - **DE:** Körperzusammensetzung und Funktion
+- [ ] `LONGEVITY_MESSEN[1][1]`
+  - **DE:** Gewichtsverlauf, Kraft und Belastbarkeit sagen oft mehr aus als ein einzelner Laborwert.
+- [ ] `LONGEVITY_MESSEN[2][0]`
+  - **DE:** Entzündung und Mikronährstoffe
+- [ ] `LONGEVITY_MESSEN[2][1]`
+  - **DE:** Nur bei konkreter Fragestellung. Ein Wert ohne klinischen Bezug erzeugt Verunsicherung.
+- [ ] `LONGEVITY_MESSEN[3][0]`
+  - **DE:** Verlauf statt Momentaufnahme
+- [ ] `LONGEVITY_MESSEN[3][1]`
+  - **DE:** Aussagekraft entsteht durch Wiederholung unter vergleichbaren Bedingungen.
+- [ ] `LONGEVITY_NICHT[0][0]`
+  - **DE:** Kein Anti-Aging-Versprechen
+- [ ] `LONGEVITY_NICHT[0][1]`
+  - **DE:** Keine ärztliche Maßnahme kann eine Verlängerung der Lebenszeit im Einzelfall zusichern.
+- [ ] `LONGEVITY_NICHT[1][0]`
+  - **DE:** Keine Deutung des „biologischen Alters“
+- [ ] `LONGEVITY_NICHT[1][1]`
+  - **DE:** Epigenetische Uhren sind für individuelle Behandlungsentscheidungen nicht validiert.
+- [ ] `LONGEVITY_NICHT[2][0]`
+  - **DE:** Keine Longevity-Medikamente ohne Indikation
+- [ ] `LONGEVITY_NICHT[2][1]`
+  - **DE:** Verordnet wird nur bei bestätigter Indikation und nach Nutzen-Risiko-Abwägung.
+- [ ] `LONGEVITY_NICHT[3][0]`
+  - **DE:** Keine Hochdosis-Programme auf Verdacht
+- [ ] `LONGEVITY_NICHT[3][1]`
+  - **DE:** Infusionen und Supplement-Protokolle ohne nachgewiesenen Mangel sind nicht begründet.
+- [ ] `FAQ_LONGEVITY[0][0]`
+  - **DE:** Was bedeutet Longevity in der Medizin?
+- [ ] `FAQ_LONGEVITY[0][1]`
+  - **DE:** Longevity-Medizin richtet den Blick auf die Gesundheitsspanne, also auf die Jahre, die man funktionsfähig und selbstbestimmt verbringt, und nicht allein auf die Lebensdauer. Praktisch bedeutet das: Risikofaktoren früh erkennen, Funktion erhalten und Prävention konsequent umsetzen.
+- [ ] `FAQ_LONGEVITY[1][0]`
+  - **DE:** Kann eine Longevity-Sprechstunde mein Leben verlängern?
+- [ ] `FAQ_LONGEVITY[1][1]`
+  - **DE:** Eine solche Zusage wäre unseriös. Für einzelne Maßnahmen (etwa Blutdruck- und Lipidkontrolle, Nikotinverzicht, körperliche Aktivität und Krebsfrüherkennung) gibt es belastbare Daten auf Bevölkerungsebene. Ein individueller Verlauf lässt sich daraus nicht vorhersagen.
+- [ ] `FAQ_LONGEVITY[2][0]`
+  - **DE:** Wird mein biologisches Alter bestimmt?
+- [ ] `FAQ_LONGEVITY[2][1]`
+  - **DE:** Nein. Kommerzielle Tests zum biologischen Alter oder epigenetische Uhren sind für individuelle Behandlungsentscheidungen nicht ausreichend validiert und werden hier nicht als Therapiegrundlage verwendet.
+- [ ] `FAQ_LONGEVITY[3][0]`
+  - **DE:** Bekomme ich Infusionen oder hoch dosierte Vitamine?
+- [ ] `FAQ_LONGEVITY[3][1]`
+  - **DE:** Nur bei bestätigter medizinischer Indikation. Ein nachgewiesener Mangel kann gezielt behandelt werden. Daraus folgt kein allgemeiner Nutzen hoher Dosierungen; je nach Substanz sind Überdosierung und Wechselwirkungen möglich.
+- [ ] `FAQ_LONGEVITY[4][0]`
+  - **DE:** Wie unterscheidet sich das von einem Check-up?
+- [ ] `FAQ_LONGEVITY[4][1]`
+  - **DE:** Ein Check-up ist eine Momentaufnahme. Die Longevity-Sprechstunde ergänzt die Basisvorsorge um die funktionelle Vorgeschichte, um Funktion und Belastbarkeit sowie um einen Verlauf mit wenigen, überprüfbaren Zielen. Die gesetzlichen Vorsorge- und Früherkennungsangebote werden dadurch nicht ersetzt.
+- [ ] `FAQ_LONGEVITY[5][0]`
+  - **DE:** Für wen ist die Sprechstunde nicht geeignet?
+- [ ] `FAQ_LONGEVITY[5][1]`
+  - **DE:** Bei akuten Beschwerden, Warnzeichen oder einer ungeklärten Erkrankung steht zuerst die reguläre Abklärung. Prävention ersetzt keine Diagnostik und darf sie nicht verzögern.
+
+## leistungen.html
+
+- [ ] `leist.title`
+  - **DE:** Leistungen der Privatpraxis Dr. Muhle | Baden-Baden
+- [ ] `leist.desc`
+  - **DE:** Leistungen der Privatpraxis Dr. Hildegard Muhle in Baden-Baden: sechs Schwerpunkte und das gesamte Spektrum mit Ablauf, Grenzen und Risiken je Verfahren.
+- [ ] `leist.h1`
+  - **DE:** Leistungen der Privatpraxis
+- [ ] `leist.lede`
+  - **DE:** Sechs Schwerpunkte und das gesamte Spektrum, jeweils mit offen benannten Grenzen.
+- [ ] `leist.sp_h`
+  - **DE:** Sechs Schwerpunkte
+- [ ] `leist.sp_p`
+  - **DE:** Welcher Schwerpunkt im Vordergrund steht, entscheidet sich nach Anamnese und Befund.
+- [ ] `leist.mehr`
+  - **DE:** Mehr erfahren
+- [ ] `leist.mehr_aria`
+  - **DE:** {name}: mehr erfahren
+- [ ] `leist.ges_h`
+  - **DE:** Das gesamte Spektrum
+- [ ] `leist.ges_p`
+  - **DE:** Jedes Verfahren mit Ablauf, Grenzen und Risiken. Angewendet wird nur, was nach ärztlicher Beurteilung begründet ist.
+- [ ] `leist.med`
+  - **DE:** Die Beschreibungen dienen der Orientierung und ersetzen keine Untersuchung, Diagnose oder persönliche Behandlungsempfehlung. Leitliniengerechte Medizin wird durch ergänzende Verfahren weder ersetzt noch verzögert.
+
+## alle Schwerpunktseiten
+
+- [ ] `det.einordnung_h`
+  - **DE:** Einordnung
+- [ ] `det.sicherheit_h`
+  - **DE:** Sicherheit und Grenzen
+- [ ] `det.sicherheit_p`
+  - **DE:** Risiken, Gegenanzeigen und der Stand der Wissenschaft – vollständig, zum Aufklappen.
+- [ ] `det.quellen_h`
+  - **DE:** Quellen zur Einordnung
+
+## ueber-mich.html
+
+- [ ] `ueber.title`
+  - **DE:** Dr. med. Hildegard Muhle – Werdegang | Baden-Baden
+- [ ] `ueber.desc`
+  - **DE:** Dr. med. Hildegard Muhle, Fachärztin für Allgemeinmedizin: Werdegang von der RWTH Aachen und LMU München über das NIH in Washington bis zur Privatpraxis in Baden-Baden.
+- [ ] `ueber.lede`
+  - **DE:** Fachärztin für Allgemeinmedizin. Schulmedizin, funktionelle Ursachensuche und ärztliche Naturheilverfahren in einer Privatpraxis in Baden-Baden.
+- [ ] `ueber.haltung_h`
+  - **DE:** Haltung
+- [ ] `ueber.haltung_lede`
+  - **DE:** Wer lange in Klinik, Notarztdienst und Praxis gearbeitet hat, kennt beide Erfahrungen: die Medizin, die Leben rettet, und die Sprechstunde, in der alle Befunde unauffällig sind und der Mensch trotzdem nicht gesund ist.
+- [ ] `ueber.haltung_p`
+  - **DE:** Für die zweite Situation braucht es keinen neuen Glauben, sondern mehr Systematik.
+- [ ] `ueber.werdegang_h`
+  - **DE:** Werdegang
+- [ ] `ueber.werdegang_p`
+  - **DE:** Von Aachen über Washington nach Baden-Baden.
+- [ ] `ueber.stationen[0][0]`
+  - **DE:** Studium und Promotion
+- [ ] `ueber.stationen[0][1]`
+  - **DE:** Medizinstudium an der RWTH Aachen und der LMU München, Promotion am Klinikum Großhadern in der Gynäkologie und Geburtshilfe.
+- [ ] `ueber.stationen[1][0]`
+  - **DE:** Naturheilkunde
+- [ ] `ueber.stationen[1][1]`
+  - **DE:** Im Münchener Modell von TU und LMU früh zur Naturheilkunde gekommen, später selbst Dozentin für Naturheilverfahren.
+- [ ] `ueber.stationen[2][0]`
+  - **DE:** NIH, Washington
+- [ ] `ueber.stationen[2][1]`
+  - **DE:** Mitarbeit in einer Expertenkommission zur Fiebertherapie des Krebses.
+- [ ] `ueber.stationen[3][0]`
+  - **DE:** Memorial Sloan-Kettering, New York
+- [ ] `ueber.stationen[3][1]`
+  - **DE:** Station an einem großen onkologischen Zentrum der USA.
+- [ ] `ueber.stationen[4][0]`
+  - **DE:** Indien und China
+- [ ] `ueber.stationen[4][1]`
+  - **DE:** Studienaufenthalte zu traditionellen Medizinsystemen.
+- [ ] `ueber.stationen[5][0]`
+  - **DE:** Klinik und Notarztdienst
+- [ ] `ueber.stationen[5][1]`
+  - **DE:** Chirurgie und Orthopädie, Notarztdienst und Klinik für Naturheilverfahren, zuletzt als Oberärztin an der Max Grundig Klinik Bühlerhöhe.
+- [ ] `ueber.stationen[6][0]`
+  - **DE:** Privatpraxis in Baden-Baden
+- [ ] `ueber.stationen[6][1]`
+  - **DE:** Schulmedizin, funktionelle Ursachensuche und Naturheilverfahren unter einem Dach.
+- [ ] `ueber.quali_h`
+  - **DE:** Qualifikationen
+- [ ] `ueber.quali[0][0]`
+  - **DE:** Fachärztin für Allgemeinmedizin
+- [ ] `ueber.quali[1][0]`
+  - **DE:** Zusatzbezeichnungen
+- [ ] `ueber.quali[1][1]`
+  - **DE:** Naturheilverfahren, Homöopathie, Akupunktur, Sportmedizin, Chirotherapie
+- [ ] `ueber.quali[2][0]`
+  - **DE:** Osteopathie
+- [ ] `ueber.quali[2][1]`
+  - **DE:** Diplom der DAAO, auch Kinderosteopathie
+- [ ] `ueber.quali[3][0]`
+  - **DE:** Akupunktur
+- [ ] `ueber.quali[3][1]`
+  - **DE:** B-Diplom der DÄGfA
+- [ ] `ueber.knows[0]`
+  - **DE:** Funktionelle Medizin
+- [ ] `ueber.knows[1]`
+  - **DE:** Longevity
+- [ ] `ueber.knows[2]`
+  - **DE:** Naturheilverfahren
+- [ ] `ueber.knows[3]`
+  - **DE:** Osteopathie
+- [ ] `ueber.knows[4]`
+  - **DE:** Akupunktur
+- [ ] `ueber.knows[5]`
+  - **DE:** Flugmedizin
+
+## kontakt.html
+
+- [ ] `kontakt.notfall_h`
+  - **DE:** Im Notfall
+- [ ] `kontakt.notfall_p`
+  - **DE:** Rufen Sie bei lebensbedrohlichen Beschwerden sofort 112. Außerhalb der Sprechzeiten erreichen Sie den ärztlichen Bereitschaftsdienst unter 116117.
+
+## flugmedizin.html
+
+- [ ] `flug.title`
+  - **DE:** Fliegerarzt Baden-Baden | Flugmedizin Dr. Muhle
+- [ ] `flug.desc`
+  - **DE:** Flugmedizin in Baden-Baden: fliegerärztliche Untersuchung, Medical verlängern oder erneuern, Ablauf, mitzubringende Unterlagen und Formulare zum Herunterladen.
+- [ ] `flug.h1`
+  - **DE:** Flugmedizin in Baden-Baden
+- [ ] `flug.lede`
+  - **DE:** Fliegerärztliche Untersuchungen und Beratung für die Tauglichkeitsklassen:
+- [ ] `flug.klassen_aria`
+  - **DE:** Tauglichkeitsklassen
+- [ ] `flug.klassen[0]`
+  - **DE:** Klasse 1
+- [ ] `flug.klassen[1]`
+  - **DE:** Klasse 2
+- [ ] `flug.klassen[2]`
+  - **DE:** LAPL
+- [ ] `flug.klassen[3]`
+  - **DE:** Kabinenpersonal
+- [ ] `flug.trust_h`
+  - **DE:** Anerkennung beim Luftfahrt-Bundesamt
+- [ ] `flug.trust_p`
+  - **DE:** Flugmedizinische Sachverständige (AME),
+- [ ] `flug.unt_h`
+  - **DE:** Untersuchungen
+- [ ] `flug.unt_p`
+  - **DE:** Art und Umfang richten sich nach Klasse und Anlass.
+- [ ] `flug.unters[0][0]`
+  - **DE:** Erstuntersuchung
+- [ ] `flug.unters[0][1]`
+  - **DE:** Erste Tauglichkeitsuntersuchung für eine Klasse, auch beim Wechsel in eine höhere Klasse, etwa von LAPL auf Klasse 2.
+- [ ] `flug.unters[1][0]`
+  - **DE:** Verlängerung
+- [ ] `flug.unters[1][1]`
+  - **DE:** Untersuchung, solange das Tauglichkeitszeugnis der gleichen Klasse noch gültig ist.
+- [ ] `flug.unters[2][0]`
+  - **DE:** Erneuerung
+- [ ] `flug.unters[2][1]`
+  - **DE:** Untersuchung, wenn die Gültigkeit des Tauglichkeitszeugnisses bereits abgelaufen ist.
+- [ ] `flug.unters[3][0]`
+  - **DE:** Beratung bei Veränderungen
+- [ ] `flug.unters[3][1]`
+  - **DE:** Neue Befunde, Medikamente oder Operationen werden flugmedizinisch eingeordnet.
+- [ ] `flug.ablauf_h`
+  - **DE:** Ablauf eines Termins
+- [ ] `flug.ablauf_p`
+  - **DE:** In drei Etappen vom Antrag zum Befund.
+- [ ] `flug.steps[0][0]`
+  - **DE:** Termin und Antrag
+- [ ] `flug.steps[0][1]`
+  - **DE:** Termin vereinbaren und den Antrag auf ein Tauglichkeitszeugnis vorab ausfüllen.
+- [ ] `flug.steps[1][0]`
+  - **DE:** Untersuchung
+- [ ] `flug.steps[1][1]`
+  - **DE:** Gespräch, körperliche Untersuchung und Sehtest; der Umfang richtet sich nach Klasse und Anlass.
+- [ ] `flug.steps[2][0]`
+  - **DE:** Befund und nächste Schritte
+- [ ] `flug.steps[2][1]`
+  - **DE:** Das Ergebnis wird besprochen. Ob weitere fachärztliche Unterlagen nötig sind, wird gemeinsam geklärt.
+- [ ] `flug.mitbringen_h`
+  - **DE:** Mitzubringen
+- [ ] `flug.unterlagen[0]`
+  - **DE:** Gültiger Personalausweis oder Reisepass
+- [ ] `flug.unterlagen[1]`
+  - **DE:** Das zuletzt ausgestellte Tauglichkeitszeugnis (Medical) und die Lizenz, falls vorhanden
+- [ ] `flug.unterlagen[2]`
+  - **DE:** Aktuelle Medikamentenliste sowie relevante Befunde und Arztberichte
+- [ ] `flug.unterlagen[3]`
+  - **DE:** Brille oder Kontaktlinsen und, wenn vorhanden, die aktuelle Brillenverordnung
+- [ ] `flug.unterlagen[4]`
+  - **DE:** Den vorab ausgefüllten Antrag (Download unten)
+- [ ] `flug.formulare_h`
+  - **DE:** Formulare zum Herunterladen
+- [ ] `flug.downloads[0][0]`
+  - **DE:** Antrag
+- [ ] `flug.downloads[0][1]`
+  - **DE:** Antrag auf ein Tauglichkeitszeugnis
+- [ ] `flug.downloads[0][2]`
+  - **DE:** 1 Seite
+- [ ] `flug.downloads[1][0]`
+  - **DE:** Fragebogen
+- [ ] `flug.downloads[1][1]`
+  - **DE:** „Mental Health“-Fragebogen
+- [ ] `flug.downloads[1][2]`
+  - **DE:** 2 Seiten
+- [ ] `flug.downloads[2][0]`
+  - **DE:** Anleitung
+- [ ] `flug.downloads[2][1]`
+  - **DE:** Augenärztlicher Untersuchungsbericht
+- [ ] `flug.downloads[2][2]`
+  - **DE:** 1 Seite
+- [ ] `flug.stand`
+  - **DE:** Stand: {datum}
+- [ ] `flug.oeffnen`
+  - **DE:** Öffnen
+- [ ] `flug.pdf_neu`
+  - **DE:** (PDF, neues Fenster)
+- [ ] `flug.faqs[0][0]`
+  - **DE:** Gibt es einen Fliegerarzt in Baden-Baden?
+- [ ] `flug.faqs[0][1]`
+  - **DE:** Die Privatpraxis Dr. Muhle am Ludwig-Wilhelm-Platz 7 bietet eine flugmedizinische Sprechstunde an. Welche Tauglichkeitsklassen untersucht werden, steht oben auf dieser Seite.
+- [ ] `flug.faqs[1][0]`
+  - **DE:** Wie verlängere ich mein Medical Klasse 2?
+- [ ] `flug.faqs[1][1]`
+  - **DE:** Vereinbaren Sie rechtzeitig vor Ablauf einen Termin. Bringen Sie das aktuelle Medical, die Lizenz, eine Medikamentenliste und gegebenenfalls Ihre Sehhilfe mit. Die Verlängerungsuntersuchung erfolgt, solange das Zeugnis der gleichen Klasse noch gültig ist.
+- [ ] `flug.faqs[2][0]`
+  - **DE:** Was ist der Unterschied zwischen Verlängerung und Erneuerung?
+- [ ] `flug.faqs[2][1]`
+  - **DE:** Eine Verlängerung erfolgt bei einem noch gültigen Tauglichkeitszeugnis der gleichen Klasse, eine Erneuerung nach Ablauf der Gültigkeit.
+- [ ] `flug.faqs[3][0]`
+  - **DE:** Was gilt beim Wechsel in eine höhere Klasse?
+- [ ] `flug.faqs[3][1]`
+  - **DE:** Wird erstmals ein Tauglichkeitszeugnis einer höheren Klasse beantragt, etwa von LAPL auf Klasse 2, gilt das als Erstuntersuchung für diese Klasse.
+- [ ] `flug.faqs[4][0]`
+  - **DE:** Welche Formulare sollte ich vorab ausfüllen?
+- [ ] `flug.faqs[4][1]`
+  - **DE:** Den Antrag auf ein Tauglichkeitszeugnis und, falls angefordert, den „Mental Health“-Fragebogen. Beide stehen oben als PDF bereit.
+- [ ] `flug.faqs[5][0]`
+  - **DE:** Darf ich mit neuen Medikamenten oder nach einer Operation fliegen?
+- [ ] `flug.faqs[5][1]`
+  - **DE:** Das lässt sich nur individuell beurteilen. Bringen Sie Befunde und Medikamentenliste mit; die Einordnung erfolgt in der Sprechstunde.
+- [ ] `flug.abb_h2`
+  - **DE:** Termin für die flugmedizinische Sprechstunde.
+- [ ] `flug.abb_text`
+  - **DE:** Vereinbaren Sie den Termin rechtzeitig vor Ablauf Ihres Medicals. Bei Fragen zum passenden Termin hilft die Praxis telefonisch weiter.
+- [ ] `flug.ame_platzhalter`
+  - **DE:** Anerkennungsnummer und Umfang
+- [ ] `flug.datum_platzhalter`
+  - **DE:** MM/JJJJ
+
+## Alternativtexte der Bilder
+
+- [ ] `ALT.gespraech`
+  - **DE:** Ärztliches Gespräch in der Praxis
+- [ ] `ALT.praxis-raum`
+  - **DE:** Behandlungsraum der Praxis
+- [ ] `ALT.empfang`
+  - **DE:** Empfang der Praxis
+- [ ] `ALT.detail`
+  - **DE:** Detail der Praxisräume
+- [ ] `ALT.labor`
+  - **DE:** Blutprobe im Labor
+- [ ] `ALT.labor2`
+  - **DE:** Laborarbeitsplatz
+- [ ] `ALT.mikrobiom`
+  - **DE:** Frische Lebensmittel auf einem Tisch
+- [ ] `ALT.ernaehrung`
+  - **DE:** Ausgewogene Mahlzeit
+- [ ] `ALT.mayr`
+  - **DE:** Frisches Gemüse
+- [ ] `ALT.kraeuter`
+  - **DE:** Getrocknete Heilkräuter
+- [ ] `ALT.wasser`
+  - **DE:** Ruhige Wasseroberfläche
+- [ ] `ALT.haende`
+  - **DE:** Hände bei einer manuellen Untersuchung
+- [ ] `ALT.akupunktur`
+  - **DE:** Akupunkturnadeln in sterilen Verpackungen
+- [ ] `ALT.schmerz`
+  - **DE:** Ruhige Behandlungssituation
+- [ ] `ALT.onko`
+  - **DE:** Mistelzweig
+- [ ] `ALT.hormone`
+  - **DE:** Laborröhrchen für die Hormondiagnostik
+- [ ] `ALT.bewegung`
+  - **DE:** Spaziergang in der Natur
+- [ ] `ALT.schlaf`
+  - **DE:** Ruhiger Rückzugsort mit Leinen
+- [ ] `ALT.wald`
+  - **DE:** Lichtdurchfluteter Schwarzwald
+- [ ] `ALT.wald2`
+  - **DE:** Nebel über den Schwarzwaldhügeln
+- [ ] `ALT.allee`
+  - **DE:** Lichtentaler Allee im Herbst
+- [ ] `ALT.portrait`
+  - **DE:** Dr. Hildegard Muhle
+- [ ] `ALT.portrait2`
+  - **DE:** Dr. Hildegard Muhle im Gespräch
+- [ ] `ALT.team1`
+  - **DE:** Mitarbeiterin der Praxis
+- [ ] `ALT.team2`
+  - **DE:** Mitarbeiterin der Praxis
+- [ ] `ALT.team3`
+  - **DE:** Mitarbeiterin der Praxis
+- [ ] `ALT.flug`
+  - **DE:** Flugzeug über den Wolken
+- [ ] `ALT.cockpit`
+  - **DE:** Blick aus dem Cockpit
+- [ ] `ALT.fliegerarzt`
+  - **DE:** Flugmedizinische Untersuchung
+- [ ] `ALT.stadt`
+  - **DE:** Baden-Baden aus der Luft
+- [ ] `ALT.stadt2`
+  - **DE:** Blick über die Dächer von Baden-Baden
+- [ ] `ALT.stadt3`
+  - **DE:** Baden-Baden zwischen den Schwarzwaldhügeln
+- [ ] `ALT.stadt4`
+  - **DE:** Baden-Baden mit Stiftskirche
+
+## leistungen.html, funktionelle-medizin.html
+
+- [ ] `SPEKTRUM[0][0]`
+  - **DE:** Diagnostik & Einordnung
+- [ ] `SPEKTRUM[0][1][0][0]`
+  - **DE:** Funktionelle Anamnese
+- [ ] `SPEKTRUM[0][1][0][1]`
+  - **DE:** Am Anfang steht eine ausführliche Vorgeschichte: Verlauf der Beschwerden über die Zeit, Auslöser, Lebensphasen, Vorerkrankungen, Operationen, Medikamente, Nahrungsergänzungsmittel, Ernährung, Schlaf, Bewegung und Belastungen. Vorhandene Befunde werden gesichtet und eingeordnet. Diese Anamnese ist der wichtigste diagnostische Baustein und ersetzt keine körperliche Untersuchung oder apparative Diagnostik.
+- [ ] `SPEKTRUM[0][1][1][0]`
+  - **DE:** Gezielte Labordiagnostik
+- [ ] `SPEKTRUM[0][1][1][1]`
+  - **DE:** Laboruntersuchungen werden begründet ausgewählt und auf die Fragestellung bezogen. Ein einzelner Wert erlaubt selten eine Entscheidung: Messzeitpunkt, natürliche Schwankungen, Medikamente und klinische Beschwerden beeinflussen seine Bedeutung. Pauschale Testpakete erzeugen häufig Befunde ohne Behandlungskonsequenz. Nicht validierte Testverfahren werden nicht als Diagnosegrundlage verwendet.
+- [ ] `SPEKTRUM[0][1][2][0]`
+  - **DE:** Ernährungs- und Nährstoffstatus
+- [ ] `SPEKTRUM[0][1][2][1]`
+  - **DE:** Erfasst werden Essgewohnheiten, Verträglichkeiten, Gewichtsverlauf und mögliche Hinweise auf eine unzureichende Versorgung. Ein nachgewiesener Mangel kann gezielt behandelt werden. Daraus folgt kein allgemeiner Nutzen hoher Dosierungen, und auch frei verkäufliche Präparate können Nebenwirkungen und Wechselwirkungen verursachen.
+- [ ] `SPEKTRUM[0][1][3][0]`
+  - **DE:** Umweltmedizinische Einordnung
+- [ ] `SPEKTRUM[0][1][3][1]`
+  - **DE:** Umweltmedizin untersucht, ob Beschwerden mit Einflüssen aus Wohnumfeld, Arbeitsplatz oder anderen Expositionen zusammenhängen könnten. Die Beratung umfasst eine genaue Krankheits- und Expositionsgeschichte, vorhandene Befunde und eine allgemeine medizinische Ursachenprüfung. Ursache und Wirkung lassen sich nicht immer eindeutig zuordnen. Nicht validierte Tests und pauschale Entgiftungsmaßnahmen sind kein Ersatz für nachvollziehbare Diagnostik.
+- [ ] `SPEKTRUM[1][0]`
+  - **DE:** Ernährung, Verdauung & Regulation
+- [ ] `SPEKTRUM[1][1][0][0]`
+  - **DE:** Ernährungstherapie
+- [ ] `SPEKTRUM[1][1][0][1]`
+  - **DE:** Ernährungstherapie ist eine medizinisch begründete, individuell angepasste Beratung bei Erkrankungen, die durch Ernährung beeinflusst werden oder besondere Kostformen erfordern. Zu Beginn werden Diagnose, Essgewohnheiten, Beschwerden, Medikamente und vorhandene Befunde erfasst. Ernährung kann eine ärztliche Behandlung sinnvoll ergänzen, aber nicht jede Erkrankung heilen. Einseitige Diäten, nicht begründete Verbote und pauschale Unverträglichkeitstests sind zu vermeiden.
+- [ ] `SPEKTRUM[1][1][1][0]`
+  - **DE:** F.X. Mayr-Medizin und Fastenbegleitung
+- [ ] `SPEKTRUM[1][1][1][1]`
+  - **DE:** Konzepte nach F.X. Mayr befassen sich unter anderem mit Essverhalten, Verdauung und zeitweise angepasster Ernährung. Vor einer möglichen Ernährungsumstellung werden Beschwerden, Vorerkrankungen und Medikamente geprüft. Strenges Fasten kann Kreislauf, Nährstoffversorgung, Elektrolyte und Arzneimittelwirkungen beeinflussen. Für eine pauschale Entfernung angeblicher Giftstoffe gibt es keine überzeugende wissenschaftliche Grundlage.
+- [ ] `SPEKTRUM[1][1][2][0]`
+  - **DE:** Darmgesundheit und Mikrobiom
+- [ ] `SPEKTRUM[1][1][2][1]`
+  - **DE:** Der Begriff „Darmsanierung“ ist medizinisch nicht einheitlich definiert. Anhaltende Verdauungsbeschwerden benötigen zunächst eine ärztliche Ursachenklärung. Für allgemeine Reinigungs- oder Entgiftungsversprechen fehlt eine belastbare Evidenz. Kommerzielle Mikrobiom-Tests liefern häufig Werte ohne klare Behandlungskonsequenz; ob eine Untersuchung sinnvoll ist, hängt von der konkreten Fragestellung ab.
+- [ ] `SPEKTRUM[1][1][3][0]`
+  - **DE:** Colon-Hydro-Therapie
+- [ ] `SPEKTRUM[1][1][3][1]`
+  - **DE:** Die Colon-Hydro-Therapie ist eine Darmspülung, bei der Flüssigkeit über den Enddarm eingebracht und wieder abgeleitet wird. Darmspülungen können Krämpfe, Kreislaufprobleme, Infektionen, Elektrolytverschiebungen und selten Verletzungen verursachen. Bei Darmerkrankungen, früheren Operationen sowie Herz- oder Nierenerkrankungen kann das Risiko erhöht sein.
+- [ ] `SPEKTRUM[1][1][4][0]`
+  - **DE:** Orthomolekulare Medizin
+- [ ] `SPEKTRUM[1][1][4][1]`
+  - **DE:** Die orthomolekulare Medizin beschäftigt sich mit Vitaminen, Mineralstoffen und anderen körpereigenen oder ernährungsbezogenen Substanzen. Eine seriöse Beratung beginnt mit Ernährungsanamnese, Beschwerden, Medikamenten und bei begründetem Verdacht geeigneter Diagnostik. Für breit angelegte Hochdosisprogramme zur Vorbeugung oder Behandlung verschiedenster Krankheiten ist die Evidenz begrenzt. Eine Einnahme nach dem Prinzip „viel hilft viel“ ist nicht medizinisch begründet.
+- [ ] `SPEKTRUM[1][1][5][0]`
+  - **DE:** Hochdosierte Vitamintherapie
+- [ ] `SPEKTRUM[1][1][5][1]`
+  - **DE:** Eine hochdosierte Vitamintherapie führt einzelne Vitamine in Mengen zu, die über der üblichen Ernährung liegen können. Vor einer möglichen Anwendung sind Indikation, Ernährung, Laborwerte, Organfunktion, Medikamente und weitere Präparate zu prüfen. Je nach Vitamin sind Überdosierung, Nieren- oder Leberschäden, Blutungsrisiken und Wechselwirkungen möglich. Während einer Krebsbehandlung dürfen hochdosierte Präparate nur nach Abstimmung mit dem onkologischen Team eingesetzt werden.
+- [ ] `SPEKTRUM[2][0]`
+  - **DE:** Manuelle & regulative Verfahren
+- [ ] `SPEKTRUM[2][1][0][0]`
+  - **DE:** Osteopathie
+- [ ] `SPEKTRUM[2][1][0][1]`
+  - **DE:** Osteopathie umfasst manuelle Untersuchungs- und Behandlungstechniken, bei denen Beweglichkeit, Gewebe und funktionelle Zusammenhänge beurteilt werden. Ein Termin beginnt mit Anamnese und körperlicher Untersuchung; anschließend können passende Mobilisations- oder Weichteiltechniken erwogen werden. Mögliche Einsatzbereiche liegen vor allem bei ausgewählten Beschwerden des Bewegungsapparats. Akute Verletzungen, neurologische Ausfälle oder andere Warnzeichen müssen zuerst medizinisch abgeklärt werden.
+- [ ] `SPEKTRUM[2][1][1][0]`
+  - **DE:** Chirotherapie
+- [ ] `SPEKTRUM[2][1][1][1]`
+  - **DE:** Chirotherapie bezeichnet ärztliche manuelle Techniken zur Untersuchung und Behandlung bestimmter Funktionsstörungen des Bewegungsapparats. Nach Gespräch und Untersuchung können kontrollierte Mobilisationen oder, sofern medizinisch vertretbar, gezielte Impulse eingesetzt werden. Vor allem Manipulationen an der Wirbelsäule können selten ernste Komplikationen verursachen. Frakturen, schwere Osteoporose, Gefäßerkrankungen oder neue neurologische Symptome erfordern besondere Vorsicht beziehungsweise eine andere Abklärung.
+- [ ] `SPEKTRUM[2][1][2][0]`
+  - **DE:** Akupunktur und TCM
+- [ ] `SPEKTRUM[2][1][2][1]`
+  - **DE:** Bei der Akupunktur werden feine, sterile Nadeln an ausgewählten Körperstellen gesetzt. Akupunktur kann nach individueller ärztlicher Beurteilung beispielsweise bei bestimmten Schmerzsyndromen ergänzend erwogen werden. Die wissenschaftliche Evidenz ist je nach Beschwerdebild unterschiedlich und traditionelle TCM-Modelle sind nicht mit anatomisch bewiesenen Strukturen gleichzusetzen.
+- [ ] `SPEKTRUM[2][1][3][0]`
+  - **DE:** Neuraltherapie nach Dr. Huneke
+- [ ] `SPEKTRUM[2][1][3][1]`
+  - **DE:** Bei der Neuraltherapie werden örtliche Betäubungsmittel an ausgewählte Haut-, Muskel- oder Nervenbereiche injiziert. Vor jeder möglichen Anwendung sind Diagnose, Medikamente, Allergien, Blutungsrisiken und die genaue Injektionsstelle zu prüfen. Als invasives Verfahren kann es unter anderem Blutungen, Infektionen, allergische Reaktionen, Nerven- oder Gefäßverletzungen und selten eine systemische Reaktion auf das Lokalanästhetikum verursachen.
+- [ ] `SPEKTRUM[2][1][4][0]`
+  - **DE:** Eigenbluttherapie
+- [ ] `SPEKTRUM[2][1][4][1]`
+  - **DE:** Bei Formen der Eigenbluttherapie wird Blut entnommen und anschließend unverändert oder aufbereitet wieder verabreicht. Welche Variante gemeint ist, muss vorab eindeutig geklärt werden. Für viele beworbene Einsatzgebiete ist ein verlässlicher Nutzen wissenschaftlich nicht belegt. Mögliche Risiken sind Schmerzen, Blutergüsse, Infektionen, Verunreinigungen und Reaktionen auf zusätzlich verwendete Stoffe.
+- [ ] `SPEKTRUM[2][1][5][0]`
+  - **DE:** Ozon- und Sauerstofftherapie
+- [ ] `SPEKTRUM[2][1][5][1]`
+  - **DE:** Unter Ozon- und Sauerstofftherapie werden unterschiedliche Anwendungen mit Sauerstoff oder einem Ozon-Sauerstoff-Gemisch zusammengefasst. Für pauschale Aussagen zur Behandlung chronischer Erkrankungen oder zur Leistungssteigerung fehlt eine belastbare wissenschaftliche Grundlage. Ozon darf nicht eingeatmet werden, und invasive Anwendungen können zusätzliche Risiken wie Infektion, Gefäßverletzung oder unerwünschte Reaktionen mit sich bringen.
+- [ ] `SPEKTRUM[2][1][6][0]`
+  - **DE:** Homöopathie
+- [ ] `SPEKTRUM[2][1][6][1]`
+  - **DE:** Homöopathie beruht auf einem historischen Behandlungskonzept und verwendet meist stark verdünnte Zubereitungen, die nach einem ausführlichen Gespräch ausgewählt werden. Eine spezifische Wirksamkeit homöopathischer Mittel über Placeboeffekte hinaus ist wissenschaftlich nicht belegt. Homöopathie ersetzt weder Impfungen noch eine notwendige diagnostische, medikamentöse oder operative Behandlung.
+- [ ] `SPEKTRUM[2][1][7][0]`
+  - **DE:** Hypnotherapie und mentale Medizin
+- [ ] `SPEKTRUM[2][1][7][1]`
+  - **DE:** Hypnotherapie nutzt einen Zustand fokussierter Aufmerksamkeit, um Vorstellungen, Wahrnehmungen und eingeübte Reaktionen therapeutisch zu bearbeiten. Zu Beginn werden Anliegen, gesundheitliche Vorgeschichte, Ziel und Grenzen besprochen; die betroffene Person bleibt ansprechbar und behält die Kontrolle. Die Studienlage unterscheidet sich deutlich nach Anwendungsgebiet. Sie ersetzt keine notwendige psychiatrische, psychotherapeutische oder körpermedizinische Diagnostik und Behandlung.
+- [ ] `SPEKTRUM[3][0]`
+  - **DE:** Spezialisierte Sprechstunden
+- [ ] `SPEKTRUM[3][1][0][0]`
+  - **DE:** Hormon- und Stoffwechselmedizin
+- [ ] `SPEKTRUM[3][1][0][1]`
+  - **DE:** Bioidentische Hormone besitzen dieselbe molekulare Struktur wie entsprechende körpereigene Hormone. Vor einer möglichen Behandlung werden Beschwerden, Lebensphase, Vorerkrankungen, familiäre Risiken, Medikamente und geeignete Befunde eingeordnet. Eine Anwendung kommt nur bei bestätigter medizinischer Indikation und nach individueller Nutzen-Risiko-Abwägung infrage. „Bioidentisch“ oder „natürlich“ bedeutet nicht automatisch sicherer.
+- [ ] `SPEKTRUM[3][1][1][0]`
+  - **DE:** Begleitende integrative Onkologie
+- [ ] `SPEKTRUM[3][1][1][1]`
+  - **DE:** Sammelbezeichnung für mögliche ergänzende Maßnahmen während oder nach einer Krebserkrankung. Ein Beratungsgespräch bezieht Diagnose, onkologischen Therapieplan, Beschwerden, Medikamente und sämtliche Nahrungsergänzungsmittel ein. Ergänzende Verfahren heilen Krebs nicht nachweislich und dürfen Operation, Bestrahlung oder medikamentöse Standardtherapie niemals ersetzen oder verzögern.
+- [ ] `SPEKTRUM[3][1][2][0]`
+  - **DE:** Misteltherapie
+- [ ] `SPEKTRUM[3][1][2][1]`
+  - **DE:** Bei der Misteltherapie werden Präparate aus Mistelextrakten meist durch Injektionen verabreicht. Vor einer möglichen ergänzenden Anwendung müssen Krebsart, Therapiephase, Blutwerte, Medikamente und besondere Risiken mit der behandelnden Onkologie abgestimmt werden. Die Studienlage zu Lebensqualität und Beschwerden ist uneinheitlich; eine krebsheilende oder tumorverkleinernde Wirkung ist nicht belegt.
+- [ ] `SPEKTRUM[3][1][3][0]`
+  - **DE:** Schmerzmedizin
+- [ ] `SPEKTRUM[3][1][3][1]`
+  - **DE:** Schmerztherapie beginnt mit einer ausführlichen Anamnese, körperlichen Untersuchung und, falls erforderlich, weiterer Diagnostik. Nach ärztlicher Einordnung können medikamentöse und nichtmedikamentöse Bausteine sowie aktive Bewältigungsstrategien kombiniert werden. Ziele können bessere Funktion, Schlaf und Teilhabe sein, nicht zwingend vollständige Schmerzfreiheit. Neue Lähmungen, Brustschmerz, Atemnot oder andere Warnzeichen benötigen sofortige Abklärung.
+- [ ] `SPEKTRUM[3][1][4][0]`
+  - **DE:** Reise- und Flugmedizin
+- [ ] `SPEKTRUM[3][1][4][1]`
+  - **DE:** Reise- und flugmedizinische Beratung richtet sich nach Reiseziel, Route, Dauer, Saison, geplanten Aktivitäten und individuellen Gesundheitsrisiken. Im persönlichen Gespräch werden Vorerkrankungen, Schwangerschaft, Medikamente, Allergien und der vollständige Impfstatus geprüft. Länderbestimmungen und medizinische Empfehlungen können sich ändern und werden jeweils aktuell geprüft.
+- [ ] `SPEKTRUM[3][1][5][0]`
+  - **DE:** Sportmedizinische Einordnung
+- [ ] `SPEKTRUM[3][1][5][1]`
+  - **DE:** Belastbarkeit, Regeneration, Trainingsverträglichkeit und Beschwerden am Bewegungsapparat werden gemeinsam mit dem übrigen Gesundheitsbild betrachtet. Ob eine spezielle Untersuchung sinnvoll oder erforderlich ist, hängt von Alter, Vorerkrankungen, Risikofaktoren und geplanter Belastung ab. Eine pauschale Freigabe zur sportlichen Belastung ist ohne persönliche Beurteilung nicht möglich.
+
+## ernaehrungsmedizin.html
+
+- [ ] `SERVICES.ernaehrungsmedizin.html.nav`
+  - **DE:** Ernährungs- & Mayr-Medizin
+- [ ] `SERVICES.ernaehrungsmedizin.html.subtitle`
+  - **DE:** Ernährung und Verdauung
+- [ ] `SERVICES.ernaehrungsmedizin.html.card`
+  - **DE:** Ernährung, Verdauung und Mikrobiom als eigenes System: ärztlich begleitet, ohne Entgiftungsversprechen.
+- [ ] `SERVICES.ernaehrungsmedizin.html.title`
+  - **DE:** Ernährungs- & Mayr-Medizin in Baden-Baden | Dr. Muhle
+- [ ] `SERVICES.ernaehrungsmedizin.html.desc`
+  - **DE:** Ärztlich begleitete Ernährungs- und F.X. Mayr-Medizin in Baden-Baden: Verdauung, Mikrobiom und Nährstoffe funktionell einordnen, ohne Detox-Versprechen.
+- [ ] `SERVICES.ernaehrungsmedizin.html.h1`
+  - **DE:** Ernährungs- und Mayr-Medizin in Baden-Baden
+- [ ] `SERVICES.ernaehrungsmedizin.html.lede`
+  - **DE:** Eine ärztliche Begleitung ordnet Ernährung, Verdauung und persönliche Risiken ein. Eine garantierte Entgiftung oder Gewichtsabnahme lässt sich daraus nicht ableiten.
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[0][0]`
+  - **DE:** Verdauung als Kette
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[0][1]`
+  - **DE:** Essverhalten, Magensäure, Enzyme, Galle, Schleimhaut und Mikrobiom hängen zusammen. Der Blick auf die Kette hilft, gezielter zu fragen, welche Abklärung sinnvoll ist.
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[1][0]`
+  - **DE:** „Detox“ ohne Versprechen
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[1][1]`
+  - **DE:** „Detox“ ist kein definierter medizinischer Begriff. Für das pauschale Entfernen nicht benannter „Gifte“ gibt es keine belastbare Grundlage.
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[2][0]`
+  - **DE:** F.X. Mayr, ärztlich eingeordnet
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[2][1]`
+  - **DE:** Das Konzept nach Franz Xaver Mayr richtet den Blick auf Essverhalten und eine zeitweise angepasste Ernährung. Welche Elemente sinnvoll und verträglich sind, wird individuell geprüft.
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf_h`
+  - **DE:** Ärztliche Untersuchung und möglicher Ablauf
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf[0][0]`
+  - **DE:** Vorgespräch und Untersuchung
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf[0][1]`
+  - **DE:** Vor einer stark veränderten Ernährung sollten Beschwerden, Vorerkrankungen, Gewichtsentwicklung, Essverhalten, Medikamente und vorhandene Befunde besprochen werden. Je nach Situation kann weitere Diagnostik erforderlich sein.
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf[1][0]`
+  - **DE:** Individuelle Planung
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf[1][1]`
+  - **DE:** Erst nach der medizinischen Einordnung kann entschieden werden, ob und in welcher Form eine Ernährungsumstellung vertretbar ist. Verlauf und Verträglichkeit müssen beobachtet werden. Ein pauschales Vorgehen ist nicht für alle Menschen geeignet.
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung_h`
+  - **DE:** Rolle von Ernährung und Verdauung
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung[0]`
+  - **DE:** Eine ausgewogene Ernährung, ausreichende Flüssigkeitszufuhr und ein angepasstes Essverhalten können die Gesundheit unterstützen. Beschwerden des Verdauungssystems können jedoch viele Ursachen haben und benötigen bei anhaltendem oder ungewöhnlichem Verlauf eine medizinische Abklärung.
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung[1]`
+  - **DE:** Der Körper verfügt vor allem über Leber, Nieren, Lunge und Darm über eigene Stoffwechsel- und Ausscheidungsprozesse. Eine Ernährungskur kann diese Organe nicht pauschal „reinigen“ und ersetzt keine Behandlung einer Organerkrankung.
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung_note[0]`
+  - **DE:** Realistische Einordnung
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung_note[1]`
+  - **DE:** Es gibt weder eine Garantie auf Gewichtsverlust noch auf eine Besserung chronischer Beschwerden. Ziele und Risiken müssen individuell besprochen werden.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep_h`
+  - **DE:** Vorbereitung und Nachsorge
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[0][0]`
+  - **DE:** Vor einer Ernährungsumstellung
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[0][1][0]`
+  - **DE:** Vorerkrankungen, Schwangerschaft, Essstörungen und frühere Kreislaufprobleme angeben.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[0][1][1]`
+  - **DE:** Alle Medikamente und Nahrungsergänzungsmittel vollständig nennen.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[0][1][2]`
+  - **DE:** Bei Diabetes oder Erkrankungen von Leber, Nieren oder Herz vorab ärztlichen Rat einholen.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[1][0]`
+  - **DE:** Im Verlauf und danach
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[1][1][0]`
+  - **DE:** Ausreichendes Trinken und die vereinbarte Nährstoffzufuhr beachten.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[1][1][1]`
+  - **DE:** Beschwerden und Kreislaufreaktionen beobachten und melden.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[1][1][2]`
+  - **DE:** Eine eingeschränkte Ernährung nicht ohne Rücksprache verlängern oder verschärfen.
+- [ ] `SERVICES.ernaehrungsmedizin.html.risk_h`
+  - **DE:** Mögliche Risiken
+- [ ] `SERVICES.ernaehrungsmedizin.html.risks[0][0]`
+  - **DE:** Fasten und eingeschränkte Ernährung
+- [ ] `SERVICES.ernaehrungsmedizin.html.risks[0][1]`
+  - **DE:** Möglich sind Hunger, Kopfschmerz, Schwäche, Schwindel, Konzentrationsprobleme, Muskelabbau, Verstopfung oder Durchfall. Eine unzureichende Nährstoffzufuhr kann gesundheitlich relevant werden.
+- [ ] `SERVICES.ernaehrungsmedizin.html.risks[1][0]`
+  - **DE:** Kreislauf, Elektrolyte und Medikamente
+- [ ] `SERVICES.ernaehrungsmedizin.html.risks[1][1]`
+  - **DE:** Flüssigkeits- und Elektrolytverschiebungen können den Kreislauf belasten. Veränderte Nahrungsaufnahme und Gewichtsentwicklung können die Wirkung oder Dosierung von Medikamenten beeinflussen, besonders bei Diabetes oder Blutdruckerkrankungen.
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra_h`
+  - **DE:** Gegenanzeigen und besondere Vorsicht
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra[0]`
+  - **DE:** Strenges Fasten oder stark eingeschränkte Ernährung kann unter anderem bei Schwangerschaft und Stillzeit, im Kindes- und Jugendalter, bei Essstörungen, Untergewicht, Gebrechlichkeit sowie bestimmten Stoffwechsel-, Leber-, Nieren- oder Herzerkrankungen ungeeignet sein.
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra[1]`
+  - **DE:** Ohnmacht, Verwirrtheit, anhaltendes Erbrechen, starke Schwäche, Herzrhythmusstörungen, Brustschmerz oder ausgeprägte Austrocknung erfordern eine rasche medizinische Abklärung.
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra_note[0]`
+  - **DE:** Medikamente nicht selbst ändern
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra_note[1]`
+  - **DE:** Verordnete Arzneimittel dürfen wegen einer Kur weder abgesetzt noch eigenmächtig angepasst werden. Änderungen gehören in ärztliche Hand.
+- [ ] `SERVICES.ernaehrungsmedizin.html.evidence_h`
+  - **DE:** Wissenschaftliche Grenzen
+- [ ] `SERVICES.ernaehrungsmedizin.html.evidence`
+  - **DE:** Für kommerzielle Detox- oder Reinigungsprogramme fehlen überzeugende Belege für die Entfernung angeblicher Giftstoffe. Kurzfristige Gewichtsveränderungen belegen keine Entgiftung und sind nicht automatisch dauerhaft. Eine medizinisch begründete Ernährungsintervention muss von allgemeinen Detox-Versprechen unterschieden werden.
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[0][0]`
+  - **DE:** Entgiftet eine F.X. Mayr-Kur den Körper?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[0][1]`
+  - **DE:** Eine pauschale Entfernung nicht näher bezeichneter „Gifte“ ist wissenschaftlich nicht belegt. Der Körper besitzt eigene Stoffwechsel- und Ausscheidungsorgane.
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[1][0]`
+  - **DE:** Ist Fasten für alle geeignet?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[1][1]`
+  - **DE:** Nein. Vorerkrankungen, Medikamente, Alter, Ernährungszustand und persönliche Risiken müssen berücksichtigt werden.
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[2][0]`
+  - **DE:** Kann ich damit sicher abnehmen?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[2][1]`
+  - **DE:** Nein. Eine Gewichtsabnahme und deren Dauerhaftigkeit können nicht garantiert werden.
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[3][0]`
+  - **DE:** Brauche ich einen Mikrobiom-Test?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[3][1]`
+  - **DE:** Nicht automatisch. Kommerzielle Stuhltests liefern häufig Werte ohne klare Behandlungskonsequenz. Ob eine Untersuchung sinnvoll ist, hängt von der konkreten Fragestellung ab.
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[4][0]`
+  - **DE:** Wie lange dauert die Kur?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[4][1]`
+  - **DE:** Ohne bestätigtes Praxisangebot und individuelle medizinische Prüfung ist keine seriöse Zeitangabe möglich.
+- [ ] `SERVICES.ernaehrungsmedizin.html.closing`
+  - **DE:** Diese Informationen ersetzen keine Untersuchung, Diagnose oder persönliche Ernährungs- und Behandlungsempfehlung. Stark eingeschränkte Ernährung sollte bei gesundheitlichen Risiken nur ärztlich begleitet erfolgen.
+
+## hormonmedizin.html
+
+- [ ] `SERVICES.hormonmedizin.html.nav`
+  - **DE:** Hormon- & Stoffwechselmedizin
+- [ ] `SERVICES.hormonmedizin.html.subtitle`
+  - **DE:** Hormone und Stoffwechsel
+- [ ] `SERVICES.hormonmedizin.html.card`
+  - **DE:** Hormone wirken in Regelkreisen. Beurteilt wird das Zusammenspiel, nicht der Einzelwert.
+- [ ] `SERVICES.hormonmedizin.html.title`
+  - **DE:** Hormon- & Stoffwechselmedizin Baden-Baden | Dr. Muhle
+- [ ] `SERVICES.hormonmedizin.html.desc`
+  - **DE:** Hormon- und Stoffwechselmedizin in Baden-Baden: Regelkreise verstehen, Laborwerte im Zusammenhang beurteilen, bioidentische Hormone nur bei klarer Indikation.
+- [ ] `SERVICES.hormonmedizin.html.h1`
+  - **DE:** Hormon- und Stoffwechselmedizin in Baden-Baden
+- [ ] `SERVICES.hormonmedizin.html.lede`
+  - **DE:** Hormone werden im Zusammenhang beurteilt: mit Beschwerden, Lebensphase und Risiken. „Bioidentisch“ sagt nichts über Notwendigkeit oder Sicherheit.
+- [ ] `SERVICES.hormonmedizin.html.kurz[0][0]`
+  - **DE:** Regelkreise statt Einzelwerte
+- [ ] `SERVICES.hormonmedizin.html.kurz[0][1]`
+  - **DE:** Schilddrüse, Nebenniere, Geschlechtshormone und Insulin wirken zusammen. Ein einzelner auffälliger Wert erlaubt selten eine Entscheidung.
+- [ ] `SERVICES.hormonmedizin.html.kurz[1][0]`
+  - **DE:** Was „bioidentisch“ bedeutet
+- [ ] `SERVICES.hormonmedizin.html.kurz[1][1]`
+  - **DE:** Bioidentische Hormone haben dieselbe Struktur wie körpereigene. „Bioidentisch“ oder „natürlich“ heißt nicht automatisch besser verträglich oder sicherer.
+- [ ] `SERVICES.hormonmedizin.html.kurz[2][0]`
+  - **DE:** Zulassung und Rezeptur
+- [ ] `SERVICES.hormonmedizin.html.kurz[2][1]`
+  - **DE:** Zugelassene Arzneimittel sind in einem geregelten Verfahren geprüft. Individuelle Rezepturen haben nicht automatisch dieselbe Datengrundlage.
+- [ ] `SERVICES.hormonmedizin.html.ablauf_h`
+  - **DE:** Anamnese und geeignete Diagnostik
+- [ ] `SERVICES.hormonmedizin.html.ablauf[0][0]`
+  - **DE:** Ärztliche Anamnese
+- [ ] `SERVICES.hormonmedizin.html.ablauf[0][1]`
+  - **DE:** Besprochen werden Beschwerden, Zyklus oder Menopause, Vorerkrankungen, Operationen, familiäre Risiken, bisherige Hormonbehandlungen und alle Medikamente. Besonders wichtig sind Angaben zu Thrombosen sowie Brust-, Gebärmutter-, Leber- und Herz-Kreislauf-Erkrankungen.
+- [ ] `SERVICES.hormonmedizin.html.ablauf[1][0]`
+  - **DE:** Diagnostische Einordnung
+- [ ] `SERVICES.hormonmedizin.html.ablauf[1][1]`
+  - **DE:** Die notwendige Untersuchung richtet sich nach Beschwerden, Lebensphase und möglicher Indikation. Einzelne Laborwerte dürfen nicht isoliert behandelt werden. Messzeitpunkt, natürliche Schwankungen, Medikamente und klinische Beschwerden beeinflussen ihre Bedeutung.
+- [ ] `SERVICES.hormonmedizin.html.anwendung_h`
+  - **DE:** Mögliche Anwendung nur bei medizinischer Indikation
+- [ ] `SERVICES.hormonmedizin.html.anwendung[0]`
+  - **DE:** Eine Hormontherapie kann bei bestimmten, ärztlich diagnostizierten Beschwerden oder Hormonausfällen erwogen werden. Ob sie geeignet ist, hängt von Nutzen, Risiken, Alter, Zeitpunkt, Begleiterkrankungen und persönlichen Präferenzen ab.
+- [ ] `SERVICES.hormonmedizin.html.anwendung[1]`
+  - **DE:** Es werden keine Wirkungen zur Verjüngung, sicheren Gewichtsabnahme, allgemeinen Leistungssteigerung oder Verbesserung der Sexualität versprochen.
+- [ ] `SERVICES.hormonmedizin.html.anwendung_note[0]`
+  - **DE:** Gemeinsame Entscheidung
+- [ ] `SERVICES.hormonmedizin.html.anwendung_note[1]`
+  - **DE:** Behandlungsziel, Alternativen, Darreichungsform, niedrigste geeignete Dosis und Dauer gehören in ein persönliches ärztliches Gespräch. Diese Seite gibt keine individuelle Empfehlung.
+- [ ] `SERVICES.hormonmedizin.html.prep_h`
+  - **DE:** Vor dem Termin und im Verlauf
+- [ ] `SERVICES.hormonmedizin.html.prep[0][0]`
+  - **DE:** Zum ersten Termin mitbringen
+- [ ] `SERVICES.hormonmedizin.html.prep[0][1][0]`
+  - **DE:** Aktuelle Befunde, Arztbriefe und frühere Hormonlaborwerte.
+- [ ] `SERVICES.hormonmedizin.html.prep[0][1][1]`
+  - **DE:** Vollständige Liste aller Medikamente und Nahrungsergänzungsmittel.
+- [ ] `SERVICES.hormonmedizin.html.prep[0][1][2]`
+  - **DE:** Angaben zu Thrombosen, Krebserkrankungen und familiären Risiken.
+- [ ] `SERVICES.hormonmedizin.html.prep[1][0]`
+  - **DE:** Verlaufskontrollen
+- [ ] `SERVICES.hormonmedizin.html.prep[1][1][0]`
+  - **DE:** Wirksamkeit, Beschwerden und Nebenwirkungen regelmäßig neu bewerten.
+- [ ] `SERVICES.hormonmedizin.html.prep[1][1][1]`
+  - **DE:** Behandlungsziel und Dauer wiederholt überprüfen.
+- [ ] `SERVICES.hormonmedizin.html.prep[1][1][2]`
+  - **DE:** Pauschale Testpakete ersetzen keine klinische Beurteilung.
+- [ ] `SERVICES.hormonmedizin.html.risk_h`
+  - **DE:** Mögliche Nebenwirkungen und Risiken
+- [ ] `SERVICES.hormonmedizin.html.risks[0][0]`
+  - **DE:** Mögliche Beschwerden
+- [ ] `SERVICES.hormonmedizin.html.risks[0][1]`
+  - **DE:** Je nach Hormon und Anwendung können unter anderem Blutungen, Brustspannen, Kopfschmerz, Hautreaktionen, Stimmungsschwankungen, Flüssigkeitseinlagerungen oder Übelkeit auftreten.
+- [ ] `SERVICES.hormonmedizin.html.risks[1][0]`
+  - **DE:** Ernsthafte Risiken
+- [ ] `SERVICES.hormonmedizin.html.risks[1][1]`
+  - **DE:** Abhängig von Präparat, Dosis, Darreichungsform und persönlichem Risikoprofil können etwa Thrombosen, Schlaganfall, Herz-Kreislauf-Ereignisse sowie Veränderungen des Brust- oder Gebärmutterkrebsrisikos relevant sein. Die Einordnung ist individuell.
+- [ ] `SERVICES.hormonmedizin.html.contra_h`
+  - **DE:** Gegenanzeigen und besondere Vorsicht
+- [ ] `SERVICES.hormonmedizin.html.contra[0]`
+  - **DE:** Eine Hormonbehandlung kann unter anderem bei bestimmten hormonabhängigen Krebserkrankungen, ungeklärten Blutungen, früheren Thrombosen, schweren Lebererkrankungen oder bestimmten Herz-Kreislauf-Risiken ungeeignet sein. Welche Gegenanzeigen gelten, hängt vom konkreten Hormon und der Anwendungsform ab.
+- [ ] `SERVICES.hormonmedizin.html.contra[1]`
+  - **DE:** Neue starke Kopfschmerzen, einseitige Beinschwellung, Atemnot, Brustschmerz, neurologische Ausfälle oder ungewöhnlich starke Blutungen müssen rasch medizinisch abgeklärt werden.
+- [ ] `SERVICES.hormonmedizin.html.contra_note[0]`
+  - **DE:** Nicht selbst dosieren
+- [ ] `SERVICES.hormonmedizin.html.contra_note[1]`
+  - **DE:** Hormone dürfen nicht eigenmächtig begonnen, kombiniert, erhöht, reduziert oder abgesetzt werden. Auch individuell hergestellte Rezepturen benötigen eine ärztliche Verordnung und Kontrolle.
+- [ ] `SERVICES.hormonmedizin.html.evidence_h`
+  - **DE:** Wissenschaftliche Grenzen
+- [ ] `SERVICES.hormonmedizin.html.evidence`
+  - **DE:** Für zugelassene Hormontherapien existieren je nach Indikation Leitlinien und geprüfte Produktinformationen. Für individuell gemischte Rezepturen fehlen häufig vergleichbare Daten zu Wirksamkeit, Dosierungsgenauigkeit und Langzeitsicherheit. Der Begriff „bioidentisch“ ist deshalb kein eigener Qualitäts- oder Sicherheitsnachweis.
+- [ ] `SERVICES.hormonmedizin.html.faqs[0][0]`
+  - **DE:** Sind bioidentische Hormone grundsätzlich sicherer?
+- [ ] `SERVICES.hormonmedizin.html.faqs[0][1]`
+  - **DE:** Nein. Sicherheit hängt von Wirkstoff, Dosis, Darreichungsform, Behandlungsdauer und persönlichem Risikoprofil ab.
+- [ ] `SERVICES.hormonmedizin.html.faqs[1][0]`
+  - **DE:** Reicht ein Hormontest für die Therapieentscheidung?
+- [ ] `SERVICES.hormonmedizin.html.faqs[1][1]`
+  - **DE:** Nein. Laborwerte sind nur ein Teil der Diagnostik und müssen zusammen mit Beschwerden, Lebensphase und medizinischen Risiken bewertet werden.
+- [ ] `SERVICES.hormonmedizin.html.faqs[2][0]`
+  - **DE:** Sind individuell hergestellte Rezepturen besser?
+- [ ] `SERVICES.hormonmedizin.html.faqs[2][1]`
+  - **DE:** Das lässt sich nicht pauschal sagen. Sie sind nicht automatisch wirksamer oder sicherer als zugelassene Arzneimittel und benötigen eine klare medizinische Begründung.
+- [ ] `SERVICES.hormonmedizin.html.faqs[3][0]`
+  - **DE:** Wie lange wird behandelt?
+- [ ] `SERVICES.hormonmedizin.html.faqs[3][1]`
+  - **DE:** Eine pauschale Dauer ist nicht seriös. Indikation, Nutzen und Risiken müssen regelmäßig neu beurteilt werden.
+- [ ] `SERVICES.hormonmedizin.html.closing`
+  - **DE:** Diese Informationen ersetzen keine persönliche Untersuchung oder individuelle Therapieentscheidung. Eine Hormonbehandlung erfordert eine bestätigte medizinische Indikation, Aufklärung und regelmäßige Nutzen-Risiko-Abwägung.
+
+## schmerzmedizin.html
+
+- [ ] `SERVICES.schmerzmedizin.html.nav`
+  - **DE:** Schmerzmedizin
+- [ ] `SERVICES.schmerzmedizin.html.subtitle`
+  - **DE:** Schmerz verstehen
+- [ ] `SERVICES.schmerzmedizin.html.card`
+  - **DE:** Sorgfältige Diagnostik, realistische Ziele und die Faktoren, die tatsächlich veränderbar sind.
+- [ ] `SERVICES.schmerzmedizin.html.title`
+  - **DE:** Schmerzmedizin in Baden-Baden | Privatpraxis Dr. Muhle
+- [ ] `SERVICES.schmerzmedizin.html.desc`
+  - **DE:** Ärztliche Schmerzmedizin in Baden-Baden: sorgfältige Diagnostik, biopsychosoziale Einordnung und realistische Ziele statt Heilsversprechen.
+- [ ] `SERVICES.schmerzmedizin.html.h1`
+  - **DE:** Schmerzmedizin in Baden-Baden
+- [ ] `SERVICES.schmerzmedizin.html.lede`
+  - **DE:** Schmerz hat viele mögliche Ursachen. Sorgfältige Diagnostik und realistische Ziele stehen vor jeder Behandlung.
+- [ ] `SERVICES.schmerzmedizin.html.kurz[0][0]`
+  - **DE:** Akut und chronisch
+- [ ] `SERVICES.schmerzmedizin.html.kurz[0][1]`
+  - **DE:** Akuter Schmerz hat oft eine Warnfunktion. Chronischer Schmerz besteht über die erwartete Heilungszeit hinaus, häufig länger als drei Monate.
+- [ ] `SERVICES.schmerzmedizin.html.kurz[1][0]`
+  - **DE:** Mehr als ein Befund
+- [ ] `SERVICES.schmerzmedizin.html.kurz[1][1]`
+  - **DE:** Bei chronischen Schmerzen wirken Körper, Nervensystem, Schlaf, Bewegung und Belastung zusammen. Das heißt nicht, Beschwerden seien „nur psychisch“.
+- [ ] `SERVICES.schmerzmedizin.html.kurz[2][0]`
+  - **DE:** Der funktionelle Blick
+- [ ] `SERVICES.schmerzmedizin.html.kurz[2][1]`
+  - **DE:** Schlaf, Bewegungsmuster, Ernährung, Stoffwechsel und Medikamentenwirkungen werden einbezogen, soweit sie für das Beschwerdebild überprüfbar relevant sind.
+- [ ] `SERVICES.schmerzmedizin.html.ablauf_h`
+  - **DE:** Anamnese, Untersuchung und Diagnostik
+- [ ] `SERVICES.schmerzmedizin.html.ablauf[0][0]`
+  - **DE:** Ausführliches Gespräch
+- [ ] `SERVICES.schmerzmedizin.html.ablauf[0][1]`
+  - **DE:** Erfasst werden Ort, Stärke, Qualität, zeitlicher Verlauf, Auslöser, Begleitsymptome und Auswirkungen auf Schlaf, Alltag und Bewegung. Frühere Diagnosen, Behandlungen, Medikamente und deren Nutzen oder Nebenwirkungen gehören ebenfalls dazu.
+- [ ] `SERVICES.schmerzmedizin.html.ablauf[1][0]`
+  - **DE:** Körperliche Untersuchung
+- [ ] `SERVICES.schmerzmedizin.html.ablauf[1][1]`
+  - **DE:** Die Untersuchung richtet sich nach dem Beschwerdebild und kann Beweglichkeit, Kraft, Gefühl, Reflexe und weitere Organ- oder Funktionsbefunde einbeziehen. Labor, Bildgebung oder fachärztliche Diagnostik werden gezielt und nicht automatisch eingesetzt.
+- [ ] `SERVICES.schmerzmedizin.html.anwendung_h`
+  - **DE:** Mögliche Behandlungsbausteine
+- [ ] `SERVICES.schmerzmedizin.html.anwendung[0]`
+  - **DE:** Je nach gesicherter Diagnose können verständliche Aufklärung, angepasste Aktivität, Bewegungstherapie, Selbstmanagement, psychologische Verfahren sowie medikamentöse oder andere nichtmedikamentöse Maßnahmen erwogen werden. Nicht jeder Baustein ist für jede Person geeignet.
+- [ ] `SERVICES.schmerzmedizin.html.anwendung[1]`
+  - **DE:** Ergänzende Methoden dürfen notwendige Diagnostik und Behandlung nicht ersetzen. Die konkrete Auswahl muss gemeinsam, nachvollziehbar und unter Berücksichtigung von Risiken erfolgen.
+- [ ] `SERVICES.schmerzmedizin.html.anwendung_note[0]`
+  - **DE:** Realistische Ziele
+- [ ] `SERVICES.schmerzmedizin.html.anwendung_note[1]`
+  - **DE:** Mögliche Ziele sind mehr Beweglichkeit, besserer Schlaf, sicherer Umgang mit Beschwerden und mehr Teilhabe am Alltag. Vollständige Schmerzfreiheit kann nicht garantiert werden.
+- [ ] `SERVICES.schmerzmedizin.html.prep_h`
+  - **DE:** Medikamentöse und nichtmedikamentöse Möglichkeiten
+- [ ] `SERVICES.schmerzmedizin.html.prep[0][0]`
+  - **DE:** Medikamentöse Behandlung
+- [ ] `SERVICES.schmerzmedizin.html.prep[0][1][0]`
+  - **DE:** Arzneimittel können je nach Schmerzart zeitweise oder längerfristig sinnvoll sein.
+- [ ] `SERVICES.schmerzmedizin.html.prep[0][1][1]`
+  - **DE:** Nutzen, Nebenwirkungen, Wechselwirkungen und Abhängigkeitsrisiken werden regelmäßig geprüft.
+- [ ] `SERVICES.schmerzmedizin.html.prep[0][1][2]`
+  - **DE:** Mehr oder stärker ist nicht automatisch besser.
+- [ ] `SERVICES.schmerzmedizin.html.prep[1][0]`
+  - **DE:** Nichtmedikamentöse Behandlung
+- [ ] `SERVICES.schmerzmedizin.html.prep[1][1][0]`
+  - **DE:** Aktivität, Physiotherapie, Entspannungs- und psychologische Verfahren können eine Rolle spielen.
+- [ ] `SERVICES.schmerzmedizin.html.prep[1][1][1]`
+  - **DE:** Eignung und Evidenz unterscheiden sich nach Beschwerdebild.
+- [ ] `SERVICES.schmerzmedizin.html.prep[1][1][2]`
+  - **DE:** Schlaf, Belastung und Alltagsstruktur werden mitbetrachtet.
+- [ ] `SERVICES.schmerzmedizin.html.risk_h`
+  - **DE:** Risiken und Grenzen
+- [ ] `SERVICES.schmerzmedizin.html.risks[0][0]`
+  - **DE:** Risiken von Behandlungen
+- [ ] `SERVICES.schmerzmedizin.html.risks[0][1]`
+  - **DE:** Medikamente können Organfunktionen, Reaktionsfähigkeit und Abhängigkeit beeinflussen. Körperliche oder manuelle Verfahren können Beschwerden vorübergehend verstärken. Jede Maßnahme benötigt eine eigene Aufklärung.
+- [ ] `SERVICES.schmerzmedizin.html.risks[1][0]`
+  - **DE:** Grenzen der Schmerztherapie
+- [ ] `SERVICES.schmerzmedizin.html.risks[1][1]`
+  - **DE:** Chronische Schmerzen lassen sich häufig nicht mit einer einzigen Ursache oder Methode erklären. Bleibt der Nutzen aus oder entstehen neue Symptome, müssen Diagnose und Behandlungsplan neu geprüft werden.
+- [ ] `SERVICES.schmerzmedizin.html.contra_h`
+  - **DE:** Warnzeichen für dringende Abklärung
+- [ ] `SERVICES.schmerzmedizin.html.contra[0]`
+  - **DE:** Plötzlich stärkster Schmerz, Brustschmerz, Atemnot, Bewusstseinsstörung, neue Lähmung oder Sprachstörung, Taubheit im Schritt, Verlust der Blasen- oder Darmkontrolle, hohes Fieber, schwere Verletzung oder rasche Verschlechterung müssen sofort medizinisch abgeklärt werden.
+- [ ] `SERVICES.schmerzmedizin.html.contra[1]`
+  - **DE:** Auch neue Schmerzen bei bekannter Tumorerkrankung, ausgeprägtem Gewichtsverlust, Immunschwäche oder nächtlich zunehmenden Beschwerden benötigen eine zeitnahe ärztliche Einordnung.
+- [ ] `SERVICES.schmerzmedizin.html.contra_note[0]`
+  - **DE:** Im Notfall 112
+- [ ] `SERVICES.schmerzmedizin.html.contra_note[1]`
+  - **DE:** Bei lebensbedrohlichen Symptomen rufen Sie 112. Verordnete Medikamente dürfen nicht selbstständig begonnen, erhöht, reduziert oder abgesetzt werden.
+- [ ] `SERVICES.schmerzmedizin.html.evidence_h`
+  - **DE:** Wissenschaftliche Orientierung
+- [ ] `SERVICES.schmerzmedizin.html.evidence`
+  - **DE:** Leitlinien empfehlen bei chronischen Schmerzen meist eine individuelle, aktive und bei Bedarf fachübergreifende Behandlung. Die Evidenz hängt von Schmerzursache und Maßnahme ab. Ziele, Wirkung und Nebenwirkungen sollten regelmäßig überprüft werden.
+- [ ] `SERVICES.schmerzmedizin.html.faqs[0][0]`
+  - **DE:** Bedeutet chronischer Schmerz, dass weiterhin Gewebe geschädigt wird?
+- [ ] `SERVICES.schmerzmedizin.html.faqs[0][1]`
+  - **DE:** Nicht immer. Schmerzintensität und Gewebeschaden können sich bei länger bestehenden Beschwerden voneinander lösen. Neue Warnzeichen müssen dennoch untersucht werden.
+- [ ] `SERVICES.schmerzmedizin.html.faqs[1][0]`
+  - **DE:** Ist Bewegung bei Schmerzen gefährlich?
+- [ ] `SERVICES.schmerzmedizin.html.faqs[1][1]`
+  - **DE:** Das hängt von Ursache und Situation ab. Nach ärztlicher Einordnung ist angepasste Aktivität bei vielen chronischen Beschwerden ein wichtiger Bestandteil, muss aber individuell dosiert werden.
+- [ ] `SERVICES.schmerzmedizin.html.faqs[2][0]`
+  - **DE:** Kann Schmerzfreiheit garantiert werden?
+- [ ] `SERVICES.schmerzmedizin.html.faqs[2][1]`
+  - **DE:** Nein. Realistische Ziele werden gemeinsam festgelegt und können auch Funktion, Schlaf und Alltag betreffen.
+- [ ] `SERVICES.schmerzmedizin.html.faqs[3][0]`
+  - **DE:** Darf ich Schmerzmittel selbst reduzieren?
+- [ ] `SERVICES.schmerzmedizin.html.faqs[3][1]`
+  - **DE:** Nein. Besonders länger eingenommene Medikamente müssen ärztlich überprüft und gegebenenfalls schrittweise angepasst werden.
+- [ ] `SERVICES.schmerzmedizin.html.closing`
+  - **DE:** Diese Seite stellt keine Diagnose und keine persönliche Behandlungsempfehlung dar. Neue, starke oder ungewöhnliche Schmerzen und neurologische Ausfälle benötigen eine zeitnahe oder notfallmäßige medizinische Abklärung.
+
+## osteopathie.html
+
+- [ ] `SERVICES.osteopathie.html.nav`
+  - **DE:** Osteopathie & manuelle Medizin
+- [ ] `SERVICES.osteopathie.html.subtitle`
+  - **DE:** Manuelle Medizin
+- [ ] `SERVICES.osteopathie.html.card`
+  - **DE:** Manuelle Untersuchung und Behandlung mit klarer Indikation und klaren Sicherheitsgrenzen.
+- [ ] `SERVICES.osteopathie.html.title`
+  - **DE:** Osteopathie & manuelle Medizin Baden-Baden | Dr. Muhle
+- [ ] `SERVICES.osteopathie.html.desc`
+  - **DE:** Ärztliche Osteopathie und manuelle Medizin in Baden-Baden: Untersuchung, Mobilisation und Chirotherapie mit klarer Indikation und Sicherheitsprüfung.
+- [ ] `SERVICES.osteopathie.html.h1`
+  - **DE:** Osteopathie und manuelle Medizin in Baden-Baden
+- [ ] `SERVICES.osteopathie.html.lede`
+  - **DE:** Manuelle Verfahren brauchen eine medizinische Einordnung, realistische Ziele und klare Sicherheitsgrenzen.
+- [ ] `SERVICES.osteopathie.html.kurz[0][0]`
+  - **DE:** Was Osteopathie ist
+- [ ] `SERVICES.osteopathie.html.kurz[0][1]`
+  - **DE:** Manuelle Untersuchungs- und Behandlungsmethoden, mit denen Beweglichkeit und Gewebe beurteilt werden. Sie ersetzt keine notwendige Diagnostik.
+- [ ] `SERVICES.osteopathie.html.kurz[1][0]`
+  - **DE:** Manuelle Techniken
+- [ ] `SERVICES.osteopathie.html.kurz[1][1]`
+  - **DE:** Sanfte Mobilisation, Weichteil- und Dehntechniken oder gezielte Impulse, ausgewählt nach Diagnose und persönlichem Risiko. Ein Geräusch ist kein Erfolgsnachweis.
+- [ ] `SERVICES.osteopathie.html.kurz[2][0]`
+  - **DE:** Auch für Kinder
+- [ ] `SERVICES.osteopathie.html.kurz[2][1]`
+  - **DE:** Kinder brauchen eine altersgerechte Diagnose, Einwilligung und Technik. Kinderärztliche Vorsorge und Behandlung werden nicht ersetzt.
+- [ ] `SERVICES.osteopathie.html.ablauf_h`
+  - **DE:** Vorgespräch, Untersuchung und Ablauf
+- [ ] `SERVICES.osteopathie.html.ablauf[0][0]`
+  - **DE:** Ärztliches Vorgespräch und Untersuchung
+- [ ] `SERVICES.osteopathie.html.ablauf[0][1]`
+  - **DE:** Besprochen werden Beginn und Verlauf der Beschwerden, Verletzungen, Operationen, Erkrankungen, Medikamente und vorhandene Befunde. Je nach Situation können Beweglichkeit, Kraft, Gefühl und weitere körperliche Befunde geprüft werden.
+- [ ] `SERVICES.osteopathie.html.ablauf[1][0]`
+  - **DE:** Möglicher Behandlungsablauf
+- [ ] `SERVICES.osteopathie.html.ablauf[1][1]`
+  - **DE:** Nach Aufklärung und Einwilligung wird eine passende manuelle Technik ausgewählt. Reaktion und Verträglichkeit werden beobachtet. Dauer, Umfang und Wiederholung lassen sich nicht pauschal festlegen.
+- [ ] `SERVICES.osteopathie.html.anwendung_h`
+  - **DE:** Mögliche Anwendungsbereiche
+- [ ] `SERVICES.osteopathie.html.anwendung[0]`
+  - **DE:** Manuelle Verfahren werden vor allem bei ausgewählten Beschwerden des Bewegungsapparats untersucht, etwa bei bestimmten Formen von Rücken- oder Nackenschmerz. Ob eine osteopathische Behandlung geeignet ist, hängt von Diagnose, Verlauf und individuellen Risiken ab.
+- [ ] `SERVICES.osteopathie.html.anwendung[1]`
+  - **DE:** Für Wirkungen auf innere Erkrankungen oder allgemeine Gesundheitsprobleme gibt es keine pauschal belastbare Grundlage. Heilung oder sicherer Behandlungserfolg werden nicht versprochen.
+- [ ] `SERVICES.osteopathie.html.anwendung_note[0]`
+  - **DE:** Medizinische Grenze
+- [ ] `SERVICES.osteopathie.html.anwendung_note[1]`
+  - **DE:** Osteopathie ersetzt keine notwendige Bildgebung, Labordiagnostik, fachärztliche Beurteilung oder Akutbehandlung.
+- [ ] `SERVICES.osteopathie.html.prep_h`
+  - **DE:** Vorbereitung und Verhalten danach
+- [ ] `SERVICES.osteopathie.html.prep[0][0]`
+  - **DE:** Vor dem Termin
+- [ ] `SERVICES.osteopathie.html.prep[0][1][0]`
+  - **DE:** Aktuelle Befunde, Diagnosen und Medikamente vollständig angeben.
+- [ ] `SERVICES.osteopathie.html.prep[0][1][1]`
+  - **DE:** Unfälle, Operationen, Osteoporose, Blutungsrisiken und Gefäßerkrankungen mitteilen.
+- [ ] `SERVICES.osteopathie.html.prep[0][1][2]`
+  - **DE:** Neue oder rasch zunehmende Beschwerden vorab ärztlich abklären lassen.
+- [ ] `SERVICES.osteopathie.html.prep[1][0]`
+  - **DE:** Nach der Behandlung
+- [ ] `SERVICES.osteopathie.html.prep[1][1][0]`
+  - **DE:** Vorübergehende Beschwerden und deren Verlauf beobachten.
+- [ ] `SERVICES.osteopathie.html.prep[1][1][1]`
+  - **DE:** Belastung entsprechend der persönlichen ärztlichen Empfehlung anpassen.
+- [ ] `SERVICES.osteopathie.html.prep[1][1][2]`
+  - **DE:** Ungewöhnlich starke, anhaltende oder neurologische Symptome rasch abklären lassen.
+- [ ] `SERVICES.osteopathie.html.risk_h`
+  - **DE:** Nebenwirkungen und Risiken
+- [ ] `SERVICES.osteopathie.html.risks[0][0]`
+  - **DE:** Vorübergehende Reaktionen
+- [ ] `SERVICES.osteopathie.html.risks[0][1]`
+  - **DE:** Möglich sind Schmerzen, Druckempfindlichkeit, Steifigkeit, Kopfschmerz, Müdigkeit oder Schwindel.
+- [ ] `SERVICES.osteopathie.html.risks[1][0]`
+  - **DE:** Seltene ernste Ereignisse
+- [ ] `SERVICES.osteopathie.html.risks[1][1]`
+  - **DE:** Bei Wirbelsäulenmanipulation wurden selten neurologische, knöcherne oder gefäßbezogene Komplikationen beschrieben. Das persönliche Risiko muss vorab geprüft werden.
+- [ ] `SERVICES.osteopathie.html.contra_h`
+  - **DE:** Gegenanzeigen und Warnzeichen
+- [ ] `SERVICES.osteopathie.html.contra[0]`
+  - **DE:** Akute Verletzungen, Frakturen, schwere Osteoporose, Infektionen, Tumorerkrankungen im Behandlungsgebiet, erhöhte Blutungsrisiken oder bestimmte Gefäßerkrankungen können manuelle Techniken ausschließen oder verändern.
+- [ ] `SERVICES.osteopathie.html.contra[1]`
+  - **DE:** Neue Lähmungen, Taubheit im Schritt, Verlust der Blasen- oder Darmkontrolle, Brustschmerz, Atemnot, Bewusstseinsstörung, hohes Fieber oder Beschwerden nach einem schweren Unfall müssen zuerst dringend medizinisch abgeklärt werden.
+- [ ] `SERVICES.osteopathie.html.contra_note[0]`
+  - **DE:** Osteopathie bei Kindern
+- [ ] `SERVICES.osteopathie.html.contra_note[1]`
+  - **DE:** Kinder sind keine kleinen Erwachsenen. Diagnose, Einwilligung und manuelle Technik müssen altersgerecht sein. Für viele Anwendungen bei Kindern ist die Datenlage zu Wirksamkeit und Sicherheit begrenzt. Kinderärztliche Diagnostik, Vorsorge und notwendige Behandlung dürfen nicht ersetzt oder verzögert werden.
+- [ ] `SERVICES.osteopathie.html.evidence_h`
+  - **DE:** Wissenschaftliche Evidenz und Grenzen
+- [ ] `SERVICES.osteopathie.html.evidence`
+  - **DE:** Die Evidenz unterscheidet sich nach Beschwerdebild und angewendeter Technik. Für einige muskuloskelettale Beschwerden gibt es Hinweise auf mögliche Vorteile. Viele weitergehende Erklärungen und Anwendungsversprechen sind nicht ausreichend belegt.
+- [ ] `SERVICES.osteopathie.html.faqs[0][0]`
+  - **DE:** Ist Osteopathie für jede Art von Schmerz geeignet?
+- [ ] `SERVICES.osteopathie.html.faqs[0][1]`
+  - **DE:** Nein. Schmerzen haben unterschiedliche Ursachen. Erst die medizinische Einordnung entscheidet, ob eine manuelle Behandlung sinnvoll und vertretbar ist.
+- [ ] `SERVICES.osteopathie.html.faqs[1][0]`
+  - **DE:** Muss eine Behandlung knacken?
+- [ ] `SERVICES.osteopathie.html.faqs[1][1]`
+  - **DE:** Nein. Es gibt unterschiedliche manuelle Techniken. Ein Geräusch belegt keinen Behandlungserfolg.
+- [ ] `SERVICES.osteopathie.html.faqs[2][0]`
+  - **DE:** Wie viele Termine sind nötig?
+- [ ] `SERVICES.osteopathie.html.faqs[2][1]`
+  - **DE:** Eine pauschale Zahl ist nicht seriös. Diagnose, Verlauf und Reaktion müssen individuell bewertet werden.
+- [ ] `SERVICES.osteopathie.html.faqs[3][0]`
+  - **DE:** Kann Osteopathie eine Facharztbehandlung ersetzen?
+- [ ] `SERVICES.osteopathie.html.faqs[3][1]`
+  - **DE:** Nein. Erforderliche Diagnostik und Behandlung dürfen nicht verzögert oder ersetzt werden.
+- [ ] `SERVICES.osteopathie.html.closing`
+  - **DE:** Diese Informationen ersetzen keine Untersuchung, Diagnose oder persönliche Behandlungsempfehlung. Bei akuten Warnzeichen ist sofort medizinische Hilfe erforderlich.
+
+## akupunktur-tcm.html
+
+- [ ] `SERVICES.akupunktur-tcm.html.nav`
+  - **DE:** Akupunktur & TCM
+- [ ] `SERVICES.akupunktur-tcm.html.subtitle`
+  - **DE:** Akupunktur ärztlich
+- [ ] `SERVICES.akupunktur-tcm.html.card`
+  - **DE:** Ein ärztlich eingeordnetes ergänzendes Verfahren mit offen benannten Grenzen.
+- [ ] `SERVICES.akupunktur-tcm.html.title`
+  - **DE:** Akupunktur & TCM in Baden-Baden | Privatpraxis Dr. Muhle
+- [ ] `SERVICES.akupunktur-tcm.html.desc`
+  - **DE:** Ärztliche Akupunktur und TCM in Baden-Baden als ergänzendes Verfahren: Ablauf, Anwendungsbereiche, Risiken und die wissenschaftliche Einordnung.
+- [ ] `SERVICES.akupunktur-tcm.html.h1`
+  - **DE:** Akupunktur und TCM in Baden-Baden
+- [ ] `SERVICES.akupunktur-tcm.html.lede`
+  - **DE:** Akupunktur kann bei ausgewählten Beschwerden ergänzend erwogen werden. Nutzen, Risiken und Grenzen werden vorab besprochen.
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[0][0]`
+  - **DE:** Was Akupunktur ist
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[0][1]`
+  - **DE:** Feine, sterile Einmalnadeln an ausgewählten Körperstellen. Die genauen Wirkmechanismen sind nicht vollständig geklärt.
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[1][0]`
+  - **DE:** Was TCM bedeutet
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[1][1]`
+  - **DE:** Ein historisch gewachsenes Medizinsystem. Begriffe wie Qi oder Meridiane gehören zu seinem Erklärungsmodell, nicht zur bestätigten Anatomie.
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[2][0]`
+  - **DE:** Ergänzend, nach Diagnostik
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[2][1]`
+  - **DE:** Akupunktur kann innerhalb eines ärztlich begründeten Plans ergänzend erwogen werden: nach der Diagnostik, nie an ihrer Stelle.
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf_h`
+  - **DE:** Wie läuft ein Termin ab?
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf[0][0]`
+  - **DE:** Ärztliches Vorgespräch und Untersuchung
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf[0][1]`
+  - **DE:** Besprochen werden Beschwerden, Vorerkrankungen, Medikamente, frühere Behandlungen und vorhandene Befunde. Eine Untersuchung hilft zu klären, ob weitere Diagnostik notwendig ist und ob Akupunktur medizinisch vertretbar erscheint.
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf[1][0]`
+  - **DE:** Durchführung der Behandlung
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf[1][1]`
+  - **DE:** Nach Aufklärung und Einwilligung werden geeignete Punkte individuell ausgewählt. Fachgerechte Akupunktur verwendet sterile Einmalnadeln. Dauer und Häufigkeit werden nicht pauschal festgelegt.
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung_h`
+  - **DE:** Mögliche medizinische Anwendungsbereiche
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung[0]`
+  - **DE:** Für einige Formen chronischer Schmerzen, etwa bestimmte Rücken-, Nacken- oder Knieschmerzen, sowie für Spannungskopfschmerz und die Vorbeugung von Migräne gibt es Hinweise auf einen möglichen Nutzen. Stärke und Sicherheit der Evidenz unterscheiden sich je nach Beschwerdebild.
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung[1]`
+  - **DE:** Ob Akupunktur im Einzelfall sinnvoll ist, lässt sich erst nach medizinischer Einordnung beurteilen. Ein Behandlungserfolg kann nicht vorhergesagt oder garantiert werden.
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung_note[0]`
+  - **DE:** Ergänzend, nicht ersetzend
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung_note[1]`
+  - **DE:** Akupunktur ersetzt keine notwendige leitliniengerechte Diagnostik oder Behandlung und darf diese nicht verzögern.
+- [ ] `SERVICES.akupunktur-tcm.html.prep_h`
+  - **DE:** Vor und nach der Behandlung
+- [ ] `SERVICES.akupunktur-tcm.html.prep[0][0]`
+  - **DE:** Vorbereitung auf den Termin
+- [ ] `SERVICES.akupunktur-tcm.html.prep[0][1][0]`
+  - **DE:** Aktuelle Diagnosen, Befunde und Medikamente vollständig angeben.
+- [ ] `SERVICES.akupunktur-tcm.html.prep[0][1][1]`
+  - **DE:** Blutungsneigung, gerinnungshemmende Medikamente, Schwangerschaft, Infektionen oder Kreislaufprobleme mitteilen.
+- [ ] `SERVICES.akupunktur-tcm.html.prep[0][1][2]`
+  - **DE:** Bei Unsicherheit zur persönlichen Vorbereitung vorab die Praxis fragen.
+- [ ] `SERVICES.akupunktur-tcm.html.prep[1][0]`
+  - **DE:** Verhalten nach der Behandlung
+- [ ] `SERVICES.akupunktur-tcm.html.prep[1][1][0]`
+  - **DE:** Auf ungewöhnlich starke oder anhaltende Beschwerden achten.
+- [ ] `SERVICES.akupunktur-tcm.html.prep[1][1][1]`
+  - **DE:** Bei Schwindel zunächst hinsetzen oder hinlegen und nicht sofort am Straßenverkehr teilnehmen.
+- [ ] `SERVICES.akupunktur-tcm.html.prep[1][1][2]`
+  - **DE:** Bei Atemnot, Brustschmerz, Lähmungszeichen oder schwerem Krankheitsgefühl sofort medizinische Hilfe suchen.
+- [ ] `SERVICES.akupunktur-tcm.html.risk_h`
+  - **DE:** Mögliche Nebenwirkungen und Risiken
+- [ ] `SERVICES.akupunktur-tcm.html.risks[0][0]`
+  - **DE:** Häufiger und meist vorübergehend
+- [ ] `SERVICES.akupunktur-tcm.html.risks[0][1]`
+  - **DE:** Möglich sind Schmerzen an der Einstichstelle, kleine Blutungen, Blutergüsse, Müdigkeit, Schwindel oder Kreislaufreaktionen.
+- [ ] `SERVICES.akupunktur-tcm.html.risks[1][0]`
+  - **DE:** Selten, aber ernst
+- [ ] `SERVICES.akupunktur-tcm.html.risks[1][1]`
+  - **DE:** Bei unsachgemäßer Durchführung können Infektionen sowie Verletzungen von Nerven, Gefäßen oder Organen auftreten. Atemnot oder Brustschmerz nach einer Behandlung müssen sofort abgeklärt werden.
+- [ ] `SERVICES.akupunktur-tcm.html.contra_h`
+  - **DE:** Gegenanzeigen und besondere Vorsicht
+- [ ] `SERVICES.akupunktur-tcm.html.contra[0]`
+  - **DE:** Eine individuelle Nutzen-Risiko-Prüfung ist besonders wichtig bei Blutgerinnungsstörungen, gerinnungshemmenden Medikamenten, akuten Infektionen, Hautveränderungen im Behandlungsgebiet, Schwangerschaft, ausgeprägter Kreislaufinstabilität oder schweren Grunderkrankungen.
+- [ ] `SERVICES.akupunktur-tcm.html.contra[1]`
+  - **DE:** Akute Warnzeichen, rasch zunehmende Beschwerden oder neue neurologische Ausfälle gehören in die sofortige medizinische Abklärung.
+- [ ] `SERVICES.akupunktur-tcm.html.contra_note[0]`
+  - **DE:** Im Notfall
+- [ ] `SERVICES.akupunktur-tcm.html.contra_note[1]`
+  - **DE:** Bei lebensbedrohlichen Beschwerden rufen Sie 112. Für dringende, nicht lebensbedrohliche Beschwerden ist der ärztliche Bereitschaftsdienst unter 116117 erreichbar.
+- [ ] `SERVICES.akupunktur-tcm.html.evidence_h`
+  - **DE:** Wissenschaftliche Grenzen
+- [ ] `SERVICES.akupunktur-tcm.html.evidence`
+  - **DE:** Studien zeigen je nach Erkrankung unterschiedliche Ergebnisse. Im Vergleich mit Scheinakupunktur sind die Unterschiede teilweise klein. Daraus lässt sich weder eine allgemeine Wirksamkeit noch ein sicherer persönlicher Nutzen ableiten. Traditionelle TCM-Konzepte sind nicht mit naturwissenschaftlich bestätigten Wirkmechanismen gleichzusetzen.
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[0][0]`
+  - **DE:** Ist Akupunktur für jede Art von Schmerz geeignet?
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[0][1]`
+  - **DE:** Nein. Schmerzen können unterschiedliche Ursachen haben. Vor einer ergänzenden Behandlung müssen Diagnose, Warnzeichen und mögliche Alternativen berücksichtigt werden.
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[1][0]`
+  - **DE:** Hilft Akupunktur garantiert?
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[1][1]`
+  - **DE:** Nein. Für ausgewählte Beschwerden gibt es Hinweise auf einen möglichen Nutzen, aber keine Erfolgsgarantie.
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[2][0]`
+  - **DE:** Wie viele Termine sind nötig?
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[2][1]`
+  - **DE:** Eine pauschale Zahl ist ohne persönliche Beurteilung nicht seriös. Umfang und Verlauf werden individuell besprochen.
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[3][0]`
+  - **DE:** Darf ich Medikamente absetzen?
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[3][1]`
+  - **DE:** Nein. Verordnete Medikamente dürfen nicht eigenständig verändert oder abgesetzt werden.
+- [ ] `SERVICES.akupunktur-tcm.html.closing`
+  - **DE:** Diese Informationen dienen der allgemeinen Orientierung. Sie ersetzen keine ärztliche Untersuchung, Diagnose oder individuelle Behandlungsempfehlung. Bei neuen, starken oder unklaren Beschwerden ist eine persönliche medizinische Abklärung erforderlich.
+
+## integrative-onkologie.html
+
+- [ ] `SERVICES.integrative-onkologie.html.nav`
+  - **DE:** Integrative Onkologie
+- [ ] `SERVICES.integrative-onkologie.html.subtitle`
+  - **DE:** Begleitung in der Onkologie
+- [ ] `SERVICES.integrative-onkologie.html.card`
+  - **DE:** Ergänzende Begleitung während und nach einer Krebserkrankung, abgestimmt mit der Onkologie.
+- [ ] `SERVICES.integrative-onkologie.html.title`
+  - **DE:** Integrative Onkologie in Baden-Baden | Dr. Muhle
+- [ ] `SERVICES.integrative-onkologie.html.desc`
+  - **DE:** Ergänzende ärztliche Begleitung bei Krebs in Baden-Baden: Lebensqualität, Ernährung und Sicherheitsprüfung, stets abgestimmt mit dem onkologischen Team.
+- [ ] `SERVICES.integrative-onkologie.html.h1`
+  - **DE:** Integrative Onkologie in Baden-Baden
+- [ ] `SERVICES.integrative-onkologie.html.lede`
+  - **DE:** Ergänzende Begleitung nimmt Beschwerden und Lebensqualität in den Blick. Sie ist nie eine Alternative zur onkologischen Behandlung.
+- [ ] `SERVICES.integrative-onkologie.html.kurz[0][0]`
+  - **DE:** Ergänzende Begleitung
+- [ ] `SERVICES.integrative-onkologie.html.kurz[0][1]`
+  - **DE:** Mögliche Ziele sind der Umgang mit Beschwerden, Unterstützung im Alltag und Lebensqualität, abhängig von Krebsart und Therapiephase.
+- [ ] `SERVICES.integrative-onkologie.html.kurz[1][0]`
+  - **DE:** Keine Alternative
+- [ ] `SERVICES.integrative-onkologie.html.kurz[1][1]`
+  - **DE:** Verfahren, die eine wirksame onkologische Behandlung ersetzen sollen, können Chancen verschlechtern. Heilung oder Tumorverkleinerung werden nicht versprochen.
+- [ ] `SERVICES.integrative-onkologie.html.kurz[2][0]`
+  - **DE:** Abgestimmt mit der Onkologie
+- [ ] `SERVICES.integrative-onkologie.html.kurz[2][1]`
+  - **DE:** Jede ergänzende Maßnahme, auch frei verkäufliche Produkte und hoch dosierte Vitamine, wird vorab mit dem onkologischen Team abgestimmt.
+- [ ] `SERVICES.integrative-onkologie.html.ablauf_h`
+  - **DE:** Abstimmung und ärztliche Einordnung
+- [ ] `SERVICES.integrative-onkologie.html.ablauf[0][0]`
+  - **DE:** Onkologische Behandlung bleibt maßgeblich
+- [ ] `SERVICES.integrative-onkologie.html.ablauf[0][1]`
+  - **DE:** Diagnose, Therapieplan und Verlaufskontrollen gehören in die Hände des behandelnden onkologischen Teams. Befunde, Medikamente, Bestrahlung, Operationen und aktuelle Beschwerden müssen für eine ergänzende Beratung bekannt sein.
+- [ ] `SERVICES.integrative-onkologie.html.ablauf[1][0]`
+  - **DE:** Gemeinsame Sicherheitsprüfung
+- [ ] `SERVICES.integrative-onkologie.html.ablauf[1][1]`
+  - **DE:** Jede ergänzende Maßnahme sollte vor Beginn mit der behandelnden Onkologie abgestimmt werden. Das gilt auch für frei verkäufliche Produkte, pflanzliche Mittel, hoch dosierte Vitamine und besondere Ernährungsformen.
+- [ ] `SERVICES.integrative-onkologie.html.anwendung_h`
+  - **DE:** Mögliche unterstützende Ziele
+- [ ] `SERVICES.integrative-onkologie.html.anwendung[0]`
+  - **DE:** Je nach Situation können unterstützende Maßnahmen darauf ausgerichtet sein, Symptome und Nebenwirkungen besser einzuordnen, Bewegung und Ernährung passend zu gestalten oder den Umgang mit Belastungen zu unterstützen.
+- [ ] `SERVICES.integrative-onkologie.html.anwendung[1]`
+  - **DE:** Solche Ziele betreffen unterstützende Versorgung und Lebensqualität. Sie erlauben keine Aussage über Tumorwachstum, Heilung oder Überlebenszeit.
+- [ ] `SERVICES.integrative-onkologie.html.anwendung_note[0]`
+  - **DE:** Individuelle Entscheidung
+- [ ] `SERVICES.integrative-onkologie.html.anwendung_note[1]`
+  - **DE:** Auch eine gut gemeinte ergänzende Maßnahme kann ungeeignet sein. Nutzen, Risiken, Aufwand und mögliche Wechselwirkungen müssen für die konkrete Situation abgewogen werden.
+- [ ] `SERVICES.integrative-onkologie.html.prep_h`
+  - **DE:** Zum Gespräch mitbringen
+- [ ] `SERVICES.integrative-onkologie.html.prep[0][0]`
+  - **DE:** Unterlagen
+- [ ] `SERVICES.integrative-onkologie.html.prep[0][1][0]`
+  - **DE:** Aktuelle Arztbriefe und den onkologischen Therapieplan.
+- [ ] `SERVICES.integrative-onkologie.html.prep[0][1][1]`
+  - **DE:** Vollständige Medikamentenliste inklusive Bedarfsmedikation.
+- [ ] `SERVICES.integrative-onkologie.html.prep[0][1][2]`
+  - **DE:** Liste aller Nahrungsergänzungsmittel und Pflanzenprodukte.
+- [ ] `SERVICES.integrative-onkologie.html.prep[1][0]`
+  - **DE:** Fragen, die helfen
+- [ ] `SERVICES.integrative-onkologie.html.prep[1][1][0]`
+  - **DE:** Welche Beschwerden belasten im Alltag am meisten?
+- [ ] `SERVICES.integrative-onkologie.html.prep[1][1][1]`
+  - **DE:** Welche Ziele sind realistisch und persönlich wichtig?
+- [ ] `SERVICES.integrative-onkologie.html.prep[1][1][2]`
+  - **DE:** Welche Maßnahmen sind mit dem onkologischen Team bereits besprochen?
+- [ ] `SERVICES.integrative-onkologie.html.risk_h`
+  - **DE:** Wechselwirkungen und besondere Risiken
+- [ ] `SERVICES.integrative-onkologie.html.risks[0][0]`
+  - **DE:** Krebsmedikamente und andere Therapien
+- [ ] `SERVICES.integrative-onkologie.html.risks[0][1]`
+  - **DE:** Pflanzenstoffe, Nahrungsergänzungsmittel oder hohe Vitaminmengen können Aufnahme, Abbau oder Wirkung von Krebsmedikamenten beeinflussen. Manche Produkte können auch Blutungsrisiken, Leberwerte oder die Wirkung einer Bestrahlung verändern.
+- [ ] `SERVICES.integrative-onkologie.html.risks[1][0]`
+  - **DE:** „Natürlich“ bedeutet nicht risikofrei
+- [ ] `SERVICES.integrative-onkologie.html.risks[1][1]`
+  - **DE:** Zusammensetzung und Dosierung können schwanken. Verunreinigungen, Nebenwirkungen und Wechselwirkungen sind möglich. Ein Produkt ist nicht allein deshalb sicher, weil es pflanzlich oder frei verkäuflich ist.
+- [ ] `SERVICES.integrative-onkologie.html.contra_h`
+  - **DE:** Sicherheitsgrenzen und Warnzeichen
+- [ ] `SERVICES.integrative-onkologie.html.contra[0]`
+  - **DE:** Eine ergänzende Maßnahme kann bei Organfunktionsstörungen, Blutbildveränderungen, erhöhter Blutungsgefahr, Infektionen oder rund um Operationen ungeeignet sein. Die onkologische Einschätzung hat Vorrang.
+- [ ] `SERVICES.integrative-onkologie.html.contra[1]`
+  - **DE:** Fieber während einer Krebsbehandlung, Atemnot, Brustschmerz, Bewusstseinsstörung, starke Blutung, neue Lähmung, ausgeprägte Schwäche oder eine rasche Verschlechterung erfordern unverzügliche medizinische Hilfe.
+- [ ] `SERVICES.integrative-onkologie.html.contra_note[0]`
+  - **DE:** Krebstherapie nie eigenmächtig ändern
+- [ ] `SERVICES.integrative-onkologie.html.contra_note[1]`
+  - **DE:** Eine verordnete Operation, Bestrahlung oder medikamentöse Krebstherapie darf nicht wegen eines ergänzenden Verfahrens abgesetzt, verschoben oder verändert werden. Bei Notfällen gilt 112.
+- [ ] `SERVICES.integrative-onkologie.html.evidence_h`
+  - **DE:** Wissenschaftliche Evidenz und Grenzen
+- [ ] `SERVICES.integrative-onkologie.html.evidence`
+  - **DE:** Die Datenlage unterscheidet sich je nach Verfahren und Behandlungsziel erheblich. Für einzelne unterstützende Maßnahmen können Empfehlungen oder Hinweise bestehen. Daraus folgt keine allgemeine Wirksamkeit gegen Krebs. Aussagen müssen immer auf die konkrete Maßnahme, Erkrankung und Therapiephase bezogen werden.
+- [ ] `SERVICES.integrative-onkologie.html.faqs[0][0]`
+  - **DE:** Kann die Begleitung meine Krebstherapie ersetzen?
+- [ ] `SERVICES.integrative-onkologie.html.faqs[0][1]`
+  - **DE:** Nein. Sie darf eine notwendige onkologische Diagnostik oder Behandlung weder ersetzen noch verzögern.
+- [ ] `SERVICES.integrative-onkologie.html.faqs[1][0]`
+  - **DE:** Sind Nahrungsergänzungsmittel während der Therapie unbedenklich?
+- [ ] `SERVICES.integrative-onkologie.html.faqs[1][1]`
+  - **DE:** Nein. Auch frei verkäufliche Produkte können Neben- und Wechselwirkungen haben. Das onkologische Team sollte sie vorab prüfen.
+- [ ] `SERVICES.integrative-onkologie.html.faqs[2][0]`
+  - **DE:** Wird mein Immunsystem dadurch gegen den Tumor aktiviert?
+- [ ] `SERVICES.integrative-onkologie.html.faqs[2][1]`
+  - **DE:** Eine solche pauschale Wirkung darf nicht behauptet werden. Das Immunsystem und moderne Krebstherapien sind komplex; belastbare Aussagen müssen sich auf eine konkrete, geprüfte Maßnahme beziehen.
+- [ ] `SERVICES.integrative-onkologie.html.faqs[3][0]`
+  - **DE:** Was soll ich zum Gespräch mitbringen?
+- [ ] `SERVICES.integrative-onkologie.html.faqs[3][1]`
+  - **DE:** Aktuelle Arztbriefe, Therapieplan, Medikamentenliste sowie eine Liste aller Nahrungsergänzungsmittel und Pflanzenprodukte helfen bei der Sicherheitsprüfung.
+- [ ] `SERVICES.integrative-onkologie.html.closing`
+  - **DE:** Diese Informationen sind keine individuelle Krebsberatung. Die ergänzende Begleitung ersetzt oder verzögert niemals eine notwendige onkologische Diagnostik oder leitliniengerechte Behandlung. Alle Maßnahmen müssen mit der behandelnden Onkologie abgestimmt werden.
+

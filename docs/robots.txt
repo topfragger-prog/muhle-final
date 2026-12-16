@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /_build/
+Disallow: /_pruefung/
+Disallow: /_backup/
+
+Sitemap: https://www.drmuhle.com/sitemap.xml

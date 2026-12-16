@@ -1,0 +1,36 @@
+/* Erzeugt von _build/build.py aus _build/i18n/fr.py – hier nicht bearbeiten. */
+window.HM_LANG = {
+  "base": "../",
+  "chat_bot": "Assistant : ",
+  "chat_close": "Fermer l’assistant",
+  "chat_consent": [
+    "Vos messages sont transmis au fournisseur d’IA Anthropic pour qu’il puisse vous répondre.",
+    "Veuillez <strong>ne pas saisir d’informations détaillées sur votre santé</strong>. Un mot sur le motif de votre demande suffit.",
+    "L’assistant ne donne pas de conseils médicaux et ne fixe pas lui-même les rendez-vous. Le cabinet confirme chaque rendez-vous.",
+    "En cas d’urgence, appelez le 112."
+  ],
+  "chat_consent_h": "Avant de commencer",
+  "chat_empty": "Veuillez saisir un message.",
+  "chat_fail": "Votre message n’a pas pu être traité. Veuillez réessayer plus tard ou appeler le cabinet au {tel}.",
+  "chat_hello": "Bonjour. Je réponds à vos questions sur le cabinet, notamment sur les horaires, l’accès et les prestations, et je recueille votre demande de rendez-vous. Comment puis-je vous aider ?",
+  "chat_hint": "Entrée pour envoyer, Maj + Entrée pour ajouter une ligne.",
+  "chat_label": "Votre message",
+  "chat_log": "Historique de la conversation",
+  "chat_more": "Pour en savoir plus, consultez la <a href=\"{url}\">déclaration de confidentialité</a>.",
+  "chat_offline": "L’assistant n’est pas encore connecté au serveur du cabinet. Veuillez appeler le cabinet au {tel} ou écrire à {mail}.",
+  "chat_ok": "J’ai lu les informations et je donne mon accord.",
+  "chat_send": "Envoyer",
+  "chat_start": "Démarrer l’assistant",
+  "chat_sub": "Questions sur le cabinet et demandes de rendez-vous",
+  "chat_title": "Assistant du cabinet",
+  "chat_wait": "Réponse en cours de rédaction…",
+  "chat_you": "Vous : ",
+  "contactUrl": "kontakt.html#termin",
+  "lang": "fr",
+  "map_title": "Carte : {ort}",
+  "menu_close": "Fermer",
+  "menu_open": "Menu",
+  "privacyUrl": "datenschutz.html#chat",
+  "video_pause": "Mettre la vidéo en pause",
+  "video_play": "Lire la vidéo"
+};

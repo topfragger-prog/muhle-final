@@ -1,0 +1,2279 @@
+# Prüfliste Français (fr): medizinische Texte
+
+Automatisch erzeugt von `_build/build.py`. Je Textstelle: Schlüssel, deutsches Original, Übersetzung.
+Korrekturen bitte in `_build/i18n/fr.py` beim angegebenen Schlüssel eintragen.
+
+## Navigation, Fußzeile, Leistungen
+
+- [ ] `SCHWERPUNKTE.ernaehrungsmedizin.html`
+  - **DE:** Ernährungs- & Mayr-Medizin
+  - **FR:** Nutrition et médecine Mayr
+- [ ] `SCHWERPUNKTE.hormonmedizin.html`
+  - **DE:** Hormon- & Stoffwechselmedizin
+  - **FR:** Médecine hormonale et métabolique
+- [ ] `SCHWERPUNKTE.schmerzmedizin.html`
+  - **DE:** Schmerzmedizin
+  - **FR:** Médecine de la douleur
+- [ ] `SCHWERPUNKTE.osteopathie.html`
+  - **DE:** Osteopathie & manuelle Medizin
+  - **FR:** Ostéopathie et médecine manuelle
+- [ ] `SCHWERPUNKTE.akupunktur-tcm.html`
+  - **DE:** Akupunktur & TCM
+  - **FR:** Acupuncture et MTC
+- [ ] `SCHWERPUNKTE.integrative-onkologie.html`
+  - **DE:** Begleitende integrative Onkologie
+  - **FR:** Soins de soutien en oncologie intégrative
+
+## Fußzeile
+
+- [ ] `foot.notfall`
+  - **DE:** Im Notfall: 112 · Ärztlicher Bereitschaftsdienst: 116117
+  - **FR:** Urgence : 112 · Service médical de garde : 116117
+
+## alle Seiten (Abschluss)
+
+- [ ] `abb.h2`
+  - **DE:** Ein Termin beginnt mit einem Gespräch.
+  - **FR:** Un rendez-vous commence par un échange.
+- [ ] `abb.text`
+  - **DE:** Die Praxis vereinbart Termine telefonisch, per E-Mail oder über den Praxis-Assistenten. Für das Erstgespräch wird ausreichend Zeit eingeplant.
+  - **FR:** Le cabinet fixe les rendez-vous par téléphone, par e-mail ou via son assistant. Un temps suffisant est prévu pour le premier entretien.
+
+## alle Seiten mit medizinischem Hinweis
+
+- [ ] `med.h`
+  - **DE:** Medizinischer Hinweis
+  - **FR:** Information médicale
+- [ ] `med.notfall`
+  - **DE:** Im Notfall rufen Sie 112. Den ärztlichen Bereitschaftsdienst erreichen Sie unter 116117.
+  - **FR:** En cas d’urgence, appelez le 112. Vous pouvez joindre le service médical de garde au 116117.
+
+## Praxis-Assistent (chat.js)
+
+- [ ] `js.chat_title`
+  - **DE:** Praxis-Assistent
+  - **FR:** Assistant du cabinet
+- [ ] `js.chat_sub`
+  - **DE:** Fragen zur Praxis und Terminwünsche
+  - **FR:** Questions sur le cabinet et demandes de rendez-vous
+- [ ] `js.chat_close`
+  - **DE:** Assistent schließen
+  - **FR:** Fermer l’assistant
+- [ ] `js.chat_consent_h`
+  - **DE:** Bevor es losgeht
+  - **FR:** Avant de commencer
+- [ ] `js.chat_consent[0]`
+  - **DE:** Ihre Nachrichten werden zur Beantwortung an den KI-Anbieter Anthropic übermittelt.
+  - **FR:** Vos messages sont transmis au fournisseur d’IA Anthropic pour qu’il puisse vous répondre.
+- [ ] `js.chat_consent[1]`
+  - **DE:** Bitte geben Sie keine Gesundheitsdetails ein. Ein Stichwort zum Anliegen genügt.
+  - **FR:** Veuillez ne pas saisir d’informations détaillées sur votre santé. Un mot sur le motif de votre demande suffit.
+- [ ] `js.chat_consent[2]`
+  - **DE:** Der Assistent gibt keine medizinischen Ratschläge und bucht keine Termine selbst; die Praxis bestätigt jeden Termin.
+  - **FR:** L’assistant ne donne pas de conseils médicaux et ne fixe pas lui-même les rendez-vous. Le cabinet confirme chaque rendez-vous.
+- [ ] `js.chat_consent[3]`
+  - **DE:** Im Notfall rufen Sie 112.
+  - **FR:** En cas d’urgence, appelez le 112.
+- [ ] `js.chat_more`
+  - **DE:** Mehr dazu in der Datenschutzerklärung.
+  - **FR:** Pour en savoir plus, consultez la déclaration de confidentialité.
+- [ ] `js.chat_ok`
+  - **DE:** Ich habe den Hinweis gelesen und bin einverstanden.
+  - **FR:** J’ai lu les informations et je donne mon accord.
+- [ ] `js.chat_start`
+  - **DE:** Assistent starten
+  - **FR:** Démarrer l’assistant
+- [ ] `js.chat_log`
+  - **DE:** Gesprächsverlauf
+  - **FR:** Historique de la conversation
+- [ ] `js.chat_label`
+  - **DE:** Ihre Nachricht
+  - **FR:** Votre message
+- [ ] `js.chat_send`
+  - **DE:** Senden
+  - **FR:** Envoyer
+- [ ] `js.chat_hint`
+  - **DE:** Enter sendet, Umschalt + Enter macht eine neue Zeile.
+  - **FR:** Entrée pour envoyer, Maj + Entrée pour ajouter une ligne.
+- [ ] `js.chat_you`
+  - **DE:** Sie:
+  - **FR:** Vous :
+- [ ] `js.chat_bot`
+  - **DE:** Assistent:
+  - **FR:** Assistant :
+- [ ] `js.chat_hello`
+  - **DE:** Guten Tag. Ich beantworte Fragen zur Praxis, etwa zu Sprechzeiten, Anfahrt oder Leistungen, und nehme Ihren Terminwunsch auf. Wie kann ich helfen?
+  - **FR:** Bonjour. Je réponds à vos questions sur le cabinet, notamment sur les horaires, l’accès et les prestations, et je recueille votre demande de rendez-vous. Comment puis-je vous aider ?
+- [ ] `js.chat_fail`
+  - **DE:** Das hat gerade nicht geklappt. Bitte versuchen Sie es später erneut oder rufen Sie die Praxis an: {tel}.
+  - **FR:** Votre message n’a pas pu être traité. Veuillez réessayer plus tard ou appeler le cabinet au {tel}.
+- [ ] `js.chat_empty`
+  - **DE:** Bitte geben Sie eine Nachricht ein.
+  - **FR:** Veuillez saisir un message.
+- [ ] `js.chat_offline`
+  - **DE:** Der Assistent ist noch nicht mit dem Praxis-Server verbunden. Bitte rufen Sie die Praxis an ({tel}) oder schreiben Sie an {mail}.
+  - **FR:** L’assistant n’est pas encore connecté au serveur du cabinet. Veuillez appeler le cabinet au {tel} ou écrire à {mail}.
+- [ ] `js.chat_wait`
+  - **DE:** Antwort wird geschrieben …
+  - **FR:** Réponse en cours de rédaction…
+
+## index.html
+
+- [ ] `home.modi[0][0]`
+  - **DE:** Funktionelle Medizin
+  - **FR:** Médecine fonctionnelle
+- [ ] `home.modi[0][1]`
+  - **DE:** Ursache, System, Zeit.
+  - **FR:** Cause, système et temps.
+- [ ] `home.modi[0][2]`
+  - **DE:** Funktionelle Medizin in Baden-Baden
+  - **FR:** Médecine fonctionnelle à Baden-Baden
+- [ ] `home.modi[1][0]`
+  - **DE:** Longevity
+  - **FR:** Longévité
+- [ ] `home.modi[1][1]`
+  - **DE:** Kraft, Schlaf, Stoffwechsel.
+  - **FR:** Force, sommeil et métabolisme.
+- [ ] `home.modi[1][2]`
+  - **DE:** Longevity-Medizin in Baden-Baden
+  - **FR:** Médecine de la longévité à Baden-Baden
+- [ ] `home.kapitel[0][0]`
+  - **DE:** Ansatz
+  - **FR:** Approche
+- [ ] `home.kapitel[0][1]`
+  - **DE:** Funktionelle Medizin
+  - **FR:** Médecine fonctionnelle
+- [ ] `home.kapitel[0][2]`
+  - **DE:** Beschwerden werden im Zusammenspiel von Ernährung, Hormonen, Stoffwechsel, Schlaf und Belastung betrachtet.
+  - **FR:** Les problèmes sont considérés dans l'interaction de la nutrition, des hormones, du métabolisme, du sommeil et de la charge.
+- [ ] `home.kapitel[1][0]`
+  - **DE:** Vorsorge
+  - **FR:** Précautions
+- [ ] `home.kapitel[1][1]`
+  - **DE:** Longevity
+  - **FR:** Longévité
+- [ ] `home.kapitel[1][2]`
+  - **DE:** Im Mittelpunkt stehen die Jahre, die man belastbar und selbstbestimmt verbringt.
+  - **FR:** Les années qui se passent sont à l’accent et à la détermination.
+- [ ] `home.kapitel[2][0]`
+  - **DE:** Behandlung
+  - **FR:** Traitement
+- [ ] `home.kapitel[2][1]`
+  - **DE:** Leistungen
+  - **FR:** Prestations
+- [ ] `home.kapitel[2][2]`
+  - **DE:** Sechs Schwerpunkte, von der Ernährungsmedizin bis zur begleitenden Onkologie.
+  - **FR:** Six points clés, de la médecine alimentaire à l'oncologie accompagnée.
+- [ ] `home.kapitel[3][0]`
+  - **DE:** Ärztin
+  - **FR:** médecin
+- [ ] `home.kapitel[3][1]`
+  - **DE:** Dr. Hildegard Muhle
+  - **FR:** Dr. Hildegard Muhle
+- [ ] `home.kapitel[3][2]`
+  - **DE:** Studium in Aachen und München, Stationen am NIH in Washington, heute Privatpraxis in Baden-Baden.
+  - **FR:** études à Aachen et Munich, stations à NIH à Washington, aujourd'hui dans la pratique privée Baden-Baden.
+- [ ] `home.kapitel[4][0]`
+  - **DE:** Fliegerärztliche Sprechstunde
+  - **FR:** Horaires de conversation aérienne
+- [ ] `home.kapitel[4][1]`
+  - **DE:** Flugmedizin
+  - **FR:** Médecine aéronautique
+- [ ] `home.kapitel[4][2]`
+  - **DE:** Gesundheitliche Fragen rund ums Fliegen, persönlich und mit den passenden Unterlagen geklärt.
+  - **FR:** Les questions de santé autour des vols, personnalisés et avec les documents appropriés clarifiés.
+- [ ] `home.kapitel[5][0]`
+  - **DE:** Anfahrt
+  - **FR:** Arrivée
+- [ ] `home.kapitel[5][1]`
+  - **DE:** Ludwig-Wilhelm-Platz 7
+  - **FR:** Ludwig-Wilhelm-Platz 7
+- [ ] `home.kapitel[5][2]`
+  - **DE:** Mitten in Baden-Baden, zwei Parkhäuser in wenigen Gehminuten.
+  - **FR:** Au milieu de Baden-Baden, deux parcs en quelques minutes à pied.
+- [ ] `home.quali_h`
+  - **DE:** Qualifikationen
+  - **FR:** Qualifications
+- [ ] `home.quali[0]`
+  - **DE:** Fachärztin für Allgemeinmedizin
+  - **FR:** Médecin spécialiste en médecine générale
+- [ ] `home.quali[1]`
+  - **DE:** Naturheilverfahren
+  - **FR:** Méthodes de soins naturels
+- [ ] `home.quali[2]`
+  - **DE:** Akupunktur
+  - **FR:** Acupuncture
+- [ ] `home.quali[3]`
+  - **DE:** Chirotherapie
+  - **FR:** Chirothérapie
+- [ ] `home.quali[4]`
+  - **DE:** Sportmedizin
+  - **FR:** médecine sportive
+- [ ] `home.quali[5]`
+  - **DE:** Osteopathie
+  - **FR:** Osteopathie
+
+## funktionelle-medizin.html
+
+- [ ] `fm.title`
+  - **DE:** Funktionelle Medizin in Baden-Baden | Dr. Muhle
+  - **FR:** Médecine fonctionnelle à Baden-Baden | Dr. Muhle
+- [ ] `fm.desc`
+  - **DE:** Funktionelle Medizin in der Privatpraxis Dr. Muhle, Baden-Baden: Ursache vor Symptom, System vor Organ, begründete Diagnostik statt pauschaler Testpakete.
+  - **FR:** Médecine fonctionnelle dans la pratique privée Dr. Muhle, Baden-BadenCause avant symptôme, système avant organe, diagnostic justifié au lieu de pauses de test.
+- [ ] `fm.h1`
+  - **DE:** Funktionelle Medizin in Baden-Baden
+  - **FR:** Médecine fonctionnelle à Baden-Baden
+- [ ] `fm.lede`
+  - **DE:** Beschwerden werden im Zusammenspiel betrachtet: Ernährung, Verdauung, Hormone, Stoffwechsel, Entzündung, Schlaf und Belastung.
+  - **FR:** Les plaies sont considérées en interaction: la nutrition, la digestion, les hormones, le métabolisme, l'inflammation, le sommeil et la charge.
+- [ ] `fm.prinz_h`
+  - **DE:** Sechs Prinzipien
+  - **FR:** Six principes
+- [ ] `fm.prinz_p`
+  - **DE:** Keine Weltanschauung, sondern eine Arbeitsweise.
+  - **FR:** Pas une vision du monde, mais un mode de travail.
+- [ ] `fm.sys_h`
+  - **DE:** Sieben Systeme
+  - **FR:** Sept systèmes
+- [ ] `fm.sys_p`
+  - **DE:** Beschwerden werden nach Funktionen des Körpers geordnet, nicht nach Fachgebieten.
+  - **FR:** Les plaintes sont ordonnées selon les fonctions du corps, pas selon les domaines spécialisés.
+- [ ] `fm.ablauf_h`
+  - **DE:** Ablauf
+  - **FR:** déroulement
+- [ ] `fm.ablauf_p`
+  - **DE:** Vom Erstgespräch bis zur Verlaufskontrolle, in Ruhe und nachvollziehbar.
+  - **FR:** Du premier entretien au contrôle du cours, en calme et compréhensible.
+- [ ] `fm.diag_h`
+  - **DE:** Diagnostik mit Begründung
+  - **FR:** Diagnostic avec justification
+- [ ] `fm.diag_p`
+  - **DE:** Untersucht wird, was eine Frage beantwortet. Pauschale Testpakete erzeugen oft Befunde ohne Konsequenz.
+  - **FR:** Les paquets de test partagés produisent souvent des résultats sans conséquence.
+- [ ] `fm.grenzen_h`
+  - **DE:** Grenzen
+  - **FR:** Les frontières
+- [ ] `fm.grenzen_p`
+  - **DE:** Was funktionelle Medizin ist, zeigt sich auch daran, was sie nicht ist.
+  - **FR:** Ce qui est la médecine fonctionnelle se révèle aussi en ce qu'elle n'est pas.
+- [ ] `fm.grenzen[0][0]`
+  - **DE:** Keine Facharztbezeichnung
+  - **FR:** Aucun nom de médecin
+- [ ] `fm.grenzen[0][1]`
+  - **DE:** „Funktionelle Medizin“ ist keine geschützte Bezeichnung. Sie beschreibt hier eine Arbeitsweise, keine Zusatzqualifikation.
+  - **FR:** « Médecine fonctionnelle » n’est pas un nom protégé. il décrit ici une manière de fonctionner, pas une qualification supplémentaire.
+- [ ] `fm.grenzen[1][0]`
+  - **DE:** Kein Ersatz
+  - **FR:** Pas de remplacement
+- [ ] `fm.grenzen[1][1]`
+  - **DE:** Leitliniengerechte Diagnostik und Behandlung bleiben vorrangig und werden weder ersetzt noch verzögert.
+  - **FR:** Les lignes directrices de diagnostic et de traitement restent prioritaires et ne sont ni remplacées ni retardées.
+- [ ] `fm.grenzen[2][0]`
+  - **DE:** Kein Heilversprechen
+  - **FR:** Aucune promesse de guérison
+- [ ] `fm.grenzen[2][1]`
+  - **DE:** Die Qualität der Evidenz unterscheidet sich je nach Verfahren und wird im Gespräch offen benannt.
+  - **FR:** La qualité des preuves varie selon la procédure et est ouverte dans la conversation.
+- [ ] `fm.grenzen[3][0]`
+  - **DE:** Keine Selbstbehandlung
+  - **FR:** Pas de soins de soi
+- [ ] `fm.grenzen[3][1]`
+  - **DE:** Verordnete Medikamente werden nicht eigenmächtig verändert oder abgesetzt.
+  - **FR:** Les médicaments prescrits ne sont pas modifiés ou suspendus de manière indépendante.
+- [ ] `SYSTEME[0][0]`
+  - **DE:** Assimilation
+  - **FR:** l’assimilation
+- [ ] `SYSTEME[0][1]`
+  - **DE:** Verdauung, Aufnahme, Mikrobiom
+  - **FR:** Digestion, réception, microbiome
+- [ ] `SYSTEME[0][2]`
+  - **DE:** Was der Körper aufnimmt und verwertet, entscheidet mit über alles Weitere.
+  - **FR:** Ce que le corps prend et exploite décide avec tout le reste.
+- [ ] `SYSTEME[1][0]`
+  - **DE:** Energie
+  - **FR:** énergie
+- [ ] `SYSTEME[1][1]`
+  - **DE:** Zellstoffwechsel, Belastbarkeit, Erschöpfung
+  - **FR:** métabolisme cellulaire, charge, fatigue
+- [ ] `SYSTEME[1][2]`
+  - **DE:** Anhaltende Erschöpfung ist ein Symptom, keine Diagnose.
+  - **FR:** La fatigue persistante est un symptôme, pas un diagnostic.
+- [ ] `SYSTEME[2][0]`
+  - **DE:** Abwehr & Entzündung
+  - **FR:** Défense & inflammation
+- [ ] `SYSTEME[2][1]`
+  - **DE:** Immunsystem, stille Entzündung, Allergie
+  - **FR:** système immunitaire, inflammation silencieuse, allergie
+- [ ] `SYSTEME[2][2]`
+  - **DE:** Entzündung ist eine sinnvolle Reaktion, bis sie bleibt.
+  - **FR:** L'inflammation est une réaction sensée jusqu'à ce qu'elle reste.
+- [ ] `SYSTEME[3][0]`
+  - **DE:** Biotransformation
+  - **FR:** Biotransformation
+- [ ] `SYSTEME[3][1]`
+  - **DE:** Leber, Nieren, Ausscheidung, Umwelt
+  - **FR:** Le foie, les reins, l'extraction, l'environnement
+- [ ] `SYSTEME[3][2]`
+  - **DE:** Leber und Nieren verarbeiten und scheiden selbst aus. Die Frage ist, was sie dabei stört.
+  - **FR:** Le foie et les reins traitent et se séparent eux-mêmes. la question est ce qui les gêne.
+- [ ] `SYSTEME[4][0]`
+  - **DE:** Kommunikation
+  - **FR:** Communication
+- [ ] `SYSTEME[4][1]`
+  - **DE:** Hormone, Botenstoffe, Regelkreise
+  - **FR:** Les hormones, les substances, les règles
+- [ ] `SYSTEME[4][2]`
+  - **DE:** Hormone wirken in Regelkreisen, nie als Einzelwert.
+  - **FR:** Les hormones agissent dans les cercles de règles, jamais comme une valeur unique.
+- [ ] `SYSTEME[5][0]`
+  - **DE:** Transport
+  - **FR:** Transports
+- [ ] `SYSTEME[5][1]`
+  - **DE:** Herz, Kreislauf, Gefäße, Lymphe
+  - **FR:** Cœur, circuit, vaisseaux, lymphes
+- [ ] `SYSTEME[5][2]`
+  - **DE:** Blutdruck, Lipide und Blutzucker bleiben die Basis jeder Beurteilung.
+  - **FR:** La pression artérielle, les lipides et le sucre reste la base de toute évaluation.
+- [ ] `SYSTEME[6][0]`
+  - **DE:** Struktur & Psyche
+  - **FR:** Structure et psychologie
+- [ ] `SYSTEME[6][1]`
+  - **DE:** Bewegungsapparat, Schlaf, Stress
+  - **FR:** Appareil de mouvement, sommeil, stress
+- [ ] `SYSTEME[6][2]`
+  - **DE:** Körper, Schlaf und Belastung lassen sich nicht getrennt behandeln.
+  - **FR:** Le corps, le sommeil et la charge ne peuvent pas être traités séparément.
+- [ ] `PRINZIPIEN[0][0]`
+  - **DE:** Ursache vor Symptom
+  - **FR:** Cause avant symptôme
+- [ ] `PRINZIPIEN[0][1]`
+  - **DE:** Ein Symptom ist ein Hinweis, keine Erklärung.
+  - **FR:** Un symptôme est une indication, pas une explication.
+- [ ] `PRINZIPIEN[1][0]`
+  - **DE:** System vor Organ
+  - **FR:** Système avant organe
+- [ ] `PRINZIPIEN[1][1]`
+  - **DE:** Beschwerden halten sich selten an Fachgebietsgrenzen.
+  - **FR:** Les plaintes sont rarement retenues dans les limites spécialisées.
+- [ ] `PRINZIPIEN[2][0]`
+  - **DE:** Zeit vor Takt
+  - **FR:** Le temps avant le tatouage
+- [ ] `PRINZIPIEN[2][1]`
+  - **DE:** Die ausführliche Vorgeschichte ist der wichtigste Befund.
+  - **FR:** L'histoire détaillée est la découverte la plus importante.
+- [ ] `PRINZIPIEN[3][0]`
+  - **DE:** Messen vor Vermuten
+  - **FR:** Mesure de l'humidité
+- [ ] `PRINZIPIEN[3][1]`
+  - **DE:** Diagnostik wird begründet ausgewählt, nicht als Paket.
+  - **FR:** Le diagnostic est dûment choisi, pas comme un paquet.
+- [ ] `PRINZIPIEN[4][0]`
+  - **DE:** Ergänzen statt ersetzen
+  - **FR:** Supplément au lieu de remplacer
+- [ ] `PRINZIPIEN[4][1]`
+  - **DE:** Leitliniengerechte Medizin bleibt vorrangig.
+  - **FR:** La médecine orientée reste la priorité.
+- [ ] `PRINZIPIEN[5][0]`
+  - **DE:** Beteiligung statt Verordnung
+  - **FR:** Participation au lieu de règlement
+- [ ] `PRINZIPIEN[5][1]`
+  - **DE:** Ziele werden gemeinsam festgelegt und überprüft.
+  - **FR:** Les objectifs sont fixés et révisés ensemble.
+- [ ] `ABLAUF[0][0]`
+  - **DE:** Erstgespräch
+  - **FR:** Premier entretien
+- [ ] `ABLAUF[0][1]`
+  - **DE:** Verlauf, Vorgeschichte, Medikamente und vorhandene Befunde, ausführlich und in Ruhe.
+  - **FR:** Le cours, l'historique, les médicaments et les résultats disponibles, en détail et en calme.
+- [ ] `ABLAUF[0][2][0]`
+  - **DE:** Zeitachse
+  - **FR:** Temps
+- [ ] `ABLAUF[0][2][1]`
+  - **DE:** Vorbefunde
+  - **FR:** Préparation
+- [ ] `ABLAUF[0][2][2]`
+  - **DE:** Medikamente
+  - **FR:** médicaments
+- [ ] `ABLAUF[0][2][3]`
+  - **DE:** Ziele
+  - **FR:** Objectifs
+- [ ] `ABLAUF[1][0]`
+  - **DE:** Untersuchung und Diagnostik
+  - **FR:** Examen et diagnostic
+- [ ] `ABLAUF[1][1]`
+  - **DE:** Untersuchung nach Beschwerdebild, Labor und weitere Abklärung nur mit klarer Fragestellung.
+  - **FR:** L'enquête sur l'image de plainte, le laboratoire et d'autres explications uniquement avec une question claire.
+- [ ] `ABLAUF[1][2][0]`
+  - **DE:** Untersuchung
+  - **FR:** enquête
+- [ ] `ABLAUF[1][2][1]`
+  - **DE:** Begründetes Labor
+  - **FR:** Un laboratoire justifié
+- [ ] `ABLAUF[1][2][2]`
+  - **DE:** Warnzeichen ausschließen
+  - **FR:** Éliminer les signes d’alerte
+- [ ] `ABLAUF[2][0]`
+  - **DE:** Befundbesprechung
+  - **FR:** Rencontre de découvertes
+- [ ] `ABLAUF[2][1]`
+  - **DE:** Was die Ergebnisse zeigen, was sie nicht zeigen und wie sicher die Aussage ist.
+  - **FR:** Ce que les résultats montrent, ce qu'ils ne montrent pas et combien la déclaration est sûre.
+- [ ] `ABLAUF[2][2][0]`
+  - **DE:** Befunde im Kontext
+  - **FR:** Résultats dans le contexte
+- [ ] `ABLAUF[2][2][1]`
+  - **DE:** Offene Fragen
+  - **FR:** Questions ouvertes
+- [ ] `ABLAUF[3][0]`
+  - **DE:** Behandlungsplan
+  - **FR:** Plan de traitement
+- [ ] `ABLAUF[3][1]`
+  - **DE:** Wenige, überprüfbare Schritte, mit Nutzen, Risiken und Alternativen vorab besprochen.
+  - **FR:** Peu de mesures révisibles, avec des avantages, des risques et des alternatives discutées à l'avance.
+- [ ] `ABLAUF[3][2][0]`
+  - **DE:** Klare Schritte
+  - **FR:** Des étapes claires
+- [ ] `ABLAUF[3][2][1]`
+  - **DE:** Nutzen-Risiko
+  - **FR:** Utiliser le risque
+- [ ] `ABLAUF[3][2][2]`
+  - **DE:** Alltagstauglich
+  - **FR:** quotidienne
+- [ ] `ABLAUF[4][0]`
+  - **DE:** Verlauf
+  - **FR:** Le cours
+- [ ] `ABLAUF[4][1]`
+  - **DE:** Wirkung und Ziel werden regelmäßig neu bewertet, notfalls auch die Diagnose.
+  - **FR:** L'effet et l'objectif sont régulièrement réévalués, le cas échéant, le diagnostic.
+- [ ] `ABLAUF[4][2][0]`
+  - **DE:** Kontrolle
+  - **FR:** Contrôle
+- [ ] `ABLAUF[4][2][1]`
+  - **DE:** Anpassung
+  - **FR:** Adaptation
+- [ ] `FAQ_HOME[0][0]`
+  - **DE:** Was ist funktionelle Medizin, und was ist sie nicht?
+  - **FR:** Qu’est-ce que la médecine fonctionnelle, et qu’est-ce qui n’est pas ?
+- [ ] `FAQ_HOME[0][1]`
+  - **DE:** Funktionelle Medizin ist ein systemorientierter Arbeitsansatz: Beschwerden werden nicht nur einem Organ zugeordnet, sondern im Zusammenspiel von Ernährung, Verdauung, Hormonen, Stoffwechsel, Entzündung, Schlaf, Bewegung und Belastung betrachtet.Sie ist keine eigene Facharztbezeichnung, kein Ersatz für leitliniengerechte Medizin und kein Heilversprechen. Die Qualität der Evidenz unterscheidet sich je nach Fragestellung und Verfahren erheblich und wird im Gespräch offen benannt.
+  - **FR:** La médecine fonctionnelle est une approche de travail axée sur le système: les dégâts ne sont pas seulement attribués à un organe, mais sont considérés dans l'interaction de la nourriture, de la digestion, des hormones, du métabolisme, de l'inflammation, du sommeil, de l'exercice et de la charge.Il n'est pas son nom de médecin spécialiste, il n'est pas un substitut pour la médecine orientée et il n'y a pas de promesses de guérison. La qualité des preuves diffère considérablement en fonction de la question et de la procédure et est désigné ouvertement dans la conversation.
+- [ ] `FAQ_HOME[1][0]`
+  - **DE:** Ist die Praxis eine Privatpraxis?
+  - **FR:** La pratique est-elle une pratique privée ?
+- [ ] `FAQ_HOME[1][1]`
+  - **DE:** Ja. Die Abrechnung erfolgt nach der Gebührenordnung für Ärzte (GOÄ) für Privatversicherte, Beihilfeberechtigte und Selbstzahler. Ob und in welchem Umfang ein Kostenträger erstattet, hängt vom jeweiligen Vertrag ab und sollte vorab geklärt werden.
+  - **FR:** Le paiement est effectué conformément à la réglementation des frais pour les médecins (GOÄPour les assureurs privés, les aides et les auto-payants. si et dans quelle mesure un porteur de coûts remboursera, dépend du contrat respectif et doit être clarifié à l'avance.
+- [ ] `FAQ_HOME[2][0]`
+  - **DE:** Wie lange dauert ein Erstgespräch?
+  - **FR:** Combien de temps dure une première conversation ?
+- [ ] `FAQ_HOME[2][1]`
+  - **DE:** Eine funktionelle Anamnese braucht deutlich mehr Zeit als ein Routinetermin. Der konkrete Zeitrahmen wird bei der Terminvereinbarung besprochen, damit Vorgeschichte, Befunde und Ziele vollständig Platz haben.
+  - **FR:** Une anamnèse fonctionnelle prend beaucoup plus de temps qu'une date de routine. le délai concret est discuté dans l'accord de date afin que les préhistories, les résultats et les objectifs soient complètement disponibles.
+- [ ] `FAQ_HOME[3][0]`
+  - **DE:** Welche Unterlagen sollte ich mitbringen?
+  - **FR:** Quels documents dois-je apporter ?
+- [ ] `FAQ_HOME[3][1]`
+  - **DE:** Aktuelle Arztbriefe und Befunde, frühere Laborwerte, eine vollständige Medikamentenliste sowie eine Liste aller Nahrungsergänzungsmittel und pflanzlichen Präparate. Je vollständiger die Vorgeschichte, desto gezielter kann die weitere Diagnostik ausfallen.
+  - **FR:** Les lettres et résultats actuels des médecins, les valeurs de laboratoire antérieures, une liste complète des médicaments ainsi qu'une liste de tous les suppléments alimentaires et les préparations végétales. Plus l'historique est complète, plus le diagnostic ultérieur peut être ciblé.
+- [ ] `FAQ_HOME[4][0]`
+  - **DE:** Ersetzt funktionelle Medizin meine bisherige Behandlung?
+  - **FR:** La médecine fonctionnelle remplace-t-elle mon traitement antérieur ?
+- [ ] `FAQ_HOME[4][1]`
+  - **DE:** Nein. Notwendige Diagnostik und leitliniengerechte Behandlung dürfen weder ersetzt noch verzögert werden. Verordnete Medikamente dürfen nicht eigenmächtig verändert oder abgesetzt werden. Ergänzende Maßnahmen werden mit den behandelnden Ärztinnen und Ärzten abgestimmt.
+  - **FR:** Non. Les diagnostics nécessaires et les traitements guidés ne doivent pas être remplacés ni retardés. Les médicaments prescrits ne doivent pas être modifiés ou suspendus de manière indépendante. Les mesures complémentaires sont coordonnées avec les médecins traitant.
+- [ ] `FAQ_HOME[5][0]`
+  - **DE:** Werden Laborwerte pauschal in großen Paketen bestimmt?
+  - **FR:** Les valeurs de laboratoire sont-elles fixées en paquets majeurs ?
+- [ ] `FAQ_HOME[5][1]`
+  - **DE:** Nein. Diagnostik wird begründet und auf die Fragestellung bezogen ausgewählt. Pauschale Testpakete erzeugen häufig Befunde ohne Behandlungskonsequenz und neue Verunsicherung. Nicht validierte Testverfahren werden nicht als Diagnosegrundlage verwendet.
+  - **FR:** Non. le diagnostic est justifié et sélectionné en fonction de la question. Les paquets de tests réguliers génèrent souvent des résultats sans conséquence du traitement et de nouvelles incertitudes. Les procédures de test non validées ne sont pas utilisées comme base de diagnostic.
+
+## longevity.html
+
+- [ ] `lon.title`
+  - **DE:** Longevity-Medizin in Baden-Baden | Privatpraxis Dr. Muhle
+  - **FR:** Médecine de la longévité à Baden-Baden | Dr. Muhle
+- [ ] `lon.desc`
+  - **DE:** Longevity-Sprechstunde in Baden-Baden: Gesundheitsspanne, Prävention und begründete Diagnostik – ohne Anti-Aging-Versprechen und ohne Deutung des biologischen Alters.
+  - **FR:** L’heure de Longevity Baden-BadenLa santé, la prévention et le diagnostic raisonnable – sans promesses anti-âge et sans interprétation de l’âge biologique.
+- [ ] `lon.h1`
+  - **DE:** Longevity-Medizin in Baden-Baden
+  - **FR:** Médecine de la longévité à Baden-Baden
+- [ ] `lon.lede`
+  - **DE:** Im Mittelpunkt steht die Gesundheitsspanne: die Jahre, die man funktionsfähig und selbstbestimmt verbringt.
+  - **FR:** L’essentiel est le domaine de la santé : les années que l’on passe fonctionnellement et indépendamment.
+- [ ] `lon.saeulen_h`
+  - **DE:** Sieben Säulen
+  - **FR:** Sept piliers
+- [ ] `lon.saeulen_p`
+  - **DE:** Die belastbarsten Einflussgrößen auf gesunde Jahre sind seit Langem bekannt. Sie kommen zuerst.
+  - **FR:** Les tailles d'influence les plus lourdes sur les années saines sont connues depuis longtemps. ils viennent d'abord.
+- [ ] `lon.diag_h`
+  - **DE:** Diagnostik
+  - **FR:** Diagnostic
+- [ ] `lon.diag_p`
+  - **DE:** Gemessen wird, was eine Entscheidung trägt. Aussagekraft entsteht durch den Verlauf.
+  - **FR:** On mesure ce qu'une décision porte. la force d'expression se produit par le cours.
+- [ ] `lon.abgr_h`
+  - **DE:** Klare Abgrenzung
+  - **FR:** Une délimitation claire
+- [ ] `lon.abgr_p`
+  - **DE:** Longevity-Medizin verspricht keine Lebensjahre. Sie arbeitet an den Faktoren, die sich belegen lassen.
+  - **FR:** La médecine de longévité ne promet pas des années de vie. elle travaille sur les facteurs qui peuvent être prouvés.
+- [ ] `lon.med`
+  - **DE:** Die Longevity-Sprechstunde ergänzt die gesetzlichen Vorsorge- und Früherkennungsangebote und ersetzt sie nicht. Bei akuten Beschwerden steht zuerst die reguläre Abklärung.
+  - **FR:** L'heure de conversation Longevity complète les offres légales de précaution et de précoce et ne les remplacera pas.
+- [ ] `LONGEVITY_SAEULEN[0][0]`
+  - **DE:** Kraft und Ausdauer
+  - **FR:** Force et résistance
+- [ ] `LONGEVITY_SAEULEN[0][1]`
+  - **DE:** Bewegung
+  - **FR:** mouvement
+- [ ] `LONGEVITY_SAEULEN[0][2]`
+  - **DE:** Muskelkraft und Ausdauer gehören zu den bestuntersuchten Einflussgrößen auf die Jahre danach.
+  - **FR:** La force musculaire et la résistance font partie des tailles d'influence les plus recherchées pour les années suivantes.
+- [ ] `LONGEVITY_SAEULEN[1][0]`
+  - **DE:** Stoffwechsel und Ernährung
+  - **FR:** métabolisme et nutrition
+- [ ] `LONGEVITY_SAEULEN[1][1]`
+  - **DE:** Metabolik
+  - **FR:** métabolisme
+- [ ] `LONGEVITY_SAEULEN[1][2]`
+  - **DE:** Blutdruck, Blutzucker und Fettstoffwechsel entscheiden mehr als jedes Nahrungsergänzungsmittel.
+  - **FR:** La pression artérielle, le sucre sanguin et le métabolisme des graisses déterminent plus que tout supplément alimentaire.
+- [ ] `LONGEVITY_SAEULEN[2][0]`
+  - **DE:** Schlaf und Regeneration
+  - **FR:** sommeil et régénération
+- [ ] `LONGEVITY_SAEULEN[2][1]`
+  - **DE:** Erholung
+  - **FR:** Rétablissement
+- [ ] `LONGEVITY_SAEULEN[2][2]`
+  - **DE:** Schlaf ist keine Restgröße, sondern ein eigener medizinischer Faktor.
+  - **FR:** Le sommeil n'est pas une taille restante, mais un facteur médical propre.
+- [ ] `LONGEVITY_SAEULEN[3][0]`
+  - **DE:** Stress und Psyche
+  - **FR:** Le stress et la psychologie
+- [ ] `LONGEVITY_SAEULEN[3][1]`
+  - **DE:** Belastung
+  - **FR:** La charge
+- [ ] `LONGEVITY_SAEULEN[3][2]`
+  - **DE:** Chronische Belastung verändert Verlauf und Behandelbarkeit vieler Beschwerden.
+  - **FR:** La charge chronique modifie le cours et la traitabilité de nombreuses maladies.
+- [ ] `LONGEVITY_SAEULEN[4][0]`
+  - **DE:** Prävention und Früherkennung
+  - **FR:** Prévention et détection précoce
+- [ ] `LONGEVITY_SAEULEN[4][1]`
+  - **DE:** Vorsorge
+  - **FR:** Précautions
+- [ ] `LONGEVITY_SAEULEN[4][2]`
+  - **DE:** Die wirksamsten Maßnahmen sind seit Jahrzehnten bekannt. Sie kommen zuerst.
+  - **FR:** Les mesures les plus efficaces sont connues depuis des décennies. ils viennent d'abord.
+- [ ] `LONGEVITY_SAEULEN[5][0]`
+  - **DE:** Umwelt und Alltag
+  - **FR:** Environnement et vie quotidienne
+- [ ] `LONGEVITY_SAEULEN[5][1]`
+  - **DE:** Exposition
+  - **FR:** Exposition
+- [ ] `LONGEVITY_SAEULEN[5][2]`
+  - **DE:** Arbeitsplatz, Wohnumfeld und Bewegungsmuster gehören zur Vorgeschichte.
+  - **FR:** Le lieu de travail, le terrain de vie et les modèles de mouvement appartiennent à l'histoire.
+- [ ] `LONGEVITY_SAEULEN[6][0]`
+  - **DE:** Beziehungen und Sinn
+  - **FR:** Relations et sens
+- [ ] `LONGEVITY_SAEULEN[6][1]`
+  - **DE:** Soziale Faktoren
+  - **FR:** Facteurs sociaux
+- [ ] `LONGEVITY_SAEULEN[6][2]`
+  - **DE:** Soziale Einbindung zählt zu den konsistentesten Gesundheitsfaktoren überhaupt.
+  - **FR:** L’intégration sociale est l’un des facteurs de santé les plus cohérents.
+- [ ] `LONGEVITY_MESSEN[0][0]`
+  - **DE:** Kardiometabolisches Risiko
+  - **FR:** Risques cardiométabolisants
+- [ ] `LONGEVITY_MESSEN[0][1]`
+  - **DE:** Blutdruck, Lipide, Blutzucker, Nieren- und Leberwerte, Blutbild: die belastbarste Datengrundlage.
+  - **FR:** La pression artérielle, les lipides, le sucre dans le sang, les niveaux rénales et hépatiques, la formation sanguine: la base de données la plus chargée.
+- [ ] `LONGEVITY_MESSEN[1][0]`
+  - **DE:** Körperzusammensetzung und Funktion
+  - **FR:** Composition et fonction du corps
+- [ ] `LONGEVITY_MESSEN[1][1]`
+  - **DE:** Gewichtsverlauf, Kraft und Belastbarkeit sagen oft mehr aus als ein einzelner Laborwert.
+  - **FR:** Le cours de poids, la force et la charge disent souvent plus que une valeur de laboratoire unique.
+- [ ] `LONGEVITY_MESSEN[2][0]`
+  - **DE:** Entzündung und Mikronährstoffe
+  - **FR:** Inflammation et micro-aliments
+- [ ] `LONGEVITY_MESSEN[2][1]`
+  - **DE:** Nur bei konkreter Fragestellung. Ein Wert ohne klinischen Bezug erzeugt Verunsicherung.
+  - **FR:** Une valeur sans référence clinique crée une incertitude.
+- [ ] `LONGEVITY_MESSEN[3][0]`
+  - **DE:** Verlauf statt Momentaufnahme
+  - **FR:** Résultat au lieu de moment
+- [ ] `LONGEVITY_MESSEN[3][1]`
+  - **DE:** Aussagekraft entsteht durch Wiederholung unter vergleichbaren Bedingungen.
+  - **FR:** La force d’expression se produit par la répétition dans des conditions comparables.
+- [ ] `LONGEVITY_NICHT[0][0]`
+  - **DE:** Kein Anti-Aging-Versprechen
+  - **FR:** Aucune promesse anti-aging
+- [ ] `LONGEVITY_NICHT[0][1]`
+  - **DE:** Keine ärztliche Maßnahme kann eine Verlängerung der Lebenszeit im Einzelfall zusichern.
+  - **FR:** Aucune mesure médicale ne peut garantir une prolongation de la durée de vie en cas particulier.
+- [ ] `LONGEVITY_NICHT[1][0]`
+  - **DE:** Keine Deutung des „biologischen Alters“
+  - **FR:** Pas d’interprétation de l’âge biologique
+- [ ] `LONGEVITY_NICHT[1][1]`
+  - **DE:** Epigenetische Uhren sind für individuelle Behandlungsentscheidungen nicht validiert.
+  - **FR:** Les horloges épigénétiques ne sont pas validées pour les décisions de traitement individuelles.
+- [ ] `LONGEVITY_NICHT[2][0]`
+  - **DE:** Keine Longevity-Medikamente ohne Indikation
+  - **FR:** Aucun médicament Longevity sans indication
+- [ ] `LONGEVITY_NICHT[2][1]`
+  - **DE:** Verordnet wird nur bei bestätigter Indikation und nach Nutzen-Risiko-Abwägung.
+  - **FR:** Il est prescrit uniquement en cas d'indication confirmée et selon l'évaluation du risque-benefit.
+- [ ] `LONGEVITY_NICHT[3][0]`
+  - **DE:** Keine Hochdosis-Programme auf Verdacht
+  - **FR:** Aucun programme à haute dose sur doute
+- [ ] `LONGEVITY_NICHT[3][1]`
+  - **DE:** Infusionen und Supplement-Protokolle ohne nachgewiesenen Mangel sind nicht begründet.
+  - **FR:** Les infusions et les protocoles de supplément sans défaut prouvé ne sont pas justifiés.
+- [ ] `FAQ_LONGEVITY[0][0]`
+  - **DE:** Was bedeutet Longevity in der Medizin?
+  - **FR:** Que signifie Longevity dans la médecine ?
+- [ ] `FAQ_LONGEVITY[0][1]`
+  - **DE:** Longevity-Medizin richtet den Blick auf die Gesundheitsspanne, also auf die Jahre, die man funktionsfähig und selbstbestimmt verbringt, und nicht allein auf die Lebensdauer. Praktisch bedeutet das: Risikofaktoren früh erkennen, Funktion erhalten und Prävention konsequent umsetzen.
+  - **FR:** La médecine de longévité se concentre sur le domaine de la santé, c'est-à-dire sur les années que vous passez fonctionnellement et indépendamment, et non seulement sur la durée de vie.
+- [ ] `FAQ_LONGEVITY[1][0]`
+  - **DE:** Kann eine Longevity-Sprechstunde mein Leben verlängern?
+  - **FR:** Une longévité peut-elle prolonger ma vie ?
+- [ ] `FAQ_LONGEVITY[1][1]`
+  - **DE:** Eine solche Zusage wäre unseriös. Für einzelne Maßnahmen (etwa Blutdruck- und Lipidkontrolle, Nikotinverzicht, körperliche Aktivität und Krebsfrüherkennung) gibt es belastbare Daten auf Bevölkerungsebene. Ein individueller Verlauf lässt sich daraus nicht vorhersagen.
+  - **FR:** Pour les mesures individuelles (telles que le contrôle de la pression artérielle et des lipides, l'absence de nicotine, l'activité physique et la détection précoce du cancer), il y a des données chargées au niveau de la population.
+- [ ] `FAQ_LONGEVITY[2][0]`
+  - **DE:** Wird mein biologisches Alter bestimmt?
+  - **FR:** Est-ce que mon âge biologique est déterminé ?
+- [ ] `FAQ_LONGEVITY[2][1]`
+  - **DE:** Nein. Kommerzielle Tests zum biologischen Alter oder epigenetische Uhren sind für individuelle Behandlungsentscheidungen nicht ausreichend validiert und werden hier nicht als Therapiegrundlage verwendet.
+  - **FR:** Les tests commerciaux sur l'âge biologique ou les horloges épigénétiques ne sont pas suffisamment validés pour les décisions de traitement individuelles et ne sont pas utilisés ici comme base thérapeutique.
+- [ ] `FAQ_LONGEVITY[3][0]`
+  - **DE:** Bekomme ich Infusionen oder hoch dosierte Vitamine?
+  - **FR:** Est-ce que j'ai des infusions ou des vitamines hautes doses?
+- [ ] `FAQ_LONGEVITY[3][1]`
+  - **DE:** Nur bei bestätigter medizinischer Indikation. Ein nachgewiesener Mangel kann gezielt behandelt werden. Daraus folgt kein allgemeiner Nutzen hoher Dosierungen; je nach Substanz sind Überdosierung und Wechselwirkungen möglich.
+  - **FR:** Seulement avec des indications médicales confirmées. un défaut démontré peut être traité de manière ciblée. Cela ne suit pas l'utilité générale des doses élevées; selon la substance, la surdosage et les interactions sont possibles.
+- [ ] `FAQ_LONGEVITY[4][0]`
+  - **DE:** Wie unterscheidet sich das von einem Check-up?
+  - **FR:** Qu’est-ce qui diffère d’un check-up ?
+- [ ] `FAQ_LONGEVITY[4][1]`
+  - **DE:** Ein Check-up ist eine Momentaufnahme. Die Longevity-Sprechstunde ergänzt die Basisvorsorge um die funktionelle Vorgeschichte, um Funktion und Belastbarkeit sowie um einen Verlauf mit wenigen, überprüfbaren Zielen. Die gesetzlichen Vorsorge- und Früherkennungsangebote werden dadurch nicht ersetzt.
+  - **FR:** Un check-up est une réception de moment. L'heure de conversation Longevity complète la précaution de base par l'historique fonctionnelle, la fonction et la charge, ainsi que par un cours avec quelques objectifs vérifiables. Les offres légales de précaution et de précaution ne sont pas remplacées.
+- [ ] `FAQ_LONGEVITY[5][0]`
+  - **DE:** Für wen ist die Sprechstunde nicht geeignet?
+  - **FR:** Pour qui la lecture n’est pas adaptée ?
+- [ ] `FAQ_LONGEVITY[5][1]`
+  - **DE:** Bei akuten Beschwerden, Warnzeichen oder einer ungeklärten Erkrankung steht zuerst die reguläre Abklärung. Prävention ersetzt keine Diagnostik und darf sie nicht verzögern.
+  - **FR:** En cas de maladies aiguës, de signes d'alerte ou d'une maladie non expliquée, la clarification régulière est première. la prévention ne remplacera pas le diagnostic et ne doit pas le retarder.
+
+## leistungen.html
+
+- [ ] `leist.title`
+  - **DE:** Leistungen der Privatpraxis Dr. Muhle | Baden-Baden
+  - **FR:** Prestations du cabinet Dr. Muhle | Baden-Baden
+- [ ] `leist.desc`
+  - **DE:** Leistungen der Privatpraxis Dr. Hildegard Muhle in Baden-Baden: sechs Schwerpunkte und das gesamte Spektrum mit Ablauf, Grenzen und Risiken je Verfahren.
+  - **FR:** Les prestations de la pratique privée Dr. Hildegard Muhle dans Baden-Baden: six points clés et le spectre entier avec le déroulement, les limites et les risques par procédé.
+- [ ] `leist.h1`
+  - **DE:** Leistungen der Privatpraxis
+  - **FR:** Les prestations de la pratique privée
+- [ ] `leist.lede`
+  - **DE:** Sechs Schwerpunkte und das gesamte Spektrum, jeweils mit offen benannten Grenzen.
+  - **FR:** Six points clés et tout le spectre, chacun avec des limites ouvertes.
+- [ ] `leist.sp_h`
+  - **DE:** Sechs Schwerpunkte
+  - **FR:** Six points principaux
+- [ ] `leist.sp_p`
+  - **DE:** Welcher Schwerpunkt im Vordergrund steht, entscheidet sich nach Anamnese und Befund.
+  - **FR:** La priorité qui se tient est déterminée en fonction de l'histoire et de la découverte.
+- [ ] `leist.mehr`
+  - **DE:** Mehr erfahren
+  - **FR:** En savoir plus
+- [ ] `leist.mehr_aria`
+  - **DE:** {name}: mehr erfahren
+  - **FR:** En savoir plus : {name}
+- [ ] `leist.ges_h`
+  - **DE:** Das gesamte Spektrum
+  - **FR:** Tout le spectre
+- [ ] `leist.ges_p`
+  - **DE:** Jedes Verfahren mit Ablauf, Grenzen und Risiken. Angewendet wird nur, was nach ärztlicher Beurteilung begründet ist.
+  - **FR:** Chaque procédure avec le déroulement, les limites et les risques. Il n'est appliqué que ce qui est justifié par une évaluation médicale.
+- [ ] `leist.med`
+  - **DE:** Die Beschreibungen dienen der Orientierung und ersetzen keine Untersuchung, Diagnose oder persönliche Behandlungsempfehlung. Leitliniengerechte Medizin wird durch ergänzende Verfahren weder ersetzt noch verzögert.
+  - **FR:** Les descriptions servent à l'orientation et ne remplacent pas l'examen, le diagnostic ou la recommandation personnelle du traitement. la médecine orientée ne sera ni remplacée ni retardée par des procédures complémentaires.
+
+## alle Schwerpunktseiten
+
+- [ ] `det.einordnung_h`
+  - **DE:** Einordnung
+  - **FR:** Unisance
+- [ ] `det.sicherheit_h`
+  - **DE:** Sicherheit und Grenzen
+  - **FR:** Sécurité et frontières
+- [ ] `det.sicherheit_p`
+  - **DE:** Risiken, Gegenanzeigen und der Stand der Wissenschaft – vollständig, zum Aufklappen.
+  - **FR:** Risques, contre-indications et l’état de la science – complètement, à démontrer.
+- [ ] `det.quellen_h`
+  - **DE:** Quellen zur Einordnung
+  - **FR:** Les sources d'installation
+
+## ueber-mich.html
+
+- [ ] `ueber.title`
+  - **DE:** Dr. med. Hildegard Muhle – Werdegang | Baden-Baden
+  - **FR:** Dr. med. Hildegard Muhle | Parcours | Baden-Baden
+- [ ] `ueber.desc`
+  - **DE:** Dr. med. Hildegard Muhle, Fachärztin für Allgemeinmedizin: Werdegang von der RWTH Aachen und LMU München über das NIH in Washington bis zur Privatpraxis in Baden-Baden.
+  - **FR:** Dr. med. Hildegard MuhleMédecine générale : le passage de la RWTH Aachen et LMU München À propos de ce NIH à Washington jusqu'à la pratique privée Baden-Baden.
+- [ ] `ueber.lede`
+  - **DE:** Fachärztin für Allgemeinmedizin. Schulmedizin, funktionelle Ursachensuche und ärztliche Naturheilverfahren in einer Privatpraxis in Baden-Baden.
+  - **FR:** médecin spécialisé en médecine générale. médecine scolaire, recherche fonctionnelle de cause et procédures de soins naturels médicaux dans une pratique privée dans Baden-Baden.
+- [ ] `ueber.haltung_h`
+  - **DE:** Haltung
+  - **FR:** attitude
+- [ ] `ueber.haltung_lede`
+  - **DE:** Wer lange in Klinik, Notarztdienst und Praxis gearbeitet hat, kennt beide Erfahrungen: die Medizin, die Leben rettet, und die Sprechstunde, in der alle Befunde unauffällig sind und der Mensch trotzdem nicht gesund ist.
+  - **FR:** Ceux qui ont longtemps travaillé dans la clinique, le service d’urgence et la pratique connaissent les deux expériences : la médecine qui sauve des vies et l’heure de parole où toutes les découvertes sont inédites et l’homme n’est pas encore en bonne santé.
+- [ ] `ueber.haltung_p`
+  - **DE:** Für die zweite Situation braucht es keinen neuen Glauben, sondern mehr Systematik.
+  - **FR:** Pour la seconde situation, il ne faut pas une nouvelle foi, mais plus de systémique.
+- [ ] `ueber.werdegang_h`
+  - **DE:** Werdegang
+  - **FR:** La transition
+- [ ] `ueber.werdegang_p`
+  - **DE:** Von Aachen über Washington nach Baden-Baden.
+  - **FR:** De Aachen à Washington Baden-Baden.
+- [ ] `ueber.stationen[0][0]`
+  - **DE:** Studium und Promotion
+  - **FR:** Études et Promotion
+- [ ] `ueber.stationen[0][1]`
+  - **DE:** Medizinstudium an der RWTH Aachen und der LMU München, Promotion am Klinikum Großhadern in der Gynäkologie und Geburtshilfe.
+  - **FR:** Études médicales à la RWTH Aachen Et celui qui LMU MünchenPromotion à Klinikum Großhadern dans la gynécologie et l’aide à l’accouchement.
+- [ ] `ueber.stationen[1][0]`
+  - **DE:** Naturheilkunde
+  - **FR:** thérapie naturelle
+- [ ] `ueber.stationen[1][1]`
+  - **DE:** Im Münchener Modell von TU und LMU früh zur Naturheilkunde gekommen, später selbst Dozentin für Naturheilverfahren.
+  - **FR:** Dans le modèle de Munich de TU et LMU, il est arrivé tôt à la thérapie naturelle, plus tard même docent pour les procédures naturelles.
+- [ ] `ueber.stationen[2][0]`
+  - **DE:** NIH, Washington
+  - **FR:** NIH, Washington
+- [ ] `ueber.stationen[2][1]`
+  - **DE:** Mitarbeit in einer Expertenkommission zur Fiebertherapie des Krebses.
+  - **FR:** collaboration dans une commission d'experts sur la thérapie de la fièvre du cancer.
+- [ ] `ueber.stationen[3][0]`
+  - **DE:** Memorial Sloan-Kettering, New York
+  - **FR:** Memorial Sloan-Kettering, New York
+- [ ] `ueber.stationen[3][1]`
+  - **DE:** Station an einem großen onkologischen Zentrum der USA.
+  - **FR:** Station dans un grand centre oncologique des États-Unis.
+- [ ] `ueber.stationen[4][0]`
+  - **DE:** Indien und China
+  - **FR:** Inde et Chine
+- [ ] `ueber.stationen[4][1]`
+  - **DE:** Studienaufenthalte zu traditionellen Medizinsystemen.
+  - **FR:** études sur les systèmes médicaux traditionnels.
+- [ ] `ueber.stationen[5][0]`
+  - **DE:** Klinik und Notarztdienst
+  - **FR:** Clinique et service de notaire
+- [ ] `ueber.stationen[5][1]`
+  - **DE:** Chirurgie und Orthopädie, Notarztdienst und Klinik für Naturheilverfahren, zuletzt als Oberärztin an der Max Grundig Klinik Bühlerhöhe.
+  - **FR:** Chirurgie et ortopédie, service d'urgence et clinique pour les procédures de guérison naturelle, dernier en tant que médecin supérieur à la Max Grundig Klinik Bühlerhöhe.
+- [ ] `ueber.stationen[6][0]`
+  - **DE:** Privatpraxis in Baden-Baden
+  - **FR:** La pratique privée en Baden-Baden
+- [ ] `ueber.stationen[6][1]`
+  - **DE:** Schulmedizin, funktionelle Ursachensuche und Naturheilverfahren unter einem Dach.
+  - **FR:** Médecine scolaire, recherche fonctionnelle de cause et procédures de guérison naturelle sous un toit.
+- [ ] `ueber.quali_h`
+  - **DE:** Qualifikationen
+  - **FR:** Qualifications
+- [ ] `ueber.quali[0][0]`
+  - **DE:** Fachärztin für Allgemeinmedizin
+  - **FR:** Médecin spécialiste en médecine générale
+- [ ] `ueber.quali[1][0]`
+  - **DE:** Zusatzbezeichnungen
+  - **FR:** Les noms supplémentaires
+- [ ] `ueber.quali[1][1]`
+  - **DE:** Naturheilverfahren, Homöopathie, Akupunktur, Sportmedizin, Chirotherapie
+  - **FR:** Méthodes de guérison naturelle, homéopathie, acupuncture, médecine sportive, chirurgie
+- [ ] `ueber.quali[2][0]`
+  - **DE:** Osteopathie
+  - **FR:** Osteopathie
+- [ ] `ueber.quali[2][1]`
+  - **DE:** Diplom der DAAO, auch Kinderosteopathie
+  - **FR:** Diplôme de DAAOMême l’ostéopathie infantile
+- [ ] `ueber.quali[3][0]`
+  - **DE:** Akupunktur
+  - **FR:** Acupuncture
+- [ ] `ueber.quali[3][1]`
+  - **DE:** B-Diplom der DÄGfA
+  - **FR:** Diplôme de B DÄGfA
+- [ ] `ueber.knows[0]`
+  - **DE:** Funktionelle Medizin
+  - **FR:** Médecine fonctionnelle
+- [ ] `ueber.knows[1]`
+  - **DE:** Longevity
+  - **FR:** Longévité
+- [ ] `ueber.knows[2]`
+  - **DE:** Naturheilverfahren
+  - **FR:** Méthodes de soins naturels
+- [ ] `ueber.knows[3]`
+  - **DE:** Osteopathie
+  - **FR:** Osteopathie
+- [ ] `ueber.knows[4]`
+  - **DE:** Akupunktur
+  - **FR:** Acupuncture
+- [ ] `ueber.knows[5]`
+  - **DE:** Flugmedizin
+  - **FR:** Médecine aéronautique
+
+## kontakt.html
+
+- [ ] `kontakt.notfall_h`
+  - **DE:** Im Notfall
+  - **FR:** En cas d’urgence
+- [ ] `kontakt.notfall_p`
+  - **DE:** Rufen Sie bei lebensbedrohlichen Beschwerden sofort 112. Außerhalb der Sprechzeiten erreichen Sie den ärztlichen Bereitschaftsdienst unter 116117.
+  - **FR:** Si vos symptômes mettent votre vie en danger, appelez immédiatement le 112. En dehors des heures de consultation, appelez le service médical de garde au 116117.
+
+## flugmedizin.html
+
+- [ ] `flug.title`
+  - **DE:** Fliegerarzt Baden-Baden | Flugmedizin Dr. Muhle
+  - **FR:** Médecine aéronautique à Baden-Baden | Dr. Muhle
+- [ ] `flug.desc`
+  - **DE:** Flugmedizin in Baden-Baden: fliegerärztliche Untersuchung, Medical verlängern oder erneuern, Ablauf, mitzubringende Unterlagen und Formulare zum Herunterladen.
+  - **FR:** Médecine aérienne en Baden-BadenExamen médical, renouvellement ou renouvellement médical, expiration, documents accompagnant et formulaires à télécharger.
+- [ ] `flug.h1`
+  - **DE:** Flugmedizin in Baden-Baden
+  - **FR:** Médecine aérienne en Baden-Baden
+- [ ] `flug.lede`
+  - **DE:** Fliegerärztliche Untersuchungen und Beratung für die Tauglichkeitsklassen:
+  - **FR:** Examinations aériennes et conseils pour les classes d'aptitude:
+- [ ] `flug.klassen_aria`
+  - **DE:** Tauglichkeitsklassen
+  - **FR:** Classes d'aptitude
+- [ ] `flug.klassen[0]`
+  - **DE:** Klasse 1
+  - **FR:** Classe 1
+- [ ] `flug.klassen[1]`
+  - **DE:** Klasse 2
+  - **FR:** Classe 2
+- [ ] `flug.klassen[2]`
+  - **DE:** LAPL
+  - **FR:** LAPL
+- [ ] `flug.klassen[3]`
+  - **DE:** Kabinenpersonal
+  - **FR:** Personnel de cabine
+- [ ] `flug.trust_h`
+  - **DE:** Anerkennung beim Luftfahrt-Bundesamt
+  - **FR:** Reconnaissance au Luftfahrt-Bundesamt
+- [ ] `flug.trust_p`
+  - **DE:** Flugmedizinische Sachverständige (AME),
+  - **FR:** Experts en médecine aérienne (AME)
+- [ ] `flug.unt_h`
+  - **DE:** Untersuchungen
+  - **FR:** enquêtes
+- [ ] `flug.unt_p`
+  - **DE:** Art und Umfang richten sich nach Klasse und Anlass.
+  - **FR:** La nature et la portée s'orientent selon la classe et l'occasion.
+- [ ] `flug.unters[0][0]`
+  - **DE:** Erstuntersuchung
+  - **FR:** Première enquête
+- [ ] `flug.unters[0][1]`
+  - **DE:** Erste Tauglichkeitsuntersuchung für eine Klasse, auch beim Wechsel in eine höhere Klasse, etwa von LAPL auf Klasse 2.
+  - **FR:** Première évaluation d'aptitude pour une classe, même lors de la transition à une classe supérieure, par exemple LAPL à la classe 2.
+- [ ] `flug.unters[1][0]`
+  - **DE:** Verlängerung
+  - **FR:** prolongation
+- [ ] `flug.unters[1][1]`
+  - **DE:** Untersuchung, solange das Tauglichkeitszeugnis der gleichen Klasse noch gültig ist.
+  - **FR:** L'examen, tant que le certificat de validité de la même classe est encore valide.
+- [ ] `flug.unters[2][0]`
+  - **DE:** Erneuerung
+  - **FR:** Renouveau
+- [ ] `flug.unters[2][1]`
+  - **DE:** Untersuchung, wenn die Gültigkeit des Tauglichkeitszeugnisses bereits abgelaufen ist.
+  - **FR:** Étude si la validité du certificat d’exécution a déjà expiré.
+- [ ] `flug.unters[3][0]`
+  - **DE:** Beratung bei Veränderungen
+  - **FR:** Conseils sur les changements
+- [ ] `flug.unters[3][1]`
+  - **DE:** Neue Befunde, Medikamente oder Operationen werden flugmedizinisch eingeordnet.
+  - **FR:** De nouvelles découvertes, médicaments ou opérations sont ordonnées médicalement.
+- [ ] `flug.ablauf_h`
+  - **DE:** Ablauf eines Termins
+  - **FR:** La fin d'une date
+- [ ] `flug.ablauf_p`
+  - **DE:** In drei Etappen vom Antrag zum Befund.
+  - **FR:** Dans trois étapes de la demande d'obtention.
+- [ ] `flug.steps[0][0]`
+  - **DE:** Termin und Antrag
+  - **FR:** Date et demande
+- [ ] `flug.steps[0][1]`
+  - **DE:** Termin vereinbaren und den Antrag auf ein Tauglichkeitszeugnis vorab ausfüllen.
+  - **FR:** fixer une date et remplir à l'avance la demande d'un certificat de validité.
+- [ ] `flug.steps[1][0]`
+  - **DE:** Untersuchung
+  - **FR:** enquête
+- [ ] `flug.steps[1][1]`
+  - **DE:** Gespräch, körperliche Untersuchung und Sehtest; der Umfang richtet sich nach Klasse und Anlass.
+  - **FR:** Conversation, examen physique et test de vue; la portée s'adresse à la classe et à l'occasion.
+- [ ] `flug.steps[2][0]`
+  - **DE:** Befund und nächste Schritte
+  - **FR:** Trouvez et suivez les étapes
+- [ ] `flug.steps[2][1]`
+  - **DE:** Das Ergebnis wird besprochen. Ob weitere fachärztliche Unterlagen nötig sind, wird gemeinsam geklärt.
+  - **FR:** Le résultat est discuté. si des documents spécialisés supplémentaires sont nécessaires, il sera clarifié ensemble.
+- [ ] `flug.mitbringen_h`
+  - **DE:** Mitzubringen
+  - **FR:** Mélanger
+- [ ] `flug.unterlagen[0]`
+  - **DE:** Gültiger Personalausweis oder Reisepass
+  - **FR:** Pass de passeport ou carte d'identité valide
+- [ ] `flug.unterlagen[1]`
+  - **DE:** Das zuletzt ausgestellte Tauglichkeitszeugnis (Medical) und die Lizenz, falls vorhanden
+  - **FR:** Le dernier certificat d’exigence (Medical) et la licence, si elle est disponible
+- [ ] `flug.unterlagen[2]`
+  - **DE:** Aktuelle Medikamentenliste sowie relevante Befunde und Arztberichte
+  - **FR:** Liste actuelle des médicaments ainsi que des résultats pertinents et des rapports médicaux
+- [ ] `flug.unterlagen[3]`
+  - **DE:** Brille oder Kontaktlinsen und, wenn vorhanden, die aktuelle Brillenverordnung
+  - **FR:** Les lunettes ou les lentilles de contact et, s'ils sont disponibles, la réglementation actuelle des lunettes
+- [ ] `flug.unterlagen[4]`
+  - **DE:** Den vorab ausgefüllten Antrag (Download unten)
+  - **FR:** La demande préalablement remplie (Download below)
+- [ ] `flug.formulare_h`
+  - **DE:** Formulare zum Herunterladen
+  - **FR:** Formulaire à télécharger
+- [ ] `flug.downloads[0][0]`
+  - **DE:** Antrag
+  - **FR:** demande
+- [ ] `flug.downloads[0][1]`
+  - **DE:** Antrag auf ein Tauglichkeitszeugnis
+  - **FR:** Demande d'un certificat de validité
+- [ ] `flug.downloads[0][2]`
+  - **DE:** 1 Seite
+  - **FR:** 1 page
+- [ ] `flug.downloads[1][0]`
+  - **DE:** Fragebogen
+  - **FR:** Questionnaire
+- [ ] `flug.downloads[1][1]`
+  - **DE:** „Mental Health“-Fragebogen
+  - **FR:** Le questionnaire « Mental Health »
+- [ ] `flug.downloads[1][2]`
+  - **DE:** 2 Seiten
+  - **FR:** 2 pages
+- [ ] `flug.downloads[2][0]`
+  - **DE:** Anleitung
+  - **FR:** Guide
+- [ ] `flug.downloads[2][1]`
+  - **DE:** Augenärztlicher Untersuchungsbericht
+  - **FR:** Rapport d'enquête oculaire
+- [ ] `flug.downloads[2][2]`
+  - **DE:** 1 Seite
+  - **FR:** 1 page
+- [ ] `flug.stand`
+  - **DE:** Stand: {datum}
+  - **FR:** Mis à jour le {datum}
+- [ ] `flug.oeffnen`
+  - **DE:** Öffnen
+  - **FR:** ouvrir
+- [ ] `flug.pdf_neu`
+  - **DE:** (PDF, neues Fenster)
+  - **FR:** (PDF, nouvelle fenêtre)
+- [ ] `flug.faqs[0][0]`
+  - **DE:** Gibt es einen Fliegerarzt in Baden-Baden?
+  - **FR:** Y a-t-il un aéronef dans Baden-Baden?
+- [ ] `flug.faqs[0][1]`
+  - **DE:** Die Privatpraxis Dr. Muhle am Ludwig-Wilhelm-Platz 7 bietet eine flugmedizinische Sprechstunde an. Welche Tauglichkeitsklassen untersucht werden, steht oben auf dieser Seite.
+  - **FR:** La pratique privée Dr. Muhle à am Ludwig-Wilhelm-Platz 7 Offre une heure de conversation médicale de vol. Quelles classes d'aptitude sont examinées, est figurée au sommet de cette page.
+- [ ] `flug.faqs[1][0]`
+  - **DE:** Wie verlängere ich mein Medical Klasse 2?
+  - **FR:** Comment puis-je prolonger ma classe médicale 2 ?
+- [ ] `flug.faqs[1][1]`
+  - **DE:** Vereinbaren Sie rechtzeitig vor Ablauf einen Termin. Bringen Sie das aktuelle Medical, die Lizenz, eine Medikamentenliste und gegebenenfalls Ihre Sehhilfe mit. Die Verlängerungsuntersuchung erfolgt, solange das Zeugnis der gleichen Klasse noch gültig ist.
+  - **FR:** Prévoyez un rendez-vous avant l'expiration. apportez le médecin actuel, la licence, une liste de médicaments et, le cas échéant, votre aide visuelle. L'examen d'extension se fait tant que le certificat de la même classe est encore valide.
+- [ ] `flug.faqs[2][0]`
+  - **DE:** Was ist der Unterschied zwischen Verlängerung und Erneuerung?
+  - **FR:** Quelle est la différence entre prolongation et rénovation ?
+- [ ] `flug.faqs[2][1]`
+  - **DE:** Eine Verlängerung erfolgt bei einem noch gültigen Tauglichkeitszeugnis der gleichen Klasse, eine Erneuerung nach Ablauf der Gültigkeit.
+  - **FR:** Une prolongation est effectuée avec un certificat d'aptitude encore valide de la même classe, une renouvellement après l'expiration de la validité.
+- [ ] `flug.faqs[3][0]`
+  - **DE:** Was gilt beim Wechsel in eine höhere Klasse?
+  - **FR:** Qu’est-ce que le changement dans une classe supérieure ?
+- [ ] `flug.faqs[3][1]`
+  - **DE:** Wird erstmals ein Tauglichkeitszeugnis einer höheren Klasse beantragt, etwa von LAPL auf Klasse 2, gilt das als Erstuntersuchung für diese Klasse.
+  - **FR:** Pour la première fois, un certificat d'aptitude d'une classe supérieure est demandé, par exemple LAPL Celle-ci est considérée comme une première enquête pour cette classe.
+- [ ] `flug.faqs[4][0]`
+  - **DE:** Welche Formulare sollte ich vorab ausfüllen?
+  - **FR:** Quels formulaires dois-je remplir à l’avance?
+- [ ] `flug.faqs[4][1]`
+  - **DE:** Den Antrag auf ein Tauglichkeitszeugnis und, falls angefordert, den „Mental Health“-Fragebogen. Beide stehen oben als PDF bereit.
+  - **FR:** La demande d'un certificat de validité et, si nécessaire, le questionnaire « Mental Health ». les deux sont disponibles en PDF ci-dessus.
+- [ ] `flug.faqs[5][0]`
+  - **DE:** Darf ich mit neuen Medikamenten oder nach einer Operation fliegen?
+  - **FR:** Puis-je voler avec de nouveaux médicaments ou après une opération?
+- [ ] `flug.faqs[5][1]`
+  - **DE:** Das lässt sich nur individuell beurteilen. Bringen Sie Befunde und Medikamentenliste mit; die Einordnung erfolgt in der Sprechstunde.
+  - **FR:** Cela ne peut être évalué que individuellement. apportez des résultats et une liste de médicaments; l'enregistrement se fait dans l'heure de conversation.
+- [ ] `flug.abb_h2`
+  - **DE:** Termin für die flugmedizinische Sprechstunde.
+  - **FR:** Date de l’heure de la conversation médicale.
+- [ ] `flug.abb_text`
+  - **DE:** Vereinbaren Sie den Termin rechtzeitig vor Ablauf Ihres Medicals. Bei Fragen zum passenden Termin hilft die Praxis telefonisch weiter.
+  - **FR:** Préparez la date à temps avant l'expiration de votre médical. Pour des questions sur la date appropriée, la pratique vous aidera par téléphone.
+- [ ] `flug.ame_platzhalter`
+  - **DE:** Anerkennungsnummer und Umfang
+  - **FR:** Numéro et champ de l’agrément
+- [ ] `flug.datum_platzhalter`
+  - **DE:** MM/JJJJ
+  - **FR:** MM/AAAA
+
+## Alternativtexte der Bilder
+
+- [ ] `ALT.gespraech`
+  - **DE:** Ärztliches Gespräch in der Praxis
+  - **FR:** Conversation médicale en pratique
+- [ ] `ALT.praxis-raum`
+  - **DE:** Behandlungsraum der Praxis
+  - **FR:** Spaces de traitement de la pratique
+- [ ] `ALT.empfang`
+  - **DE:** Empfang der Praxis
+  - **FR:** Réception de la pratique
+- [ ] `ALT.detail`
+  - **DE:** Detail der Praxisräume
+  - **FR:** Détails des salles de pratique
+- [ ] `ALT.labor`
+  - **DE:** Blutprobe im Labor
+  - **FR:** Échantillons de sang au laboratoire
+- [ ] `ALT.labor2`
+  - **DE:** Laborarbeitsplatz
+  - **FR:** Laboratoire de travail
+- [ ] `ALT.mikrobiom`
+  - **DE:** Frische Lebensmittel auf einem Tisch
+  - **FR:** Les aliments frais sur une table
+- [ ] `ALT.ernaehrung`
+  - **DE:** Ausgewogene Mahlzeit
+  - **FR:** Un repas équilibré
+- [ ] `ALT.mayr`
+  - **DE:** Frisches Gemüse
+  - **FR:** Les légumes frais
+- [ ] `ALT.kraeuter`
+  - **DE:** Getrocknete Heilkräuter
+  - **FR:** Les herbes guérisées
+- [ ] `ALT.wasser`
+  - **DE:** Ruhige Wasseroberfläche
+  - **FR:** Surface d'eau calme
+- [ ] `ALT.haende`
+  - **DE:** Hände bei einer manuellen Untersuchung
+  - **FR:** Les mains lors d'un examen manuel
+- [ ] `ALT.akupunktur`
+  - **DE:** Akupunkturnadeln in sterilen Verpackungen
+  - **FR:** Nadeaux d'acupuncture dans des emballages stériles
+- [ ] `ALT.schmerz`
+  - **DE:** Ruhige Behandlungssituation
+  - **FR:** Situation de traitement calme
+- [ ] `ALT.onko`
+  - **DE:** Mistelzweig
+  - **FR:** Mystère
+- [ ] `ALT.hormone`
+  - **DE:** Laborröhrchen für die Hormondiagnostik
+  - **FR:** Les tubes de laboratoire pour le diagnostic hormonal
+- [ ] `ALT.bewegung`
+  - **DE:** Spaziergang in der Natur
+  - **FR:** Une promenade dans la nature
+- [ ] `ALT.schlaf`
+  - **DE:** Ruhiger Rückzugsort mit Leinen
+  - **FR:** Lieu de retrait calme avec des lignes
+- [ ] `ALT.wald`
+  - **DE:** Lichtdurchfluteter Schwarzwald
+  - **FR:** La forêt noire lumineuse
+- [ ] `ALT.wald2`
+  - **DE:** Nebel über den Schwarzwaldhügeln
+  - **FR:** La nuée au-dessus de la forêt noire
+- [ ] `ALT.allee`
+  - **DE:** Lichtentaler Allee im Herbst
+  - **FR:** Lichtentaler Allee En automne
+- [ ] `ALT.portrait`
+  - **DE:** Dr. Hildegard Muhle
+  - **FR:** Dr. Hildegard Muhle
+- [ ] `ALT.portrait2`
+  - **DE:** Dr. Hildegard Muhle im Gespräch
+  - **FR:** Dr. Hildegard Muhle Dans la conversation
+- [ ] `ALT.team1`
+  - **DE:** Mitarbeiterin der Praxis
+  - **FR:** Collaborateur de la pratique
+- [ ] `ALT.team2`
+  - **DE:** Mitarbeiterin der Praxis
+  - **FR:** Collaborateur de la pratique
+- [ ] `ALT.team3`
+  - **DE:** Mitarbeiterin der Praxis
+  - **FR:** Collaborateur de la pratique
+- [ ] `ALT.flug`
+  - **DE:** Flugzeug über den Wolken
+  - **FR:** Un avion au-dessus des nuages
+- [ ] `ALT.cockpit`
+  - **DE:** Blick aus dem Cockpit
+  - **FR:** Vue du cockpit
+- [ ] `ALT.fliegerarzt`
+  - **DE:** Flugmedizinische Untersuchung
+  - **FR:** Examen médical aérien
+- [ ] `ALT.stadt`
+  - **DE:** Baden-Baden aus der Luft
+  - **FR:** Baden-Baden De l'air
+- [ ] `ALT.stadt2`
+  - **DE:** Blick über die Dächer von Baden-Baden
+  - **FR:** Regardez les toits de Baden-Baden
+- [ ] `ALT.stadt3`
+  - **DE:** Baden-Baden zwischen den Schwarzwaldhügeln
+  - **FR:** Baden-Baden Entre les collines de la forêt noire
+- [ ] `ALT.stadt4`
+  - **DE:** Baden-Baden mit Stiftskirche
+  - **FR:** Baden-Baden avec fondation
+
+## leistungen.html, funktionelle-medizin.html
+
+- [ ] `SPEKTRUM[0][0]`
+  - **DE:** Diagnostik & Einordnung
+  - **FR:** Diagnostic & Ordonnance
+- [ ] `SPEKTRUM[0][1][0][0]`
+  - **DE:** Funktionelle Anamnese
+  - **FR:** Anamnèse fonctionnelle
+- [ ] `SPEKTRUM[0][1][0][1]`
+  - **DE:** Am Anfang steht eine ausführliche Vorgeschichte: Verlauf der Beschwerden über die Zeit, Auslöser, Lebensphasen, Vorerkrankungen, Operationen, Medikamente, Nahrungsergänzungsmittel, Ernährung, Schlaf, Bewegung und Belastungen. Vorhandene Befunde werden gesichtet und eingeordnet. Diese Anamnese ist der wichtigste diagnostische Baustein und ersetzt keine körperliche Untersuchung oder apparative Diagnostik.
+  - **FR:** Au début, il y a une préhistoire détaillée: le cours des douleurs sur le temps, les déclencheurs, les phases de la vie, les maladies précoce, les opérations, les médicaments, les suppléments alimentaires, la nutrition, le sommeil, l'exercice et les charges. Les résultats présents sont observés et classés. Cette histoire est le principal élément de base diagnostique et ne remplacera pas l'examen physique ou le diagnostic apparatif.
+- [ ] `SPEKTRUM[0][1][1][0]`
+  - **DE:** Gezielte Labordiagnostik
+  - **FR:** Diagnostic de laboratoire ciblé
+- [ ] `SPEKTRUM[0][1][1][1]`
+  - **DE:** Laboruntersuchungen werden begründet ausgewählt und auf die Fragestellung bezogen. Ein einzelner Wert erlaubt selten eine Entscheidung: Messzeitpunkt, natürliche Schwankungen, Medikamente und klinische Beschwerden beeinflussen seine Bedeutung. Pauschale Testpakete erzeugen häufig Befunde ohne Behandlungskonsequenz. Nicht validierte Testverfahren werden nicht als Diagnosegrundlage verwendet.
+  - **FR:** Les essais de laboratoire sont justifiés et liés à la question. Une valeur individuelle permet rarement une décision: le moment de mesure, les fluctuations naturelles, les médicaments et les troubles cliniques influencent son importance. Les paquets de test individuels produisent souvent des résultats sans conséquence de traitement. Les procédures de test non validées ne sont pas utilisées comme base de diagnostic.
+- [ ] `SPEKTRUM[0][1][2][0]`
+  - **DE:** Ernährungs- und Nährstoffstatus
+  - **FR:** Statut alimentaire et nutritif
+- [ ] `SPEKTRUM[0][1][2][1]`
+  - **DE:** Erfasst werden Essgewohnheiten, Verträglichkeiten, Gewichtsverlauf und mögliche Hinweise auf eine unzureichende Versorgung. Ein nachgewiesener Mangel kann gezielt behandelt werden. Daraus folgt kein allgemeiner Nutzen hoher Dosierungen, und auch frei verkäufliche Präparate können Nebenwirkungen und Wechselwirkungen verursachen.
+  - **FR:** Les habitudes alimentaires, les tolérances, le cours de poids et les indices possibles d'une fourniture insuffisante sont capturés. Un défaut démontré peut être traité de manière ciblée. Cela ne suit pas l'utilité générale des doses élevées, et même les préparations en vente libre peuvent causer des effets secondaires et des interactions.
+- [ ] `SPEKTRUM[0][1][3][0]`
+  - **DE:** Umweltmedizinische Einordnung
+  - **FR:** L’instrument médical environnemental
+- [ ] `SPEKTRUM[0][1][3][1]`
+  - **DE:** Umweltmedizin untersucht, ob Beschwerden mit Einflüssen aus Wohnumfeld, Arbeitsplatz oder anderen Expositionen zusammenhängen könnten. Die Beratung umfasst eine genaue Krankheits- und Expositionsgeschichte, vorhandene Befunde und eine allgemeine medizinische Ursachenprüfung. Ursache und Wirkung lassen sich nicht immer eindeutig zuordnen. Nicht validierte Tests und pauschale Entgiftungsmaßnahmen sind kein Ersatz für nachvollziehbare Diagnostik.
+  - **FR:** La médecine environnementale étudie si les douleurs peuvent être liées à des influences provenant du lieu de vie, du lieu de travail ou d'autres expositions. Les conseils comprennent une histoire précise de la maladie et de l'exposition, des résultats existants et un examen général de cause médicale. La cause et l'effet ne peuvent pas toujours être clairement indiqués. Les tests non validés et les mesures de désintoxication passives ne remplacent pas un diagnostic compréhensible.
+- [ ] `SPEKTRUM[1][0]`
+  - **DE:** Ernährung, Verdauung & Regulation
+  - **FR:** Nutrition, digestion et régulation
+- [ ] `SPEKTRUM[1][1][0][0]`
+  - **DE:** Ernährungstherapie
+  - **FR:** Thérapie nutritionnelle
+- [ ] `SPEKTRUM[1][1][0][1]`
+  - **DE:** Ernährungstherapie ist eine medizinisch begründete, individuell angepasste Beratung bei Erkrankungen, die durch Ernährung beeinflusst werden oder besondere Kostformen erfordern. Zu Beginn werden Diagnose, Essgewohnheiten, Beschwerden, Medikamente und vorhandene Befunde erfasst. Ernährung kann eine ärztliche Behandlung sinnvoll ergänzen, aber nicht jede Erkrankung heilen. Einseitige Diäten, nicht begründete Verbote und pauschale Unverträglichkeitstests sind zu vermeiden.
+  - **FR:** La thérapie alimentaire est un conseil médicalement fondé, personnalisé pour les maladies qui sont affectées par la nutrition ou nécessitent des formes de régime spécifiques. Au début, le diagnostic, les habitudes alimentaires, les troubles, les médicaments et les résultats existants sont inclus. La nutrition peut compléter sensiblement un traitement médical, mais ne guérit pas toute maladie. Les régimes unilatérales, les interdictions non fondées et les tests d'intolérance pauvres doivent être évités.
+- [ ] `SPEKTRUM[1][1][1][0]`
+  - **DE:** F.X. Mayr-Medizin und Fastenbegleitung
+  - **FR:** F.X. Médecine de Mayr et l'accompagnement du fast
+- [ ] `SPEKTRUM[1][1][1][1]`
+  - **DE:** Konzepte nach F.X. Mayr befassen sich unter anderem mit Essverhalten, Verdauung und zeitweise angepasster Ernährung. Vor einer möglichen Ernährungsumstellung werden Beschwerden, Vorerkrankungen und Medikamente geprüft. Strenges Fasten kann Kreislauf, Nährstoffversorgung, Elektrolyte und Arzneimittelwirkungen beeinflussen. Für eine pauschale Entfernung angeblicher Giftstoffe gibt es keine überzeugende wissenschaftliche Grundlage.
+  - **FR:** Les concepts selon F.X. Mayr traitent, entre autres, le comportement alimentaire, la digestion et une alimentation ajustée à temps. Avant un changement alimentaire éventuel, les troubles, les maladies précoce et les médicaments sont examinés. La fermeture stricte peut affecter la circulation, l'approvisionnement en nutriments, les électrolytes et les effets médicaux. Pour une élimitation pauvretée des toxines présumées, il n'y a pas de base scientifique convaincante.
+- [ ] `SPEKTRUM[1][1][2][0]`
+  - **DE:** Darmgesundheit und Mikrobiom
+  - **FR:** Santé intestinale et microbiome
+- [ ] `SPEKTRUM[1][1][2][1]`
+  - **DE:** Der Begriff „Darmsanierung“ ist medizinisch nicht einheitlich definiert. Anhaltende Verdauungsbeschwerden benötigen zunächst eine ärztliche Ursachenklärung. Für allgemeine Reinigungs- oder Entgiftungsversprechen fehlt eine belastbare Evidenz. Kommerzielle Mikrobiom-Tests liefern häufig Werte ohne klare Behandlungskonsequenz; ob eine Untersuchung sinnvoll ist, hängt von der konkreten Fragestellung ab.
+  - **FR:** Le terme «dématuration» n'est pas définie en médecine de manière uniforme. Les problèmes digestifs persistants nécessitent d'abord une explication médicale de la cause. Pour les promesses générales de nettoyage ou de détoxification, il n'y a pas de preuve chargée. Les tests de microbiome commerciaux fournissent souvent des valeurs sans conséquence claire du traitement; si un examen est utile, cela dépend de la question concrète.
+- [ ] `SPEKTRUM[1][1][3][0]`
+  - **DE:** Colon-Hydro-Therapie
+  - **FR:** Thérapie hydrocoloniale
+- [ ] `SPEKTRUM[1][1][3][1]`
+  - **DE:** Die Colon-Hydro-Therapie ist eine Darmspülung, bei der Flüssigkeit über den Enddarm eingebracht und wieder abgeleitet wird. Darmspülungen können Krämpfe, Kreislaufprobleme, Infektionen, Elektrolytverschiebungen und selten Verletzungen verursachen. Bei Darmerkrankungen, früheren Operationen sowie Herz- oder Nierenerkrankungen kann das Risiko erhöht sein.
+  - **FR:** La thérapie hydrocolonale est une pulvérisation intestinale dans laquelle le liquide est introduit et redirigé par l'intestin. pulvérisation intestinale peut causer des spasmes, des problèmes circulatoires, des infections, des déplacements d'électrolytes et des blessures rares. Avec des maladies intestinales, des opérations antérieures ainsi que des maladies cardiaques ou rénales, le risque peut être augmenté.
+- [ ] `SPEKTRUM[1][1][4][0]`
+  - **DE:** Orthomolekulare Medizin
+  - **FR:** Médecine ortomoléculique
+- [ ] `SPEKTRUM[1][1][4][1]`
+  - **DE:** Die orthomolekulare Medizin beschäftigt sich mit Vitaminen, Mineralstoffen und anderen körpereigenen oder ernährungsbezogenen Substanzen. Eine seriöse Beratung beginnt mit Ernährungsanamnese, Beschwerden, Medikamenten und bei begründetem Verdacht geeigneter Diagnostik. Für breit angelegte Hochdosisprogramme zur Vorbeugung oder Behandlung verschiedenster Krankheiten ist die Evidenz begrenzt. Eine Einnahme nach dem Prinzip „viel hilft viel“ ist nicht medizinisch begründet.
+  - **FR:** La médecine ortomoléculique s'occupe de vitamines, de minéraux et d'autres substances physiques ou nutritionnelles. Une consultation sérieuse commence par l'anamnèse alimentaire, les maladies, les médicaments et, avec un doute raisonnable de diagnostic approprié. Pour des programmes à grande dose pour la prévention ou le traitement de diverses maladies, les preuves sont limitées. Une prise selon le principe de « beaucoup aide beaucoup » n'est pas médicalement justifiée.
+- [ ] `SPEKTRUM[1][1][5][0]`
+  - **DE:** Hochdosierte Vitamintherapie
+  - **FR:** Thérapie à haute dose de vitamines
+- [ ] `SPEKTRUM[1][1][5][1]`
+  - **DE:** Eine hochdosierte Vitamintherapie führt einzelne Vitamine in Mengen zu, die über der üblichen Ernährung liegen können. Vor einer möglichen Anwendung sind Indikation, Ernährung, Laborwerte, Organfunktion, Medikamente und weitere Präparate zu prüfen. Je nach Vitamin sind Überdosierung, Nieren- oder Leberschäden, Blutungsrisiken und Wechselwirkungen möglich. Während einer Krebsbehandlung dürfen hochdosierte Präparate nur nach Abstimmung mit dem onkologischen Team eingesetzt werden.
+  - **FR:** Une thérapie à haute dose augmente les vitamines individuelles dans des quantités qui peuvent dépasser l'alimentation habituelle. Avant une application possible, il faut vérifier l'indication, la nutrition, les valeurs de laboratoire, la fonction des organes, les médicaments et autres préparations. Selon la vitamine, la surdosage, les dommages aux reins ou au foie, les risques de saignement et les interactions sont possibles. Pendant le traitement du cancer, les préparations à haute dose ne peuvent être utilisées qu'après consultation avec l'équipe oncologique.
+- [ ] `SPEKTRUM[2][0]`
+  - **DE:** Manuelle & regulative Verfahren
+  - **FR:** Méthodes manuelles et réglementaires
+- [ ] `SPEKTRUM[2][1][0][0]`
+  - **DE:** Osteopathie
+  - **FR:** Osteopathie
+- [ ] `SPEKTRUM[2][1][0][1]`
+  - **DE:** Osteopathie umfasst manuelle Untersuchungs- und Behandlungstechniken, bei denen Beweglichkeit, Gewebe und funktionelle Zusammenhänge beurteilt werden. Ein Termin beginnt mit Anamnese und körperlicher Untersuchung; anschließend können passende Mobilisations- oder Weichteiltechniken erwogen werden. Mögliche Einsatzbereiche liegen vor allem bei ausgewählten Beschwerden des Bewegungsapparats. Akute Verletzungen, neurologische Ausfälle oder andere Warnzeichen müssen zuerst medizinisch abgeklärt werden.
+  - **FR:** L'ostéopathie comprend des techniques d'examen manuels et de traitement dans lesquelles la mobilité, les tissus et les connexions fonctionnelles sont évalués. Une date commence par une histoire et un examen physique; ensuite, des techniques de mobilisation ou de légèreté appropriées peuvent être prises. Les domaines d'utilisation possibles sont particulièrement dans les troubles sélectionnés de l'appareil de mouvement. Les blessures aiguës, les défauts neurologiques ou d'autres signes d'alerte doivent d'abord être clarifiés médicamenteux.
+- [ ] `SPEKTRUM[2][1][1][0]`
+  - **DE:** Chirotherapie
+  - **FR:** Chirothérapie
+- [ ] `SPEKTRUM[2][1][1][1]`
+  - **DE:** Chirotherapie bezeichnet ärztliche manuelle Techniken zur Untersuchung und Behandlung bestimmter Funktionsstörungen des Bewegungsapparats. Nach Gespräch und Untersuchung können kontrollierte Mobilisationen oder, sofern medizinisch vertretbar, gezielte Impulse eingesetzt werden. Vor allem Manipulationen an der Wirbelsäule können selten ernste Komplikationen verursachen. Frakturen, schwere Osteoporose, Gefäßerkrankungen oder neue neurologische Symptome erfordern besondere Vorsicht beziehungsweise eine andere Abklärung.
+  - **FR:** Chirothérapie désigne des techniques manuelles médicales pour l'étude et le traitement de certaines troubles du système de mouvement. Après la conversation et l'examen, des mobilisations contrôlées ou, si médicalement représentables, des impulsions ciblées peuvent être utilisées. En particulier, les manipulations dans la colonne vertébrale peuvent rarement causer des complications graves. Les fractures, l'osteoporose grave, les maladies vasculaires ou les nouveaux symptômes neurologiques nécessitent une attention particulière ou une autre explication.
+- [ ] `SPEKTRUM[2][1][2][0]`
+  - **DE:** Akupunktur und TCM
+  - **FR:** Acupuncture et TCM
+- [ ] `SPEKTRUM[2][1][2][1]`
+  - **DE:** Bei der Akupunktur werden feine, sterile Nadeln an ausgewählten Körperstellen gesetzt. Akupunktur kann nach individueller ärztlicher Beurteilung beispielsweise bei bestimmten Schmerzsyndromen ergänzend erwogen werden. Die wissenschaftliche Evidenz ist je nach Beschwerdebild unterschiedlich und traditionelle TCM-Modelle sind nicht mit anatomisch bewiesenen Strukturen gleichzusetzen.
+  - **FR:** Lors de l'acupuncture, des ongles fines et stériles sont placés sur les endroits du corps sélectionnés. l'acupuncture peut être complétée selon une évaluation médicale individuelle, par exemple, avec certains symptômes de douleur. Les preuves scientifiques varient en fonction de l'image d'affection et les modèles traditionnels de TCM ne peuvent pas être identiques à des structures anatomiquement prouvées.
+- [ ] `SPEKTRUM[2][1][3][0]`
+  - **DE:** Neuraltherapie nach Dr. Huneke
+  - **FR:** Neurothérapie par Dr. Huneke
+- [ ] `SPEKTRUM[2][1][3][1]`
+  - **DE:** Bei der Neuraltherapie werden örtliche Betäubungsmittel an ausgewählte Haut-, Muskel- oder Nervenbereiche injiziert. Vor jeder möglichen Anwendung sind Diagnose, Medikamente, Allergien, Blutungsrisiken und die genaue Injektionsstelle zu prüfen. Als invasives Verfahren kann es unter anderem Blutungen, Infektionen, allergische Reaktionen, Nerven- oder Gefäßverletzungen und selten eine systemische Reaktion auf das Lokalanästhetikum verursachen.
+  - **FR:** Lors de la thérapie neurale, les médicaments locaux sont injectés dans des zones sélectionnées de la peau, des muscles ou des nerfs. Avant toute application possible, le diagnostic, les médicaments, les allergies, les risques de saignement et le lieu exact d'injection doivent être examinés. En tant que procédures invasives, il peut provoquer, entre autres, des saignements, des infections, des réactions allergiques, des dommages nerveux ou vasculaires et rarement une réaction systématique sur l'esthétique locale.
+- [ ] `SPEKTRUM[2][1][4][0]`
+  - **DE:** Eigenbluttherapie
+  - **FR:** Thérapie du sang propre
+- [ ] `SPEKTRUM[2][1][4][1]`
+  - **DE:** Bei Formen der Eigenbluttherapie wird Blut entnommen und anschließend unverändert oder aufbereitet wieder verabreicht. Welche Variante gemeint ist, muss vorab eindeutig geklärt werden. Für viele beworbene Einsatzgebiete ist ein verlässlicher Nutzen wissenschaftlich nicht belegt. Mögliche Risiken sind Schmerzen, Blutergüsse, Infektionen, Verunreinigungen und Reaktionen auf zusätzlich verwendete Stoffe.
+  - **FR:** Dans les formes de thérapie auto-bloqueuse, le sang est pris et ensuite remis sans modification ou réparé. quelle variante est menée doit être clairement clarifiée à l'avance. Pour de nombreuses applications proposées, un avantage fiable n'est pas scientifiquement prouvé. Les risques possibles sont la douleur, les gaz sanguins, les infections, les contaminations et les réactions aux substances supplémentaires utilisées.
+- [ ] `SPEKTRUM[2][1][5][0]`
+  - **DE:** Ozon- und Sauerstofftherapie
+  - **FR:** Thérapie de l'ozone et de l'oxygène
+- [ ] `SPEKTRUM[2][1][5][1]`
+  - **DE:** Unter Ozon- und Sauerstofftherapie werden unterschiedliche Anwendungen mit Sauerstoff oder einem Ozon-Sauerstoff-Gemisch zusammengefasst. Für pauschale Aussagen zur Behandlung chronischer Erkrankungen oder zur Leistungssteigerung fehlt eine belastbare wissenschaftliche Grundlage. Ozon darf nicht eingeatmet werden, und invasive Anwendungen können zusätzliche Risiken wie Infektion, Gefäßverletzung oder unerwünschte Reaktionen mit sich bringen.
+  - **FR:** Dans le cadre de la thérapie à l'ozone et à l'oxygène, différentes applications sont combinées avec l'oxygène ou un mélange d'oxygène à l'ozone. Pour les déclarations pauvres sur le traitement des maladies chroniques ou l'amélioration des performances, il n'y a pas de base scientifique lourde. l'ozone ne doit pas être inhalé, et les applications invasives peuvent entraîner des risques supplémentaires tels que l'infection, la blessure vasculaire ou les réactions indésirables.
+- [ ] `SPEKTRUM[2][1][6][0]`
+  - **DE:** Homöopathie
+  - **FR:** Homéopathie
+- [ ] `SPEKTRUM[2][1][6][1]`
+  - **DE:** Homöopathie beruht auf einem historischen Behandlungskonzept und verwendet meist stark verdünnte Zubereitungen, die nach einem ausführlichen Gespräch ausgewählt werden. Eine spezifische Wirksamkeit homöopathischer Mittel über Placeboeffekte hinaus ist wissenschaftlich nicht belegt. Homöopathie ersetzt weder Impfungen noch eine notwendige diagnostische, medikamentöse oder operative Behandlung.
+  - **FR:** L'homéopathie est basée sur un concept de traitement historique et utilise généralement des préparations fortement diluées, sélectionnées après une conversation détaillée. Une efficacité spécifique des médicaments homéopathiques au-delà des effets placebo n'est pas scientifiquement prouvée. l'homéopathie ne remplace pas les vaccins ni le traitement diagnostique, médicamenteux ou chirurgical nécessaire.
+- [ ] `SPEKTRUM[2][1][7][0]`
+  - **DE:** Hypnotherapie und mentale Medizin
+  - **FR:** Hypnotherapie et médecine mentale
+- [ ] `SPEKTRUM[2][1][7][1]`
+  - **DE:** Hypnotherapie nutzt einen Zustand fokussierter Aufmerksamkeit, um Vorstellungen, Wahrnehmungen und eingeübte Reaktionen therapeutisch zu bearbeiten. Zu Beginn werden Anliegen, gesundheitliche Vorgeschichte, Ziel und Grenzen besprochen; die betroffene Person bleibt ansprechbar und behält die Kontrolle. Die Studienlage unterscheidet sich deutlich nach Anwendungsgebiet. Sie ersetzt keine notwendige psychiatrische, psychotherapeutische oder körpermedizinische Diagnostik und Behandlung.
+  - **FR:** Hypnotherapy utilise un état d'attention focalisée pour traiter thérapeutiquement les idées, les perceptions et les réactions pratiquées. Au début, les préoccupations, l'historique de la santé, le but et les limites sont discutés; la personne concernée reste interrogable et maintient le contrôle. L'établissement d'étude diffère considérablement selon le domaine d'application. Il ne remplacera pas le diagnostic et le traitement psychiatriques, psychothérapeutiques ou physiologiques nécessaires.
+- [ ] `SPEKTRUM[3][0]`
+  - **DE:** Spezialisierte Sprechstunden
+  - **FR:** Hours de conversation spécialisés
+- [ ] `SPEKTRUM[3][1][0][0]`
+  - **DE:** Hormon- und Stoffwechselmedizin
+  - **FR:** Médecine hormonale et métabolique
+- [ ] `SPEKTRUM[3][1][0][1]`
+  - **DE:** Bioidentische Hormone besitzen dieselbe molekulare Struktur wie entsprechende körpereigene Hormone. Vor einer möglichen Behandlung werden Beschwerden, Lebensphase, Vorerkrankungen, familiäre Risiken, Medikamente und geeignete Befunde eingeordnet. Eine Anwendung kommt nur bei bestätigter medizinischer Indikation und nach individueller Nutzen-Risiko-Abwägung infrage. „Bioidentisch“ oder „natürlich“ bedeutet nicht automatisch sicherer.
+  - **FR:** Les hormones bio-identes ont la même structure moléculaire que les hormones corporelles correspondantes. Avant un traitement possible, des troubles, des phases de vie, des maladies précoce, des risques familiaux, des médicaments et des résultats appropriés sont prescrits. Une application n'est demandée qu'avec des indications médicales confirmées et selon une évaluation de risque d'intérêt individuel. "bio-ident" ou "naturel" ne signifie pas automatiquement plus sûr.
+- [ ] `SPEKTRUM[3][1][1][0]`
+  - **DE:** Begleitende integrative Onkologie
+  - **FR:** Oncologie intégrative accompagnée
+- [ ] `SPEKTRUM[3][1][1][1]`
+  - **DE:** Sammelbezeichnung für mögliche ergänzende Maßnahmen während oder nach einer Krebserkrankung. Ein Beratungsgespräch bezieht Diagnose, onkologischen Therapieplan, Beschwerden, Medikamente und sämtliche Nahrungsergänzungsmittel ein. Ergänzende Verfahren heilen Krebs nicht nachweislich und dürfen Operation, Bestrahlung oder medikamentöse Standardtherapie niemals ersetzen oder verzögern.
+  - **FR:** Nombre collectif pour les éventuelles mesures complémentaires pendant ou après un cancer. Une consultation implique le diagnostic, le plan de thérapie oncologique, les plaintes, les médicaments et tous les suppléments alimentaires. Les procédures complémentaires ne guérissent pas le cancer de manière prouvée et ne doivent jamais remplacer ou retarder l'opération, la radiation ou la thérapie standard médicamenteuse.
+- [ ] `SPEKTRUM[3][1][2][0]`
+  - **DE:** Misteltherapie
+  - **FR:** Mistel thérapie
+- [ ] `SPEKTRUM[3][1][2][1]`
+  - **DE:** Bei der Misteltherapie werden Präparate aus Mistelextrakten meist durch Injektionen verabreicht. Vor einer möglichen ergänzenden Anwendung müssen Krebsart, Therapiephase, Blutwerte, Medikamente und besondere Risiken mit der behandelnden Onkologie abgestimmt werden. Die Studienlage zu Lebensqualität und Beschwerden ist uneinheitlich; eine krebsheilende oder tumorverkleinernde Wirkung ist nicht belegt.
+  - **FR:** Lors de la thérapie des mythes, les préparations des extraits de mythes sont généralement administrées par injection. Avant une application complémentaire possible, le type de cancer, la phase thérapeutique, les valeurs sanguines, les médicaments et les risques spéciaux doivent être ajustés avec l'oncologie traitant. L'étude sur la qualité de vie et les troubles est inégale; un effet cancérigène ou de réduction du tumor n'est pas prouvé.
+- [ ] `SPEKTRUM[3][1][3][0]`
+  - **DE:** Schmerzmedizin
+  - **FR:** Médecine de douleur
+- [ ] `SPEKTRUM[3][1][3][1]`
+  - **DE:** Schmerztherapie beginnt mit einer ausführlichen Anamnese, körperlichen Untersuchung und, falls erforderlich, weiterer Diagnostik. Nach ärztlicher Einordnung können medikamentöse und nichtmedikamentöse Bausteine sowie aktive Bewältigungsstrategien kombiniert werden. Ziele können bessere Funktion, Schlaf und Teilhabe sein, nicht zwingend vollständige Schmerzfreiheit. Neue Lähmungen, Brustschmerz, Atemnot oder andere Warnzeichen benötigen sofortige Abklärung.
+  - **FR:** La thérapie de la douleur commence par une histoire détaillée, un examen physique et, le cas échéant, un diagnostic supplémentaire. Après l'arrêt médical, des pierres médicinales et non médicinales ainsi que des stratégies de gestion actives peuvent être combinées. les objectifs peuvent être une meilleure fonction, le sommeil et la participation, pas nécessairement une totale libération de la douleur. Nouvelles gonflements, douleur dans le sein, respiration ou autres signes d'alerte nécessitent une explication immédiate.
+- [ ] `SPEKTRUM[3][1][4][0]`
+  - **DE:** Reise- und Flugmedizin
+  - **FR:** Voyage et médecine aérienne
+- [ ] `SPEKTRUM[3][1][4][1]`
+  - **DE:** Reise- und flugmedizinische Beratung richtet sich nach Reiseziel, Route, Dauer, Saison, geplanten Aktivitäten und individuellen Gesundheitsrisiken. Im persönlichen Gespräch werden Vorerkrankungen, Schwangerschaft, Medikamente, Allergien und der vollständige Impfstatus geprüft. Länderbestimmungen und medizinische Empfehlungen können sich ändern und werden jeweils aktuell geprüft.
+  - **FR:** Les conseils médicaux de voyage et de vol sont axés sur les destinations, la route, la durée, la saison, les activités prévues et les risques individuels pour la santé. Dans la conversation personnelle, les maladies préalables, la grossesse, les médicaments, les allergies et le statut complet du vaccin sont examinées. Les règles nationales et les recommandations médicales peuvent changer et sont actuellement examinées.
+- [ ] `SPEKTRUM[3][1][5][0]`
+  - **DE:** Sportmedizinische Einordnung
+  - **FR:** L'installation médicale sportive
+- [ ] `SPEKTRUM[3][1][5][1]`
+  - **DE:** Belastbarkeit, Regeneration, Trainingsverträglichkeit und Beschwerden am Bewegungsapparat werden gemeinsam mit dem übrigen Gesundheitsbild betrachtet. Ob eine spezielle Untersuchung sinnvoll oder erforderlich ist, hängt von Alter, Vorerkrankungen, Risikofaktoren und geplanter Belastung ab. Eine pauschale Freigabe zur sportlichen Belastung ist ohne persönliche Beurteilung nicht möglich.
+  - **FR:** La charge, la régénération, la tolérance à l'entraînement et les troubles de l'appareil musculaire sont considérés en association avec le reste de l'image de la santé. Si une enquête spécifique est significative ou nécessaire dépend de l'âge, des maladies précoce, des facteurs de risque et de la charge planifiée. Une libération passive à la charge sportive n'est pas possible sans évaluation personnelle.
+
+## ernaehrungsmedizin.html
+
+- [ ] `SERVICES.ernaehrungsmedizin.html.nav`
+  - **DE:** Ernährungs- & Mayr-Medizin
+  - **FR:** Nutrition et médecine Mayr
+- [ ] `SERVICES.ernaehrungsmedizin.html.subtitle`
+  - **DE:** Ernährung und Verdauung
+  - **FR:** Nutrition et digestion
+- [ ] `SERVICES.ernaehrungsmedizin.html.card`
+  - **DE:** Ernährung, Verdauung und Mikrobiom als eigenes System: ärztlich begleitet, ohne Entgiftungsversprechen.
+  - **FR:** Nutrition, digestion et microbiome comme système propre: accompagné par un médecin, sans promesses de détoxification.
+- [ ] `SERVICES.ernaehrungsmedizin.html.title`
+  - **DE:** Ernährungs- & Mayr-Medizin in Baden-Baden | Dr. Muhle
+  - **FR:** Nutrition et médecine Mayr | Dr. Muhle, Baden-Baden
+- [ ] `SERVICES.ernaehrungsmedizin.html.desc`
+  - **DE:** Ärztlich begleitete Ernährungs- und F.X. Mayr-Medizin in Baden-Baden: Verdauung, Mikrobiom und Nährstoffe funktionell einordnen, ohne Detox-Versprechen.
+  - **FR:** Médicalement accompagné de la nutrition et de la médecine F.X. Mayr Baden-Baden: la digestion, les microbiomes et les nutriments fonctionnellement ordonner, sans promesses de détox.
+- [ ] `SERVICES.ernaehrungsmedizin.html.h1`
+  - **DE:** Ernährungs- und Mayr-Medizin in Baden-Baden
+  - **FR:** Nutrition et médecine Mayr Baden-Baden
+- [ ] `SERVICES.ernaehrungsmedizin.html.lede`
+  - **DE:** Eine ärztliche Begleitung ordnet Ernährung, Verdauung und persönliche Risiken ein. Eine garantierte Entgiftung oder Gewichtsabnahme lässt sich daraus nicht ableiten.
+  - **FR:** Un accompagnement médical organise la nutrition, la digestion et les risques personnels. Une détoxication garantie ou une perte de poids ne peut pas être retirée.
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[0][0]`
+  - **DE:** Verdauung als Kette
+  - **FR:** La digestion comme chaîne
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[0][1]`
+  - **DE:** Essverhalten, Magensäure, Enzyme, Galle, Schleimhaut und Mikrobiom hängen zusammen. Der Blick auf die Kette hilft, gezielter zu fragen, welche Abklärung sinnvoll ist.
+  - **FR:** Le comportement alimentaire, l'acide gastrique, les enzymes, la gale, la muqueuse et le microbiome sont liés ensemble. La vue sur la chaîne aide à demander plus ciblé quelle explication est utile.
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[1][0]`
+  - **DE:** „Detox“ ohne Versprechen
+  - **FR:** « Détox » sans promesses
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[1][1]`
+  - **DE:** „Detox“ ist kein definierter medizinischer Begriff. Für das pauschale Entfernen nicht benannter „Gifte“ gibt es keine belastbare Grundlage.
+  - **FR:** « Detox » n’est pas un terme médical défini. Il n’y a pas de base chargée pour l’élimination pauvre des « toxines » non désignées.
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[2][0]`
+  - **DE:** F.X. Mayr, ärztlich eingeordnet
+  - **FR:** F.X. Mayr, médicalement ordonné
+- [ ] `SERVICES.ernaehrungsmedizin.html.kurz[2][1]`
+  - **DE:** Das Konzept nach Franz Xaver Mayr richtet den Blick auf Essverhalten und eine zeitweise angepasste Ernährung. Welche Elemente sinnvoll und verträglich sind, wird individuell geprüft.
+  - **FR:** Le concept de Franz Xaver Mayr se concentre sur le comportement alimentaire et une alimentation ajustée à temps. Quels éléments sont sensibles et tolérants, sont examinés individuellement.
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf_h`
+  - **DE:** Ärztliche Untersuchung und möglicher Ablauf
+  - **FR:** Examen médical et éventuel déroulement
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf[0][0]`
+  - **DE:** Vorgespräch und Untersuchung
+  - **FR:** Prévisions et enquêtes
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf[0][1]`
+  - **DE:** Vor einer stark veränderten Ernährung sollten Beschwerden, Vorerkrankungen, Gewichtsentwicklung, Essverhalten, Medikamente und vorhandene Befunde besprochen werden. Je nach Situation kann weitere Diagnostik erforderlich sein.
+  - **FR:** Avant une alimentation fortement modifiée, il convient de discuter des troubles, des maladies précoce, du développement de poids, du comportement alimentaire, des médicaments et des résultats existants.
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf[1][0]`
+  - **DE:** Individuelle Planung
+  - **FR:** Planification individuelle
+- [ ] `SERVICES.ernaehrungsmedizin.html.ablauf[1][1]`
+  - **DE:** Erst nach der medizinischen Einordnung kann entschieden werden, ob und in welcher Form eine Ernährungsumstellung vertretbar ist. Verlauf und Verträglichkeit müssen beobachtet werden. Ein pauschales Vorgehen ist nicht für alle Menschen geeignet.
+  - **FR:** Ce n'est qu'après l'arrêt médical que vous pouvez décider si et dans quelle forme un changement alimentaire est représentatif. le cours et la tolérance doivent être observés. une procédure pauvre n'est pas appropriée à tous les individus.
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung_h`
+  - **DE:** Rolle von Ernährung und Verdauung
+  - **FR:** Rôle de la nutrition et de la digestion
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung[0]`
+  - **DE:** Eine ausgewogene Ernährung, ausreichende Flüssigkeitszufuhr und ein angepasstes Essverhalten können die Gesundheit unterstützen. Beschwerden des Verdauungssystems können jedoch viele Ursachen haben und benötigen bei anhaltendem oder ungewöhnlichem Verlauf eine medizinische Abklärung.
+  - **FR:** Une alimentation équilibrée, un apport suffisant de liquide et un comportement alimentaire adapté peuvent favoriser la santé. Cependant, les troubles du système digestif peuvent avoir de nombreuses causes et nécessiter une explication médicale lorsqu'ils sont persistants ou inhabituels.
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung[1]`
+  - **DE:** Der Körper verfügt vor allem über Leber, Nieren, Lunge und Darm über eigene Stoffwechsel- und Ausscheidungsprozesse. Eine Ernährungskur kann diese Organe nicht pauschal „reinigen“ und ersetzt keine Behandlung einer Organerkrankung.
+  - **FR:** Le corps dispose principalement du foie, des reins, des poumons et de ses propres processus métaboliques et d'excrétion. Un régime alimentaire ne peut pas « nettoyer » ces organes en permanence et ne remplacera pas le traitement d'une maladie d'organes.
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung_note[0]`
+  - **DE:** Realistische Einordnung
+  - **FR:** L’organisation réaliste
+- [ ] `SERVICES.ernaehrungsmedizin.html.anwendung_note[1]`
+  - **DE:** Es gibt weder eine Garantie auf Gewichtsverlust noch auf eine Besserung chronischer Beschwerden. Ziele und Risiken müssen individuell besprochen werden.
+  - **FR:** Il n'y a pas de garantie pour la perte de poids ou pour une amélioration des troubles chroniques. les objectifs et les risques doivent être discutés individuellement.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep_h`
+  - **DE:** Vorbereitung und Nachsorge
+  - **FR:** Préparation et suivi
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[0][0]`
+  - **DE:** Vor einer Ernährungsumstellung
+  - **FR:** Avant un changement alimentaire
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[0][1][0]`
+  - **DE:** Vorerkrankungen, Schwangerschaft, Essstörungen und frühere Kreislaufprobleme angeben.
+  - **FR:** Pré-maladies, grossesse, troubles de l'alimentation et problèmes circulatoires antérieurs.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[0][1][1]`
+  - **DE:** Alle Medikamente und Nahrungsergänzungsmittel vollständig nennen.
+  - **FR:** Tous les médicaments et les suppléments alimentaires sont mentionnés complètement.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[0][1][2]`
+  - **DE:** Bei Diabetes oder Erkrankungen von Leber, Nieren oder Herz vorab ärztlichen Rat einholen.
+  - **FR:** En cas de diabète ou de maladies du foie, des reins ou du cœur, consulter un médecin à l'avance.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[1][0]`
+  - **DE:** Im Verlauf und danach
+  - **FR:** Au cours et après
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[1][1][0]`
+  - **DE:** Ausreichendes Trinken und die vereinbarte Nährstoffzufuhr beachten.
+  - **FR:** Prendre soin de la consommation suffisante et de l'apport alimentaire convenu.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[1][1][1]`
+  - **DE:** Beschwerden und Kreislaufreaktionen beobachten und melden.
+  - **FR:** Surveiller et signaler les plaintes et les réactions circulaire.
+- [ ] `SERVICES.ernaehrungsmedizin.html.prep[1][1][2]`
+  - **DE:** Eine eingeschränkte Ernährung nicht ohne Rücksprache verlängern oder verschärfen.
+  - **FR:** Un régime alimentaire limité ne peut pas être prolongé ou renforcé sans consultation.
+- [ ] `SERVICES.ernaehrungsmedizin.html.risk_h`
+  - **DE:** Mögliche Risiken
+  - **FR:** Risques possibles
+- [ ] `SERVICES.ernaehrungsmedizin.html.risks[0][0]`
+  - **DE:** Fasten und eingeschränkte Ernährung
+  - **FR:** Alimentation rapide et limitée
+- [ ] `SERVICES.ernaehrungsmedizin.html.risks[0][1]`
+  - **DE:** Möglich sind Hunger, Kopfschmerz, Schwäche, Schwindel, Konzentrationsprobleme, Muskelabbau, Verstopfung oder Durchfall. Eine unzureichende Nährstoffzufuhr kann gesundheitlich relevant werden.
+  - **FR:** Il est possible que la faim, la douleur de tête, la faiblesse, la démangeaisons, les problèmes de concentration, la dégradation musculaire, la constipation ou la diarrhée. Une consommation insuffisante de nutriments peut être pertinente pour la santé.
+- [ ] `SERVICES.ernaehrungsmedizin.html.risks[1][0]`
+  - **DE:** Kreislauf, Elektrolyte und Medikamente
+  - **FR:** Circuit, électrolytes et médicaments
+- [ ] `SERVICES.ernaehrungsmedizin.html.risks[1][1]`
+  - **DE:** Flüssigkeits- und Elektrolytverschiebungen können den Kreislauf belasten. Veränderte Nahrungsaufnahme und Gewichtsentwicklung können die Wirkung oder Dosierung von Medikamenten beeinflussen, besonders bei Diabetes oder Blutdruckerkrankungen.
+  - **FR:** Les transferts de liquides et d'électrolytes peuvent affecter la circulation. l'apport alimentaire et le développement du poids modifiés peuvent affecter l'effet ou la dose des médicaments, en particulier dans le diabète ou les maladies de la pression artérielle.
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra_h`
+  - **DE:** Gegenanzeigen und besondere Vorsicht
+  - **FR:** Contra-annonces et prudence particulière
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra[0]`
+  - **DE:** Strenges Fasten oder stark eingeschränkte Ernährung kann unter anderem bei Schwangerschaft und Stillzeit, im Kindes- und Jugendalter, bei Essstörungen, Untergewicht, Gebrechlichkeit sowie bestimmten Stoffwechsel-, Leber-, Nieren- oder Herzerkrankungen ungeeignet sein.
+  - **FR:** Un fast strict ou une alimentation très restreinte peut être inapproprié, entre autres, pendant la grossesse et l'allaitement, dans l'enfance et l'adolescence, pour les troubles de l'alimentation, le sous-poids, la fragilité et certaines maladies métaboliques, hépatiques, rénales ou cardiaques.
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra[1]`
+  - **DE:** Ohnmacht, Verwirrtheit, anhaltendes Erbrechen, starke Schwäche, Herzrhythmusstörungen, Brustschmerz oder ausgeprägte Austrocknung erfordern eine rasche medizinische Abklärung.
+  - **FR:** L'impuissance, la confusion, la vomissements persistants, la faiblesse intense, les troubles du rythme cardiaque, la douleur dans le sein ou l'extrémité exige une explication médicale rapide.
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra_note[0]`
+  - **DE:** Medikamente nicht selbst ändern
+  - **FR:** Ne pas modifier les médicaments vous-même
+- [ ] `SERVICES.ernaehrungsmedizin.html.contra_note[1]`
+  - **DE:** Verordnete Arzneimittel dürfen wegen einer Kur weder abgesetzt noch eigenmächtig angepasst werden. Änderungen gehören in ärztliche Hand.
+  - **FR:** Les médicaments prescrits ne doivent pas être suspendus ou ajustés de manière indépendante en raison d'un traitement. les modifications sont à la main du médecin.
+- [ ] `SERVICES.ernaehrungsmedizin.html.evidence_h`
+  - **DE:** Wissenschaftliche Grenzen
+  - **FR:** Les frontières scientifiques
+- [ ] `SERVICES.ernaehrungsmedizin.html.evidence`
+  - **DE:** Für kommerzielle Detox- oder Reinigungsprogramme fehlen überzeugende Belege für die Entfernung angeblicher Giftstoffe. Kurzfristige Gewichtsveränderungen belegen keine Entgiftung und sind nicht automatisch dauerhaft. Eine medizinisch begründete Ernährungsintervention muss von allgemeinen Detox-Versprechen unterschieden werden.
+  - **FR:** Pour les programmes de détoxisation ou de nettoyage commerciaux, il n'y a pas de preuves convaincantes pour l'élimination des toxines présumées. Les changements de poids à court terme ne prouvent pas de détoxisation et ne sont pas automatiquement durables. Une intervention alimentaire médicalement motivée doit être distinguée des promesses générales de détoxisation.
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[0][0]`
+  - **DE:** Entgiftet eine F.X. Mayr-Kur den Körper?
+  - **FR:** Un F.X. Mayr-Cure détoxifie-t-il le corps ?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[0][1]`
+  - **DE:** Eine pauschale Entfernung nicht näher bezeichneter „Gifte“ ist wissenschaftlich nicht belegt. Der Körper besitzt eigene Stoffwechsel- und Ausscheidungsorgane.
+  - **FR:** Une distance passive de « toxines » non plus connues n’est pas scientifiquement prouvée. le corps possède ses propres organes métaboliques et sécréatifs.
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[1][0]`
+  - **DE:** Ist Fasten für alle geeignet?
+  - **FR:** La fête est-elle adaptée à tous ?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[1][1]`
+  - **DE:** Nein. Vorerkrankungen, Medikamente, Alter, Ernährungszustand und persönliche Risiken müssen berücksichtigt werden.
+  - **FR:** Les pré-maladies, les médicaments, l'âge, l'état alimentaire et les risques personnels doivent être pris en compte.
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[2][0]`
+  - **DE:** Kann ich damit sicher abnehmen?
+  - **FR:** Est-ce que je peux perdre en toute sécurité ?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[2][1]`
+  - **DE:** Nein. Eine Gewichtsabnahme und deren Dauerhaftigkeit können nicht garantiert werden.
+  - **FR:** Une perte de poids et sa durabilité ne peuvent pas être garanties.
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[3][0]`
+  - **DE:** Brauche ich einen Mikrobiom-Test?
+  - **FR:** Dois-je faire un test microbiome ?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[3][1]`
+  - **DE:** Nicht automatisch. Kommerzielle Stuhltests liefern häufig Werte ohne klare Behandlungskonsequenz. Ob eine Untersuchung sinnvoll ist, hängt von der konkreten Fragestellung ab.
+  - **FR:** Non automatiquement. les tests de siège commerciaux fournissent souvent des valeurs sans conséquence claire du traitement. si une enquête est significative, cela dépend de la question concrète.
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[4][0]`
+  - **DE:** Wie lange dauert die Kur?
+  - **FR:** Combien de temps dure la guérison?
+- [ ] `SERVICES.ernaehrungsmedizin.html.faqs[4][1]`
+  - **DE:** Ohne bestätigtes Praxisangebot und individuelle medizinische Prüfung ist keine seriöse Zeitangabe möglich.
+  - **FR:** Sans une offre de pratique confirmée et un examen médical individuel, aucune date sérieuse n'est possible.
+- [ ] `SERVICES.ernaehrungsmedizin.html.closing`
+  - **DE:** Diese Informationen ersetzen keine Untersuchung, Diagnose oder persönliche Ernährungs- und Behandlungsempfehlung. Stark eingeschränkte Ernährung sollte bei gesundheitlichen Risiken nur ärztlich begleitet erfolgen.
+  - **FR:** Ces informations ne remplacent pas l'étude, le diagnostic ou les recommandations personnelles de la nutrition et du traitement. une alimentation strictement limitée ne devrait être effectuée que avec un accompagnement médical en cas de risque pour la santé.
+
+## hormonmedizin.html
+
+- [ ] `SERVICES.hormonmedizin.html.nav`
+  - **DE:** Hormon- & Stoffwechselmedizin
+  - **FR:** Médecine hormonale et métabolique
+- [ ] `SERVICES.hormonmedizin.html.subtitle`
+  - **DE:** Hormone und Stoffwechsel
+  - **FR:** Hormones et métabolisme
+- [ ] `SERVICES.hormonmedizin.html.card`
+  - **DE:** Hormone wirken in Regelkreisen. Beurteilt wird das Zusammenspiel, nicht der Einzelwert.
+  - **FR:** Les hormones agissent dans les cercles de règles. l'interaction est jugée, pas la valeur individuelle.
+- [ ] `SERVICES.hormonmedizin.html.title`
+  - **DE:** Hormon- & Stoffwechselmedizin Baden-Baden | Dr. Muhle
+  - **FR:** Médecine hormonale et métabolique | Dr. Muhle
+- [ ] `SERVICES.hormonmedizin.html.desc`
+  - **DE:** Hormon- und Stoffwechselmedizin in Baden-Baden: Regelkreise verstehen, Laborwerte im Zusammenhang beurteilen, bioidentische Hormone nur bei klarer Indikation.
+  - **FR:** médecine hormonale et métabolique en Baden-BadenComprendre les règles, évaluer les valeurs de laboratoire en relation, hormones bioidentes seulement avec une indication claire.
+- [ ] `SERVICES.hormonmedizin.html.h1`
+  - **DE:** Hormon- und Stoffwechselmedizin in Baden-Baden
+  - **FR:** médecine hormonale et métabolique en Baden-Baden
+- [ ] `SERVICES.hormonmedizin.html.lede`
+  - **DE:** Hormone werden im Zusammenhang beurteilt: mit Beschwerden, Lebensphase und Risiken. „Bioidentisch“ sagt nichts über Notwendigkeit oder Sicherheit.
+  - **FR:** Les hormones sont évaluées dans le contexte: avec les troubles, la phase de la vie et les risques. « biodynamique » ne dit rien sur la nécessité ou la sécurité.
+- [ ] `SERVICES.hormonmedizin.html.kurz[0][0]`
+  - **DE:** Regelkreise statt Einzelwerte
+  - **FR:** Règles au lieu de valeurs individuelles
+- [ ] `SERVICES.hormonmedizin.html.kurz[0][1]`
+  - **DE:** Schilddrüse, Nebenniere, Geschlechtshormone und Insulin wirken zusammen. Ein einzelner auffälliger Wert erlaubt selten eine Entscheidung.
+  - **FR:** Les thyroïdes, les reins, les hormones sexuelles et l'insuline agissent ensemble. Une valeur remarquable individuelle permet rarement une décision.
+- [ ] `SERVICES.hormonmedizin.html.kurz[1][0]`
+  - **DE:** Was „bioidentisch“ bedeutet
+  - **FR:** Ce que signifie « bio-identité »
+- [ ] `SERVICES.hormonmedizin.html.kurz[1][1]`
+  - **DE:** Bioidentische Hormone haben dieselbe Struktur wie körpereigene. „Bioidentisch“ oder „natürlich“ heißt nicht automatisch besser verträglich oder sicherer.
+  - **FR:** Les hormones bio-identes ont la même structure que celles du corps. « bio-identes » ou « naturels » ne signifient pas automatiquement plus tolérants ou plus sûrs.
+- [ ] `SERVICES.hormonmedizin.html.kurz[2][0]`
+  - **DE:** Zulassung und Rezeptur
+  - **FR:** Admission et réception
+- [ ] `SERVICES.hormonmedizin.html.kurz[2][1]`
+  - **DE:** Zugelassene Arzneimittel sind in einem geregelten Verfahren geprüft. Individuelle Rezepturen haben nicht automatisch dieselbe Datengrundlage.
+  - **FR:** Les médicaments autorisés sont vérifiés dans une procédure réglementée. les recettes individuelles n'ont pas automatiquement la même base de données.
+- [ ] `SERVICES.hormonmedizin.html.ablauf_h`
+  - **DE:** Anamnese und geeignete Diagnostik
+  - **FR:** Anamnèse et diagnostic approprié
+- [ ] `SERVICES.hormonmedizin.html.ablauf[0][0]`
+  - **DE:** Ärztliche Anamnese
+  - **FR:** Anamnèse médicale
+- [ ] `SERVICES.hormonmedizin.html.ablauf[0][1]`
+  - **DE:** Besprochen werden Beschwerden, Zyklus oder Menopause, Vorerkrankungen, Operationen, familiäre Risiken, bisherige Hormonbehandlungen und alle Medikamente. Besonders wichtig sind Angaben zu Thrombosen sowie Brust-, Gebärmutter-, Leber- und Herz-Kreislauf-Erkrankungen.
+  - **FR:** Les problèmes, le cycle ou la ménopause, les maladies précoce, les opérations chirurgicales, les risques familiaux, les traitements hormonaux antérieurs et tous les médicaments sont discutés. Les informations sur les thromboses ainsi que les maladies du sein, de l'utérus, du foie et du cardiovasculaire sont particulièrement importantes.
+- [ ] `SERVICES.hormonmedizin.html.ablauf[1][0]`
+  - **DE:** Diagnostische Einordnung
+  - **FR:** L’installation diagnostique
+- [ ] `SERVICES.hormonmedizin.html.ablauf[1][1]`
+  - **DE:** Die notwendige Untersuchung richtet sich nach Beschwerden, Lebensphase und möglicher Indikation. Einzelne Laborwerte dürfen nicht isoliert behandelt werden. Messzeitpunkt, natürliche Schwankungen, Medikamente und klinische Beschwerden beeinflussen ihre Bedeutung.
+  - **FR:** L'étude nécessaire est axée sur les troubles, la phase de vie et les indications possibles. les valeurs de laboratoire individuelles ne doivent pas être traitées à l'isolement. le temps de mesure, les fluctuations naturelles, les médicaments et les troubles cliniques affectent leur importance.
+- [ ] `SERVICES.hormonmedizin.html.anwendung_h`
+  - **DE:** Mögliche Anwendung nur bei medizinischer Indikation
+  - **FR:** Possible utilisation uniquement en cas d'indication médicale
+- [ ] `SERVICES.hormonmedizin.html.anwendung[0]`
+  - **DE:** Eine Hormontherapie kann bei bestimmten, ärztlich diagnostizierten Beschwerden oder Hormonausfällen erwogen werden. Ob sie geeignet ist, hängt von Nutzen, Risiken, Alter, Zeitpunkt, Begleiterkrankungen und persönlichen Präferenzen ab.
+  - **FR:** Une thérapie hormonal peut être conçue pour certains dysfonctionnements médicaux diagnostiqués ou pertes hormonales. S'il est approprié dépend des avantages, des risques, de l'âge, du moment, des maladies de compagnie et des préférences personnelles.
+- [ ] `SERVICES.hormonmedizin.html.anwendung[1]`
+  - **DE:** Es werden keine Wirkungen zur Verjüngung, sicheren Gewichtsabnahme, allgemeinen Leistungssteigerung oder Verbesserung der Sexualität versprochen.
+  - **FR:** Il n'y a pas d'effets promis pour la jeunesse, la perte de poids sûre, une amélioration générale des performances ou une amélioration de la sexualité.
+- [ ] `SERVICES.hormonmedizin.html.anwendung_note[0]`
+  - **DE:** Gemeinsame Entscheidung
+  - **FR:** Décision commune
+- [ ] `SERVICES.hormonmedizin.html.anwendung_note[1]`
+  - **DE:** Behandlungsziel, Alternativen, Darreichungsform, niedrigste geeignete Dosis und Dauer gehören in ein persönliches ärztliches Gespräch. Diese Seite gibt keine individuelle Empfehlung.
+  - **FR:** Le but du traitement, les alternatives, la forme de dosage, la dose appropriée la plus faible et la durée comprennent une conversation personnelle avec un médecin.
+- [ ] `SERVICES.hormonmedizin.html.prep_h`
+  - **DE:** Vor dem Termin und im Verlauf
+  - **FR:** Avant et pendant la date
+- [ ] `SERVICES.hormonmedizin.html.prep[0][0]`
+  - **DE:** Zum ersten Termin mitbringen
+  - **FR:** Pour la première date, apporter
+- [ ] `SERVICES.hormonmedizin.html.prep[0][1][0]`
+  - **DE:** Aktuelle Befunde, Arztbriefe und frühere Hormonlaborwerte.
+  - **FR:** Résultats actuels, lettres médicales et valeurs de laboratoire hormonaux antérieures.
+- [ ] `SERVICES.hormonmedizin.html.prep[0][1][1]`
+  - **DE:** Vollständige Liste aller Medikamente und Nahrungsergänzungsmittel.
+  - **FR:** Liste complète de tous les médicaments et les suppléments alimentaires.
+- [ ] `SERVICES.hormonmedizin.html.prep[0][1][2]`
+  - **DE:** Angaben zu Thrombosen, Krebserkrankungen und familiären Risiken.
+  - **FR:** Données sur les thromboses, les maladies cancéreuses et les risques familiaux.
+- [ ] `SERVICES.hormonmedizin.html.prep[1][0]`
+  - **DE:** Verlaufskontrollen
+  - **FR:** Contrôles de cours
+- [ ] `SERVICES.hormonmedizin.html.prep[1][1][0]`
+  - **DE:** Wirksamkeit, Beschwerden und Nebenwirkungen regelmäßig neu bewerten.
+  - **FR:** Evaluer régulièrement l'efficacité, les douleurs et les effets secondaires.
+- [ ] `SERVICES.hormonmedizin.html.prep[1][1][1]`
+  - **DE:** Behandlungsziel und Dauer wiederholt überprüfen.
+  - **FR:** Vérifier à plusieurs reprises l'objectif et la durée du traitement.
+- [ ] `SERVICES.hormonmedizin.html.prep[1][1][2]`
+  - **DE:** Pauschale Testpakete ersetzen keine klinische Beurteilung.
+  - **FR:** Les paquets de test partagés ne remplacent pas l'évaluation clinique.
+- [ ] `SERVICES.hormonmedizin.html.risk_h`
+  - **DE:** Mögliche Nebenwirkungen und Risiken
+  - **FR:** Effets secondaires et risques possibles
+- [ ] `SERVICES.hormonmedizin.html.risks[0][0]`
+  - **DE:** Mögliche Beschwerden
+  - **FR:** Possibles plaintes
+- [ ] `SERVICES.hormonmedizin.html.risks[0][1]`
+  - **DE:** Je nach Hormon und Anwendung können unter anderem Blutungen, Brustspannen, Kopfschmerz, Hautreaktionen, Stimmungsschwankungen, Flüssigkeitseinlagerungen oder Übelkeit auftreten.
+  - **FR:** En fonction de l'hormone et de l'application, il peut y avoir, entre autres, des saignements, des tensions dans le sein, des maux de tête, des réactions cutanées, des fluctuations d'humeur, des stockages de liquide ou de la maladie.
+- [ ] `SERVICES.hormonmedizin.html.risks[1][0]`
+  - **DE:** Ernsthafte Risiken
+  - **FR:** Risques sérieux
+- [ ] `SERVICES.hormonmedizin.html.risks[1][1]`
+  - **DE:** Abhängig von Präparat, Dosis, Darreichungsform und persönlichem Risikoprofil können etwa Thrombosen, Schlaganfall, Herz-Kreislauf-Ereignisse sowie Veränderungen des Brust- oder Gebärmutterkrebsrisikos relevant sein. Die Einordnung ist individuell.
+  - **FR:** En fonction de la préparation, de la dose, de la forme de dosage et du profil de risque personnel, des événements cardiovasculaires, tels que les thromboses, les accident vasculaire cérébral, ainsi que les changements dans le risque de cancer du sein ou de l'utérus peuvent être pertinents.
+- [ ] `SERVICES.hormonmedizin.html.contra_h`
+  - **DE:** Gegenanzeigen und besondere Vorsicht
+  - **FR:** Contra-annonces et prudence particulière
+- [ ] `SERVICES.hormonmedizin.html.contra[0]`
+  - **DE:** Eine Hormonbehandlung kann unter anderem bei bestimmten hormonabhängigen Krebserkrankungen, ungeklärten Blutungen, früheren Thrombosen, schweren Lebererkrankungen oder bestimmten Herz-Kreislauf-Risiken ungeeignet sein. Welche Gegenanzeigen gelten, hängt vom konkreten Hormon und der Anwendungsform ab.
+  - **FR:** Un traitement hormonal peut être inapproprié, entre autres, pour certains cancers hormonaux, saignements non clarifiés, thromboses antérieures, maladies hépatiques graves ou certains risques cardiovasculaires. Quels contre-indications sont applicables dépendent de l'hormone spécifique et de la forme d'application.
+- [ ] `SERVICES.hormonmedizin.html.contra[1]`
+  - **DE:** Neue starke Kopfschmerzen, einseitige Beinschwellung, Atemnot, Brustschmerz, neurologische Ausfälle oder ungewöhnlich starke Blutungen müssen rasch medizinisch abgeklärt werden.
+  - **FR:** De nouvelles douleurs de tête graves, une fracturation unilatérale des jambes, une souffrance respiratoire, une douleur du sein, des défauts neurologiques ou des saignements inhabituellement forts doivent être rapidement clarifiés médicalement.
+- [ ] `SERVICES.hormonmedizin.html.contra_note[0]`
+  - **DE:** Nicht selbst dosieren
+  - **FR:** Ne pas se doser soi-même
+- [ ] `SERVICES.hormonmedizin.html.contra_note[1]`
+  - **DE:** Hormone dürfen nicht eigenmächtig begonnen, kombiniert, erhöht, reduziert oder abgesetzt werden. Auch individuell hergestellte Rezepturen benötigen eine ärztliche Verordnung und Kontrolle.
+  - **FR:** Les hormones ne doivent pas être initiées, combinées, augmentées, réduites ou suspendues de manière indépendante. Les recettes individuellement préparées nécessitent également une ordonnance et un contrôle médical.
+- [ ] `SERVICES.hormonmedizin.html.evidence_h`
+  - **DE:** Wissenschaftliche Grenzen
+  - **FR:** Les frontières scientifiques
+- [ ] `SERVICES.hormonmedizin.html.evidence`
+  - **DE:** Für zugelassene Hormontherapien existieren je nach Indikation Leitlinien und geprüfte Produktinformationen. Für individuell gemischte Rezepturen fehlen häufig vergleichbare Daten zu Wirksamkeit, Dosierungsgenauigkeit und Langzeitsicherheit. Der Begriff „bioidentisch“ ist deshalb kein eigener Qualitäts- oder Sicherheitsnachweis.
+  - **FR:** Pour les thérapies hormonaux autorisées, il existe des lignes directrices et des informations sur le produit examinées selon l'indication. Pour les recettes individuellement mélangées, il manque souvent des données comparables sur l'efficacité, la précision de la dosage et la sécurité à long terme. Le terme "bioident" n'est donc pas une preuve de qualité ou de sécurité.
+- [ ] `SERVICES.hormonmedizin.html.faqs[0][0]`
+  - **DE:** Sind bioidentische Hormone grundsätzlich sicherer?
+  - **FR:** Les hormones bio-identes sont-elles plus sûres ?
+- [ ] `SERVICES.hormonmedizin.html.faqs[0][1]`
+  - **DE:** Nein. Sicherheit hängt von Wirkstoff, Dosis, Darreichungsform, Behandlungsdauer und persönlichem Risikoprofil ab.
+  - **FR:** La sécurité dépend de la substance active, de la dose, de la forme de dosage, de la durée du traitement et du profil de risque personnel.
+- [ ] `SERVICES.hormonmedizin.html.faqs[1][0]`
+  - **DE:** Reicht ein Hormontest für die Therapieentscheidung?
+  - **FR:** Un test hormonal suffit-il à la décision thérapeutique ?
+- [ ] `SERVICES.hormonmedizin.html.faqs[1][1]`
+  - **DE:** Nein. Laborwerte sind nur ein Teil der Diagnostik und müssen zusammen mit Beschwerden, Lebensphase und medizinischen Risiken bewertet werden.
+  - **FR:** Les valeurs de laboratoire ne font qu'une partie du diagnostic et doivent être évaluées avec les troubles, la phase de vie et les risques médicaux.
+- [ ] `SERVICES.hormonmedizin.html.faqs[2][0]`
+  - **DE:** Sind individuell hergestellte Rezepturen besser?
+  - **FR:** Les recettes individuellement préparées sont-elles meilleures ?
+- [ ] `SERVICES.hormonmedizin.html.faqs[2][1]`
+  - **DE:** Das lässt sich nicht pauschal sagen. Sie sind nicht automatisch wirksamer oder sicherer als zugelassene Arzneimittel und benötigen eine klare medizinische Begründung.
+  - **FR:** Ils ne sont pas automatiquement plus efficaces ou plus sûrs que les médicaments autorisés et nécessitent une justification médicale claire.
+- [ ] `SERVICES.hormonmedizin.html.faqs[3][0]`
+  - **DE:** Wie lange wird behandelt?
+  - **FR:** Combien de temps est-il traité ?
+- [ ] `SERVICES.hormonmedizin.html.faqs[3][1]`
+  - **DE:** Eine pauschale Dauer ist nicht seriös. Indikation, Nutzen und Risiken müssen regelmäßig neu beurteilt werden.
+  - **FR:** Une durée fixe n'est pas sérieuse. les indications, les avantages et les risques doivent être réévalués régulièrement.
+- [ ] `SERVICES.hormonmedizin.html.closing`
+  - **DE:** Diese Informationen ersetzen keine persönliche Untersuchung oder individuelle Therapieentscheidung. Eine Hormonbehandlung erfordert eine bestätigte medizinische Indikation, Aufklärung und regelmäßige Nutzen-Risiko-Abwägung.
+  - **FR:** Ces informations ne remplacent pas l'examen personnel ou la décision de traitement individuelle. Un traitement hormonal nécessite une indication médicale confirmée, une information et une évaluation régulière des avantages-risques.
+
+## schmerzmedizin.html
+
+- [ ] `SERVICES.schmerzmedizin.html.nav`
+  - **DE:** Schmerzmedizin
+  - **FR:** Médecine de la douleur
+- [ ] `SERVICES.schmerzmedizin.html.subtitle`
+  - **DE:** Schmerz verstehen
+  - **FR:** Comprendre la douleur
+- [ ] `SERVICES.schmerzmedizin.html.card`
+  - **DE:** Sorgfältige Diagnostik, realistische Ziele und die Faktoren, die tatsächlich veränderbar sind.
+  - **FR:** Diagnostic soigneux, objectifs réalistes et les facteurs qui sont réellement changables.
+- [ ] `SERVICES.schmerzmedizin.html.title`
+  - **DE:** Schmerzmedizin in Baden-Baden | Privatpraxis Dr. Muhle
+  - **FR:** Médecine de la douleur à Baden-Baden | Dr. Muhle
+- [ ] `SERVICES.schmerzmedizin.html.desc`
+  - **DE:** Ärztliche Schmerzmedizin in Baden-Baden: sorgfältige Diagnostik, biopsychosoziale Einordnung und realistische Ziele statt Heilsversprechen.
+  - **FR:** Médecine de la douleur en Baden-Baden: un diagnostic soigneux, une mise en place biopsychosociale et des objectifs réalistes plutôt que des promesses de salut.
+- [ ] `SERVICES.schmerzmedizin.html.h1`
+  - **DE:** Schmerzmedizin in Baden-Baden
+  - **FR:** Médecine de douleur en Baden-Baden
+- [ ] `SERVICES.schmerzmedizin.html.lede`
+  - **DE:** Schmerz hat viele mögliche Ursachen. Sorgfältige Diagnostik und realistische Ziele stehen vor jeder Behandlung.
+  - **FR:** La douleur a de nombreuses causes possibles. un diagnostic soigneux et des objectifs réalistes sont avant tout traitement.
+- [ ] `SERVICES.schmerzmedizin.html.kurz[0][0]`
+  - **DE:** Akut und chronisch
+  - **FR:** Aiguë et chronique
+- [ ] `SERVICES.schmerzmedizin.html.kurz[0][1]`
+  - **DE:** Akuter Schmerz hat oft eine Warnfunktion. Chronischer Schmerz besteht über die erwartete Heilungszeit hinaus, häufig länger als drei Monate.
+  - **FR:** La douleur aiguë a souvent une fonction d'alerte. la douleur chronique dépasse le temps de guérison attendu, souvent plus de trois mois.
+- [ ] `SERVICES.schmerzmedizin.html.kurz[1][0]`
+  - **DE:** Mehr als ein Befund
+  - **FR:** Plus qu’une découverte
+- [ ] `SERVICES.schmerzmedizin.html.kurz[1][1]`
+  - **DE:** Bei chronischen Schmerzen wirken Körper, Nervensystem, Schlaf, Bewegung und Belastung zusammen. Das heißt nicht, Beschwerden seien „nur psychisch“.
+  - **FR:** Dans les douleurs chroniques, le corps, le système nerveux, le sommeil, l'exercice et la charge agissent ensemble. ce n'est pas que les troubles sont « uniquement psychologiques ».
+- [ ] `SERVICES.schmerzmedizin.html.kurz[2][0]`
+  - **DE:** Der funktionelle Blick
+  - **FR:** La vue fonctionnelle
+- [ ] `SERVICES.schmerzmedizin.html.kurz[2][1]`
+  - **DE:** Schlaf, Bewegungsmuster, Ernährung, Stoffwechsel und Medikamentenwirkungen werden einbezogen, soweit sie für das Beschwerdebild überprüfbar relevant sind.
+  - **FR:** Le sommeil, les modèles d’exercice, la nutrition, le métabolisme et les effets médicamenteux sont inclus dans la mesure où ils sont pertinents pour l’image de l’affection.
+- [ ] `SERVICES.schmerzmedizin.html.ablauf_h`
+  - **DE:** Anamnese, Untersuchung und Diagnostik
+  - **FR:** Anamnèse, étude et diagnostic
+- [ ] `SERVICES.schmerzmedizin.html.ablauf[0][0]`
+  - **DE:** Ausführliches Gespräch
+  - **FR:** Une conversation détaillée
+- [ ] `SERVICES.schmerzmedizin.html.ablauf[0][1]`
+  - **DE:** Erfasst werden Ort, Stärke, Qualität, zeitlicher Verlauf, Auslöser, Begleitsymptome und Auswirkungen auf Schlaf, Alltag und Bewegung. Frühere Diagnosen, Behandlungen, Medikamente und deren Nutzen oder Nebenwirkungen gehören ebenfalls dazu.
+  - **FR:** On enregistre la place, la force, la qualité, le cours du temps, les déclencheurs, les symptômes de l'accompagnement et les effets sur le sommeil, la vie quotidienne et l'exercice. Les diagnostics antérieurs, les traitements, les médicaments et leurs avantages ou effets secondaires sont également inclus.
+- [ ] `SERVICES.schmerzmedizin.html.ablauf[1][0]`
+  - **DE:** Körperliche Untersuchung
+  - **FR:** Examen physique
+- [ ] `SERVICES.schmerzmedizin.html.ablauf[1][1]`
+  - **DE:** Die Untersuchung richtet sich nach dem Beschwerdebild und kann Beweglichkeit, Kraft, Gefühl, Reflexe und weitere Organ- oder Funktionsbefunde einbeziehen. Labor, Bildgebung oder fachärztliche Diagnostik werden gezielt und nicht automatisch eingesetzt.
+  - **FR:** L'étude est axée sur l'image de l'affection et peut inclure la mobilité, la force, le sentiment, les réflexes et d'autres fonctions organiques ou fonctionnelles. laboratoire, l'imagerie ou le diagnostic professionnel sont utilisés ciblés et non automatiquement.
+- [ ] `SERVICES.schmerzmedizin.html.anwendung_h`
+  - **DE:** Mögliche Behandlungsbausteine
+  - **FR:** Les bases de traitement possibles
+- [ ] `SERVICES.schmerzmedizin.html.anwendung[0]`
+  - **DE:** Je nach gesicherter Diagnose können verständliche Aufklärung, angepasste Aktivität, Bewegungstherapie, Selbstmanagement, psychologische Verfahren sowie medikamentöse oder andere nichtmedikamentöse Maßnahmen erwogen werden. Nicht jeder Baustein ist für jede Person geeignet.
+  - **FR:** Selon un diagnostic sécurisé, une formation compréhensible, une activité adaptée, une thérapie de mouvement, une auto-administration, des procédures psychologiques ainsi que des médicaments ou d'autres mesures non médicales peuvent être prises.
+- [ ] `SERVICES.schmerzmedizin.html.anwendung[1]`
+  - **DE:** Ergänzende Methoden dürfen notwendige Diagnostik und Behandlung nicht ersetzen. Die konkrete Auswahl muss gemeinsam, nachvollziehbar und unter Berücksichtigung von Risiken erfolgen.
+  - **FR:** Les méthodes complémentaires ne doivent pas remplacer le diagnostic et le traitement nécessaires. La sélection concrète doit être faite en commun, compréhensible et en tenant compte des risques.
+- [ ] `SERVICES.schmerzmedizin.html.anwendung_note[0]`
+  - **DE:** Realistische Ziele
+  - **FR:** Objectifs réalistes
+- [ ] `SERVICES.schmerzmedizin.html.anwendung_note[1]`
+  - **DE:** Mögliche Ziele sind mehr Beweglichkeit, besserer Schlaf, sicherer Umgang mit Beschwerden und mehr Teilhabe am Alltag. Vollständige Schmerzfreiheit kann nicht garantiert werden.
+  - **FR:** Les objectifs possibles sont une plus grande mobilité, un meilleur sommeil, un traitement sûr des troubles et une plus grande participation à la vie quotidienne.
+- [ ] `SERVICES.schmerzmedizin.html.prep_h`
+  - **DE:** Medikamentöse und nichtmedikamentöse Möglichkeiten
+  - **FR:** Possibilités médicinales et non médicinales
+- [ ] `SERVICES.schmerzmedizin.html.prep[0][0]`
+  - **DE:** Medikamentöse Behandlung
+  - **FR:** Traitement médicamenteux
+- [ ] `SERVICES.schmerzmedizin.html.prep[0][1][0]`
+  - **DE:** Arzneimittel können je nach Schmerzart zeitweise oder längerfristig sinnvoll sein.
+  - **FR:** Les médicaments peuvent être pertinents temporairement ou à long terme, en fonction de la douleur.
+- [ ] `SERVICES.schmerzmedizin.html.prep[0][1][1]`
+  - **DE:** Nutzen, Nebenwirkungen, Wechselwirkungen und Abhängigkeitsrisiken werden regelmäßig geprüft.
+  - **FR:** Les avantages, les effets secondaires, les interactions et les risques de dépendance sont régulièrement examinés.
+- [ ] `SERVICES.schmerzmedizin.html.prep[0][1][2]`
+  - **DE:** Mehr oder stärker ist nicht automatisch besser.
+  - **FR:** Plus ou plus, ce n’est pas automatiquement mieux.
+- [ ] `SERVICES.schmerzmedizin.html.prep[1][0]`
+  - **DE:** Nichtmedikamentöse Behandlung
+  - **FR:** Traitement non médicamenteux
+- [ ] `SERVICES.schmerzmedizin.html.prep[1][1][0]`
+  - **DE:** Aktivität, Physiotherapie, Entspannungs- und psychologische Verfahren können eine Rolle spielen.
+  - **FR:** L'activité, la physiothérapie, les procédures de relaxation et psychologiques peuvent jouer un rôle.
+- [ ] `SERVICES.schmerzmedizin.html.prep[1][1][1]`
+  - **DE:** Eignung und Evidenz unterscheiden sich nach Beschwerdebild.
+  - **FR:** L'équité et la preuve diffèrent selon l'image de plainte.
+- [ ] `SERVICES.schmerzmedizin.html.prep[1][1][2]`
+  - **DE:** Schlaf, Belastung und Alltagsstruktur werden mitbetrachtet.
+  - **FR:** Le sommeil, la charge et la structure quotidienne sont pris en compte.
+- [ ] `SERVICES.schmerzmedizin.html.risk_h`
+  - **DE:** Risiken und Grenzen
+  - **FR:** Risques et limites
+- [ ] `SERVICES.schmerzmedizin.html.risks[0][0]`
+  - **DE:** Risiken von Behandlungen
+  - **FR:** Risques des traitements
+- [ ] `SERVICES.schmerzmedizin.html.risks[0][1]`
+  - **DE:** Medikamente können Organfunktionen, Reaktionsfähigkeit und Abhängigkeit beeinflussen. Körperliche oder manuelle Verfahren können Beschwerden vorübergehend verstärken. Jede Maßnahme benötigt eine eigene Aufklärung.
+  - **FR:** Les médicaments peuvent affecter les fonctions des organes, la capacité à réagir et la dépendance. procédures physiques ou manuelles peuvent aggraver temporairement les douleurs. Chaque action nécessite une instruction personnelle.
+- [ ] `SERVICES.schmerzmedizin.html.risks[1][0]`
+  - **DE:** Grenzen der Schmerztherapie
+  - **FR:** Les limites de la douleur thérapeutique
+- [ ] `SERVICES.schmerzmedizin.html.risks[1][1]`
+  - **DE:** Chronische Schmerzen lassen sich häufig nicht mit einer einzigen Ursache oder Methode erklären. Bleibt der Nutzen aus oder entstehen neue Symptome, müssen Diagnose und Behandlungsplan neu geprüft werden.
+  - **FR:** Les douleurs chroniques ne peuvent souvent pas être expliquées par une seule cause ou méthode. Si le bénéfice reste ou que de nouveaux symptômes apparaissent, le diagnostic et le plan de traitement doivent être réexaminés.
+- [ ] `SERVICES.schmerzmedizin.html.contra_h`
+  - **DE:** Warnzeichen für dringende Abklärung
+  - **FR:** Avertissement pour une clarification urgente
+- [ ] `SERVICES.schmerzmedizin.html.contra[0]`
+  - **DE:** Plötzlich stärkster Schmerz, Brustschmerz, Atemnot, Bewusstseinsstörung, neue Lähmung oder Sprachstörung, Taubheit im Schritt, Verlust der Blasen- oder Darmkontrolle, hohes Fieber, schwere Verletzung oder rasche Verschlechterung müssen sofort medizinisch abgeklärt werden.
+  - **FR:** Une douleur soudaine plus forte, une douleur dans le sein, une maladie respiratoire, un trouble de la conscience, une nouvelle vertigine ou un trouble de la langue, l'obscurité au pied, une perte de contrôle des pattes ou intestines, une fièvre élevée, une blessure grave ou une détérioration rapide doivent être immédiatement clarifiées médicamenteusement.
+- [ ] `SERVICES.schmerzmedizin.html.contra[1]`
+  - **DE:** Auch neue Schmerzen bei bekannter Tumorerkrankung, ausgeprägtem Gewichtsverlust, Immunschwäche oder nächtlich zunehmenden Beschwerden benötigen eine zeitnahe ärztliche Einordnung.
+  - **FR:** De nouvelles douleurs avec une maladie tumorale connue, une perte de poids sévère, une faiblesse immunitaire ou des troubles augmentant la nuit nécessitent également une consultation médicale précoce.
+- [ ] `SERVICES.schmerzmedizin.html.contra_note[0]`
+  - **DE:** Im Notfall 112
+  - **FR:** En cas d’urgence 112
+- [ ] `SERVICES.schmerzmedizin.html.contra_note[1]`
+  - **DE:** Bei lebensbedrohlichen Symptomen rufen Sie 112. Verordnete Medikamente dürfen nicht selbstständig begonnen, erhöht, reduziert oder abgesetzt werden.
+  - **FR:** En cas de symptômes menacant la vie, appelez-vous 112Les médicaments prescrits ne doivent pas être commencés, augmentés, réduits ou suspendus indépendamment.
+- [ ] `SERVICES.schmerzmedizin.html.evidence_h`
+  - **DE:** Wissenschaftliche Orientierung
+  - **FR:** Orientation scientifique
+- [ ] `SERVICES.schmerzmedizin.html.evidence`
+  - **DE:** Leitlinien empfehlen bei chronischen Schmerzen meist eine individuelle, aktive und bei Bedarf fachübergreifende Behandlung. Die Evidenz hängt von Schmerzursache und Maßnahme ab. Ziele, Wirkung und Nebenwirkungen sollten regelmäßig überprüft werden.
+  - **FR:** Les lignes directrices recommandent généralement pour les douleurs chroniques un traitement individuel, actif et interdisciplinaire si nécessaire. Les preuves dépendent de la cause et de l'action de la douleur. Objectifs, effets et effets secondaires doivent être vérifiés régulièrement.
+- [ ] `SERVICES.schmerzmedizin.html.faqs[0][0]`
+  - **DE:** Bedeutet chronischer Schmerz, dass weiterhin Gewebe geschädigt wird?
+  - **FR:** Est-ce que la douleur chronique signifie que les tissus continuent à être endommagés?
+- [ ] `SERVICES.schmerzmedizin.html.faqs[0][1]`
+  - **DE:** Nicht immer. Schmerzintensität und Gewebeschaden können sich bei länger bestehenden Beschwerden voneinander lösen. Neue Warnzeichen müssen dennoch untersucht werden.
+  - **FR:** Non toujours. l'intensité de la douleur et les dommages tissus peuvent se résoudre dans le cas de troubles existants plus longtemps. de nouveaux signes d'alerte doivent néanmoins être étudiés.
+- [ ] `SERVICES.schmerzmedizin.html.faqs[1][0]`
+  - **DE:** Ist Bewegung bei Schmerzen gefährlich?
+  - **FR:** Le mouvement est-il dangereux en cas de douleur ?
+- [ ] `SERVICES.schmerzmedizin.html.faqs[1][1]`
+  - **DE:** Das hängt von Ursache und Situation ab. Nach ärztlicher Einordnung ist angepasste Aktivität bei vielen chronischen Beschwerden ein wichtiger Bestandteil, muss aber individuell dosiert werden.
+  - **FR:** Après ordonnance médicale, l'activité adaptée est un élément important dans de nombreux troubles chroniques, mais doit être dosée individuellement.
+- [ ] `SERVICES.schmerzmedizin.html.faqs[2][0]`
+  - **DE:** Kann Schmerzfreiheit garantiert werden?
+  - **FR:** La liberté de douleur peut-elle être garantie ?
+- [ ] `SERVICES.schmerzmedizin.html.faqs[2][1]`
+  - **DE:** Nein. Realistische Ziele werden gemeinsam festgelegt und können auch Funktion, Schlaf und Alltag betreffen.
+  - **FR:** Les objectifs réalistes sont fixés ensemble et peuvent également concerner la fonction, le sommeil et la vie quotidienne.
+- [ ] `SERVICES.schmerzmedizin.html.faqs[3][0]`
+  - **DE:** Darf ich Schmerzmittel selbst reduzieren?
+  - **FR:** Puis-je réduire les médicaments de douleur moi-même?
+- [ ] `SERVICES.schmerzmedizin.html.faqs[3][1]`
+  - **DE:** Nein. Besonders länger eingenommene Medikamente müssen ärztlich überprüft und gegebenenfalls schrittweise angepasst werden.
+  - **FR:** Les médicaments particulièrement pris plus longtemps doivent être vérifiés par un médecin et, le cas échéant, ajustés progressivement.
+- [ ] `SERVICES.schmerzmedizin.html.closing`
+  - **DE:** Diese Seite stellt keine Diagnose und keine persönliche Behandlungsempfehlung dar. Neue, starke oder ungewöhnliche Schmerzen und neurologische Ausfälle benötigen eine zeitnahe oder notfallmäßige medizinische Abklärung.
+  - **FR:** Cette page ne présente pas de diagnostic ni de recommandation personnelle du traitement. De nouvelles douleurs, graves ou inhabituelles et des défauts neurologiques nécessitent une déclaration médicale immédiate ou urgente.
+
+## osteopathie.html
+
+- [ ] `SERVICES.osteopathie.html.nav`
+  - **DE:** Osteopathie & manuelle Medizin
+  - **FR:** Ostéopathie et médecine manuelle
+- [ ] `SERVICES.osteopathie.html.subtitle`
+  - **DE:** Manuelle Medizin
+  - **FR:** Médecine manuelle
+- [ ] `SERVICES.osteopathie.html.card`
+  - **DE:** Manuelle Untersuchung und Behandlung mit klarer Indikation und klaren Sicherheitsgrenzen.
+  - **FR:** Examen manuel et traitement avec une indication claire et des limites de sécurité claires.
+- [ ] `SERVICES.osteopathie.html.title`
+  - **DE:** Osteopathie & manuelle Medizin Baden-Baden | Dr. Muhle
+  - **FR:** Ostéopathie et médecine manuelle | Dr. Muhle
+- [ ] `SERVICES.osteopathie.html.desc`
+  - **DE:** Ärztliche Osteopathie und manuelle Medizin in Baden-Baden: Untersuchung, Mobilisation und Chirotherapie mit klarer Indikation und Sicherheitsprüfung.
+  - **FR:** Osteopathie médicale et médecine manuelle Baden-Baden: Examen, mobilisation et chirurgie avec une indication claire et un examen de sécurité.
+- [ ] `SERVICES.osteopathie.html.h1`
+  - **DE:** Osteopathie und manuelle Medizin in Baden-Baden
+  - **FR:** Osteopathie et médecine manuelle Baden-Baden
+- [ ] `SERVICES.osteopathie.html.lede`
+  - **DE:** Manuelle Verfahren brauchen eine medizinische Einordnung, realistische Ziele und klare Sicherheitsgrenzen.
+  - **FR:** Les procédures manuelles nécessitent un ordre médical, des objectifs réalistes et des limites de sécurité claires.
+- [ ] `SERVICES.osteopathie.html.kurz[0][0]`
+  - **DE:** Was Osteopathie ist
+  - **FR:** Qu’est-ce que l’osteopathie
+- [ ] `SERVICES.osteopathie.html.kurz[0][1]`
+  - **DE:** Manuelle Untersuchungs- und Behandlungsmethoden, mit denen Beweglichkeit und Gewebe beurteilt werden. Sie ersetzt keine notwendige Diagnostik.
+  - **FR:** Méthodes manuelles d'examen et de traitement qui permettent d'évaluer la mobilité et les tissus. ils ne remplacent pas le diagnostic nécessaire.
+- [ ] `SERVICES.osteopathie.html.kurz[1][0]`
+  - **DE:** Manuelle Techniken
+  - **FR:** techniques manuelles
+- [ ] `SERVICES.osteopathie.html.kurz[1][1]`
+  - **DE:** Sanfte Mobilisation, Weichteil- und Dehntechniken oder gezielte Impulse, ausgewählt nach Diagnose und persönlichem Risiko. Ein Geräusch ist kein Erfolgsnachweis.
+  - **FR:** La mobilisation douce, les techniques de la matière douce et de la détention ou les impulsions ciblées, sélectionnées selon le diagnostic et le risque personnel. Un bruit n'est pas une preuve de succès.
+- [ ] `SERVICES.osteopathie.html.kurz[2][0]`
+  - **DE:** Auch für Kinder
+  - **FR:** Même pour les enfants
+- [ ] `SERVICES.osteopathie.html.kurz[2][1]`
+  - **DE:** Kinder brauchen eine altersgerechte Diagnose, Einwilligung und Technik. Kinderärztliche Vorsorge und Behandlung werden nicht ersetzt.
+  - **FR:** Les enfants ont besoin d'un diagnostic, d'accord et de technique adaptés à l'âge. la prévention et le traitement des enfants ne sont pas remplacés.
+- [ ] `SERVICES.osteopathie.html.ablauf_h`
+  - **DE:** Vorgespräch, Untersuchung und Ablauf
+  - **FR:** Prévision, enquête et déroulement
+- [ ] `SERVICES.osteopathie.html.ablauf[0][0]`
+  - **DE:** Ärztliches Vorgespräch und Untersuchung
+  - **FR:** Consultation médicale et enquête
+- [ ] `SERVICES.osteopathie.html.ablauf[0][1]`
+  - **DE:** Besprochen werden Beginn und Verlauf der Beschwerden, Verletzungen, Operationen, Erkrankungen, Medikamente und vorhandene Befunde. Je nach Situation können Beweglichkeit, Kraft, Gefühl und weitere körperliche Befunde geprüft werden.
+  - **FR:** Les débats sur le début et le cours des douleurs, les blessures, les opérations, les maladies, les médicaments et les résultats présents. Selon la situation, la mobilité, la force, la sensation et d'autres résultats physiques peuvent être examinés.
+- [ ] `SERVICES.osteopathie.html.ablauf[1][0]`
+  - **DE:** Möglicher Behandlungsablauf
+  - **FR:** Possibles traitements
+- [ ] `SERVICES.osteopathie.html.ablauf[1][1]`
+  - **DE:** Nach Aufklärung und Einwilligung wird eine passende manuelle Technik ausgewählt. Reaktion und Verträglichkeit werden beobachtet. Dauer, Umfang und Wiederholung lassen sich nicht pauschal festlegen.
+  - **FR:** Après l'évaluation et le consentement, une technique manuelle appropriée est sélectionnée. la réaction et la tolérance sont observées. la durée, la portée et la répétition ne peuvent pas être fixées par étape.
+- [ ] `SERVICES.osteopathie.html.anwendung_h`
+  - **DE:** Mögliche Anwendungsbereiche
+  - **FR:** Objets d'application possibles
+- [ ] `SERVICES.osteopathie.html.anwendung[0]`
+  - **DE:** Manuelle Verfahren werden vor allem bei ausgewählten Beschwerden des Bewegungsapparats untersucht, etwa bei bestimmten Formen von Rücken- oder Nackenschmerz. Ob eine osteopathische Behandlung geeignet ist, hängt von Diagnose, Verlauf und individuellen Risiken ab.
+  - **FR:** Les procédures manuelles sont étudiées principalement pour les troubles sélectionnés de l'appareil musculaire, par exemple pour certaines formes de douleur de dos ou de cou. Si un traitement osteopathique est approprié dépend du diagnostic, du cours et des risques individuels.
+- [ ] `SERVICES.osteopathie.html.anwendung[1]`
+  - **DE:** Für Wirkungen auf innere Erkrankungen oder allgemeine Gesundheitsprobleme gibt es keine pauschal belastbare Grundlage. Heilung oder sicherer Behandlungserfolg werden nicht versprochen.
+  - **FR:** Pour les effets sur les maladies intérieures ou les problèmes de santé généraux, il n'y a pas de fondement fixé. guérison ou succès de traitement sécurisé ne sont pas promis.
+- [ ] `SERVICES.osteopathie.html.anwendung_note[0]`
+  - **DE:** Medizinische Grenze
+  - **FR:** Les frontières médicales
+- [ ] `SERVICES.osteopathie.html.anwendung_note[1]`
+  - **DE:** Osteopathie ersetzt keine notwendige Bildgebung, Labordiagnostik, fachärztliche Beurteilung oder Akutbehandlung.
+  - **FR:** L'osteopathie ne remplace pas l'imagerie nécessaire, le diagnostic de laboratoire, l'évaluation médicale ou le traitement aigu.
+- [ ] `SERVICES.osteopathie.html.prep_h`
+  - **DE:** Vorbereitung und Verhalten danach
+  - **FR:** Préparation et comportement après
+- [ ] `SERVICES.osteopathie.html.prep[0][0]`
+  - **DE:** Vor dem Termin
+  - **FR:** Avant la date
+- [ ] `SERVICES.osteopathie.html.prep[0][1][0]`
+  - **DE:** Aktuelle Befunde, Diagnosen und Medikamente vollständig angeben.
+  - **FR:** Donner les résultats actuels, les diagnostics et les médicaments complètement.
+- [ ] `SERVICES.osteopathie.html.prep[0][1][1]`
+  - **DE:** Unfälle, Operationen, Osteoporose, Blutungsrisiken und Gefäßerkrankungen mitteilen.
+  - **FR:** signaler les accidents, les opérations, l'osteoporose, les risques de saignement et les maladies vasculaires.
+- [ ] `SERVICES.osteopathie.html.prep[0][1][2]`
+  - **DE:** Neue oder rasch zunehmende Beschwerden vorab ärztlich abklären lassen.
+  - **FR:** Les problèmes nouveaux ou rapidement croissants doivent être préalablement clarifiés par un médecin.
+- [ ] `SERVICES.osteopathie.html.prep[1][0]`
+  - **DE:** Nach der Behandlung
+  - **FR:** Après le traitement
+- [ ] `SERVICES.osteopathie.html.prep[1][1][0]`
+  - **DE:** Vorübergehende Beschwerden und deren Verlauf beobachten.
+  - **FR:** Surveiller les plaintes provisoires et leur déroulement.
+- [ ] `SERVICES.osteopathie.html.prep[1][1][1]`
+  - **DE:** Belastung entsprechend der persönlichen ärztlichen Empfehlung anpassen.
+  - **FR:** Ajuster la charge selon les recommandations personnelles du médecin.
+- [ ] `SERVICES.osteopathie.html.prep[1][1][2]`
+  - **DE:** Ungewöhnlich starke, anhaltende oder neurologische Symptome rasch abklären lassen.
+  - **FR:** Les symptômes inhabituellement forts, persistants ou neurologiques peuvent être rapidement détectés.
+- [ ] `SERVICES.osteopathie.html.risk_h`
+  - **DE:** Nebenwirkungen und Risiken
+  - **FR:** Effets secondaires et risques
+- [ ] `SERVICES.osteopathie.html.risks[0][0]`
+  - **DE:** Vorübergehende Reaktionen
+  - **FR:** Réactions provisoires
+- [ ] `SERVICES.osteopathie.html.risks[0][1]`
+  - **DE:** Möglich sind Schmerzen, Druckempfindlichkeit, Steifigkeit, Kopfschmerz, Müdigkeit oder Schwindel.
+  - **FR:** Il est possible de souffrir de douleur, de sensibilité à la pression, de rigidité, de maux de tête, de fatigue ou de tendresse.
+- [ ] `SERVICES.osteopathie.html.risks[1][0]`
+  - **DE:** Seltene ernste Ereignisse
+  - **FR:** Rares événements graves
+- [ ] `SERVICES.osteopathie.html.risks[1][1]`
+  - **DE:** Bei Wirbelsäulenmanipulation wurden selten neurologische, knöcherne oder gefäßbezogene Komplikationen beschrieben. Das persönliche Risiko muss vorab geprüft werden.
+  - **FR:** Dans la manipulation de la colonne vertébrale, des complications neurologiques, gonflantes ou liées à la vessie ont rarement été décrites. le risque personnel doit être examiné à l'avance.
+- [ ] `SERVICES.osteopathie.html.contra_h`
+  - **DE:** Gegenanzeigen und Warnzeichen
+  - **FR:** contre-annonces et signes d'avertissement
+- [ ] `SERVICES.osteopathie.html.contra[0]`
+  - **DE:** Akute Verletzungen, Frakturen, schwere Osteoporose, Infektionen, Tumorerkrankungen im Behandlungsgebiet, erhöhte Blutungsrisiken oder bestimmte Gefäßerkrankungen können manuelle Techniken ausschließen oder verändern.
+  - **FR:** Les blessures aiguës, les fractures, l'ostéoporose grave, les infections, les maladies tumorales dans le domaine du traitement, les risques élevés de saignement ou certaines maladies vasculaires peuvent exclure ou modifier les techniques manuelles.
+- [ ] `SERVICES.osteopathie.html.contra[1]`
+  - **DE:** Neue Lähmungen, Taubheit im Schritt, Verlust der Blasen- oder Darmkontrolle, Brustschmerz, Atemnot, Bewusstseinsstörung, hohes Fieber oder Beschwerden nach einem schweren Unfall müssen zuerst dringend medizinisch abgeklärt werden.
+  - **FR:** De nouvelles vertiges, de l'épaisseur au fil du temps, de la perte de contrôle des poumons ou intestins, de la douleur dans le sein, de l'insuffisance respiratoire, du trouble de la conscience, de la fièvre élevée ou de l'inquiétude après un accident grave doivent d'abord être clarifiés médicalement urgent.
+- [ ] `SERVICES.osteopathie.html.contra_note[0]`
+  - **DE:** Osteopathie bei Kindern
+  - **FR:** Osteopathie chez les enfants
+- [ ] `SERVICES.osteopathie.html.contra_note[1]`
+  - **DE:** Kinder sind keine kleinen Erwachsenen. Diagnose, Einwilligung und manuelle Technik müssen altersgerecht sein. Für viele Anwendungen bei Kindern ist die Datenlage zu Wirksamkeit und Sicherheit begrenzt. Kinderärztliche Diagnostik, Vorsorge und notwendige Behandlung dürfen nicht ersetzt oder verzögert werden.
+  - **FR:** Les enfants ne sont pas de petits adultes. le diagnostic, le consentement et la technique manuelle doivent être adaptées à l'âge. Pour de nombreuses applications chez les enfants, le stock de données est limité à l'efficacité et à la sécurité. le diagnostic pédiatrique, la précaution et le traitement nécessaire ne doivent pas être remplacés ou retardés.
+- [ ] `SERVICES.osteopathie.html.evidence_h`
+  - **DE:** Wissenschaftliche Evidenz und Grenzen
+  - **FR:** Evidence scientifique et limites
+- [ ] `SERVICES.osteopathie.html.evidence`
+  - **DE:** Die Evidenz unterscheidet sich nach Beschwerdebild und angewendeter Technik. Für einige muskuloskelettale Beschwerden gibt es Hinweise auf mögliche Vorteile. Viele weitergehende Erklärungen und Anwendungsversprechen sind nicht ausreichend belegt.
+  - **FR:** Les preuves diffèrent en fonction de l'image de la plainte et de la technique appliquée. Pour certains dysfonctionnements musculo-squelettiques, il y a des indices sur les avantages possibles. Beaucoup d'explications supplémentaires et de promesses d'application ne sont pas suffisamment documentées.
+- [ ] `SERVICES.osteopathie.html.faqs[0][0]`
+  - **DE:** Ist Osteopathie für jede Art von Schmerz geeignet?
+  - **FR:** Est-ce que l'osteopathie est adaptée à tout type de douleur?
+- [ ] `SERVICES.osteopathie.html.faqs[0][1]`
+  - **DE:** Nein. Schmerzen haben unterschiedliche Ursachen. Erst die medizinische Einordnung entscheidet, ob eine manuelle Behandlung sinnvoll und vertretbar ist.
+  - **FR:** Non. la douleur a des causes différentes. Tout d'abord, l'établissement médical décide si un traitement manuel est utile et acceptable.
+- [ ] `SERVICES.osteopathie.html.faqs[1][0]`
+  - **DE:** Muss eine Behandlung knacken?
+  - **FR:** Faut-il briser un traitement ?
+- [ ] `SERVICES.osteopathie.html.faqs[1][1]`
+  - **DE:** Nein. Es gibt unterschiedliche manuelle Techniken. Ein Geräusch belegt keinen Behandlungserfolg.
+  - **FR:** Il existe différentes techniques manuelles. Un bruit ne prouve pas le succès du traitement.
+- [ ] `SERVICES.osteopathie.html.faqs[2][0]`
+  - **DE:** Wie viele Termine sind nötig?
+  - **FR:** Combien de dates sont nécessaires ?
+- [ ] `SERVICES.osteopathie.html.faqs[2][1]`
+  - **DE:** Eine pauschale Zahl ist nicht seriös. Diagnose, Verlauf und Reaktion müssen individuell bewertet werden.
+  - **FR:** Un chiffre faux n'est pas sérieux. le diagnostic, le cours et la réaction doivent être évalués individuellement.
+- [ ] `SERVICES.osteopathie.html.faqs[3][0]`
+  - **DE:** Kann Osteopathie eine Facharztbehandlung ersetzen?
+  - **FR:** Est-ce que l’osteopathie peut remplacer un traitement spécialisé ?
+- [ ] `SERVICES.osteopathie.html.faqs[3][1]`
+  - **DE:** Nein. Erforderliche Diagnostik und Behandlung dürfen nicht verzögert oder ersetzt werden.
+  - **FR:** Le diagnostic et le traitement nécessaires ne doivent pas être retardés ou remplacés.
+- [ ] `SERVICES.osteopathie.html.closing`
+  - **DE:** Diese Informationen ersetzen keine Untersuchung, Diagnose oder persönliche Behandlungsempfehlung. Bei akuten Warnzeichen ist sofort medizinische Hilfe erforderlich.
+  - **FR:** Ces informations ne remplacent pas l'examen, le diagnostic ou la recommandation personnelle du traitement. Pour les signes d'alerte aiguës, une assistance médicale est immédiate nécessaire.
+
+## akupunktur-tcm.html
+
+- [ ] `SERVICES.akupunktur-tcm.html.nav`
+  - **DE:** Akupunktur & TCM
+  - **FR:** Acupuncture et MTC
+- [ ] `SERVICES.akupunktur-tcm.html.subtitle`
+  - **DE:** Akupunktur ärztlich
+  - **FR:** Acupuncture médicale
+- [ ] `SERVICES.akupunktur-tcm.html.card`
+  - **DE:** Ein ärztlich eingeordnetes ergänzendes Verfahren mit offen benannten Grenzen.
+  - **FR:** Une procédure complémentaire ordonnée par un médecin avec des limites ouvertes.
+- [ ] `SERVICES.akupunktur-tcm.html.title`
+  - **DE:** Akupunktur & TCM in Baden-Baden | Privatpraxis Dr. Muhle
+  - **FR:** Acupuncture et MTC | Dr. Muhle, Baden-Baden
+- [ ] `SERVICES.akupunktur-tcm.html.desc`
+  - **DE:** Ärztliche Akupunktur und TCM in Baden-Baden als ergänzendes Verfahren: Ablauf, Anwendungsbereiche, Risiken und die wissenschaftliche Einordnung.
+  - **FR:** Acupuncture médicale et TCM Baden-Baden en tant que procédé complémentaire : cours, champ d’application, risques et l’établissement scientifique.
+- [ ] `SERVICES.akupunktur-tcm.html.h1`
+  - **DE:** Akupunktur und TCM in Baden-Baden
+  - **FR:** Acupuncture et TCM Baden-Baden
+- [ ] `SERVICES.akupunktur-tcm.html.lede`
+  - **DE:** Akupunktur kann bei ausgewählten Beschwerden ergänzend erwogen werden. Nutzen, Risiken und Grenzen werden vorab besprochen.
+  - **FR:** L'acupuncture peut être complémentaire dans les problèmes sélectionnés. les avantages, les risques et les limites sont discutés à l'avance.
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[0][0]`
+  - **DE:** Was Akupunktur ist
+  - **FR:** Qu’est-ce que l’acupuncture
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[0][1]`
+  - **DE:** Feine, sterile Einmalnadeln an ausgewählten Körperstellen. Die genauen Wirkmechanismen sind nicht vollständig geklärt.
+  - **FR:** Des ongles fines, stériles à la fois sur les endroits du corps sélectionnés. Les mécanismes d'action exacts ne sont pas complètement clarifiés.
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[1][0]`
+  - **DE:** Was TCM bedeutet
+  - **FR:** Ce que signifie TCM
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[1][1]`
+  - **DE:** Ein historisch gewachsenes Medizinsystem. Begriffe wie Qi oder Meridiane gehören zu seinem Erklärungsmodell, nicht zur bestätigten Anatomie.
+  - **FR:** Un système médical historiquement développé. les termes tels que Qi ou Meridians appartiennent à son modèle d'explication, pas à l'anatomie confirmée.
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[2][0]`
+  - **DE:** Ergänzend, nach Diagnostik
+  - **FR:** Complémentaire, après le diagnostic
+- [ ] `SERVICES.akupunktur-tcm.html.kurz[2][1]`
+  - **DE:** Akupunktur kann innerhalb eines ärztlich begründeten Plans ergänzend erwogen werden: nach der Diagnostik, nie an ihrer Stelle.
+  - **FR:** L'acupuncture peut être complémentaire dans un plan médical fondé: après le diagnostic, jamais à sa place.
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf_h`
+  - **DE:** Wie läuft ein Termin ab?
+  - **FR:** Comment se déroule une date ?
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf[0][0]`
+  - **DE:** Ärztliches Vorgespräch und Untersuchung
+  - **FR:** Consultation médicale et enquête
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf[0][1]`
+  - **DE:** Besprochen werden Beschwerden, Vorerkrankungen, Medikamente, frühere Behandlungen und vorhandene Befunde. Eine Untersuchung hilft zu klären, ob weitere Diagnostik notwendig ist und ob Akupunktur medizinisch vertretbar erscheint.
+  - **FR:** Des plaintes, des maladies précoce, des médicaments, des traitements antérieurs et des résultats présents sont discutés. Une enquête aide à déterminer si un diagnostic supplémentaire est nécessaire et si l'acupuncture semble médicalement représentative.
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf[1][0]`
+  - **DE:** Durchführung der Behandlung
+  - **FR:** Exécution du traitement
+- [ ] `SERVICES.akupunktur-tcm.html.ablauf[1][1]`
+  - **DE:** Nach Aufklärung und Einwilligung werden geeignete Punkte individuell ausgewählt. Fachgerechte Akupunktur verwendet sterile Einmalnadeln. Dauer und Häufigkeit werden nicht pauschal festgelegt.
+  - **FR:** Après l'éducation et le consentement, les points appropriés sont sélectionnés individuellement. l'acupuncture spécialisée utilise des nœuds stériles. la durée et la fréquence ne sont pas fixées par étape.
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung_h`
+  - **DE:** Mögliche medizinische Anwendungsbereiche
+  - **FR:** Possibles applications médicales
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung[0]`
+  - **DE:** Für einige Formen chronischer Schmerzen, etwa bestimmte Rücken-, Nacken- oder Knieschmerzen, sowie für Spannungskopfschmerz und die Vorbeugung von Migräne gibt es Hinweise auf einen möglichen Nutzen. Stärke und Sicherheit der Evidenz unterscheiden sich je nach Beschwerdebild.
+  - **FR:** Pour certaines formes de douleur chronique, comme certaines douleurs de dos, de cou ou de cou, ainsi que pour la tension de la tête et la prévention des migraines, il y a des indices d'un avantage possible. la force et la sécurité des preuves diffèrent selon l'image de l'inconfort.
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung[1]`
+  - **DE:** Ob Akupunktur im Einzelfall sinnvoll ist, lässt sich erst nach medizinischer Einordnung beurteilen. Ein Behandlungserfolg kann nicht vorhergesagt oder garantiert werden.
+  - **FR:** Si l'acupuncture est utile dans un cas particulier, il ne peut être jugé qu'après ordonnance médicale. Un succès du traitement ne peut pas être prévu ou garanti.
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung_note[0]`
+  - **DE:** Ergänzend, nicht ersetzend
+  - **FR:** Complémentaire, non remplaçant
+- [ ] `SERVICES.akupunktur-tcm.html.anwendung_note[1]`
+  - **DE:** Akupunktur ersetzt keine notwendige leitliniengerechte Diagnostik oder Behandlung und darf diese nicht verzögern.
+  - **FR:** L'acupuncture ne remplace pas les diagnostics ou traitements de direction nécessaires et ne doit pas les retarder.
+- [ ] `SERVICES.akupunktur-tcm.html.prep_h`
+  - **DE:** Vor und nach der Behandlung
+  - **FR:** Avant et après le traitement
+- [ ] `SERVICES.akupunktur-tcm.html.prep[0][0]`
+  - **DE:** Vorbereitung auf den Termin
+  - **FR:** Préparation à la date
+- [ ] `SERVICES.akupunktur-tcm.html.prep[0][1][0]`
+  - **DE:** Aktuelle Diagnosen, Befunde und Medikamente vollständig angeben.
+  - **FR:** Donner les diagnostics actuels, les résultats et les médicaments complètement.
+- [ ] `SERVICES.akupunktur-tcm.html.prep[0][1][1]`
+  - **DE:** Blutungsneigung, gerinnungshemmende Medikamente, Schwangerschaft, Infektionen oder Kreislaufprobleme mitteilen.
+  - **FR:** Rapporter la tendance à la saignement, les médicaments antidépresseurs, la grossesse, les infections ou les problèmes circulatoires.
+- [ ] `SERVICES.akupunktur-tcm.html.prep[0][1][2]`
+  - **DE:** Bei Unsicherheit zur persönlichen Vorbereitung vorab die Praxis fragen.
+  - **FR:** En cas d'incertitude sur la préparation personnelle, demandez à l'avance la pratique.
+- [ ] `SERVICES.akupunktur-tcm.html.prep[1][0]`
+  - **DE:** Verhalten nach der Behandlung
+  - **FR:** Comportement après le traitement
+- [ ] `SERVICES.akupunktur-tcm.html.prep[1][1][0]`
+  - **DE:** Auf ungewöhnlich starke oder anhaltende Beschwerden achten.
+  - **FR:** Attention aux plaintes inhabituellement fortes ou persistantes.
+- [ ] `SERVICES.akupunktur-tcm.html.prep[1][1][1]`
+  - **DE:** Bei Schwindel zunächst hinsetzen oder hinlegen und nicht sofort am Straßenverkehr teilnehmen.
+  - **FR:** En cas de défaillance, il faut d’abord s’asseoir ou se coucher et ne pas participer immédiatement au trafic routier.
+- [ ] `SERVICES.akupunktur-tcm.html.prep[1][1][2]`
+  - **DE:** Bei Atemnot, Brustschmerz, Lähmungszeichen oder schwerem Krankheitsgefühl sofort medizinische Hilfe suchen.
+  - **FR:** En cas de souffrance respiratoire, de douleur dans le sein, de signes de gonflement ou d'une sensation grave de maladie, demandez immédiatement l'aide médicale.
+- [ ] `SERVICES.akupunktur-tcm.html.risk_h`
+  - **DE:** Mögliche Nebenwirkungen und Risiken
+  - **FR:** Effets secondaires et risques possibles
+- [ ] `SERVICES.akupunktur-tcm.html.risks[0][0]`
+  - **DE:** Häufiger und meist vorübergehend
+  - **FR:** Plus fréquemment et souvent temporairement
+- [ ] `SERVICES.akupunktur-tcm.html.risks[0][1]`
+  - **DE:** Möglich sind Schmerzen an der Einstichstelle, kleine Blutungen, Blutergüsse, Müdigkeit, Schwindel oder Kreislaufreaktionen.
+  - **FR:** Il est possible que la douleur dans le lieu d'accouchement, de petites saignements, des saignements sanguins, de la fatigue, de la vertigine ou des réactions circulatoires.
+- [ ] `SERVICES.akupunktur-tcm.html.risks[1][0]`
+  - **DE:** Selten, aber ernst
+  - **FR:** Rares mais sérieux
+- [ ] `SERVICES.akupunktur-tcm.html.risks[1][1]`
+  - **DE:** Bei unsachgemäßer Durchführung können Infektionen sowie Verletzungen von Nerven, Gefäßen oder Organen auftreten. Atemnot oder Brustschmerz nach einer Behandlung müssen sofort abgeklärt werden.
+  - **FR:** En cas d'exécution inappropriée, des infections peuvent survenir ainsi que des blessures des nerfs, des vaisseaux ou des organes. respiration ou douleur dans la poitrine après un traitement doivent être immédiatement clarifiées.
+- [ ] `SERVICES.akupunktur-tcm.html.contra_h`
+  - **DE:** Gegenanzeigen und besondere Vorsicht
+  - **FR:** Contra-annonces et prudence particulière
+- [ ] `SERVICES.akupunktur-tcm.html.contra[0]`
+  - **DE:** Eine individuelle Nutzen-Risiko-Prüfung ist besonders wichtig bei Blutgerinnungsstörungen, gerinnungshemmenden Medikamenten, akuten Infektionen, Hautveränderungen im Behandlungsgebiet, Schwangerschaft, ausgeprägter Kreislaufinstabilität oder schweren Grunderkrankungen.
+  - **FR:** Un examen de risque-benefit individuel est particulièrement important pour les troubles de la coagulation sanguine, les médicaments antidépresseurs, les infections aiguës, les changements de peau dans le domaine du traitement, la grossesse, l'instabilité circulaire éclatée ou les maladies fondamentales graves.
+- [ ] `SERVICES.akupunktur-tcm.html.contra[1]`
+  - **DE:** Akute Warnzeichen, rasch zunehmende Beschwerden oder neue neurologische Ausfälle gehören in die sofortige medizinische Abklärung.
+  - **FR:** Les signes d'alerte aiguë, les troubles en croissance rapide ou les nouveaux défauts neurologiques sont des indications médicales immédiates.
+- [ ] `SERVICES.akupunktur-tcm.html.contra_note[0]`
+  - **DE:** Im Notfall
+  - **FR:** En cas d’urgence
+- [ ] `SERVICES.akupunktur-tcm.html.contra_note[1]`
+  - **DE:** Bei lebensbedrohlichen Beschwerden rufen Sie 112. Für dringende, nicht lebensbedrohliche Beschwerden ist der ärztliche Bereitschaftsdienst unter 116117 erreichbar.
+  - **FR:** En cas de plainte menacée par la vie, appelez-vous 112Pour les plaintes urgentes et non menacées par la vie, le service de préparation médicale est 116117 accessible .
+- [ ] `SERVICES.akupunktur-tcm.html.evidence_h`
+  - **DE:** Wissenschaftliche Grenzen
+  - **FR:** Les frontières scientifiques
+- [ ] `SERVICES.akupunktur-tcm.html.evidence`
+  - **DE:** Studien zeigen je nach Erkrankung unterschiedliche Ergebnisse. Im Vergleich mit Scheinakupunktur sind die Unterschiede teilweise klein. Daraus lässt sich weder eine allgemeine Wirksamkeit noch ein sicherer persönlicher Nutzen ableiten. Traditionelle TCM-Konzepte sind nicht mit naturwissenschaftlich bestätigten Wirkmechanismen gleichzusetzen.
+  - **FR:** Les études démontrent des résultats différents selon la maladie. Comparé à l'uponction lumineuse, les différences sont partiellement petites. Cela ne permet pas d'obtenir une efficacité générale ni un bénéfice personnel sûr. Les concepts traditionnels de TCM ne peuvent pas être équivalents aux mécanismes d'action scientifiquement confirmés.
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[0][0]`
+  - **DE:** Ist Akupunktur für jede Art von Schmerz geeignet?
+  - **FR:** L’acupuncture est-elle adaptée à tout type de douleur ?
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[0][1]`
+  - **DE:** Nein. Schmerzen können unterschiedliche Ursachen haben. Vor einer ergänzenden Behandlung müssen Diagnose, Warnzeichen und mögliche Alternativen berücksichtigt werden.
+  - **FR:** Non. la douleur peut avoir des causes différentes. Avant un traitement supplémentaire, le diagnostic, les signes d'alerte et les alternatives possibles doivent être prises en compte.
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[1][0]`
+  - **DE:** Hilft Akupunktur garantiert?
+  - **FR:** L’acupuncture est-elle garantie ?
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[1][1]`
+  - **DE:** Nein. Für ausgewählte Beschwerden gibt es Hinweise auf einen möglichen Nutzen, aber keine Erfolgsgarantie.
+  - **FR:** Pour les plaintes sélectionnées, il y a des indications d'un avantage possible, mais aucune garantie de succès.
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[2][0]`
+  - **DE:** Wie viele Termine sind nötig?
+  - **FR:** Combien de dates sont nécessaires ?
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[2][1]`
+  - **DE:** Eine pauschale Zahl ist ohne persönliche Beurteilung nicht seriös. Umfang und Verlauf werden individuell besprochen.
+  - **FR:** Un chiffre fixé n'est pas sérieux sans évaluation personnelle. la portée et le déroulement sont discutés individuellement.
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[3][0]`
+  - **DE:** Darf ich Medikamente absetzen?
+  - **FR:** Puis-je arrêter les médicaments ?
+- [ ] `SERVICES.akupunktur-tcm.html.faqs[3][1]`
+  - **DE:** Nein. Verordnete Medikamente dürfen nicht eigenständig verändert oder abgesetzt werden.
+  - **FR:** Les médicaments prescrits ne doivent pas être modifiés ou suspendus indépendamment.
+- [ ] `SERVICES.akupunktur-tcm.html.closing`
+  - **DE:** Diese Informationen dienen der allgemeinen Orientierung. Sie ersetzen keine ärztliche Untersuchung, Diagnose oder individuelle Behandlungsempfehlung. Bei neuen, starken oder unklaren Beschwerden ist eine persönliche medizinische Abklärung erforderlich.
+  - **FR:** Ces informations servent à l'orientation générale. ils ne remplacent pas l'examen médical, le diagnostic ou la recommandation de traitement individuelle. Pour les nouvelles plaintes, graves ou inexplicables, une déclaration médicale personnelle est nécessaire.
+
+## integrative-onkologie.html
+
+- [ ] `SERVICES.integrative-onkologie.html.nav`
+  - **DE:** Integrative Onkologie
+  - **FR:** Oncologie intégrative
+- [ ] `SERVICES.integrative-onkologie.html.subtitle`
+  - **DE:** Begleitung in der Onkologie
+  - **FR:** accompagnement dans l'oncologie
+- [ ] `SERVICES.integrative-onkologie.html.card`
+  - **DE:** Ergänzende Begleitung während und nach einer Krebserkrankung, abgestimmt mit der Onkologie.
+  - **FR:** accompagnement supplémentaire pendant et après une maladie cancéreuse, conformément à l'oncologie.
+- [ ] `SERVICES.integrative-onkologie.html.title`
+  - **DE:** Integrative Onkologie in Baden-Baden | Dr. Muhle
+  - **FR:** Oncologie intégrative à Baden-Baden | Dr. Muhle
+- [ ] `SERVICES.integrative-onkologie.html.desc`
+  - **DE:** Ergänzende ärztliche Begleitung bei Krebs in Baden-Baden: Lebensqualität, Ernährung und Sicherheitsprüfung, stets abgestimmt mit dem onkologischen Team.
+  - **FR:** Assistance médicale complémentaire en cas de cancer Baden-BadenQualité de vie, nutrition et vérification de sécurité, toujours coordonnée avec l'équipe oncologique.
+- [ ] `SERVICES.integrative-onkologie.html.h1`
+  - **DE:** Integrative Onkologie in Baden-Baden
+  - **FR:** Oncologie intégrative en Baden-Baden
+- [ ] `SERVICES.integrative-onkologie.html.lede`
+  - **DE:** Ergänzende Begleitung nimmt Beschwerden und Lebensqualität in den Blick. Sie ist nie eine Alternative zur onkologischen Behandlung.
+  - **FR:** L'accompagnement complémentaire prend en considération les inconvénients et la qualité de vie. il n'est jamais une alternative au traitement oncologique.
+- [ ] `SERVICES.integrative-onkologie.html.kurz[0][0]`
+  - **DE:** Ergänzende Begleitung
+  - **FR:** accompagnement supplémentaire
+- [ ] `SERVICES.integrative-onkologie.html.kurz[0][1]`
+  - **DE:** Mögliche Ziele sind der Umgang mit Beschwerden, Unterstützung im Alltag und Lebensqualität, abhängig von Krebsart und Therapiephase.
+  - **FR:** Les objectifs possibles sont la gestion des troubles, le soutien dans la vie quotidienne et la qualité de vie, en fonction du type de cancer et de la phase de traitement.
+- [ ] `SERVICES.integrative-onkologie.html.kurz[1][0]`
+  - **DE:** Keine Alternative
+  - **FR:** Aucune alternative
+- [ ] `SERVICES.integrative-onkologie.html.kurz[1][1]`
+  - **DE:** Verfahren, die eine wirksame onkologische Behandlung ersetzen sollen, können Chancen verschlechtern. Heilung oder Tumorverkleinerung werden nicht versprochen.
+  - **FR:** Les procédures destinées à remplacer un traitement oncologique efficace peuvent aggraver les chances de guérison ou de réduction des tumeurs ne sont pas promises.
+- [ ] `SERVICES.integrative-onkologie.html.kurz[2][0]`
+  - **DE:** Abgestimmt mit der Onkologie
+  - **FR:** Compatible avec l'oncologie
+- [ ] `SERVICES.integrative-onkologie.html.kurz[2][1]`
+  - **DE:** Jede ergänzende Maßnahme, auch frei verkäufliche Produkte und hoch dosierte Vitamine, wird vorab mit dem onkologischen Team abgestimmt.
+  - **FR:** Toute mesure complémentaire, y compris les produits librement vendus et les vitamines hautes doses, est préalablement coordonnée avec l'équipe oncologique.
+- [ ] `SERVICES.integrative-onkologie.html.ablauf_h`
+  - **DE:** Abstimmung und ärztliche Einordnung
+  - **FR:** Vote et ordonnance médicale
+- [ ] `SERVICES.integrative-onkologie.html.ablauf[0][0]`
+  - **DE:** Onkologische Behandlung bleibt maßgeblich
+  - **FR:** Le traitement oncologique reste crucial
+- [ ] `SERVICES.integrative-onkologie.html.ablauf[0][1]`
+  - **DE:** Diagnose, Therapieplan und Verlaufskontrollen gehören in die Hände des behandelnden onkologischen Teams. Befunde, Medikamente, Bestrahlung, Operationen und aktuelle Beschwerden müssen für eine ergänzende Beratung bekannt sein.
+  - **FR:** Le diagnostic, le plan thérapeutique et les contrôles de cours appartiennent aux mains de l'équipe oncologique traitant. découvertes, médicaments, rayonnement, opérations et problèmes actuels doivent être connus pour une consultation complémentaire.
+- [ ] `SERVICES.integrative-onkologie.html.ablauf[1][0]`
+  - **DE:** Gemeinsame Sicherheitsprüfung
+  - **FR:** Vérification de sécurité conjointe
+- [ ] `SERVICES.integrative-onkologie.html.ablauf[1][1]`
+  - **DE:** Jede ergänzende Maßnahme sollte vor Beginn mit der behandelnden Onkologie abgestimmt werden. Das gilt auch für frei verkäufliche Produkte, pflanzliche Mittel, hoch dosierte Vitamine und besondere Ernährungsformen.
+  - **FR:** Chaque mesure complémentaire doit être coordonnée avec l'oncologie traitante avant le début. Cela s'applique également aux produits librement vendus, aux médicaments végétaux, aux vitamines hautes doses et aux régimes alimentaires spéciaux.
+- [ ] `SERVICES.integrative-onkologie.html.anwendung_h`
+  - **DE:** Mögliche unterstützende Ziele
+  - **FR:** Objectifs de soutien possibles
+- [ ] `SERVICES.integrative-onkologie.html.anwendung[0]`
+  - **DE:** Je nach Situation können unterstützende Maßnahmen darauf ausgerichtet sein, Symptome und Nebenwirkungen besser einzuordnen, Bewegung und Ernährung passend zu gestalten oder den Umgang mit Belastungen zu unterstützen.
+  - **FR:** Selon la situation, les mesures de soutien peuvent être ciblées pour mieux identifier les symptômes et les effets secondaires, adapter l'exercice et la nutrition ou aider à faire face aux stress.
+- [ ] `SERVICES.integrative-onkologie.html.anwendung[1]`
+  - **DE:** Solche Ziele betreffen unterstützende Versorgung und Lebensqualität. Sie erlauben keine Aussage über Tumorwachstum, Heilung oder Überlebenszeit.
+  - **FR:** Ces objectifs concernent les soins de soutien et la qualité de vie. ils ne permettent pas de déclaration sur la croissance tumorale, la guérison ou la durée de survie.
+- [ ] `SERVICES.integrative-onkologie.html.anwendung_note[0]`
+  - **DE:** Individuelle Entscheidung
+  - **FR:** Décision individuelle
+- [ ] `SERVICES.integrative-onkologie.html.anwendung_note[1]`
+  - **DE:** Auch eine gut gemeinte ergänzende Maßnahme kann ungeeignet sein. Nutzen, Risiken, Aufwand und mögliche Wechselwirkungen müssen für die konkrete Situation abgewogen werden.
+  - **FR:** Une action complémentaire bien conçue peut également être inappropriée. les avantages, les risques, les efforts et les interactions possibles doivent être équilibrés pour la situation concrète.
+- [ ] `SERVICES.integrative-onkologie.html.prep_h`
+  - **DE:** Zum Gespräch mitbringen
+  - **FR:** Apporter à la conversation
+- [ ] `SERVICES.integrative-onkologie.html.prep[0][0]`
+  - **DE:** Unterlagen
+  - **FR:** Documents
+- [ ] `SERVICES.integrative-onkologie.html.prep[0][1][0]`
+  - **DE:** Aktuelle Arztbriefe und den onkologischen Therapieplan.
+  - **FR:** Les lettres actuelles du médecin et le plan de thérapie oncologique.
+- [ ] `SERVICES.integrative-onkologie.html.prep[0][1][1]`
+  - **DE:** Vollständige Medikamentenliste inklusive Bedarfsmedikation.
+  - **FR:** Liste complète des médicaments, y compris les médicaments de besoin.
+- [ ] `SERVICES.integrative-onkologie.html.prep[0][1][2]`
+  - **DE:** Liste aller Nahrungsergänzungsmittel und Pflanzenprodukte.
+  - **FR:** Liste de tous les compléments alimentaires et les produits végétaux.
+- [ ] `SERVICES.integrative-onkologie.html.prep[1][0]`
+  - **DE:** Fragen, die helfen
+  - **FR:** Questions qui aident
+- [ ] `SERVICES.integrative-onkologie.html.prep[1][1][0]`
+  - **DE:** Welche Beschwerden belasten im Alltag am meisten?
+  - **FR:** Quels sont les problèmes les plus touchés dans la vie quotidienne ?
+- [ ] `SERVICES.integrative-onkologie.html.prep[1][1][1]`
+  - **DE:** Welche Ziele sind realistisch und persönlich wichtig?
+  - **FR:** Quels objectifs sont réalistes et personnels importants?
+- [ ] `SERVICES.integrative-onkologie.html.prep[1][1][2]`
+  - **DE:** Welche Maßnahmen sind mit dem onkologischen Team bereits besprochen?
+  - **FR:** Quelles mesures ont déjà été discutées avec l'équipe oncologique?
+- [ ] `SERVICES.integrative-onkologie.html.risk_h`
+  - **DE:** Wechselwirkungen und besondere Risiken
+  - **FR:** Interactions et risques spéciaux
+- [ ] `SERVICES.integrative-onkologie.html.risks[0][0]`
+  - **DE:** Krebsmedikamente und andere Therapien
+  - **FR:** Les médicaments contre le cancer et autres thérapies
+- [ ] `SERVICES.integrative-onkologie.html.risks[0][1]`
+  - **DE:** Pflanzenstoffe, Nahrungsergänzungsmittel oder hohe Vitaminmengen können Aufnahme, Abbau oder Wirkung von Krebsmedikamenten beeinflussen. Manche Produkte können auch Blutungsrisiken, Leberwerte oder die Wirkung einer Bestrahlung verändern.
+  - **FR:** Les ingrédients végétaux, les suppléments alimentaires ou les vitamines élevés peuvent affecter l'absorption, la dégradation ou l'effet des médicaments cancéreux. Certains produits peuvent également modifier les risques de saignement, les valeurs du foie ou l'effet d'une radiation.
+- [ ] `SERVICES.integrative-onkologie.html.risks[1][0]`
+  - **DE:** „Natürlich“ bedeutet nicht risikofrei
+  - **FR:** « Naturellement » ne signifie pas sans risque
+- [ ] `SERVICES.integrative-onkologie.html.risks[1][1]`
+  - **DE:** Zusammensetzung und Dosierung können schwanken. Verunreinigungen, Nebenwirkungen und Wechselwirkungen sind möglich. Ein Produkt ist nicht allein deshalb sicher, weil es pflanzlich oder frei verkäuflich ist.
+  - **FR:** La composition et la dose peuvent varier. contaminations, effets secondaires et interactions sont possibles. Un produit n'est pas sûr seul parce qu'il est végétal ou librement vendu.
+- [ ] `SERVICES.integrative-onkologie.html.contra_h`
+  - **DE:** Sicherheitsgrenzen und Warnzeichen
+  - **FR:** Limites de sécurité et signes d'alerte
+- [ ] `SERVICES.integrative-onkologie.html.contra[0]`
+  - **DE:** Eine ergänzende Maßnahme kann bei Organfunktionsstörungen, Blutbildveränderungen, erhöhter Blutungsgefahr, Infektionen oder rund um Operationen ungeeignet sein. Die onkologische Einschätzung hat Vorrang.
+  - **FR:** Une mesure complémentaire peut être inappropriée pour les dysfonctionnements des organes, les changements dans le sang, l'augmentation du risque de saignement, les infections ou autour des opérations.
+- [ ] `SERVICES.integrative-onkologie.html.contra[1]`
+  - **DE:** Fieber während einer Krebsbehandlung, Atemnot, Brustschmerz, Bewusstseinsstörung, starke Blutung, neue Lähmung, ausgeprägte Schwäche oder eine rasche Verschlechterung erfordern unverzügliche medizinische Hilfe.
+  - **FR:** La fièvre pendant le traitement du cancer, l'insuffisance respiratoire, la douleur dans le sein, le trouble de la conscience, le sang fort, la nouvelle flambée, une faiblesse éclatante ou une détérioration rapide nécessitent une assistance médicale immédiate.
+- [ ] `SERVICES.integrative-onkologie.html.contra_note[0]`
+  - **DE:** Krebstherapie nie eigenmächtig ändern
+  - **FR:** Le cancer ne change jamais de façon autonome
+- [ ] `SERVICES.integrative-onkologie.html.contra_note[1]`
+  - **DE:** Eine verordnete Operation, Bestrahlung oder medikamentöse Krebstherapie darf nicht wegen eines ergänzenden Verfahrens abgesetzt, verschoben oder verändert werden. Bei Notfällen gilt 112.
+  - **FR:** Une opération prescrite, une radiation ou une thérapie contre le cancer médicamenteuse ne doivent pas être suspendues, retardées ou modifiées en raison d'une procédure complémentaire. 112.
+- [ ] `SERVICES.integrative-onkologie.html.evidence_h`
+  - **DE:** Wissenschaftliche Evidenz und Grenzen
+  - **FR:** Evidence scientifique et limites
+- [ ] `SERVICES.integrative-onkologie.html.evidence`
+  - **DE:** Die Datenlage unterscheidet sich je nach Verfahren und Behandlungsziel erheblich. Für einzelne unterstützende Maßnahmen können Empfehlungen oder Hinweise bestehen. Daraus folgt keine allgemeine Wirksamkeit gegen Krebs. Aussagen müssen immer auf die konkrete Maßnahme, Erkrankung und Therapiephase bezogen werden.
+  - **FR:** Les données diffèrent considérablement selon la procédure et l'objectif du traitement. Pour chaque action de soutien, des recommandations ou des indications peuvent exister. Cela n'a pas d'efficacité générale contre le cancer. Les déclarations doivent toujours être liées à la mesure concrète, la maladie et la phase de traitement.
+- [ ] `SERVICES.integrative-onkologie.html.faqs[0][0]`
+  - **DE:** Kann die Begleitung meine Krebstherapie ersetzen?
+  - **FR:** Est-ce que l’accompagnement peut remplacer mon cancer ?
+- [ ] `SERVICES.integrative-onkologie.html.faqs[0][1]`
+  - **DE:** Nein. Sie darf eine notwendige onkologische Diagnostik oder Behandlung weder ersetzen noch verzögern.
+  - **FR:** Elle ne doit pas remplacer ou retarder le diagnostic ou le traitement oncologique nécessaires.
+- [ ] `SERVICES.integrative-onkologie.html.faqs[1][0]`
+  - **DE:** Sind Nahrungsergänzungsmittel während der Therapie unbedenklich?
+  - **FR:** Les suppléments alimentaires sont-ils sans danger pendant la thérapie?
+- [ ] `SERVICES.integrative-onkologie.html.faqs[1][1]`
+  - **DE:** Nein. Auch frei verkäufliche Produkte können Neben- und Wechselwirkungen haben. Das onkologische Team sollte sie vorab prüfen.
+  - **FR:** Non. Les produits librement vendus peuvent également avoir des effets secondaires et interactifs. l'équipe oncologique devrait les vérifier à l'avance.
+- [ ] `SERVICES.integrative-onkologie.html.faqs[2][0]`
+  - **DE:** Wird mein Immunsystem dadurch gegen den Tumor aktiviert?
+  - **FR:** Est-ce que mon système immunitaire est activé contre le tumor ?
+- [ ] `SERVICES.integrative-onkologie.html.faqs[2][1]`
+  - **DE:** Eine solche pauschale Wirkung darf nicht behauptet werden. Das Immunsystem und moderne Krebstherapien sind komplex; belastbare Aussagen müssen sich auf eine konkrete, geprüfte Maßnahme beziehen.
+  - **FR:** Le système immunitaire et les thérapies modernes contre le cancer sont complexes; les déclarations chargées doivent se référer à une mesure concrète, vérifiée.
+- [ ] `SERVICES.integrative-onkologie.html.faqs[3][0]`
+  - **DE:** Was soll ich zum Gespräch mitbringen?
+  - **FR:** Que dois-je apporter à la conversation ?
+- [ ] `SERVICES.integrative-onkologie.html.faqs[3][1]`
+  - **DE:** Aktuelle Arztbriefe, Therapieplan, Medikamentenliste sowie eine Liste aller Nahrungsergänzungsmittel und Pflanzenprodukte helfen bei der Sicherheitsprüfung.
+  - **FR:** Les lettres médicales actuelles, le plan thérapeutique, la liste des médicaments ainsi qu'une liste de tous les compléments alimentaires et les produits végétaux aident à l'examen de sécurité.
+- [ ] `SERVICES.integrative-onkologie.html.closing`
+  - **DE:** Diese Informationen sind keine individuelle Krebsberatung. Die ergänzende Begleitung ersetzt oder verzögert niemals eine notwendige onkologische Diagnostik oder leitliniengerechte Behandlung. Alle Maßnahmen müssen mit der behandelnden Onkologie abgestimmt werden.
+  - **FR:** Ces informations ne sont pas des conseils individuels pour le cancer. l'accompagnement complémentaire ne remplacera ou ne retarde jamais un diagnostic oncologique nécessaire ou un traitement orienté. Toutes les mesures doivent être coordonnées avec l'oncologie traitant.
+

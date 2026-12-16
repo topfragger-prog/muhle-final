@@ -1,0 +1,36 @@
+/* Erzeugt von _build/build.py aus _build/i18n/en.py – hier nicht bearbeiten. */
+window.HM_LANG = {
+  "base": "../",
+  "chat_bot": "Assistant: ",
+  "chat_close": "Close the assistant",
+  "chat_consent": [
+    "Your messages are sent to the AI provider Anthropic so it can respond.",
+    "Please <strong>do not enter detailed health information</strong>. A brief description of your reason for contacting us is enough.",
+    "The assistant gives no medical advice and does not book appointments itself. The practice confirms each appointment.",
+    "In an emergency, call 112."
+  ],
+  "chat_consent_h": "Before you start",
+  "chat_empty": "Please enter a message.",
+  "chat_fail": "Your message could not be processed. Please try again later or call the practice on {tel}.",
+  "chat_hello": "Hello. I can answer questions about the practice, including consulting hours, directions and services, and take your appointment request. How can I help you?",
+  "chat_hint": "Press Enter to send and Shift + Enter for a new line.",
+  "chat_label": "Your message",
+  "chat_log": "Conversation history",
+  "chat_more": "See the <a href=\"{url}\">privacy notice</a> for more information.",
+  "chat_offline": "The assistant is not yet connected to the practice server. Please call the practice on {tel} or email {mail}.",
+  "chat_ok": "I have read the notice and agree.",
+  "chat_send": "Send",
+  "chat_start": "Start the assistant",
+  "chat_sub": "Practice information and appointment requests",
+  "chat_title": "Practice assistant",
+  "chat_wait": "Writing a reply …",
+  "chat_you": "You: ",
+  "contactUrl": "kontakt.html#termin",
+  "lang": "en",
+  "map_title": "The map: {ort}",
+  "menu_close": "Close",
+  "menu_open": "Menu",
+  "privacyUrl": "datenschutz.html#chat",
+  "video_pause": "Pause video",
+  "video_play": "Play video"
+};

@@ -99,12 +99,12 @@ FAQ = [
 
 # Quellen der Strukturrecherche (nur Aufbau, keine Formulierungen übernommen) – nur in bestaetigen-liste.md
 RECHERCHE = [
-    "https://www.dr-gumpert.de/html/symptome_in_der_orthopaedie.html (Gliederung der Beschwerden nach Körperregion)",
-    "https://www.dr-hannich.de/index.php/klassische-orthopaedie (Leistungsübersicht einer orthopädischen Praxis; nur über die Suche gesehen)",
-    "https://www.uni-potsdam.de/de/sportmedizin/hochschulambulanz/orthopaedie (Sportorthopädie, Untersuchungsumfang)",
-    "https://www.apotheken.de/krankheiten/hintergrundwissen/4446-anamnese-und-klinische-untersuchung-in-der-orthopadie (Ablauf Anamnese und Untersuchung)",
-    "https://www.klinikum-oberberg.de/standorte/mvz-medizinisches-versorgungszentrum-oberberg-gmbh/orthopaedische-facharztpraxis/leistungsspektrum (Aufbau Leistungsspektrum)",
-    "https://www.arzt-auskunft.de/orthopaedie/ (Verzeichnis, typische Beschwerdebilder)",
+    "https://www.dr-gumpert.de/html/symptome_in_der_orthopaedie.html (Gliederung der Beschwerden nach Körperregion; Überschriften gelesen)",
+    "https://www.dr-hannich.de/index.php/klassische-orthopaedie (Leistungsübersicht einer orthopädischen Praxis; Seite abgerufen, Inhalt nicht auswertbar; nur Suchergebnis)",
+    "https://www.uni-potsdam.de/de/sportmedizin/hochschulambulanz/orthopaedie (Sportorthopädie, Untersuchungsumfang; Seitenüberschrift gelesen)",
+    "https://www.apotheken.de/krankheiten/hintergrundwissen/4446-anamnese-und-klinische-untersuchung-in-der-orthopadie (Ablauf Anamnese und Untersuchung; nur Suchergebnis gesehen)",
+    "https://www.klinikum-oberberg.de/standorte/mvz-medizinisches-versorgungszentrum-oberberg-gmbh/orthopaedische-facharztpraxis/leistungsspektrum (Aufbau Leistungsspektrum; nur Suchergebnis gesehen)",
+    "https://www.arzt-auskunft.de/orthopaedie/ (Verzeichnis, typische Beschwerdebilder; nur Suchergebnis gesehen)",
 ]
 
 

@@ -26,9 +26,9 @@ Diese Angaben stehen auf der Website **nur als HTML-Kommentar** `<!-- VOR VERÖF
 
 Nur Aufbau und typische Abschnitte betrachtet; keine Formulierungen übernommen. Im öffentlichen Text werden die Quellen nicht genannt.
 
-- **orthopaedie.html** – https://www.dr-gumpert.de/html/symptome_in_der_orthopaedie.html (Gliederung der Beschwerden nach Körperregion)
-- **orthopaedie.html** – https://www.dr-hannich.de/index.php/klassische-orthopaedie (Leistungsübersicht einer orthopädischen Praxis; nur über die Suche gesehen)
-- **orthopaedie.html** – https://www.uni-potsdam.de/de/sportmedizin/hochschulambulanz/orthopaedie (Sportorthopädie, Untersuchungsumfang)
-- **orthopaedie.html** – https://www.apotheken.de/krankheiten/hintergrundwissen/4446-anamnese-und-klinische-untersuchung-in-der-orthopadie (Ablauf Anamnese und Untersuchung)
-- **orthopaedie.html** – https://www.klinikum-oberberg.de/standorte/mvz-medizinisches-versorgungszentrum-oberberg-gmbh/orthopaedische-facharztpraxis/leistungsspektrum (Aufbau Leistungsspektrum)
-- **orthopaedie.html** – https://www.arzt-auskunft.de/orthopaedie/ (Verzeichnis, typische Beschwerdebilder)
+- **orthopaedie.html** – https://www.dr-gumpert.de/html/symptome_in_der_orthopaedie.html (Gliederung der Beschwerden nach Körperregion; Überschriften gelesen)
+- **orthopaedie.html** – https://www.dr-hannich.de/index.php/klassische-orthopaedie (Leistungsübersicht einer orthopädischen Praxis; Seite abgerufen, Inhalt nicht auswertbar; nur Suchergebnis)
+- **orthopaedie.html** – https://www.uni-potsdam.de/de/sportmedizin/hochschulambulanz/orthopaedie (Sportorthopädie, Untersuchungsumfang; Seitenüberschrift gelesen)
+- **orthopaedie.html** – https://www.apotheken.de/krankheiten/hintergrundwissen/4446-anamnese-und-klinische-untersuchung-in-der-orthopadie (Ablauf Anamnese und Untersuchung; nur Suchergebnis gesehen)
+- **orthopaedie.html** – https://www.klinikum-oberberg.de/standorte/mvz-medizinisches-versorgungszentrum-oberberg-gmbh/orthopaedische-facharztpraxis/leistungsspektrum (Aufbau Leistungsspektrum; nur Suchergebnis gesehen)
+- **orthopaedie.html** – https://www.arzt-auskunft.de/orthopaedie/ (Verzeichnis, typische Beschwerdebilder; nur Suchergebnis gesehen)

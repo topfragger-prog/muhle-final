@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Leistungen (Übersicht) und die sechs Schwerpunkt-Seiten.
+"""Leistungen (Übersicht) und die Schwerpunkt-Seiten.
 Lange Texte (Risiken, Gegenanzeigen, Evidenz, FAQ) vollständig in Aufklappern."""
 import config as C
 import vorlage as V
@@ -184,7 +184,7 @@ def leistungen():
     crumbs = [HOME, (slug, "Leistungen")]
     rows = []
     for i, s in enumerate(SERVICES):
-        rows.append("""<article class="focus%s">
+        rows.append("""<article class="focus%s" id="%s">
   <a class="fig-link" href="%s" tabindex="-1" aria-hidden="true">%s</a>
   <div class="focus-t">
     <h3 class="h2"><a class="chap-a" href="%s">%s</a></h3>
@@ -192,23 +192,32 @@ def leistungen():
     <p>%s</p>
     <a class="more" href="%s" aria-label="%s: mehr erfahren">Mehr erfahren</a>
   </div>
-</article>""" % (" flip" if i % 2 else "", s["slug"], img(s["photo"], ratio="r-32"), s["slug"], s["nav"],
+</article>""" % (" flip" if i % 2 else "", s["slug"].replace(".html", ""), s["slug"], img(s["photo"], ratio="r-32"), s["slug"], s["nav"],
                  s["subtitle"], s["card"], s["slug"], s["nav"]))
+    rows.append("""<article class="focus%s" id="orthopaedie">
+  <a class="fig-link" href="orthopaedie.html" tabindex="-1" aria-hidden="true">%s</a>
+  <div class="focus-t">
+    <h3 class="h2"><a class="chap-a" href="orthopaedie.html">Orthopädie</a></h3>
+    <p class="chap-cat">Bewegungsapparat</p>
+    <p>Rücken, Gelenke und Sportverletzungen: ärztlich eingeordnet, manuell und sportmedizinisch begleitet.</p>
+    <a class="more" href="orthopaedie.html" aria-label="Orthopädie: mehr erfahren">Mehr erfahren</a>
+  </div>
+</article>""" % (" flip" if len(SERVICES) % 2 else "", img("ortho-untersuchung", ratio="r-32")))
     groups = []
     GIMG = {"haende": "wasser"}  # Hände stehen schon bei Osteopathie
     for gi, (gname, gimg, items) in enumerate(SPEKTRUM):
         gimg = GIMG.get(gimg, gimg)
         accs = "".join(details(t, "<p>%s</p>" % SPEKTRUM_FIX.get(t, x)) for t, x in items)
-        groups.append("""<div class="group">
+        groups.append("""<div class="group"%s>
   <div class="split top%s">
     <div class="sticky">%s</div>
     <div><h3 class="h3 group-h">%s</h3><div class="accs">%s</div></div>
   </div>
-</div>""" % (" rev" if gi % 2 else "", img(gimg, ratio="r-43"), gname, accs))
+</div>""" % (' id="diagnostik"' if gi == 0 else "", " rev" if gi % 2 else "", img(gimg, ratio="r-43"), gname, accs))
     body = """%s
 <section class="sec">
   <div class="wrap">
-    <div class="sec-head"><h2 class="h2">Sechs Schwerpunkte</h2>
+    <div class="sec-head"><h2 class="h2">Sieben Schwerpunkte</h2>
       <p>Welcher Schwerpunkt im Vordergrund steht, entscheidet sich nach Anamnese und Befund.</p></div>
     %s
   </div>
@@ -222,7 +231,7 @@ def leistungen():
   </div>
 </section>
 %s
-%s""" % (phero("Leistungen der Privatpraxis", "Sechs Schwerpunkte und das gesamte Spektrum, jeweils mit offen benannten Grenzen.",
+%s""" % (phero("Leistungen der Privatpraxis", "Sieben Schwerpunkte und das gesamte Spektrum, jeweils mit offen benannten Grenzen.",
                "praxis-raum"),
          "\n".join(rows),
          confirm(slug, "Leistungsspektrum (u. a. Colon-Hydro-Therapie, Eigenbluttherapie, Ozon- und Sauerstofftherapie, "
@@ -233,8 +242,8 @@ def leistungen():
                      "persönliche Behandlungsempfehlung. Leitliniengerechte Medizin wird durch ergänzende Verfahren "
                      "weder ersetzt noch verzögert."),
          abbinder())
-    html = page(slug, "Leistungen der Privatpraxis Dr. Muhle | Baden-Baden",
-                "Leistungen der Privatpraxis Dr. Hildegard Muhle in Baden-Baden: sechs Schwerpunkte und das gesamte "
+    html = page(slug, "Leistungen | Dr. med. Hildegard Muhle, Baden-Baden",
+                "Leistungen der Privatpraxis Dr. med. Hildegard Muhle in Baden-Baden: sieben Schwerpunkte und das gesamte "
                 "Spektrum mit Ablauf, Grenzen und Risiken je Verfahren.",
                 body, crumbs=crumbs)
     return (slug, html, {"prio": "0.9"})

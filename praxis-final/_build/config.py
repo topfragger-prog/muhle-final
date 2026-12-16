@@ -57,7 +57,7 @@ PALETTE = "kurpark"
 # --------------------------------------------------------------------------
 PRAXIS = {
     "name": "Dr. med. Hildegard Muhle",
-    "kurz": "Dr. Hildegard Muhle",
+    "kurz": "Dr. med. Muhle",
     "praxis": "Privatpraxis Dr. med. Hildegard Muhle",
     "strasse": "Ludwig-Wilhelm-Platz 7",
     "plz": "76530",

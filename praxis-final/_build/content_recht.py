@@ -74,7 +74,7 @@ def impressum():
         todo("Name und Anschrift des Versicherers"), todo("Geltungsbereich, z. B. Deutschland"),
         todo("falls vorhanden"), P["name"],
         todo("Fotografinnen und Fotografen, Bildagenturen, Video Baden-Baden"))
-    html = page(slug, "Impressum | Privatpraxis Dr. Hildegard Muhle",
+    html = page(slug, "Impressum | Dr. med. Hildegard Muhle",
                 "Impressum der Privatpraxis Dr. med. Hildegard Muhle, Ludwig-Wilhelm-Platz 7, Baden-Baden: Angaben nach "
                 "§ 5 DDG, Kammer, Berufsordnung und Berufshaftpflicht.",
                 _legal(slug, "Impressum", "Anbieterkennzeichnung und berufsrechtliche Angaben.", inner),
@@ -152,8 +152,8 @@ def datenschutz():
         todo("abgeschlossen am …"),
         todo("Anbieter, falls eingeführt"),
         todo("Anschrift"), todo("MM/JJJJ"))
-    html = page(slug, "Datenschutz | Privatpraxis Dr. Hildegard Muhle",
-                "Datenschutzerklärung der Privatpraxis Dr. Muhle, Baden-Baden: keine Cookies, keine externen Ressourcen, "
+    html = page(slug, "Datenschutz | Dr. med. Hildegard Muhle",
+                "Datenschutzerklärung von Dr. med. Hildegard Muhle, Baden-Baden: keine Cookies, keine externen Ressourcen, "
                 "Praxis-Assistent, Google Maps per Zwei-Klick, Ihre Rechte.",
                 _legal(slug, "Datenschutz", "Welche Daten die Website verarbeitet, und wann nicht.", inner),
                 crumbs=[HOME, (slug, "Datenschutz")])
@@ -181,8 +181,8 @@ def haftung():
 <h2>Urheberrecht</h2>
 <p>Texte, Bilder, Logo und Gestaltung dieser Website unterliegen dem Urheberrecht. Eine Verwendung außerhalb der Grenzen des Urheberrechts bedarf der Zustimmung. Die Formulare im Bereich Flugmedizin stammen von %s.</p>"""
     inner = inner % todo("Herausgeber der Formulare, z. B. Luftfahrt-Bundesamt")
-    html = page(slug, "Haftungsausschluss | Privatpraxis Dr. Muhle",
-                "Haftungsausschluss der Privatpraxis Dr. Muhle, Baden-Baden: medizinischer Hinweis, Praxis-Assistent, "
+    html = page(slug, "Haftungsausschluss | Dr. med. Hildegard Muhle",
+                "Haftungsausschluss der Privatpraxis Dr. med. Hildegard Muhle, Baden-Baden: medizinischer Hinweis, Praxis-Assistent, "
                 "Haftung für Inhalte und Links sowie Urheberrecht.",
                 _legal(slug, "Haftungsausschluss", "Medizinischer Hinweis und Haftung.", inner),
                 crumbs=[HOME, (slug, "Haftungsausschluss")])
@@ -207,10 +207,10 @@ def nf():
     %s
   </div>
 </section>""" % (tel_link(), V.img("stadt2", ratio="r-43", reveal=False))
-    html = page("404.html", "Seite nicht gefunden | Privatpraxis Dr. Muhle",
-                "Diese Adresse gibt es auf der Website der Privatpraxis Dr. Hildegard Muhle in Baden-Baden nicht. "
+    html = page("404.html", "Seite nicht gefunden | Dr. med. Hildegard Muhle",
+                "Diese Adresse gibt es auf der Website der Privatpraxis Dr. med. Hildegard Muhle in Baden-Baden nicht. "
                 "Hier geht es zur Startseite und zum Kontakt.",
-                body, noindex=True, base="/")
+                body, noindex=True)
     return ("404.html", html, {"noindex": True})
 
 

@@ -1,6 +1,6 @@
 /* Praxis-Assistent – übernimmt die Design-Tokens der Seite (main.css) */
 .hc-panel {
-  position: fixed; right: var(--gutter); bottom: 1.25rem; z-index: 120;
+  position: fixed; left: var(--gutter); bottom: 1.25rem; z-index: 120;
   width: min(26rem, calc(100vw - 2 * var(--gutter)));
   max-height: min(40rem, calc(100vh - var(--head-h) - 2rem));
   display: flex; flex-direction: column;

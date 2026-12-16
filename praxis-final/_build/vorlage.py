@@ -14,6 +14,8 @@ P = C.PRAXIS
 
 # Gesammelte Bestätigungs-Vermerke (werden als Liste ausgegeben)
 BESTAETIGEN = []
+# Quellen der Strukturrecherche (nur für _build/bestaetigen-liste.md, nie im öffentlichen Text)
+RECHERCHE = []
 
 
 def esc(s):
@@ -110,8 +112,8 @@ PHOTOS = {
     "wald":        ("Lichtdurchfluteter Schwarzwald", "Natur, Schwarzwald"),
     "wald2":       ("Nebel über den Schwarzwaldhügeln", "Natur, Nebel"),
     "allee":       ("Lichtentaler Allee im Herbst", "Baden-Baden, Lichtentaler Allee"),
-    "portrait":    ("Dr. Hildegard Muhle", "Porträt Dr. Muhle, hochformatig"),
-    "portrait2":   ("Dr. Hildegard Muhle im Gespräch", "Porträt Dr. Muhle, querformatig"),
+    "portrait":    ("Dr. med. Hildegard Muhle", "Porträt Dr. med. Hildegard Muhle, hochformatig"),
+    "portrait2":   ("Dr. med. Hildegard Muhle im Gespräch", "Porträt Dr. med. Hildegard Muhle, querformatig"),
     "team1":       ("Mitarbeiterin der Praxis", "Team, Porträt 1"),
     "team2":       ("Mitarbeiterin der Praxis", "Team, Porträt 2"),
     "team3":       ("Mitarbeiterin der Praxis", "Team, Porträt 3"),
@@ -122,6 +124,15 @@ PHOTOS = {
     "stadt2":      ("Blick über die Dächer von Baden-Baden", "Baden-Baden, Dächer"),
     "stadt3":      ("Baden-Baden zwischen den Schwarzwaldhügeln", "Baden-Baden, Lage"),
     "stadt4":      ("Baden-Baden mit Stiftskirche", "Baden-Baden, Stadt"),
+    "ortho-untersuchung": ("Ruhige Untersuchung des Bewegungsapparats", "Orthopädie, Untersuchung (Rücken, Schulter)"),
+    "ortho-bewegung": ("Bewegung und Belastung im Alltag", "Orthopädie, Bewegung (Gehen, Training)"),
+    "story-1": ("Longevity: Bewegung und Erholung in der Natur", "Storytelling, Kapitel 1 (Longevity)"),
+    "story-2": ("Funktionelle Medizin: ärztliches Gespräch", "Storytelling, Kapitel 2 (Funktionelle Medizin)"),
+    "story-3": ("Orthopädie: Untersuchung des Bewegungsapparats", "Storytelling, Kapitel 3 (Orthopädie)"),
+    "story-4": ("Flugmedizin: Blick auf den Himmel", "Storytelling, Kapitel 4 (Flugmedizin)"),
+    "story-5": ("Die Praxis in Baden-Baden", "Storytelling, Kapitel 5 (Praxis)"),
+    "story-6": ("Dr. med. Hildegard Muhle in der Praxis", "Storytelling, Kapitel 6 (Ärztin)"),
+    "story-7": ("Behandlungsraum der Praxis", "Storytelling, Kapitel 7 (Leistungen)"),
     "hero-poster": ("", "Standbild aus dem Hero-Video"),
 }
 
@@ -154,13 +165,21 @@ def has_img(key):
     return os.path.exists(os.path.join(ROOT, "assets", "img", key + ".jpg"))
 
 
-def img(key, ratio="r-43", cls="", eager=False, sizes="(min-width: 64rem) 50vw, 100vw", reveal=True):
-    """<figure> mit Foto – oder deutlich erkennbarem Platzhalter."""
+def has_webp(key):
+    return os.path.exists(os.path.join(ROOT, "assets", "img", key + ".webp"))
+
+
+def img(key, ratio="r-43", cls="", eager=False, sizes="(min-width: 64rem) 50vw, 100vw", reveal=True,
+        lazy=True, quiet=False, decorative=False, extra=""):
+    """<figure> mit Foto (JPG, optional WebP daneben) – oder deutlich erkennbarem Platzhalter.
+    decorative: leerer Alt-Text und aria-hidden (Doppelung, z. B. Bildfeld der Storytelling-Bühne)."""
     alt, motif = PHOTOS[key]
+    if decorative:
+        alt = ""
     USED.setdefault(key, [])
     if _state["page"] not in USED[key]:
         USED[key].append(_state["page"])
-    elif _state["page"] not in ("404.html",):
+    elif _state["page"] not in ("404.html",) and not quiet:
         print("  Hinweis: Bild %s doppelt auf %s" % (key, _state["page"]))
     rv = ""
     if reveal:
@@ -170,15 +189,20 @@ def img(key, ratio="r-43", cls="", eager=False, sizes="(min-width: 64rem) 50vw, 
     if has_img(key):
         wh = _jpeg_size(os.path.join(ROOT, "assets", "img", key + ".jpg")) or (1600, 1000)
         a = 'src="assets/img/%s.jpg" alt="%s" width="%d" height="%d" decoding="async"' % (key, esc(alt), wh[0], wh[1])
-        a += ' fetchpriority="high"' if eager else ' loading="lazy"'
-        return '<figure class="%s"%s><img %s sizes="%s"></figure>' % (klass, rv, a, sizes)
-    return ('<figure class="%s is-ph"%s role="img" aria-label="Bildplatzhalter: %s">'
+        a += ' fetchpriority="high"' if eager else (' loading="lazy"' if lazy else "")
+        tag = '<img %s sizes="%s">' % (a, sizes)
+        if has_webp(key):
+            tag = ('<picture><source type="image/webp" srcset="assets/img/%s.webp %dw" sizes="%s">%s</picture>'
+                   % (key, wh[0], sizes, tag))
+        return '<figure class="%s"%s%s>%s</figure>' % (klass, rv, extra, tag)
+    role = ' aria-hidden="true"' if decorative else ' role="img" aria-label="Bildplatzhalter: %s"' % esc(motif)
+    return ('<figure class="%s is-ph"%s%s%s>'
             '<span class="ph" aria-hidden="true">'
             '<svg viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="1">'
             '<rect x=".5" y=".5" width="23" height="17" rx="1"/><circle cx="7" cy="6" r="1.8"/>'
             '<path d="M1 14.5 8 8l4.5 4L17 7.5l6 6.5"/></svg>'
             '<b>%s</b><code>assets/img/%s.jpg</code></span></figure>'
-            % (klass + " is-ph" if False else klass, rv, esc(motif), esc(motif), key))
+            % (klass, rv, extra, role, esc(motif), key))
 
 
 def band(key):
@@ -201,8 +225,9 @@ SCHWERPUNKTE = [
 
 def nav_items():
     items = [
-        ("funktionelle-medizin.html", "Funktionelle Medizin"),
         ("longevity.html", "Longevity"),
+        ("funktionelle-medizin.html", "Funktionelle Medizin"),
+        ("orthopaedie.html", "Orthopädie"),
         ("leistungen.html", "Leistungen"),
         ("ueber-mich.html", "Über mich"),
     ]
@@ -220,15 +245,16 @@ def _section_of(slug):
 
 def header(slug):
     cur = _section_of(slug)
-    li = "".join('<li><a href="%s"%s>%s</a></li>'
-                 % (h, ' aria-current="page"' if h == cur else "", t) for h, t in nav_items())
-    sub = "".join('<li><a href="%s"%s>%s</a></li>' % (h, ' aria-current="page"' if h == slug else "", t)
-                  for h, t in SCHWERPUNKTE)
+    items = nav_items()
+    li = "".join('<li style="--i:%d"><a href="%s"%s><span>%s</span></a></li>'
+                 % (i, h, ' aria-current="page"' if h == cur else "", t) for i, (h, t) in enumerate(items))
+    plain = "".join('<li><a href="%s"%s>%s</a></li>' % (h, ' aria-current="page"' if h == cur else "", t)
+                    for h, t in items)
     return """<a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <header class="head" data-head>
   <div class="wrap head-in">
-    <a class="brand" translate="no" href="index.html"><img class="logo logo-final" src="assets/logo/HM_Logo_final_transparent_3.png" alt="Dr. Hildegard Muhle – Startseite" width="3053" height="1530"><img class="logo logo-final logo-final-hell" src="assets/logo/HM_Logo_final_transparent_3_hell.png" alt="Dr. Hildegard Muhle – Startseite" width="3053" height="1530"></a>
-    <nav class="nav" aria-label="Hauptnavigation"><ul>%s</ul></nav>
+    <a class="brand" translate="no" href="index.html"><img class="logo logo-final" src="assets/logo/HM_Logo_final_transparent_3.png" alt="Dr. med. Hildegard Muhle – Startseite" width="3053" height="1530"><img class="logo logo-final logo-final-hell" src="assets/logo/HM_Logo_final_transparent_3_hell.png" alt="Dr. med. Hildegard Muhle – Startseite" width="3053" height="1530"></a>
+    <noscript><nav class="nav-plain" aria-label="Hauptnavigation"><ul>%s</ul></nav></noscript>
     <div class="head-act">
       %s
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu-open>
@@ -238,22 +264,21 @@ def header(slug):
   </div>
   <div class="menu" id="menu" data-menu hidden>
     <div class="wrap menu-in">
-      <nav aria-label="Menü"><ul class="menu-main">%s</ul>
-        <p class="menu-sub-h">Schwerpunkte</p><ul class="menu-sub">%s</ul></nav>
+      <nav class="menu-nav" aria-label="Hauptnavigation"><ul class="menu-main">%s</ul></nav>
       <div class="menu-foot">
-        <p>%s<br>%s %s</p>
-        <p>%s<br>%s</p>
+        <p class="menu-addr">%s<br>%s %s</p>
+        <p class="menu-tel">%s<br>%s</p>
         %s
       </div>
     </div>
   </div>
-</header>""" % (li, termin_btn('Termin<span class="lg"> vereinbaren</span>', "btn-sm head-cta"), li, sub,
+</header>""" % (plain, termin_btn('Termin<span class="lg"> vereinbaren</span>', "btn-sm head-cta"), li,
                 P["strasse"], P["plz"], P["ort"], tel_link(), P["sprechzeiten"], termin_btn())
 
 
 def footer():
-    med = [("funktionelle-medizin.html", "Funktionelle Medizin"), ("longevity.html", "Longevity"),
-           ("leistungen.html", "Alle Leistungen")] + SCHWERPUNKTE
+    med = [("longevity.html", "Longevity"), ("funktionelle-medizin.html", "Funktionelle Medizin"),
+           ("orthopaedie.html", "Orthopädie"), ("leistungen.html", "Alle Leistungen")] + SCHWERPUNKTE
     prax = [("ueber-mich.html", "Über mich")]
     if C.TEAM_SICHTBAR:
         prax.append(("team.html", "Team"))
@@ -268,7 +293,7 @@ def footer():
     return """<footer class="foot" data-foot>
   <div class="wrap">
     <div class="foot-top">
-      <a class="brand brand-foot" translate="no" href="index.html" aria-label="Dr. Hildegard Muhle, zur Startseite">%s</a>
+      <a class="brand brand-foot" translate="no" href="index.html" aria-label="Dr. med. Hildegard Muhle, zur Startseite">%s</a>
       <p class="foot-claim">Privatpraxis für Funktionelle Medizin und Longevity in Baden-Baden.</p>
     </div>
     <div class="foot-grid">

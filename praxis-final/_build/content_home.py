@@ -46,6 +46,16 @@ KAPITEL = [
      "kontakt.html", "stadt", True),
 ]
 
+# Sechs Kernleistungen: (Titel, ein Satz unter 15 Wörtern, Anker auf leistungen.html)
+KERN = [
+    ("Diagnostik und Einordnung", "Ausführliche Vorgeschichte, begründetes Labor, Befunde im Zusammenhang gelesen.", "diagnostik"),
+    ("Ernährungs- und Mayr-Medizin", "Ernährung, Verdauung und Mikrobiom ärztlich begleitet, ohne Detox-Versprechen.", "ernaehrungsmedizin"),
+    ("Hormonmedizin", "Hormone als Regelkreise betrachtet, nie als Einzelwert.", "hormonmedizin"),
+    ("Schmerzmedizin", "Sorgfältige Diagnostik und realistische Ziele statt Heilsversprechen.", "schmerzmedizin"),
+    ("Osteopathie und Chirotherapie", "Manuelle Untersuchung und Behandlung mit klarer Indikation und Sicherheitsprüfung.", "osteopathie"),
+    ("Akupunktur und TCM", "Sterile Einmalnadeln, ergänzend und nach ärztlicher Diagnostik.", "akupunktur-tcm"),
+]
+
 QUALI = ["Fachärztin für Allgemeinmedizin", "Naturheilverfahren", "Akupunktur", "Chirotherapie",
          "Sportmedizin", "Osteopathie"]
 
@@ -124,6 +134,19 @@ def kapitel():
     return '<section class="sec chaps" aria-label="Bereiche der Praxis">%s</section>' % "\n".join(out)
 
 
+def kern():
+    li = "".join('<li><a class="core-a" href="leistungen.html#%s"><h3>%s</h3><p>%s</p></a></li>' % (a, t, s)
+                 for t, s, a in KERN)
+    return """<section class="sec core" aria-labelledby="core-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="h2" id="core-h">Kernleistungen</h2>
+      <p>Sechs Schwerpunkte der ärztlichen Arbeit, jeweils mit Einordnung, Ablauf und Grenzen.</p></div>
+    <ul class="core-list">%s</ul>
+    <p class="core-all"><a class="more" href="leistungen.html">Alle Leistungen</a></p>
+  </div>
+</section>""" % li
+
+
 def quali():
     li = "".join("<li>%s</li>" % q for q in QUALI)
     return """<section class="sec-tight sec-surface quali">
@@ -139,7 +162,7 @@ def quali():
 
 def pages():
     begin_page(SLUG)
-    body = hero() + kapitel() + quali() + abbinder()
+    body = hero() + kern() + kapitel() + quali() + abbinder()
     html = page(SLUG, "Dr. med. Hildegard Muhle | Privatpraxis Baden-Baden",
                 "Privatpraxis Dr. med. Hildegard Muhle am Ludwig-Wilhelm-Platz in Baden-Baden: Funktionelle "
                 "Medizin, Longevity, Naturheilverfahren und Flugmedizin nach GOÄ.",

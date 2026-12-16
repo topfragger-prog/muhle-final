@@ -412,6 +412,17 @@ a:hover .fig img, .fig-link:hover img { transform: scale(1.025); }
 .chap-a:hover { color: var(--brass-ink); }
 .chaps { padding-top: calc(var(--sec) * .6); }
 
+/* Kernleistungen (Startseite): alles ohne Klick lesbar, ganze Fläche ist Link */
+.core { padding-top: var(--sec); }
+.core-list { list-style: none; padding: 0; display: grid; gap: 0; border-top: 1px solid var(--brass); }
+.core-a { display: grid; gap: .35rem; align-content: start; min-height: 44px; padding: 1.25rem 0; border-bottom: 1px solid var(--line); text-decoration: none; color: inherit; transition: background-color var(--t-fast) var(--ease-out); }
+.core-a h3 { font-size: var(--fs-h3); transition: color var(--t-fast) var(--ease-out); }
+.core-a p { color: var(--ink-2); max-width: 36ch; }
+.core-a:hover h3, .core-a:focus-visible h3 { color: var(--brass-ink); }
+.core-all { margin-top: 1.5rem; }
+@media (min-width: 48rem) { .core-list { grid-template-columns: repeat(2, 1fr); column-gap: var(--gap); } }
+@media (min-width: 64rem) { .core-list { grid-template-columns: repeat(3, 1fr); } .core-a { padding: 1.5rem 0; } }
+
 /* Qualifikationszeile */
 .quals { list-style: none; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 0; text-align: center; }
 .quals li { padding: .35rem clamp(.8rem, 1.5vw, 1.25rem); font-family: var(--serif); font-size: clamp(1.0625rem, 1rem + .3vw, 1.25rem); }

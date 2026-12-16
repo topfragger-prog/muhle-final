@@ -184,7 +184,7 @@ def leistungen():
     crumbs = [HOME, (slug, "Leistungen")]
     rows = []
     for i, s in enumerate(SERVICES):
-        rows.append("""<article class="focus%s">
+        rows.append("""<article class="focus%s" id="%s">
   <a class="fig-link" href="%s" tabindex="-1" aria-hidden="true">%s</a>
   <div class="focus-t">
     <h3 class="h2"><a class="chap-a" href="%s">%s</a></h3>
@@ -192,9 +192,9 @@ def leistungen():
     <p>%s</p>
     <a class="more" href="%s" aria-label="%s: mehr erfahren">Mehr erfahren</a>
   </div>
-</article>""" % (" flip" if i % 2 else "", s["slug"], img(s["photo"], ratio="r-32"), s["slug"], s["nav"],
+</article>""" % (" flip" if i % 2 else "", s["slug"].replace(".html", ""), s["slug"], img(s["photo"], ratio="r-32"), s["slug"], s["nav"],
                  s["subtitle"], s["card"], s["slug"], s["nav"]))
-    rows.append("""<article class="focus%s">
+    rows.append("""<article class="focus%s" id="orthopaedie">
   <a class="fig-link" href="orthopaedie.html" tabindex="-1" aria-hidden="true">%s</a>
   <div class="focus-t">
     <h3 class="h2"><a class="chap-a" href="orthopaedie.html">Orthopädie</a></h3>
@@ -208,12 +208,12 @@ def leistungen():
     for gi, (gname, gimg, items) in enumerate(SPEKTRUM):
         gimg = GIMG.get(gimg, gimg)
         accs = "".join(details(t, "<p>%s</p>" % SPEKTRUM_FIX.get(t, x)) for t, x in items)
-        groups.append("""<div class="group">
+        groups.append("""<div class="group"%s>
   <div class="split top%s">
     <div class="sticky">%s</div>
     <div><h3 class="h3 group-h">%s</h3><div class="accs">%s</div></div>
   </div>
-</div>""" % (" rev" if gi % 2 else "", img(gimg, ratio="r-43"), gname, accs))
+</div>""" % (' id="diagnostik"' if gi == 0 else "", " rev" if gi % 2 else "", img(gimg, ratio="r-43"), gname, accs))
     body = """%s
 <section class="sec">
   <div class="wrap">

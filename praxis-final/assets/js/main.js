@@ -85,6 +85,7 @@
     window.clearTimeout(menuTimer);
     openBtn.setAttribute('aria-expanded', String(open));
     openBtn.querySelector('.menu-label').textContent = open ? 'Schließen' : 'Menü';
+    if (open) doc.documentElement.style.setProperty('--sbw', Math.max(0, window.innerWidth - doc.documentElement.clientWidth) + 'px');
     doc.body.classList.toggle('menu-open', open);
     doc.documentElement.classList.toggle('menu-lock', open);
     setBackgroundInert(open);

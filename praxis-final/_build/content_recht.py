@@ -210,7 +210,7 @@ def nf():
     html = page("404.html", "Seite nicht gefunden | Dr. med. Hildegard Muhle",
                 "Diese Adresse gibt es auf der Website der Privatpraxis Dr. med. Hildegard Muhle in Baden-Baden nicht. "
                 "Hier geht es zur Startseite und zum Kontakt.",
-                body, noindex=True, base="/")
+                body, noindex=True)
     return ("404.html", html, {"noindex": True})
 
 

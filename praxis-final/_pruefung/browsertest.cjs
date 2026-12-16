@@ -8,7 +8,7 @@
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
-const BASE = 'http://127.0.0.1:4173/';
+const BASE = process.env.BASE || 'http://127.0.0.1:4173/';
 const OUT = process.argv[2] || 'pruefung-screens';
 fs.mkdirSync(OUT, { recursive: true });
 const PAGES = fs.readdirSync(path.join(__dirname, '..')).filter(f => f.endsWith('.html')).sort();
@@ -57,7 +57,7 @@ async function scrollThrough(p) {
           const clone = s.cloneNode(true);
           clone.querySelectorAll('details .acc-b').forEach(x => x.remove());
           const words = clone.textContent.trim().split(/\s+/).length;
-          return words > 50 && !s.querySelector('figure, .frame, .rows, .path, .steps, .accs, video, svg.fm-arc, .abb-d, .passes, .quals, .map') && !s.classList.contains('sec-dark');
+          return words > 50 && !s.querySelector('figure, .frame, .rows, .path, .steps, .accs, video, svg.fm-arc, .abb-d, .passes, .quals, .map, .core-list') && !s.classList.contains('sec-dark');
         }).map(s => s.textContent.trim().slice(0, 40));
         return out;
       });
@@ -74,8 +74,8 @@ async function scrollThrough(p) {
     const ctx = await b.newContext({ viewport: { width: 1440, height: 900 } });
     const p = await ctx.newPage();
     const t = async (u) => { const t0 = Date.now(); await p.goto(BASE + u);
-      for (let i = 0; i < 80; i++) { const ok = await p.evaluate(() => { const io = getComputedStyle(document.querySelector('.intro'));
-          const gone = io.display === 'none' || io.visibility === 'hidden' || +io.opacity < .05;
+      for (let i = 0; i < 80; i++) { const ok = await p.evaluate(() => { const ie = document.querySelector('.hm-intro, .intro'); const io = ie && getComputedStyle(ie);
+          const gone = !ie || io.display === 'none' || io.visibility === 'hidden' || +io.opacity < .05;
           const m = document.querySelector('[data-hero-in], [data-split], main h1'); const btn = document.querySelector('main [data-booking], .head-cta');
           return gone && +getComputedStyle(m).opacity > .95 && btn && btn.getBoundingClientRect().bottom > 0; });
         if (ok) return Date.now() - t0; await p.waitForTimeout(40); } return -1; };
@@ -111,7 +111,7 @@ async function scrollThrough(p) {
     for (const pg of ['index.html', 'flugmedizin.html', 'longevity.html']) {
       const p = await ctx.newPage(); await p.goto(BASE + pg, { waitUntil: 'networkidle' }); await scrollThrough(p);
       res[pg] = await p.evaluate(() => ({
-        intro: getComputedStyle(document.querySelector('.intro')).display,
+        intro: (document.querySelector('.hm-intro, .intro') ? getComputedStyle(document.querySelector('.hm-intro, .intro')).display : 'entfernt'),
         hiddenReveals: [...document.querySelectorAll('[data-reveal]')].filter(e => (e.style.clipPath && e.style.clipPath !== 'inset(0% 0% 0% 0%)') || +getComputedStyle(e).opacity < 1).length,
         videoPlaying: [...document.querySelectorAll('video')].some(v => !v.paused && getComputedStyle(v).display !== 'none'),
         pauseBtnHidden: !document.querySelector('.hero-pause') || document.querySelector('.hero-pause').hidden,
@@ -173,7 +173,7 @@ async function scrollThrough(p) {
   // Zusammenfassung
   const issues = [];
   for (const [k, r] of Object.entries(report.pages)) {
-    if (r.overflow) issues.push(k + ' Überlauf ' + r.overflow);
+    if (r.overflow > 0) issues.push(k + ' Überlauf ' + r.overflow);
     if (r.consoleErrors.length) issues.push(k + ' Konsole: ' + r.consoleErrors.join(' | '));
     if (r.external.length) issues.push(k + ' extern ohne Klick: ' + r.external.join(', '));
     if (r.failed.length) issues.push(k + ' fehlgeschlagen: ' + r.failed.join(', '));

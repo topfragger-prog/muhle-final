@@ -305,8 +305,9 @@ a, button, summary, label, [role="tab"] { touch-action: manipulation; -webkit-ta
   .menu-foot .btn { justify-self: stretch; }
 }
 @media (max-width: 40rem) { .head-cta .lg { display: none; } }
-html.menu-lock { overflow: hidden; }
-html { scrollbar-gutter: stable; }
+/* Scroll-Sperre: Breite der Scroll-Leiste (--sbw, per JS gemessen) wird ersetzt, damit nichts springt */
+html.menu-lock { overflow: hidden; padding-right: var(--sbw, 0px); }
+.menu-lock .p-index .head, .menu-lock .menu { padding-right: var(--sbw, 0px); }
 
 /* Startseite: Kopf liegt über dem Video */
 .p-index .head { position: absolute; left: 0; right: 0; background: transparent; color: var(--on-dark); --logo-accent: var(--brass-light); }

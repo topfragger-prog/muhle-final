@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Startseite: verteilt, erklärt nicht.
-Hero mit zwei Modi · sechs Bildkapitel · Qualifikationszeile · Abbinder."""
+Hero mit drei Modi · Kernleistungen · Storytelling · Qualifikationszeile · Abbinder."""
 import os
 
 import config as C
@@ -24,27 +24,32 @@ MODI = [
      "orthopaedie.html", "Orthopädie entdecken"),
 ]
 
-# Sechs Bildkapitel: (Kategorie, Titel, ein Satz, Ziel, Bild, gespiegelt)
-KAPITEL = [
-    ("Ansatz", "Funktionelle Medizin",
+# Storytelling: bis zu sieben Kapitel (Kategorie, Titel, ein Satz unter 30 Wörtern, Ziel). Bild je Kapitel:
+# assets/img/story-N.jpg. Die Zahl der Kapitel folgt den vorhandenen Dateien (3 bis 7); ohne Dateien 5 Platzhalter.
+STORY = [
+    ("Longevity", "Gesunde Jahre",
+     "Im Mittelpunkt stehen die Jahre, die man belastbar und selbstbestimmt verbringt: Prävention und Diagnostik mit Begründung.",
+     "longevity.html"),
+    ("Funktionelle Medizin", "Ursache, System, Zeit",
      "Beschwerden werden im Zusammenspiel von Ernährung, Hormonen, Stoffwechsel, Schlaf und Belastung betrachtet.",
-     "funktionelle-medizin.html", "gespraech", False),
-    ("Vorsorge", "Longevity",
-     "Im Mittelpunkt stehen die Jahre, die man belastbar und selbstbestimmt verbringt.",
-     "longevity.html", "bewegung", True),
-    ("Behandlung", "Leistungen",
-     "Sieben Schwerpunkte, von der Ernährungsmedizin bis zur Orthopädie.",
-     "leistungen.html", "praxis-raum", False),
+     "funktionelle-medizin.html"),
+    ("Orthopädie", "Bewegung und Belastung",
+     "Rücken, Gelenke und Sportverletzungen werden ärztlich eingeordnet, manuell und sportmedizinisch begleitet.",
+     "orthopaedie.html"),
+    ("Flugmedizin", "Fliegerärztliche Sprechstunde",
+     "Gesundheitliche Fragen rund ums Fliegen, persönlich und mit den passenden Unterlagen geklärt.",
+     "flugmedizin.html"),
+    ("Praxis", "Ludwig-Wilhelm-Platz 7",
+     "Mitten in Baden-Baden gelegen, zwei Parkhäuser in wenigen Gehminuten. Für das Erstgespräch wird ausreichend Zeit eingeplant.",
+     "kontakt.html"),
     ("Ärztin", "Dr. med. Hildegard Muhle",
      "Studium in Aachen und München, Stationen am NIH in Washington, heute Privatpraxis in Baden-Baden.",
-     "ueber-mich.html", "portrait", True),
-    ("Fliegerärztliche Sprechstunde", "Flugmedizin",
-     "Gesundheitliche Fragen rund ums Fliegen, persönlich und mit den passenden Unterlagen geklärt.",
-     "flugmedizin.html", "flug", False),
-    ("Anfahrt", "Ludwig-Wilhelm-Platz 7",
-     "Mitten in Baden-Baden, zwei Parkhäuser in wenigen Gehminuten.",
-     "kontakt.html", "stadt", True),
+     "ueber-mich.html"),
+    ("Leistungen", "Sieben Schwerpunkte",
+     "Von der Ernährungsmedizin bis zur Orthopädie, jeweils mit offen benannten Grenzen.",
+     "leistungen.html"),
 ]
+
 
 # Sechs Kernleistungen: (Titel, ein Satz unter 15 Wörtern, Anker auf leistungen.html)
 KERN = [
@@ -106,32 +111,41 @@ def hero():
 </section>""" % ("".join(panes), hint_html, "".join(tabs), "".join(titles), "".join(ctas))
 
 
-LAYOUT = ["r-32", "tall", "r-32", "tall", "band", "r-43"]
+def story_count():
+    """Kapitelzahl = vorhandene story-N.jpg ab 1 ohne Lücke (3 bis 7); sonst 5 Platzhalter."""
+    n = 0
+    while n < len(STORY) and V.has_img("story-%d" % (n + 1)):
+        n += 1
+    return n if n >= 3 else 5
 
 
-def kapitel():
-    out = []
-    for n, (cat, title, satz, href, key, flip) in enumerate(KAPITEL):
-        lay = LAYOUT[n]
-        text = """<div class="chap-t">
+def story():
+    n = story_count()
+    stage, chaps = [], []
+    for i, (cat, title, satz, href) in enumerate(STORY[:n]):
+        key = "story-%d" % (i + 1)
+        stage.append(img(key, ratio="r-45", reveal=False, quiet=True, decorative=True, lazy=(i > 0), cls="story-fig",
+                         sizes="(min-width: 64rem) 42vw, 100vw", extra=" data-story-img"))
+        chaps.append("""<article class="story-chap" data-story-chap id="kapitel-%d">
+  <a class="story-chap-img fig-link" href="%s" tabindex="-1" aria-hidden="true">%s</a>
+  <div class="chap-t">
     <h2><a class="chap-a" href="%s">%s</a></h2>
     <p class="chap-cat">%s</p>
     <p>%s</p>
     <a class="more" href="%s" aria-label="%s entdecken">Entdecken</a>
-  </div>""" % (href, title, cat, satz, href, title)
-        if lay == "band":
-            out.append("""<article class="chap-band">
-  <a class="fig-link" href="%s" tabindex="-1" aria-hidden="true">%s</a>
-  <div class="wrap chap-band-t">%s</div>
-</article>""" % (href, img(key, ratio="r-band", sizes="100vw"), text))
-            continue
-        ratio = "r-45" if lay == "tall" else lay
-        out.append("""<article class="wrap chap%s%s">
-  <a class="chap-img fig-link" href="%s" tabindex="-1" aria-hidden="true">%s</a>
-  %s
-</article>""" % (" flip" if flip else "", " tall" if lay == "tall" else "", href,
-                 img(key, ratio=ratio, sizes="(min-width: 64rem) 55vw, 100vw"), text))
-    return '<section class="sec chaps" aria-label="Bereiche der Praxis">%s</section>' % "\n".join(out)
+  </div>
+</article>""" % (i + 1, href, img(key, ratio="r-43", quiet=True, lazy=(i > 0), sizes="(min-width: 64rem) 50vw, 100vw"),
+                 href, title, cat, satz, href, title))
+    return """<section class="sec story" data-story aria-label="Bereiche der Praxis">
+  <!-- ALT-TEXTE DER STORY-BILDER SIND PLATZHALTER (assets/img/story-N.jpg): nach Lieferung der Fotos ersetzen -->
+  <div class="wrap story-in">
+    <div class="story-stage" aria-hidden="true">
+      <div class="story-frame">%s</div>
+      <div class="story-meta"><span class="story-line"><i data-story-line></i></span><span class="story-count" data-story-count>1 / %d</span></div>
+    </div>
+    <div class="story-chaps">%s</div>
+  </div>
+</section>""" % ("".join(stage), n, "\n".join(chaps))
 
 
 def kern():
@@ -162,7 +176,7 @@ def quali():
 
 def pages():
     begin_page(SLUG)
-    body = hero() + kern() + kapitel() + quali() + abbinder()
+    body = hero() + kern() + story() + quali() + abbinder()
     html = page(SLUG, "Dr. med. Hildegard Muhle | Privatpraxis Baden-Baden",
                 "Privatpraxis Dr. med. Hildegard Muhle am Ludwig-Wilhelm-Platz in Baden-Baden: Funktionelle "
                 "Medizin, Longevity, Naturheilverfahren und Flugmedizin nach GOÄ.",

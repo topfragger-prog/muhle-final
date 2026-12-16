@@ -390,19 +390,6 @@ a:hover .fig img, .fig-link:hover img { transform: scale(1.025); }
 .band { margin-block: 0; }
 
 /* ---------- Bildkapitel (Startseite) ---------- */
-.chap { display: grid; gap: var(--gap); align-items: center; padding-top: calc(var(--sec) * .6); padding-bottom: calc(var(--sec) * .6); }
-@media (min-width: 64rem) {
-  .chap { grid-template-columns: 7fr 5fr; }
-  .chap.flip { grid-template-columns: 5fr 7fr; }
-  .chap.flip .chap-img { order: 2; }
-  .chap.tall { grid-template-columns: 4fr 5fr; }
-  .chap.tall.flip { grid-template-columns: 6fr 4fr; }
-  .chap.tall .chap-img { max-width: 30rem; }
-  .chap.tall.flip .chap-img { justify-self: end; width: 100%; }
-}
-.chap-band { padding-top: calc(var(--sec) * .6); padding-bottom: calc(var(--sec) * .6); }
-.chap-band-t { margin-top: clamp(1.25rem, 3vw, 2.25rem); }
-@media (min-width: 64rem) { .chap-band-t .chap-t { grid-template-columns: 5fr 7fr; column-gap: var(--gap); align-items: baseline; } .chap-band-t .chap-t > :not(h2) { grid-column: 2; } .chap-band-t .chap-t h2 { grid-row: 1 / span 3; } }
 .chap-t { display: grid; gap: .75rem; justify-items: start; }
 .chap-t h2 { font-size: var(--fs-h2); }
 .chap-cat { color: var(--brass-ink); font-size: var(--fs-small); }
@@ -410,7 +397,31 @@ a:hover .fig img, .fig-link:hover img { transform: scale(1.025); }
 .chap-img, .fig-link { display: block; text-decoration: none; color: inherit; }
 .chap-a { text-decoration: none; transition: color var(--t-fast) var(--ease-out); }
 .chap-a:hover { color: var(--brass-ink); }
-.chaps { padding-top: calc(var(--sec) * .6); }
+
+/* ---------- Storytelling (Startseite) ----------
+   Ohne JS, mit reduzierter Bewegung und unter 64rem: Kapitel untereinander, je Bild + Text.
+   Ab 64rem mit Bewegung (motion.js setzt html.story-on): Bildbühne pinnt (sticky), Kapitel scrollen daneben.
+   Text wird nie animiert oder versteckt; nur die Bilder blenden über (opacity/transform). */
+.story { padding-top: calc(var(--sec) * .6); }
+.story-stage { display: none; }
+.story-chaps { display: grid; gap: clamp(2.5rem, 6vw, 4rem); }
+.story-chap { display: grid; gap: 1.25rem; align-content: start; }
+.story-chap-img { display: block; }
+@media (min-width: 40rem) and (max-width: 63.99rem) { .story-chap { grid-template-columns: 1fr 1fr; align-items: center; gap: var(--gap); } .story-chap:nth-child(even) .story-chap-img { order: 2; } }
+@media (min-width: 64rem) {
+  .story-on .story-in { display: grid; grid-template-columns: 5fr 6fr; gap: calc(var(--gap) * 1.5); align-items: start; }
+  .story-on .story-stage { display: block; position: sticky; top: calc(var(--head-h) + 1.5rem); }
+  .story-on .story-chaps { gap: 0; }
+  .story-on .story-chap { min-height: calc(100svh - var(--head-h)); align-content: center; }
+  .story-on .story-chap-img { display: none; }
+  .story-frame { position: relative; aspect-ratio: 4 / 5; height: min(calc(100svh - var(--head-h) - 8.5rem), 44rem); max-width: 100%; background: var(--paper-2); border-radius: var(--radius); overflow: hidden; }
+  .story-fig { position: absolute; inset: 0; aspect-ratio: auto; opacity: 0; will-change: opacity, transform; }
+  .story-fig:first-child { opacity: 1; }
+  .story-meta { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; color: var(--ink-2); font-size: var(--fs-small); }
+  .story-line { flex: 1; height: 1px; background: var(--line); position: relative; overflow: hidden; }
+  .story-line i { position: absolute; inset: 0; background: var(--brass); transform: scaleX(0); transform-origin: left; }
+  .story-count { font-variant-numeric: tabular-nums; min-width: 3.5ch; text-align: right; }
+}
 
 /* Kernleistungen (Startseite): alles ohne Klick lesbar, ganze Fläche ist Link */
 .core { padding-top: var(--sec); }

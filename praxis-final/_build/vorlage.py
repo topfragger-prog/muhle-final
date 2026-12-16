@@ -126,6 +126,13 @@ PHOTOS = {
     "stadt4":      ("Baden-Baden mit Stiftskirche", "Baden-Baden, Stadt"),
     "ortho-untersuchung": ("Ruhige Untersuchung des Bewegungsapparats", "Orthopädie, Untersuchung (Rücken, Schulter)"),
     "ortho-bewegung": ("Bewegung und Belastung im Alltag", "Orthopädie, Bewegung (Gehen, Training)"),
+    "story-1": ("Longevity: Bewegung und Erholung in der Natur", "Storytelling, Kapitel 1 (Longevity)"),
+    "story-2": ("Funktionelle Medizin: ärztliches Gespräch", "Storytelling, Kapitel 2 (Funktionelle Medizin)"),
+    "story-3": ("Orthopädie: Untersuchung des Bewegungsapparats", "Storytelling, Kapitel 3 (Orthopädie)"),
+    "story-4": ("Flugmedizin: Blick auf den Himmel", "Storytelling, Kapitel 4 (Flugmedizin)"),
+    "story-5": ("Die Praxis in Baden-Baden", "Storytelling, Kapitel 5 (Praxis)"),
+    "story-6": ("Dr. med. Hildegard Muhle in der Praxis", "Storytelling, Kapitel 6 (Ärztin)"),
+    "story-7": ("Behandlungsraum der Praxis", "Storytelling, Kapitel 7 (Leistungen)"),
     "hero-poster": ("", "Standbild aus dem Hero-Video"),
 }
 
@@ -158,13 +165,21 @@ def has_img(key):
     return os.path.exists(os.path.join(ROOT, "assets", "img", key + ".jpg"))
 
 
-def img(key, ratio="r-43", cls="", eager=False, sizes="(min-width: 64rem) 50vw, 100vw", reveal=True):
-    """<figure> mit Foto – oder deutlich erkennbarem Platzhalter."""
+def has_webp(key):
+    return os.path.exists(os.path.join(ROOT, "assets", "img", key + ".webp"))
+
+
+def img(key, ratio="r-43", cls="", eager=False, sizes="(min-width: 64rem) 50vw, 100vw", reveal=True,
+        lazy=True, quiet=False, decorative=False, extra=""):
+    """<figure> mit Foto (JPG, optional WebP daneben) – oder deutlich erkennbarem Platzhalter.
+    decorative: leerer Alt-Text und aria-hidden (Doppelung, z. B. Bildfeld der Storytelling-Bühne)."""
     alt, motif = PHOTOS[key]
+    if decorative:
+        alt = ""
     USED.setdefault(key, [])
     if _state["page"] not in USED[key]:
         USED[key].append(_state["page"])
-    elif _state["page"] not in ("404.html",):
+    elif _state["page"] not in ("404.html",) and not quiet:
         print("  Hinweis: Bild %s doppelt auf %s" % (key, _state["page"]))
     rv = ""
     if reveal:
@@ -174,15 +189,20 @@ def img(key, ratio="r-43", cls="", eager=False, sizes="(min-width: 64rem) 50vw, 
     if has_img(key):
         wh = _jpeg_size(os.path.join(ROOT, "assets", "img", key + ".jpg")) or (1600, 1000)
         a = 'src="assets/img/%s.jpg" alt="%s" width="%d" height="%d" decoding="async"' % (key, esc(alt), wh[0], wh[1])
-        a += ' fetchpriority="high"' if eager else ' loading="lazy"'
-        return '<figure class="%s"%s><img %s sizes="%s"></figure>' % (klass, rv, a, sizes)
-    return ('<figure class="%s is-ph"%s role="img" aria-label="Bildplatzhalter: %s">'
+        a += ' fetchpriority="high"' if eager else (' loading="lazy"' if lazy else "")
+        tag = '<img %s sizes="%s">' % (a, sizes)
+        if has_webp(key):
+            tag = ('<picture><source type="image/webp" srcset="assets/img/%s.webp %dw" sizes="%s">%s</picture>'
+                   % (key, wh[0], sizes, tag))
+        return '<figure class="%s"%s%s>%s</figure>' % (klass, rv, extra, tag)
+    role = ' aria-hidden="true"' if decorative else ' role="img" aria-label="Bildplatzhalter: %s"' % esc(motif)
+    return ('<figure class="%s is-ph"%s%s%s>'
             '<span class="ph" aria-hidden="true">'
             '<svg viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="1">'
             '<rect x=".5" y=".5" width="23" height="17" rx="1"/><circle cx="7" cy="6" r="1.8"/>'
             '<path d="M1 14.5 8 8l4.5 4L17 7.5l6 6.5"/></svg>'
             '<b>%s</b><code>assets/img/%s.jpg</code></span></figure>'
-            % (klass + " is-ph" if False else klass, rv, esc(motif), esc(motif), key))
+            % (klass, rv, extra, role, esc(motif), key))
 
 
 def band(key):

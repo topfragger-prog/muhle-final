@@ -96,6 +96,8 @@
       'focus':   { filter: 'blur(12px)', opacity: 0.35 }
     };
     gsap.utils.toArray('[data-reveal]').forEach(function (el) {
+      // Storytelling auf breiten Bildschirmen: die Bühne übernimmt, die Kapitelbilder bleiben ausgeblendet
+      if (el.closest('.story-chap-img') && window.matchMedia('(min-width: 64rem)').matches) return;
       var kind = el.getAttribute('data-reveal');
       var from = FROM[kind] || FROM.rise;
       var to = kind === 'focus' ? { filter: 'blur(0px)', opacity: 1 } : { clipPath: 'inset(0% 0% 0% 0%)' };
@@ -121,6 +123,50 @@
 
     return function () { clearTimeout(healTimer); healAll(); };
   });
+
+  /* ---------- Storytelling: gepinnte Bildbühne, Bilder blenden beim Scrollen über ----------
+     Nur ab 64rem und ohne reduzierte Bewegung. Sonst bleiben die Kapitel einfach untereinander
+     (Reveals der Kapitelbilder laufen über das allgemeine [data-reveal]). Text wird nie angefasst. */
+  var story = doc.querySelector('[data-story]');
+  if (story) {
+    gsap.matchMedia().add('(min-width: 64rem) and (prefers-reduced-motion: no-preference)', function () {
+      var figs = gsap.utils.toArray('[data-story-img]', story);
+      var chaps = gsap.utils.toArray('[data-story-chap]', story);
+      if (figs.length < 2 || figs.length !== chaps.length) return;
+      var line = story.querySelector('[data-story-line]');
+      var count = story.querySelector('[data-story-count]');
+      var cur = 0;
+      root.classList.add('story-on');
+      gsap.set(figs, { autoAlpha: 0, scale: 1.06 });
+      gsap.set(figs[0], { autoAlpha: 1, scale: 1 });
+      function show(i) {
+        if (i === cur) return;
+        gsap.to(figs[cur], { autoAlpha: 0, duration: 0.7, ease: 'none', overwrite: 'auto' });
+        gsap.fromTo(figs[i], { autoAlpha: 0, scale: 1.06 }, { autoAlpha: 1, scale: 1, duration: 1.1, ease: EASE_OUT, overwrite: 'auto' });
+        cur = i;
+        if (count) count.textContent = (i + 1) + ' / ' + figs.length;
+      }
+      chaps.forEach(function (chap, i) {
+        ST.create({
+          trigger: chap, start: 'top 60%', end: 'bottom 60%',
+          onToggle: function (self) { if (self.isActive) show(i); }
+        });
+      });
+      if (line) {
+        gsap.to(line, { scaleX: 1, ease: 'none',
+          scrollTrigger: { trigger: story.querySelector('.story-chaps'), start: 'top 60%', end: 'bottom 60%', scrub: true } });
+      }
+      // Ganz nach oben gescrollt: wieder das erste Bild
+      ST.create({ trigger: story, start: 'top 80%', onLeaveBack: function () { show(0); } });
+      return function () {
+        root.classList.remove('story-on');
+        if (count) count.textContent = '1 / ' + figs.length;
+      };
+    });
+    ['resize', 'orientationchange'].forEach(function (ev) {
+      window.addEventListener(ev, function () { window.setTimeout(function () { ST.refresh(); }, ev === 'resize' ? 150 : 400); });
+    });
+  }
 
   function flight() {
     /* 1) Hero: Kondensstreifen zeichnet sich, Flugzeug folgt dem Bogen */

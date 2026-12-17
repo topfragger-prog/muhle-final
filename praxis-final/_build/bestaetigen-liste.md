@@ -2,6 +2,7 @@
 
 Diese Angaben stehen auf der Website **nur als HTML-Kommentar** `<!-- VOR VERÖFFENTLICHUNG BESTÄTIGEN: … -->`. Vor dem Livegang prüfen.
 
+- **index.html** – Leistungen-Leiste: Eintrag „Longevity-Einheiten“ (Bezeichnung, Umfang, Angebot) bestätigen
 - **index.html** – Qualifikationszeile: Facharzt Allgemeinmedizin, Zusatzbezeichnungen Naturheilverfahren, Akupunktur (DÄGfA-B-Diplom), Chirotherapie, Sportmedizin sowie Osteopathie (Diplom DAAO) anhand aktueller Urkunden bestätigen
 - **leistungen.html** – Leistungsspektrum (u. a. Colon-Hydro-Therapie, Eigenbluttherapie, Ozon- und Sauerstofftherapie, Homöopathie, Hochdosis-Vitamine, Misteltherapie, Neuraltherapie) als tatsächliches Praxisangebot; Reise-/Flugmedizin und Gelbfieberimpfstelle
 - **ernaehrungsmedizin.html** – Mayr-Angebot: konkrete Bestandteile, Zielgruppe, Diagnostik, Dauer, Vorbereitung und Nachsorge

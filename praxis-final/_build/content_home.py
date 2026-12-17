@@ -14,13 +14,13 @@ SLUG = "index.html"
 # Longevity ist vorausgewählt. Fehlt die Video-Datei, zeigt der Modus sein Standbild (Longevity: hero-1080.mp4).
 MODI = [
     ("Longevity", "hero-longevity", "hero-poster",
-     "Kraft, Schlaf, Stoffwechsel.", "Longevity-Medizin für gesunde, selbstbestimmte Jahre.",
+     "Kraft, Schlaf, Stoffwechsel.", "Longevity-Medizin für gesunde Jahre.",
      "longevity.html", "Longevity entdecken"),
     ("Funktionelle Medizin", "hero-funktionelle-medizin", "stadt3",
-     "Ursache, System, Zeit.", "Funktionelle Medizin betrachtet Beschwerden im Zusammenhang.",
+     "Ursache, System, Zeit.", "Beschwerden im Zusammenhang betrachtet.",
      "funktionelle-medizin.html", "Funktionelle Medizin entdecken"),
     ("Orthopädie", "hero-orthopaedie", "stadt2",
-     "Haltung, Gelenke, Belastung.", "Beschwerden des Bewegungsapparats ärztlich eingeordnet.",
+     "Haltung, Gelenke, Belastung.", "Bewegungsapparat ärztlich eingeordnet.",
      "orthopaedie.html", "Orthopädie entdecken"),
 ]
 
@@ -28,37 +28,39 @@ MODI = [
 # assets/img/story-N.jpg. Die Zahl der Kapitel folgt den vorhandenen Dateien (3 bis 7); ohne Dateien 5 Platzhalter.
 STORY = [
     ("Longevity", "Gesunde Jahre",
-     "Im Mittelpunkt stehen die Jahre, die man belastbar und selbstbestimmt verbringt: Prävention und Diagnostik mit Begründung.",
+     "Im Mittelpunkt stehen gesunde, selbstbestimmte Jahre.",
      "longevity.html"),
     ("Funktionelle Medizin", "Ursache, System, Zeit",
-     "Beschwerden werden im Zusammenspiel von Ernährung, Hormonen, Stoffwechsel, Schlaf und Belastung betrachtet.",
+     "Beschwerden werden im Zusammenspiel betrachtet.",
      "funktionelle-medizin.html"),
     ("Orthopädie", "Bewegung und Belastung",
-     "Rücken, Gelenke und Sportverletzungen werden ärztlich eingeordnet, manuell und sportmedizinisch begleitet.",
+     "Rücken, Gelenke und Sportverletzungen ärztlich eingeordnet.",
      "orthopaedie.html"),
     ("Flugmedizin", "Fliegerärztliche Sprechstunde",
-     "Gesundheitliche Fragen rund ums Fliegen, persönlich und mit den passenden Unterlagen geklärt.",
+     "Gesundheitliche Fragen rund ums Fliegen, persönlich geklärt.",
      "flugmedizin.html"),
     ("Praxis", "Ludwig-Wilhelm-Platz 7",
-     "Mitten in Baden-Baden gelegen, zwei Parkhäuser in wenigen Gehminuten. Für das Erstgespräch wird ausreichend Zeit eingeplant.",
+     "Mitten in Baden-Baden, zwei Parkhäuser in der Nähe.",
      "kontakt.html"),
     ("Ärztin", "Dr. med. Hildegard Muhle",
-     "Studium in Aachen und München, Stationen am NIH in Washington, heute Privatpraxis in Baden-Baden.",
+     "Studium in Aachen und München, Stationen am NIH in Washington.",
      "ueber-mich.html"),
     ("Leistungen", "Sieben Schwerpunkte",
-     "Von der Ernährungsmedizin bis zur Orthopädie, jeweils mit offen benannten Grenzen.",
+     "Von der Ernährungsmedizin bis zur Orthopädie.",
      "leistungen.html"),
 ]
 
 
-# Sechs Kernleistungen: (Titel, ein Satz unter 15 Wörtern, Anker auf leistungen.html)
+# Leistungen (Startseite): (Titel, ein Satz unter 15 Wörtern, Ziel)
 KERN = [
-    ("Diagnostik und Einordnung", "Ausführliche Vorgeschichte, begründetes Labor, Befunde im Zusammenhang gelesen.", "diagnostik"),
-    ("Ernährungs- und Mayr-Medizin", "Ernährung, Verdauung und Mikrobiom ärztlich begleitet, ohne Detox-Versprechen.", "ernaehrungsmedizin"),
-    ("Hormonmedizin", "Hormone als Regelkreise betrachtet, nie als Einzelwert.", "hormonmedizin"),
-    ("Schmerzmedizin", "Sorgfältige Diagnostik und realistische Ziele statt Heilsversprechen.", "schmerzmedizin"),
-    ("Osteopathie und Chirotherapie", "Manuelle Untersuchung und Behandlung mit klarer Indikation und Sicherheitsprüfung.", "osteopathie"),
-    ("Akupunktur und TCM", "Sterile Einmalnadeln, ergänzend und nach ärztlicher Diagnostik.", "akupunktur-tcm"),
+    ("Diagnostik und Einordnung", "Gründliche Vorgeschichte, begründetes Labor.", "leistungen.html#diagnostik"),
+    ("Flugmedizin", "Fliegerärztliche Sprechstunde.", "flugmedizin.html"),
+    ("Longevity-Einheiten", "Prävention und Diagnostik für gesunde Jahre.", "longevity.html"),
+    ("Ernährungs- und Mayr-Medizin", "Ernährung und Verdauung ärztlich begleitet.", "leistungen.html#ernaehrungsmedizin"),
+    ("Hormonmedizin", "Hormone als Regelkreis betrachtet.", "leistungen.html#hormonmedizin"),
+    ("Schmerzmedizin", "Sorgfältige Diagnostik, realistische Ziele.", "leistungen.html#schmerzmedizin"),
+    ("Osteopathie und Chirotherapie", "Manuelle Untersuchung und Behandlung.", "leistungen.html#osteopathie"),
+    ("Akupunktur und TCM", "Ergänzend, nach ärztlicher Diagnostik.", "leistungen.html#akupunktur-tcm"),
 ]
 
 QUALI = ["Fachärztin für Allgemeinmedizin", "Naturheilverfahren", "Akupunktur", "Chirotherapie",
@@ -149,12 +151,11 @@ def story():
 
 
 def kern():
-    li = "".join('<li><a class="core-a" href="leistungen.html#%s"><h3>%s</h3><p>%s</p></a></li>' % (a, t, s)
+    li = "".join('<li><a class="core-a" href="%s"><h3>%s</h3><p>%s <span class="core-more">(mehr erfahren)</span></p></a></li>' % (a, t, s)
                  for t, s, a in KERN)
-    return """<section class="sec core" aria-labelledby="core-h">
+    return confirm(SLUG, "Leistungen-Leiste: Eintrag „Longevity-Einheiten“ (Bezeichnung, Umfang, Angebot) bestätigen") + """<section class="sec core" aria-labelledby="core-h">
   <div class="wrap">
-    <div class="sec-head"><h2 class="h2" id="core-h">Kernleistungen</h2>
-      <p>Sechs Schwerpunkte der ärztlichen Arbeit, jeweils mit Einordnung, Ablauf und Grenzen.</p></div>
+    <div class="sec-head"><h2 class="h2 core-h" id="core-h">Leistungen</h2></div>
     <ul class="core-list">%s</ul>
     <p class="core-all"><a class="more" href="leistungen.html">Alle Leistungen</a></p>
   </div>
@@ -176,7 +177,7 @@ def quali():
 
 def pages():
     begin_page(SLUG)
-    body = hero() + kern() + story() + quali() + abbinder()
+    body = hero() + kern() + story() + quali() + abbinder(text="Termine nach Vereinbarung, für das Erstgespräch mit ausreichend Zeit.")
     html = page(SLUG, "Dr. med. Hildegard Muhle | Privatpraxis Baden-Baden",
                 "Privatpraxis Dr. med. Hildegard Muhle am Ludwig-Wilhelm-Platz in Baden-Baden: Funktionelle "
                 "Medizin, Longevity, Naturheilverfahren und Flugmedizin nach GOÄ.",

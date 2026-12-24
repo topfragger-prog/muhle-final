@@ -1,0 +1,65 @@
+@font-face{font-family:"Inter Praxis";src:url(/fonts/inter-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter Praxis";src:url(/fonts/inter-latin-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Inter Praxis";src:url(/fonts/inter-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Inter Praxis";src:url(/fonts/inter-cyrillic-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+/* Arial auf Inter-Maße gebracht: kein Sprung, wenn die Schrift nachlädt */
+@font-face{font-family:"Inter Ersatz";src:local("Arial"),local("Liberation Sans");size-adjust:107%;ascent-override:90%;descent-override:22.5%;line-gap-override:0%}
+
+:root{
+  /* Farben */
+  --grund:#f5f5f3; --flaeche:#fcfcfb; --tinte:#131312; --tinte-2:#494844; --linie:rgba(19,19,18,.14);
+  --gold:#b98d45; --gold-hell:#d9b878; --gold-text:#74551a; --fehler:#9a2318;
+  /* Raster: 8 px */
+  --s1:.5rem; --s2:1rem; --s3:1.5rem; --s4:2rem; --s5:2.5rem; --s6:3rem; --s8:4rem; --s12:6rem; --s16:8rem; --s20:10rem;
+  --rand:clamp(1rem,4vw,3rem); --breite:75rem; --abschnitt:clamp(6rem,14vw,11rem);
+  /* Radien */
+  --r-klein:1rem; --r:1.75rem; --r-gross:2.5rem; --r-voll:999px;
+  /* Schrift */
+  --schrift:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter Praxis","Inter Ersatz",Arial,sans-serif;
+  --t-text:1.0625rem; --t-gross:clamp(1.1875rem,1.1rem + .4vw,1.375rem);
+  --t-h3:clamp(1.25rem,1.15rem + .4vw,1.5rem); --t-h2:clamp(2.125rem,1.4rem + 3.1vw,4rem); --t-h1:clamp(2.75rem,1.5rem + 5.2vw,5.75rem);
+  /* Bewegung: Feder ohne Überschwingen */
+  --feder:linear(0,.009,.035 2.1%,.141,.281 6.7%,.723 12.9%,.938 16.7%,1.0 20.5%,1.012 25%,1.004 32%,1);
+  --weich:cubic-bezier(.22,1,.36,1);
+}
+:lang(uk),:lang(ru){--t-h1:clamp(2.25rem,1.3rem + 4.1vw,4.75rem);--t-h2:clamp(1.875rem,1.3rem + 2.5vw,3.375rem)}
+:lang(fr){--t-h1:clamp(2.375rem,1.4rem + 4.4vw,5rem)}
+:lang(zh-Hans){--schrift:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","HarmonyOS Sans SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC","Inter Praxis",sans-serif}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:7rem;background:var(--grund)}
+body{margin:0;color:var(--tinte);font:400 var(--t-text)/1.55 var(--schrift);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip;min-height:100svh}
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-weight:600;text-wrap:balance;overflow-wrap:break-word;hyphens:manual}
+h1{font-size:var(--t-h1);line-height:1.02;letter-spacing:-.042em}
+h2{font-size:var(--t-h2);line-height:1.06;letter-spacing:-.036em}
+h3{font-size:var(--t-h3);line-height:1.2;letter-spacing:-.018em}
+:lang(zh-Hans) :is(h1,h2,h3){letter-spacing:-.01em;line-height:1.18}
+p{text-wrap:pretty;overflow-wrap:break-word}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+img,video{display:block;max-width:100%}
+::selection{background:var(--gold-hell)}
+:focus-visible{outline:2px solid var(--tinte);outline-offset:3px;box-shadow:0 0 0 7px rgba(255,255,255,.85)}
+main:focus{outline:none}
+
+.huelle{width:100%;max-width:calc(var(--breite) + 2*var(--rand));margin-inline:auto;padding-inline:var(--rand)}
+.abschnitt{padding-block:calc(var(--abschnitt)/2)}
+.kopf{display:grid;gap:var(--s2);max-width:46rem;margin-bottom:var(--s6)}
+.gross{font-size:var(--t-gross);line-height:1.45;letter-spacing:-.012em;color:var(--tinte-2);max-width:34em}
+.leise{color:var(--tinte-2)}
+.link{display:inline-block;padding-block:.25rem;font-weight:550;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:1.5px;text-underline-offset:.35em;transition:text-decoration-color .2s}
+.link:hover{text-decoration-color:var(--tinte)}
+.nur-vorlesen{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.sprung{position:fixed;z-index:100;top:.75rem;left:.75rem;padding:.75rem 1.25rem;border-radius:var(--r-voll);background:var(--tinte);color:#fff;transform:translateY(-200%)}
+.sprung:focus{transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media print{header,[data-chat]{display:none!important}}
+.grund{position:fixed;inset:0;height:100lvh;z-index:-1;opacity:.8;pointer-events:none}
+.grund img{object-fit:cover}

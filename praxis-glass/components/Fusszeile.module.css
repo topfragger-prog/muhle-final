@@ -1,0 +1,10 @@
+.fuss{padding-block:var(--s8) max(7rem,env(safe-area-inset-bottom))}
+.platte{display:grid;gap:var(--s6);padding:clamp(1.75rem,4vw,3.5rem);border-radius:var(--r-gross)}
+.marke{display:grid;gap:var(--s2);align-content:start}
+.marke strong{font-size:var(--t-h3);font-weight:600;letter-spacing:-.02em}
+.liste a{display:inline-flex;align-items:center;min-height:2.75rem}
+.liste a:hover{color:var(--gold-text)}
+.sprachen{display:flex;flex-wrap:wrap;column-gap:1.5rem}
+.sprachen a[aria-current]{font-weight:650}
+.unten{display:grid;gap:.5rem;padding-top:var(--s3);border-top:1px solid var(--linie);color:var(--tinte-2)}
+@media (min-width:48rem){.platte{grid-template-columns:1.4fr 1fr 1fr}.unten{grid-column:1/-1}}

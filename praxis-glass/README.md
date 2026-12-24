@@ -79,6 +79,6 @@ Geprüft werden alle 60 Seiten in fünf Breiten, Links, Sprachen, Tastatur, Men�
 1. `FREIGABE.md` abhaken, 【…】 ergänzen.
 2. Impressum und Datenschutz juristisch prüfen, danach den Entwurfshinweis entfernen (`texte/*`, `recht.hinweis`).
 3. Übersetzungen prüfen, danach `allgemein.entwurf` entfernen.
-4. Nutzungsrechte des Baden-Baden-Videos klären (`BILDER.md`).
+4. Quellen und Urheber der Pexels-Videos einmal abgleichen (`BILDER.md`).
 5. Porträt einsetzen.
 6. Auf einem echten iPhone in Safari ansehen.

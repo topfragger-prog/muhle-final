@@ -8,7 +8,7 @@ type Art = 'gold' | 'glas';
 type Basis = { art?: Art; kompakt?: boolean; rund?: boolean; innen?: boolean; children: ReactNode };
 
 export const knopfKlasse = ({ art = 'glas', kompakt, rund, innen }: Omit<Basis, 'children'>, mehr = '') =>
-  glasKlasse({ stufe: 'mittel', fest: true, innen: innen || art === 'gold' },
+  glasKlasse({ stufe: 'mittel', fest: true, innen },
     `${s.knopf} ${art === 'gold' ? s.gold : ''} ${kompakt ? s.kompakt : ''} ${rund ? s.rund : ''} ${mehr}`);
 
 export function Knopf({ art, kompakt, rund, innen, children, ...rest }: Basis & ComponentPropsWithoutRef<'button'>) {
@@ -24,9 +24,9 @@ const Pfeil = () => (
 );
 
 /** Einziger Weg zu Doctolib: neuer Tab, nichts wird vorab geladen. */
-export function TerminKnopf({ text, neuerTab, kompakt }: { text: string; neuerTab: string; kompakt?: boolean }) {
+export function TerminKnopf({ text, neuerTab, kompakt, innen = true }: { text: string; neuerTab: string; kompakt?: boolean; /** Liegt auf einer Glasfläche */ innen?: boolean }) {
   return (
-    <a href={PRAXIS.doctolib} target="_blank" rel="noopener noreferrer" className={knopfKlasse({ art: 'gold', kompakt })} data-glas="">
+    <a href={PRAXIS.doctolib} target="_blank" rel="noopener noreferrer" className={knopfKlasse({ art: 'gold', kompakt, innen })} data-glas="">
       <Reflex /><span>{text}</span><span className="nur-vorlesen">Doctolib {neuerTab}</span>{!kompakt && <Pfeil />}
     </a>
   );

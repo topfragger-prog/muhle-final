@@ -29,23 +29,18 @@ export const fr: Texte = {
     notfall: 'En cas d’urgence : 112. Service médical de garde : 116117.',
     portraitPlatzhalter: 'Portrait à venir', oeffnen: 'Ouvrir', details: 'Détails',
   },
+  /** Je Bildschirm höchstens vier Wörter Überschrift und acht Wörter Satz. */
   start: {
-    hero: { titel: 'Des années saines. En mouvement.', satz: 'Longévité, orthopédie et médecine fonctionnelle avec Dr. med. Hildegard Muhle à Baden-Baden.' },
-    kacheln: {
-      titel: 'Deux spécialités',
-      longevity: { titel: 'Longévité', satz: 'Reconnaître tôt les risques. Suivre force, sommeil et métabolisme.' },
-      orthopaedie: { titel: 'Orthopédie', satz: 'Dos, articulations et sport. Conservatrice et manuelle.' },
-    },
+    hero: 'Années saines. En mouvement.',
     sequenz: {
       titel: 'La médecine dans son ensemble',
       kapitel: [
-        { titel: 'Longévité', satz: 'Chaque année laisse des traces. Nous les lisons tôt.' },
-        { titel: 'Orthopédie', satz: 'La mobilité porte à tout âge.' },
-        { titel: 'Pensées ensemble', satz: 'Pour vivre longtemps en bonne santé, il faut pouvoir bouger.' },
-        { titel: 'Médecine fonctionnelle', satz: 'Elle relie ce que les résultats isolés séparent.' },
+        { titel: 'Longévité', satz: 'Reconnaître tôt les risques.' },
+        { titel: 'Orthopédie', satz: 'Rester mobile à tout âge.' },
+        { titel: 'Médecine fonctionnelle', satz: 'Relier ce que les résultats séparent.' },
       ],
     },
-    leistungen: { titel: 'Prestations', satz: 'Classées par spécialité. Touchez une prestation pour l’ouvrir.' },
+    buchen: 'Prendre rendez-vous',
     aerztin: { titel: 'Dr. med. Hildegard Muhle', satz: 'Dr. Muhle réunit l’expérience de la clinique, des urgences et de la naturopathie.' },
     ablauf: {
       titel: 'En trois étapes',

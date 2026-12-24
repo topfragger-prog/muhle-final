@@ -8,13 +8,14 @@ import { PRAXIS } from '@/lib/praxis';
 import type { Texte } from '@/texte/typ';
 import { FEDER, useFokusfalle } from './Bewegung';
 import { Reflex, glasKlasse } from './Glas';
+import { FilmSchalter } from './Film';
 import { TerminKnopf } from './Knopf';
 import { Zeichen } from './Logo';
 import s from './Kopfleiste.module.css';
 
-type Props = { lang: Sprache; nav: Texte['nav']; termin: string; neuerTab: string };
+type Props = { lang: Sprache; nav: Texte['nav']; termin: string; neuerTab: string; pause: string; abspielen: string };
 
-export function Kopfleiste({ lang, nav, termin, neuerTab }: Props) {
+export function Kopfleiste({ lang, nav, termin, neuerTab, pause, abspielen }: Props) {
   const [klein, setKlein] = useState(false);
   const [offen, setOffen] = useState(false);
   const kopf = useRef<HTMLElement>(null);
@@ -54,6 +55,7 @@ export function Kopfleiste({ lang, nav, termin, neuerTab }: Props) {
         </m.div>
         <m.div layout="position" className={s.links}>{eintraege.slice(0, 3).map(([z, t]) => link(z, t))}</m.div>
         <m.div layout="position" className={s.rechts}>
+          <FilmSchalter pause={pause} abspielen={abspielen} className={s.film} />
           <TerminKnopf text={termin} neuerTab={neuerTab} kompakt />
           <button ref={knopf} type="button" className={s.menueKnopf} data-nur-js="" aria-expanded={offen} aria-controls="menue" onClick={() => setOffen((o) => !o)}>
             <span className={s.menueWort}>{offen ? nav.schliessen : nav.menue}</span>

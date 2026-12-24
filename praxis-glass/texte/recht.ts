@@ -26,7 +26,7 @@ export const IMPRESSUM: Block[] = [
   { h: 'Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV', p: ['Dr. med. Hildegard Muhle, Anschrift wie oben'] },
   { h: 'Hinweis zur Bezeichnung „Funktionelle Medizin“', p: ['„Funktionelle Medizin“ ist keine geschützte Bezeichnung und keine Facharzt- oder Zusatzbezeichnung nach der Weiterbildungsordnung. Sie beschreibt auf dieser Website eine Arbeitsweise der Praxis, keine zusätzliche Qualifikation. Dasselbe gilt für „Longevity“.'] },
   // [NEU] Bildwelt und Software dieser Fassung
-  { h: 'Bildnachweise', p: ['Illustrationen: eigene 3D-Darstellungen für diese Website.', 'Video und Stadtansichten Baden-Baden: 【Urheber und Nutzungsrechte】'] },
+  { h: 'Bildnachweise', p: ['Videos und Standbilder: Pexels (pexels.com). Matthias Groeneveld, Kampus Production, Yan Krukau, Ivan S, Videogrammer.com, Jomin Thach. Bearbeitet. Die Aufnahmen zeigen weder die Praxis noch Patientinnen oder Patienten der Praxis.'] },
   { h: 'Schriften und Software', p: ['Die Schrift Inter steht unter der SIL Open Font License und wird von dieser Website selbst ausgeliefert. Next.js, React und Framer Motion stehen unter der MIT-Lizenz.'] },
   { h: 'Verbraucherstreitbeilegung', p: ['Die Praxis ist nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.'] },
   {

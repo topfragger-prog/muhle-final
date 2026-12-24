@@ -27,23 +27,18 @@ export const de = {
     notfall: 'Im Notfall 112. Ärztlicher Bereitschaftsdienst 116117.',
     portraitPlatzhalter: 'Porträt folgt', oeffnen: 'Öffnen', details: 'Details',
   },
+  /** Je Bildschirm höchstens vier Wörter Überschrift und acht Wörter Satz. */
   start: {
-    hero: { titel: 'Gesunde Jahre. In Bewegung.', satz: 'Longevity, Orthopädie und Funktionelle Medizin bei Dr. med. Hildegard Muhle in Baden-Baden.' },
-    kacheln: {
-      titel: 'Zwei Schwerpunkte',
-      longevity: { titel: 'Longevity', satz: 'Risiken früh erkennen. Kraft, Schlaf und Stoffwechsel im Blick.' },
-      orthopaedie: { titel: 'Orthopädie', satz: 'Rücken, Gelenke und Sport. Konservativ und manuell.' },
-    },
+    hero: 'Gesunde Jahre. In Bewegung.',
     sequenz: {
       titel: 'Medizin im Zusammenhang',
       kapitel: [
-        { titel: 'Longevity', satz: 'Jedes Jahr hinterlässt Spuren. Wir lesen sie früh.' },
-        { titel: 'Orthopädie', satz: 'Beweglichkeit trägt durch jedes Alter.' },
-        { titel: 'Beides zusammen gedacht', satz: 'Wer lange gesund leben will, muss sich bewegen können.' },
-        { titel: 'Funktionelle Medizin', satz: 'Sie verbindet, was einzelne Befunde trennen.' },
+        { titel: 'Longevity', satz: 'Risiken früh erkennen.' },
+        { titel: 'Orthopädie', satz: 'Beweglich bleiben, in jedem Alter.' },
+        { titel: 'Funktionelle Medizin', satz: 'Verbinden, was einzelne Befunde trennen.' },
       ],
     },
-    leistungen: { titel: 'Leistungen', satz: 'Geordnet nach Schwerpunkt. Tippen Sie auf eine Leistung.' },
+    buchen: 'Termin buchen',
     aerztin: { titel: 'Dr. med. Hildegard Muhle', satz: 'Dr. Muhle verbindet Erfahrung aus Klinik, Notarztdienst und Naturheilkunde.' },
     ablauf: {
       titel: 'In drei Schritten',

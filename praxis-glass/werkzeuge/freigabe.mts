@@ -21,14 +21,9 @@ const punkte = (wo: string, l: { titel: string; text: string }[]) => l.forEach((
 
 kopf('Startseite (/)');
 suche(t.meta.start);
-zeile('Hero, Überschrift', t.start.hero.titel); zeile('Hero, Satz', t.start.hero.satz);
-zeile('Kacheln, Überschrift', t.start.kacheln.titel);
-zeile('Kachel Longevity', t.start.kacheln.longevity.satz); zeile('Kachel Orthopädie', t.start.kacheln.orthopaedie.satz);
+zeile('Hero, Überschrift', t.start.hero); zeile('Hero, Satz', t.allgemein.privatpraxis);
 t.start.sequenz.kapitel.forEach((k, i) => zeile(`Sequenz ${i + 1}, ${k.titel}`, k.satz));
-zeile('Leistungen, Satz', t.start.leistungen.satz); zeile('Ärztin, Satz', t.start.aerztin.satz);
-t.ueber.kern.forEach((k, i) => zeile(`Ärztin, Kernqualifikation ${i + 1}`, k));
-zeile('Ablauf, Überschrift', t.start.ablauf.titel); punkte('Ablauf', t.start.ablauf.schritte);
-zeile('Termin, Satz', t.start.termin.satz);
+zeile('Schluss, Überschrift', t.start.buchen);
 
 for (const [k, name, adresse] of [['longevity', 'Longevity', '/longevity'], ['orthopaedie', 'Orthopädie', '/orthopaedie'], ['funktionell', 'Funktionelle Medizin', '/funktionelle-medizin']] as const) {
   const s = t.schwerpunkt[k];
@@ -40,19 +35,19 @@ for (const [k, name, adresse] of [['longevity', 'Longevity', '/longevity'], ['or
 }
 
 kopf('Leistungen (/leistungen, dazu Kacheln auf Startseite und Schwerpunktseiten)');
-suche(t.meta.leistungen); zeile('Satz', t.leistungen.satz);
+suche(t.meta.leistungen); zeile('Satz', t.leistungen.satz); zeile('Ablauf, Überschrift', t.start.ablauf.titel); punkte('Ablauf', t.start.ablauf.schritte);
 const namen = { longevity: 'Longevity', orthopaedie: 'Orthopädie', funktionell: 'Funktionelle Medizin' };
 for (const g of GRUPPEN) { unter(namen[g]); LEISTUNGEN.filter((l) => l.gruppe === g).forEach((l) => { const x = t.leistungen.liste[l.id]; zeile(x.titel + (l.start ? ' (auch Startseite)' : ''), x.text); }); }
 
 kopf('Über mich (/ueber-mich)');
-suche(t.meta.ueber); zeile('Satz', t.ueber.satz); zeile('Haltung', t.ueber.haltung); punkte('Qualifikation', t.ueber.quali); punkte('Werdegang', t.ueber.weg);
+suche(t.meta.ueber); zeile('Satz', t.ueber.satz); zeile('Haltung', t.ueber.haltung); t.ueber.kern.forEach((k, i) => zeile(`Kernqualifikation ${i + 1}`, k)); zeile('Erfahrung', t.start.aerztin.satz); punkte('Qualifikation', t.ueber.quali); punkte('Werdegang', t.ueber.weg);
 
 kopf('Flugmedizin (/flugmedizin)');
 suche(t.meta.flug); zeile('Satz', t.flug.satz); zeile('Klassen', t.flug.klassen.join(', ')); zeile('Anerkennung', t.flug.anerkennung);
 punkte('Anlass', t.flug.anlass); punkte('Ablauf', t.flug.ablauf); zeile('Bitte mitbringen', t.flug.mit.join(', ')); zeile('Formulare', `${t.flug.formulare.join(', ')}. ${t.flug.stand}`);
 
 kopf('Kontakt (/kontakt)');
-suche(t.meta.kontakt); zeile('Satz', t.kontakt.satz); zeile('Sprechzeiten', `${t.kontakt.tage}, 09:00–17:00. ${t.kontakt.vereinbarung}`); zeile('Bus', t.kontakt.busText); zeile('Barrierefreiheit', t.kontakt.zugangText); zeile('Für wen', t.kontakt.patienten);
+suche(t.meta.kontakt); zeile('Satz', t.kontakt.satz); zeile('Termin, Satz (alle Seiten)', t.start.termin.satz); zeile('Sprechzeiten', `${t.kontakt.tage}, 09:00–17:00. ${t.kontakt.vereinbarung}`); zeile('Bus', t.kontakt.busText); zeile('Barrierefreiheit', t.kontakt.zugangText); zeile('Für wen', t.kontakt.patienten);
 unter('Formular');
 for (const [n, x] of Object.entries({ Hinweis: t.formular.hinweis, Einwilligung: t.formular.einwilligung, 'Nach dem Senden': t.formular.danke, Fehler: t.formular.fehler, 'Wenn abgeschaltet': t.formular.aus })) zeile(n, x);
 

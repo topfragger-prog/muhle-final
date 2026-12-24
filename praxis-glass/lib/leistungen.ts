@@ -5,15 +5,15 @@ export const GRUPPEN_SEITE = {
   longevity: 'longevity', orthopaedie: 'orthopaedie', funktionell: 'funktionelle-medizin',
 } as const;
 
-/** Zuordnung und Reihenfolge. `start`: auf der Startseite sichtbar (höchstens 8 insgesamt). */
+/** Zuordnung und Reihenfolge. `start`: auf der Startseite sichtbar (sechs Kacheln). */
 export const LEISTUNGEN = [
   { id: 'praevention', gruppe: 'longevity', start: true },
   { id: 'labor', gruppe: 'longevity', start: true },
-  { id: 'hormone', gruppe: 'longevity', start: true },
+  { id: 'hormone', gruppe: 'longevity', start: false },
   { id: 'ernaehrung', gruppe: 'longevity', start: false },
   { id: 'osteopathie', gruppe: 'orthopaedie', start: true },
   { id: 'chirotherapie', gruppe: 'orthopaedie', start: true },
-  { id: 'schmerz', gruppe: 'orthopaedie', start: true },
+  { id: 'schmerz', gruppe: 'orthopaedie', start: false },
   { id: 'akupunktur', gruppe: 'orthopaedie', start: false },
   { id: 'sport', gruppe: 'orthopaedie', start: false },
   { id: 'neural', gruppe: 'orthopaedie', start: false },

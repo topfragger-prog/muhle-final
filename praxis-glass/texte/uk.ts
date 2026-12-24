@@ -30,7 +30,7 @@ export const uk: Texte = {
     portraitPlatzhalter: 'Портрет незабаром', oeffnen: 'Відкрити', details: 'Докладно',
   },
   start: {
-    hero: { titel: 'Здорові роки. У русі.', satz: 'Longevity, ортопедія та функціональна медицина у Dr. med. Hildegard Muhle.' },
+    hero: { titel: 'Здорові роки. У русі.', satz: 'Longevity, ортопедія та функціональна медицина у Dr. med. Hildegard Muhle у Баден-Бадені.' },
     kacheln: {
       titel: 'Два напрями',
       longevity: { titel: 'Longevity', satz: 'Рано бачити ризики. Сила, сон і обмін речовин у полі зору.' },

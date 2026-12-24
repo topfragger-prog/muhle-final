@@ -18,7 +18,7 @@ export type Punkt = { titel: string; text: string };
 export function Seitenkopf({ titel, satz, bild, lage, children }: { titel: string; satz?: string; bild?: StaticImageData; lage?: string; children?: ReactNode }) {
   return (
     <section className={`${s.seitenkopf} ${bild ? '' : s.schmal}`}>
-      {bild && <div className={s.bild}><Image src={bild} alt="" fill sizes="100vw" preload fetchPriority="high" quality={60} style={{ objectPosition: lage }} /></div>}
+      {bild && <div className={s.bild}><Image src={bild} alt="" fill sizes="(max-aspect-ratio: 4/5) 75vh, 100vw" preload fetchPriority="high" quality={60} style={{ objectPosition: lage }} /></div>}
       <div className={`${s.kopfInhalt} huelle`}>
         <Glas stufe="mittel" linse className={s.kopfPlatte}><h1>{titel}</h1>{satz && <p>{satz}</p>}{children && <div>{children}</div>}</Glas>
       </div>
@@ -86,19 +86,21 @@ export function Termin({ lang, t, mitFormular }: { lang: Sprache; t: Texte; mitF
   const k = t.kontakt;
   return (
     <section className={`${s.terminOrt} abschnitt`} id="termin" aria-labelledby="termin-t">
-      <div className={s.terminBild}><Image src={stadt} alt="" fill sizes="100vw" quality={60} /></div>
+      <div className={s.terminBild}><Image src={stadt} alt="" fill sizes="(max-aspect-ratio: 4/5) 75vh, 100vw" quality={60} /></div>
       <div className="huelle"><div className={s.termin} data-paar={mitFormular ? '' : undefined}>
         <Glas stufe="dicht" className={s.terminPlatte}>
+          <div className={s.buchen}>
           <h2 id="termin-t">{t.start.termin.titel}</h2>
           <p className="gross">{t.start.termin.satz}</p>
           <div><TerminKnopf text={t.allgemein.terminOnline} neuerTab={t.allgemein.neuerTab} /></div>
           <p className="leise">{t.allgemein.doctolibHinweis}</p>
+          {!mitFormular && <p><Link className="link" href={pfad(lang, 'kontakt', '#formular')}>{t.formular.titel}</Link></p>}
+          </div>
           <dl className={s.daten}>
             <div><dt>{t.nav.telefon}</dt><dd><a className="link" href={PRAXIS.telHref}>{PRAXIS.tel}</a></dd></div>
             <div><dt>{k.adresse}</dt><dd>{PRAXIS.strasse}, {PRAXIS.plz} {PRAXIS.ort}</dd></div>
             <div><dt>{k.sprechzeiten}</dt><dd>{k.tage}, {PRAXIS.zeiten}</dd></div>
           </dl>
-          {!mitFormular && <p><Link className="link" href={pfad(lang, 'kontakt', '#formular')}>{t.formular.titel}</Link></p>}
         </Glas>
         {mitFormular && <div id="formular"><Formular lang={lang} t={t.formular} aktiv={formularAktiv()} /></div>}
       </div></div>

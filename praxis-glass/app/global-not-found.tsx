@@ -17,7 +17,7 @@ export default function NichtGefunden() {
   const t = Object.fromEntries(SPRACHEN.map((l) => [l, TEXTE[l].fehlt])) as Record<Sprache, Texte['fehlt']>;
   return (
     <html lang="de"><body>
-      <div className="grund" aria-hidden="true"><Image src={licht} alt="" fill sizes="100vw" quality={60} preload /></div>
+      <div className="grund" aria-hidden="true"><Image src={licht} alt="" fill sizes="100vw" preload /></div>
       <main id="inhalt" className="huelle" style={{ minHeight: '100svh', display: 'grid', placeItems: 'center start' }}>
         <Glas stufe="mittel" linse style={{ padding: 'clamp(1.75rem,5vw,4rem)', borderRadius: 'var(--r-gross)', maxWidth: '44rem' }}>
           <div style={{ display: 'grid', gap: '2rem' }}>

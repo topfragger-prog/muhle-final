@@ -1,8 +1,8 @@
 .bento{display:grid;gap:var(--s2);align-items:start}
 .gruppe{display:grid;gap:var(--s3);padding:clamp(1.25rem,2.4vw,2rem);border-radius:var(--r-gross)}
-.gruppe>h3{padding:.25rem .5rem 0}
-.gruppe>h3 a{display:inline-flex;align-items:center;min-height:2.75rem}
-.gruppe>h3 a:hover{color:var(--gold-text)}
+.gruppe>:is(h2,h3){font-size:var(--t-h3);line-height:1.2;letter-spacing:-.018em;padding:.25rem .5rem 0}
+.gruppe>:is(h2,h3) a{display:inline-flex;align-items:center;min-height:2.75rem}
+.gruppe>:is(h2,h3) a:hover{color:var(--gold-text)}
 .kacheln{display:grid;gap:.625rem;align-items:start}
 .kachel{border-radius:1.25rem}
 .knopf{display:flex;align-items:center;justify-content:space-between;gap:1rem;width:100%;min-height:4.25rem;padding:1rem 1.25rem;text-align:left;font-weight:600;font-size:1.125rem;letter-spacing:-.015em;line-height:1.25;border-radius:inherit}
@@ -12,7 +12,8 @@
 [aria-expanded=true] .plus::after{transform:none}
 .mehr{padding:0 1.25rem 1.25rem;display:grid;gap:.75rem;justify-items:start}
 .mehr[hidden]{display:none}
-@media (min-width:48rem){.kacheln{grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr))}}
+@media (min-width:48rem){.kacheln{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:48rem) and (max-width:63.99rem){.kachel:last-child:nth-child(odd){grid-column:1/-1}}
 @media (min-width:64rem){
   .bento{grid-template-columns:repeat(12,minmax(0,1fr))}
   .bento>:nth-child(1){grid-column:1/-1}
@@ -25,3 +26,4 @@
 }
 .voll>:nth-child(n){grid-column:1/-1}
 @media (min-width:64rem){.voll>:nth-child(n) .kacheln{grid-template-columns:repeat(3,minmax(0,1fr))}.voll>:nth-child(n) .kachel:first-child{grid-column:auto!important}}
+@media (min-width:64rem){.voll>:nth-child(n) .kachel:last-child:nth-child(3n+1){grid-column:1/-1!important}.voll>:nth-child(n) .kachel:last-child:nth-child(3n+2){grid-column:span 2}}

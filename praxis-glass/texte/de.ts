@@ -28,7 +28,7 @@ export const de = {
     portraitPlatzhalter: 'Porträt folgt', oeffnen: 'Öffnen', details: 'Details',
   },
   start: {
-    hero: { titel: 'Gesunde Jahre. In Bewegung.', satz: 'Longevity, Orthopädie und Funktionelle Medizin bei Dr. med. Hildegard Muhle.' },
+    hero: { titel: 'Gesunde Jahre. In Bewegung.', satz: 'Longevity, Orthopädie und Funktionelle Medizin bei Dr. med. Hildegard Muhle in Baden-Baden.' },
     kacheln: {
       titel: 'Zwei Schwerpunkte',
       longevity: { titel: 'Longevity', satz: 'Risiken früh erkennen. Kraft, Schlaf und Stoffwechsel im Blick.' },

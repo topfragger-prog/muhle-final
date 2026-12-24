@@ -83,7 +83,7 @@ function LeistungenSeite({ lang, t }: P) {
   return (
     <>
       <Seitenkopf titel={l.titel} satz={l.satz} bild={zusammenBild} />
-      <section className="abschnitt huelle" aria-label={l.titel}><Leistungen voll gruppen={gruppen({ lang, t })} linkText={t.allgemein.zurSeite} /></section>
+      <section className="abschnitt huelle" aria-label={l.titel}><Leistungen voll ebene={2} gruppen={gruppen({ lang, t })} linkText={t.allgemein.zurSeite} /></section>
       <Zwei id="flug" titel={l.flugTitel}>
         <Glas className={s.zeilen}><ul><li><h3>{t.flug.titel}</h3><p>{t.flug.satz}</p><p><Link className="link" href={pfad(lang, 'flugmedizin')}>{t.allgemein.mehr}<span className="nur-vorlesen">: {t.flug.titel}</span></Link></p></li></ul></Glas>
       </Zwei>

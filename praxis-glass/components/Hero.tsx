@@ -43,7 +43,7 @@ export function Hero({ titel, satz, pause, abspielen, children }: Props) {
   return (
     <section className={s.hero}>
       <div className={s.medien} aria-hidden="true">
-        <Image src={poster} alt="" fill sizes="100vw" preload fetchPriority="high" quality={60} />
+        <Image src={poster} alt="" fill sizes="(max-aspect-ratio: 4/5) 75vh, 100vw" preload fetchPriority="high" quality={60} />
         {quelle && (
           <video ref={video} muted loop playsInline preload="auto" tabIndex={-1} data-da={da ? '' : undefined}
             onPlaying={() => { setDa(true); setLaeuft(true); }} onPause={() => setLaeuft(false)}>
@@ -54,7 +54,7 @@ export function Hero({ titel, satz, pause, abspielen, children }: Props) {
       </div>
       <div className={`${s.inhalt} huelle`}>
         <Glas stufe="dicht" linse className={s.platte}>
-          <h1>{titel}</h1>
+          <h1>{titel.split(/(?<=[.。])\s*/).filter(Boolean).map((z) => <span key={z}>{z} </span>)}</h1>
           <p className={s.satz}>{satz}</p>
           <div className={s.knoepfe}>
             {children}

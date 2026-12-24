@@ -30,7 +30,7 @@ export const fr: Texte = {
     portraitPlatzhalter: 'Portrait à venir', oeffnen: 'Ouvrir', details: 'Détails',
   },
   start: {
-    hero: { titel: 'Des années saines. En mouvement.', satz: 'Longévité, orthopédie et médecine fonctionnelle avec Dr. med. Hildegard Muhle.' },
+    hero: { titel: 'Des années saines. En mouvement.', satz: 'Longévité, orthopédie et médecine fonctionnelle avec Dr. med. Hildegard Muhle à Baden-Baden.' },
     kacheln: {
       titel: 'Deux spécialités',
       longevity: { titel: 'Longévité', satz: 'Reconnaître tôt les risques. Suivre force, sommeil et métabolisme.' },

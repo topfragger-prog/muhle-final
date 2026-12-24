@@ -30,7 +30,7 @@ export const zh: Texte = {
     portraitPlatzhalter: '肖像即将更新', oeffnen: '打开', details: '详情',
   },
   start: {
-    hero: { titel: '健康岁月，自在而行。', satz: 'Dr. med. Hildegard Muhle：健康长寿、骨科与功能医学。' },
+    hero: { titel: '健康岁月，自在而行。', satz: 'Dr. med. Hildegard Muhle，巴登-巴登：健康长寿、骨科与功能医学。' },
     kacheln: {
       titel: '两大重点',
       longevity: { titel: '健康长寿', satz: '及早发现风险，关注力量、睡眠与代谢。' },

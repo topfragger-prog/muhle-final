@@ -30,7 +30,7 @@ export const en: Texte = {
     portraitPlatzhalter: 'Portrait to follow', oeffnen: 'Open', details: 'Details',
   },
   start: {
-    hero: { titel: 'Healthy years. In motion.', satz: 'Longevity, orthopaedics and functional medicine with Dr. med. Hildegard Muhle.' },
+    hero: { titel: 'Healthy years. In motion.', satz: 'Longevity, orthopaedics and functional medicine with Dr. med. Hildegard Muhle in Baden-Baden.' },
     kacheln: {
       titel: 'Two focus areas',
       longevity: { titel: 'Longevity', satz: 'Recognise risks early. Strength, sleep and metabolism in view.' },

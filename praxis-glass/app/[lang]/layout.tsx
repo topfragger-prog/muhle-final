@@ -25,7 +25,7 @@ export default async function Rahmen({ children, params }: { children: ReactNode
         <noscript><style>{'[data-nur-js]{display:none!important}[data-ohne-js]{display:grid!important;opacity:1!important}'}</style></noscript>
         <a className="sprung" href="#inhalt">{t.nav.inhalt}</a>
         {/* Ruhiger, feststehender Grund: gibt dem Glas etwas zum Durchscheinen */}
-        <div className="grund" aria-hidden="true"><Image src={licht} alt="" fill sizes="100vw" quality={60} /></div>
+        <div className="grund" aria-hidden="true"><Image src={licht} alt="" fill sizes="100vw" /></div>
         <BewegungRahmen>
           <Kopfleiste lang={lang} nav={t.nav} termin={t.allgemein.termin} neuerTab={t.allgemein.neuerTab} />
           {children}

@@ -22,9 +22,12 @@
   --feder:linear(0,.009,.035 2.1%,.141,.281 6.7%,.723 12.9%,.938 16.7%,1.0 20.5%,1.012 25%,1.004 32%,1);
   --weich:cubic-bezier(.22,1,.36,1);
 }
-:lang(uk),:lang(ru){--t-h1:clamp(2.25rem,1.3rem + 4.1vw,4.75rem);--t-h2:clamp(1.875rem,1.3rem + 2.5vw,3.375rem)}
-:lang(fr){--t-h1:clamp(2.375rem,1.4rem + 4.4vw,5rem)}
+:root:lang(uk),:root:lang(ru){--t-h1:clamp(2.25rem,1.3rem + 4.1vw,4.75rem);--t-h2:clamp(1.875rem,1.3rem + 2.5vw,3.375rem)}
+:root:lang(fr){--t-h1:clamp(2.375rem,1.4rem + 4.4vw,5rem)}
 :lang(zh-Hans){--schrift:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","HarmonyOS Sans SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC","Inter Praxis",sans-serif}
+
+/* Sehr schmale Geräte und starke Vergrößerung */
+@media (max-width:23rem){:root:root:root{--t-h1:2.125rem;--t-h2:1.75rem}:root:root:root:is(:lang(uk),:lang(ru)){--t-h1:1.6875rem;--t-h2:1.5625rem}h1,h2,h3{hyphens:auto}}
 
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:7rem;background:var(--grund)}
@@ -61,5 +64,5 @@ main:focus{outline:none}
 }
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media print{header,[data-chat]{display:none!important}}
-.grund{position:fixed;inset:0;height:100lvh;z-index:-1;opacity:.8;pointer-events:none}
+.grund{position:fixed;inset:0;height:100lvh;z-index:-1;opacity:.75;pointer-events:none}
 .grund img{object-fit:cover}

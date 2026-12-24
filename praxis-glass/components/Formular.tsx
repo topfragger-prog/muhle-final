@@ -52,7 +52,7 @@ export function Formular({ lang, t, aktiv }: { lang: Sprache; t: Texte['formular
   };
 
   return (
-    <Glas stufe="mittel" className={s.platte}>
+    <Glas stufe="dicht" className={s.platte}>
       <div className={s.form}>
         <h3>{t.titel}</h3>
         {!aktiv ? (

@@ -9,8 +9,9 @@ export type Kachel = { id: string; titel: string; text: string };
 export type KachelGruppe = { id: string; titel: string; href: string; kacheln: Kachel[] };
 
 /** Raster nach Schwerpunkten. Je Gruppe eine Glasplatte mit Weichzeichner, die Kacheln darauf sparen ihn. */
-export function Leistungen({ gruppen, linkText, voll, ohneKopf }: { gruppen: KachelGruppe[]; linkText: string; voll?: boolean; ohneKopf?: boolean }) {
-  const Kopf = ohneKopf ? 'h3' : 'h4';
+export function Leistungen({ gruppen, linkText, voll, ohneKopf, ebene = 3 }: { gruppen: KachelGruppe[]; linkText: string; voll?: boolean; ohneKopf?: boolean; ebene?: 2 | 3 }) {
+  const Gruppe = ebene === 2 ? m.h2 : m.h3;
+  const Kopf = ohneKopf || ebene === 2 ? 'h3' : 'h4';
   const [offen, setOffen] = useState<string | null>(null);
   const kennung = useId();
   return (
@@ -19,7 +20,7 @@ export function Leistungen({ gruppen, linkText, voll, ohneKopf }: { gruppen: Kac
         {gruppen.map((g) => (
           <m.div key={g.id} id={g.id} layout style={{ borderRadius: 40 }} className={glasKlasse({ stufe: 'klar' }, s.gruppe)} data-glas="">
             <Reflex />
-            {!ohneKopf && <m.h3 layout="position"><Link href={g.href}>{g.titel}</Link></m.h3>}
+            {!ohneKopf && <Gruppe layout="position"><Link href={g.href}>{g.titel}</Link></Gruppe>}
             <div className={s.kacheln}>
               {g.kacheln.map((k) => {
                 const auf = offen === k.id; const ziel = `${kennung}-${k.id}`;

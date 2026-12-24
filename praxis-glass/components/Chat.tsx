@@ -24,8 +24,10 @@ export function Chat({ lang, t }: { lang: Sprache; t: ChatTexte }) {
     const pruefe = () => {
       uhr = 0; const el = kugel.current?.parentElement; if (!el) return;
       const r = el.getBoundingClientRect();
-      const treffer = [[.5, .5], [.02, .02], [.98, .02], [.02, .98], [.98, .98], [.5, .02], [.02, .5]].some(([x, y]) =>
-        document.elementsFromPoint(r.left + r.width * x, r.top + r.height * y).some((z) => !el.contains(z) && z.closest('main,footer') && z.closest('a,button,input,textarea,summary,label')));
+      const treffer = [...document.querySelectorAll('main :is(a,button,input,textarea,summary,label),footer a')].some((z) => {
+        const q = z.getBoundingClientRect();
+        return q.width > 0 && q.right > r.left && q.left < r.right && q.bottom > r.top && q.top < r.bottom;
+      });
       setWeicht(treffer);
     };
     const plane = () => { if (!uhr) uhr = window.setTimeout(pruefe, 120); };

@@ -88,15 +88,28 @@ async function main() {
       const c = await kontext(); const s = await c.newPage(); await s.goto(BASIS + '/'); await s.addStyleTag({ content: 'html{scroll-behavior:auto!important}' }); await s.waitForTimeout(2500); let n = 0, ohne = 0, verdeckt = 0; const namen = [];
       for (; n < 90; n++) { await s.keyboard.press('Tab'); await s.waitForTimeout(25); const f = await s.evaluate(() => { const e = document.activeElement; if (e === document.body) return null; const g = getComputedStyle(e); const r = e.getBoundingClientRect(); return { name: (e.getAttribute('aria-label') || e.textContent).trim().slice(0, 30), ring: g.outlineStyle !== 'none' && parseFloat(g.outlineWidth) >= 2, da: r.width > 0 && r.bottom > 0 && r.top < innerHeight }; }); if (!f) break; namen.push(f.name); if (!f.ring) ohne++; if (!f.da) verdeckt++; }
       ist(n > 25 && n < 90, `Tastatur: ${n} Halte`); ist(!ohne, `Tastatur: ${ohne} ohne sichtbaren Rahmen`); ist(verdeckt <= 1, `Tastatur: ${verdeckt} außerhalb des Fensters (${namen})`);
-      const l = s.locator('#leistungen button, section button[aria-expanded]').first(); await l.focus(); await s.keyboard.press('Enter'); ist((await l.getAttribute('aria-expanded')) === 'true', 'Leistung per Tastatur öffnen'); await c.close();
+      await s.goto(BASIS + '/leistungen'); await s.waitForTimeout(800); const l = s.locator('main button[aria-expanded]').first(); await l.focus(); await s.keyboard.press('Enter'); ist((await l.getAttribute('aria-expanded')) === 'true', 'Leistung per Tastatur öffnen'); await c.close();
     },
     async video() {
-      const c = await kontext(); const s = await c.newPage(); await s.goto(BASIS + '/'); const v = s.locator('video'); await v.waitFor({ state: 'attached' }); await s.waitForFunction(() => !document.querySelector('video').paused);
-      ist(await v.evaluate((x) => x.muted && x.loop && x.playsInline && !x.controls), 'Video: stumm und Schleife'); await s.locator('button[aria-label*="ideo"]').click(); ist(await v.evaluate((x) => x.paused), 'Video: Pause-Knopf'); await c.close();
+      for (const [w, h, art] of [[1440, 900, ''], [390, 844, '-hoch']]) {
+        const c = await kontext({ viewport: { width: w, height: h } }); const s = await c.newPage(); await s.goto(BASIS + '/'); await s.addStyleTag({ content: 'html{scroll-behavior:auto!important}' }); await s.waitForFunction(() => { const v = document.querySelector('video'); return v && !v.paused && v.readyState > 2; });
+        ist((await s.locator('video').first().getAttribute('src')) === `/film/hero${art}.mp4`, `Film ${w}: Fassung`); ist(await s.locator('video').first().evaluate((x) => x.muted && x.loop && x.playsInline && !x.controls), 'Film: stumm und Schleife');
+        const knopf = s.locator('header button[aria-label*="ideo"]'); await knopf.click(); ist(await s.evaluate(() => [...document.querySelectorAll('video')].every((v) => v.paused)), 'Film: Pause-Knopf'); await knopf.click();
+        // Sequenz vorwärts und rückwärts: Es läuft der richtige Film und genau ein Text ist zu sehen
+        const lies = async (anteil) => { await s.evaluate((a) => { const e = document.getElementById('schwerpunkte'); scrollTo(0, e.offsetTop + (e.offsetHeight - innerHeight) * a); }, anteil); await s.waitForTimeout(900); return s.evaluate(() => ({ text: [...document.querySelectorAll('#schwerpunkte h2')].filter((x) => +getComputedStyle(x.parentElement).opacity > 0.9).map((x) => x.textContent).join(), film: [...document.querySelectorAll('#schwerpunkte video')].filter((v) => !v.paused).map((v) => v.getAttribute('src')).join() })); };
+        for (const [a, text, film] of [[0.16, 'Longevity', 'longevity'], [0.5, 'Orthopädie', 'orthopaedie'], [0.84, 'Funktionelle Medizin', 'funktionell'], [0.5, 'Orthopädie', 'orthopaedie'], [0.16, 'Longevity', 'longevity']]) { const x = await lies(a); ist(x.text === text && x.film === `/film/${film}${art}.mp4`, `Sequenz ${w} bei ${a}: ${x.text} / ${x.film}`); }
+        await c.close();
+      }
+    },
+    async knapp() {
+      // Startseite: Überschriften höchstens 4 Wörter, Sätze höchstens 8, keine Listen mit Text, kein Formular, keine FAQ
+      const c = await kontext(); const s = await c.newPage();
+      for (const l of SPRACHEN) { await s.goto(BASIS + pfad(l, '')); const x = await s.evaluate(() => { const w = (e) => e.textContent.trim().split(/\s+/).length; return { h: [...document.querySelectorAll('main :is(h1,h2)')].filter((e) => w(e) > 4).map((e) => e.textContent), p: [...document.querySelectorAll('main p')].filter((e) => w(e) > 8).map((e) => e.textContent), rest: document.querySelectorAll('main :is(form,details,input,h3)').length }; }); ist(!x.h.length && !x.p.length && !x.rest, `Startseite ${l} zu lang: ${JSON.stringify(x)}`); }
+      await c.close();
     },
     async ruhig() {
       const c = await kontext({ reducedMotion: 'reduce' }); const s = await c.newPage(); await s.goto(BASIS + '/'); await s.waitForTimeout(1500);
-      ist(!(await s.locator('video').count()), 'Reduzierte Bewegung: Video geladen'); const u = await s.evaluate(() => [...document.querySelectorAll('section[aria-labelledby=sequenz] h3')].map((x) => { let o = 1; for (let e = x; e; e = e.parentElement) o *= +getComputedStyle(e).opacity; return o; })); ist(u.length === 4 && u.every((o) => o === 1), `Reduzierte Bewegung: Kapitel sichtbar ${u}`); await c.close();
+      ist(!(await s.locator('video').count()), 'Reduzierte Bewegung: Film geladen'); const u = await s.evaluate(() => [...document.querySelectorAll('main :is(h1,h2,p)')].map((x) => { let o = 1; for (let e = x; e; e = e.parentElement) o *= +getComputedStyle(e).opacity; return o; })); ist(u.length === 12 && u.every((o) => o === 1), `Reduzierte Bewegung: Texte sichtbar ${u}`); await c.close();
     },
     async ohneSkript() {
       const c = await kontext({ javaScriptEnabled: false }); const s = await c.newPage();

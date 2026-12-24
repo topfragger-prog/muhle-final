@@ -94,7 +94,7 @@ function linsen() {
     const r = Math.min(parseFloat(getComputedStyle(el).borderTopLeftRadius) || 28, h / 2), rand = Math.min(20, h / 4);
     const karte = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"><defs><linearGradient id="a" x1="1" x2="0"><stop stop-color="#000"/><stop offset="1" stop-color="red"/></linearGradient><linearGradient id="b" x2="0" y2="1"><stop stop-color="#000"/><stop offset="1" stop-color="#00f"/></linearGradient></defs><rect width="${w}" height="${h}"/><rect width="${w}" height="${h}" rx="${r}" fill="url(#a)"/><rect width="${w}" height="${h}" rx="${r}" fill="url(#b)" style="mix-blend-mode:difference"/><rect x="${rand / 2}" y="${rand / 2}" width="${w - rand}" height="${h - rand}" rx="${r}" fill="hsl(0 0% 50% / .96)" style="filter:blur(${rand / 2}px)"/></svg>`;
     f.innerHTML = `<feImage href="data:image/svg+xml,${encodeURIComponent(karte)}" x="0" y="0" width="${w}" height="${h}" result="k"/><feDisplacementMap in="SourceGraphic" in2="k" scale="-70" xChannelSelector="R" yChannelSelector="B"/>`;
-    el.style.setProperty('backdrop-filter', `url(#${f.id}) blur(var(--blur)) saturate(var(--satt))`);
+    el.style.setProperty('backdrop-filter', `url(#${f.id}) blur(var(--blur)) saturate(var(--satt)) brightness(var(--hell))`);
   };
   const groesse = new ResizeObserver((e) => e.forEach((x) => zeichne(x.target as HTMLElement)));
   const suche = () => {

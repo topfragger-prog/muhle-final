@@ -29,23 +29,18 @@ export const en: Texte = {
     notfall: 'In an emergency call 112. Out-of-hours medical service: 116117.',
     portraitPlatzhalter: 'Portrait to follow', oeffnen: 'Open', details: 'Details',
   },
+  /** Je Bildschirm höchstens vier Wörter Überschrift und acht Wörter Satz. */
   start: {
-    hero: { titel: 'Healthy years. In motion.', satz: 'Longevity, orthopaedics and functional medicine with Dr. med. Hildegard Muhle in Baden-Baden.' },
-    kacheln: {
-      titel: 'Two focus areas',
-      longevity: { titel: 'Longevity', satz: 'Recognise risks early. Strength, sleep and metabolism in view.' },
-      orthopaedie: { titel: 'Orthopaedics', satz: 'Back, joints and sport. Conservative and hands-on.' },
-    },
+    hero: 'Healthy years. In motion.',
     sequenz: {
       titel: 'Medicine in context',
       kapitel: [
-        { titel: 'Longevity', satz: 'Every year leaves its mark. We read the signs early.' },
-        { titel: 'Orthopaedics', satz: 'Mobility carries you through every age.' },
-        { titel: 'Considered together', satz: 'To live well for long, you need to be able to move.' },
-        { titel: 'Functional Medicine', satz: 'It connects what individual findings keep apart.' },
+        { titel: 'Longevity', satz: 'Recognise risks early.' },
+        { titel: 'Orthopaedics', satz: 'Staying mobile at every age.' },
+        { titel: 'Functional Medicine', satz: 'Connecting what single findings separate.' },
       ],
     },
-    leistungen: { titel: 'Services', satz: 'Arranged by focus area. Tap a service to open it.' },
+    buchen: 'Book an appointment',
     aerztin: { titel: 'Dr. med. Hildegard Muhle', satz: 'Dr. Muhle combines experience from hospital medicine, emergency care and naturopathy.' },
     ablauf: {
       titel: 'In three steps',

@@ -1,33 +1,41 @@
 # Bilder und Videos
 
-Im Auftrag war Material angekündigt, es lag aber keines bei. Unsplash und Pexels ließen sich aus der Arbeitsumgebung nicht automatisch abrufen (Bot-Schutz). Das wurde nicht umgangen.
-Darum: eigene 3D-Darstellungen und das vorhandene Baden-Baden-Video.
+## Videos
 
-## Vorhanden
+Je Motiv vier Dateien in `public/film/`: `<name>.mp4` (quer), `<name>-hoch.mp4` (hoch) und zu jeder ein Standbild `.jpg`. Alle ohne Ton, unter 4 MB, als weiche Schleife, einheitlich dunkel und leicht entsättigt.
+
+| Name | Verwendung | Quelle | Urheber | Anmerkung |
+|---|---|---|---|---|
+| `hero` | Startseite, erste Szene | [Morning Walk in a Sunlit Forest Path](https://www.pexels.com/video/morning-walk-in-a-sunlit-forest-path-31807948/) | Matthias Groeneveld | im Auftrag vorgegeben |
+| `longevity` | Longevity | [Couple Hiking Together](https://www.pexels.com/video/couple-hiking-together-7786505/) | Kampus Production | im Auftrag vorgegeben. Personen von hinten |
+| `orthopaedie` | Orthopädie | [Professional Fixing a Person's Posture](https://www.pexels.com/video/professional-fixing-a-person-s-posture-5793440/) | Yan Krukau | selbst gesucht. Auf Hand und Schulter beschnitten, kein Gesicht im Bild |
+| `funktionell` | Funktionelle Medizin | [Person Pouring Liquid from the Test Tube](https://www.pexels.com/video/person-pouring-liquid-from-the-test-tube-8486033/) | Ivan S | selbst gesucht. Nur eine Hand im Handschuh |
+| `wasser` | Leistungen, Seitenhintergrund | [Water](https://www.pexels.com/video/water-5814602/) | Videogrammer.com | im Auftrag vorgegeben |
+| `gold` | Schluss, „Ihr Termin“ | [Golden Sunlight Reflected on the Water](https://www.pexels.com/video/golden-sunlight-reflected-on-the-water-5814479/) | Videogrammer.com | im Auftrag vorgegeben |
+| `flug` | Flugmedizin | [Aerial View of Airplane Wing Over Clouds](https://www.pexels.com/video/aerial-view-of-airplane-wing-over-clouds-33299649/) | Jomin Thach | selbst gesucht, ersetzt das 3D-Bild. Auf Wolken beschnitten, keine Airline erkennbar |
+
+**Lizenz:** [Pexels-Lizenz](https://www.pexels.com/license/): kostenlos, auch gewerblich, Bearbeitung erlaubt, Namensnennung nicht nötig. Erkennbare Personen dürfen nicht in schlechtem Licht, etwa als krank, gezeigt werden, und es darf nicht so wirken, als empfehlen sie die Praxis. Deshalb: keine Bildunterschriften wie „unsere Patienten“.
+
+**Vor dem Livegang bitte prüfen:** Die Pexels-Seiten ließen sich hier nicht automatisch öffnen (Status 403). Titel und Urheber stammen aus der Websuche, die Videos aus dem normalen Download-Link. Bitte jede Quelle einmal aufrufen und Name und Lizenz abgleichen.
+
+Entfernt: alle 3D-Bilder und das Baden-Baden-Video mit ungeklärten Rechten.
+
+## Weitere Dateien
 
 | Datei (`public/…`) | Verwendung | Quelle | Lizenz |
 |---|---|---|---|
-| `video/hero-breit.mp4`, `.webm` (1920 breit, 3,3 MB / 3,4 MB) | Hero, Querformat | Ausschnitt aus `vermittleract/praxis/video/badenbaden.mp4`, neu geschnitten und aufgehellt | **【Urheber und Nutzungsrechte klären】** |
-| `video/hero-hoch.mp4`, `.webm` (1,7 MB / 1,7 MB) | Hero, Hochformat | wie oben | **【wie oben】** |
-| `bilder/hero-poster.jpg` | Standbild des Hero-Videos | wie oben | **【wie oben】** |
-| `bilder/stadt.jpg` | Hintergrund „Ihr Termin“ | Standbild aus demselben Video | **【wie oben】** |
-| `bilder/og.jpg` | Vorschaubild beim Teilen | aus eigenen Darstellungen | eigene Arbeit |
-| `bilder/longevity.jpg` | Longevity (Jahresringe) | eigene 3D-Darstellung (Blender) | eigene Arbeit |
-| `bilder/orthopaedie.jpg` | Orthopädie (Säule) | eigene 3D-Darstellung | eigene Arbeit |
-| `bilder/zusammen.jpg` | Kapitel 3, Leistungen | eigene 3D-Darstellung | eigene Arbeit |
-| `bilder/funktionell.jpg` | Funktionelle Medizin (verbundene Kugeln) | eigene 3D-Darstellung | eigene Arbeit |
-| `bilder/flug.jpg` | Flugmedizin (Flügel und Bahn) | eigene 3D-Darstellung | eigene Arbeit |
-| `bilder/licht.jpg` | ruhiger Seitenhintergrund | eigene 3D-Darstellung, weichgezeichnet | eigene Arbeit |
+| `bilder/grund.jpg` | fester Hintergrund | Standbild aus `wasser`, abgedunkelt | wie oben |
+| `bilder/og.jpg` | Vorschaubild beim Teilen | Standbild aus `hero` mit Name | wie oben |
 | `logo/logo-a.svg` | Logo im Einsatz | Neuzeichnung | eigene Arbeit |
 | `logo/logo-b.svg` | zweite Variante, nicht eingesetzt | Neuzeichnung | eigene Arbeit |
 | `fonts/inter-*.woff2` | Schrift | Inter | SIL Open Font License 1.1 (`fonts/`) |
 | `downloads/*.pdf` | Flugmedizin-Formulare | aus `praxis-final` | **【Herausgeber und Stand prüfen】** |
 
-Die JPG-Dateien sind Ausgangsmaterial. An Besucher liefert `next/image` AVIF oder WebP in passender Größe.
+Die Standbilder sind Ausgangsmaterial. An Besucher liefert `next/image` AVIF oder WebP in passender Größe.
 
 ## Fehlt: Porträt
 
-Platzhalter auf Startseite und „Über mich“. Einbau:
+Platzhalter auf „Über mich“. Einbau:
 
 1. `public/bilder/portrait.jpg` ablegen: Hochformat 4:5, mindestens 1200 × 1500 px, helles ruhiges Licht, neutraler Hintergrund.
 2. In `components/Bausteine.tsx` die Funktion `Portrait` ersetzen:
@@ -44,6 +52,4 @@ Bitte ein echtes Foto von Dr. med. Hildegard Muhle, kein Stockfoto.
 
 ## Austauschen
 
-- **Hero-Video:** gleiche Dateinamen verwenden, stumm, 8 bis 12 Sekunden, nahtlose Schleife, je Datei unter 4 MB. Dazu `hero-poster.jpg` aus dem ersten Bild. Videos werden ein Jahr lang im Browser gespeichert: Nach dem Livegang neue Dateinamen vergeben und in `components/Hero.tsx` anpassen.
-- **Schwerpunktbilder:** gleicher Dateiname, 2000 × 1250 px, hell, viel Ruhe im unteren linken Drittel (dort liegt das Glas).
-- **Lizenzfreie Ergänzung** (Pexels, Unsplash): Quelle, Urheber und Lizenz hier eintragen.
+Gleiche Dateinamen verwenden, stumm, 5 bis 12 Sekunden, nahtlose Schleife, unter 4 MB, Standbild aus dem ersten Bild. Videos werden ein Jahr lang im Browser gespeichert: Nach dem Livegang neue Namen vergeben und in `lib/film.ts` eintragen.

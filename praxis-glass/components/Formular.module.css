@@ -2,15 +2,15 @@
 .form{display:grid;gap:1.25rem}
 .feld{display:grid;gap:.5rem}
 .feld label{font-weight:550}
-.feld input,.feld textarea{width:100%;min-height:3.25rem;padding:.8125rem 1.125rem;border:1px solid rgba(19,19,18,.46);border-radius:var(--r-klein);background:rgba(255,255,255,.72);transition:border-color .2s,background-color .2s}
+.feld input,.feld textarea{width:100%;min-height:3.25rem;padding:.8125rem 1.125rem;border:1px solid rgba(255,255,255,.62);border-radius:var(--r-klein);background:rgba(7,9,12,.42);transition:border-color .2s,background-color .2s}
 .feld textarea{min-height:7rem;resize:vertical;display:block}
 .feld input:hover,.feld textarea:hover{border-color:var(--tinte)}
-.feld input:focus,.feld textarea:focus{background:#fff}
+.feld input:focus,.feld textarea:focus{background:rgba(7,9,12,.7)}
 .feld [aria-invalid=true]{border-color:var(--fehler)}
 .fehler{color:var(--fehler)}
 .haken{display:grid;grid-template-columns:auto 1fr;gap:.875rem;align-items:start;cursor:pointer}
-.haken input{appearance:none;width:1.625rem;height:1.625rem;margin:0;border:1px solid rgba(19,19,18,.5);border-radius:.5rem;background:rgba(255,255,255,.8) center/1rem no-repeat;cursor:pointer}
+.haken input{appearance:none;width:1.625rem;height:1.625rem;margin:0;border:1px solid rgba(255,255,255,.7);border-radius:.5rem;background:rgba(7,9,12,.42) center/1rem no-repeat;cursor:pointer}
 .haken input:checked{background-color:var(--gold-hell);border-color:var(--gold-text);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23131312' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3 8.500 3.300 3.300L13 4.800'/%3E%3C/svg%3E")}
 .honig{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.meldung{padding:1rem 1.25rem;border-radius:var(--r-klein);background:rgba(255,255,255,.8);border:1px solid var(--linie)}
+.meldung{padding:1rem 1.25rem;border-radius:var(--r-klein);background:rgba(7,9,12,.5);border:1px solid var(--linie)}
 .ziel{display:none}.ziel:target{display:block}

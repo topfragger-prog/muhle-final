@@ -29,23 +29,18 @@ export const zh: Texte = {
     notfall: '紧急情况请拨打 112。非工作时间医疗服务：116117。',
     portraitPlatzhalter: '肖像即将更新', oeffnen: '打开', details: '详情',
   },
+  /** Je Bildschirm höchstens vier Wörter Überschrift und acht Wörter Satz. */
   start: {
-    hero: { titel: '健康岁月，自在而行。', satz: 'Dr. med. Hildegard Muhle，巴登-巴登：健康长寿、骨科与功能医学。' },
-    kacheln: {
-      titel: '两大重点',
-      longevity: { titel: '健康长寿', satz: '及早发现风险，关注力量、睡眠与代谢。' },
-      orthopaedie: { titel: '骨科', satz: '背部、关节与运动。保守与手法治疗。' },
-    },
+    hero: '健康岁月，自在而行。',
     sequenz: {
       titel: '着眼整体的医学',
       kapitel: [
-        { titel: '健康长寿', satz: '岁月留下痕迹，我们及早读懂。' },
+        { titel: '健康长寿', satz: '及早发现风险。' },
         { titel: '骨科', satz: '灵活的身体，陪伴每个年龄。' },
-        { titel: '融为一体', satz: '想要长久健康，就要能够活动自如。' },
-        { titel: '功能医学', satz: '把单项结果所割裂的重新联系起来。' },
+        { titel: '功能医学', satz: '把分散的结果联系起来。' },
       ],
     },
-    leistungen: { titel: '服务项目', satz: '按重点领域划分。轻触即可展开。' },
+    buchen: '预约就诊',
     aerztin: { titel: 'Dr. med. Hildegard Muhle', satz: 'Dr. Muhle 融合了临床、急救与自然疗法的经验。' },
     ablauf: {
       titel: '三个步骤',

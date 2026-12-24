@@ -11,3 +11,5 @@
 .unten{display:grid;gap:.5rem;padding-top:var(--s3);border-top:1px solid var(--linie);color:var(--tinte-2)}
 @media (min-width:48rem){.platte{grid-template-columns:1.4fr 1fr 1fr;gap:var(--s6)}.platte>.marke{grid-column:auto}}
 @media (max-width:23rem){.platte>.liste{grid-column:1/-1}}
+/* Weicher Übergang aus der letzten Szene, über die volle Breite */
+.fuss{border-image:linear-gradient(var(--grund),transparent 16rem) fill 0//0 100vw}

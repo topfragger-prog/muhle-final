@@ -11,24 +11,11 @@ Angaben in 【…】 fehlen und müssen von der Praxis kommen.
 - [ ] **Titel in der Suche:** Dr. med. Hildegard Muhle | Longevity und Orthopädie, Baden-Baden
 - [ ] **Beschreibung in der Suche:** Privatpraxis in Baden-Baden: Longevity, Orthopädie und Funktionelle Medizin. Ärztlich geführt, mit Zeit für das Gespräch. Termin online oder telefonisch.
 - [ ] **Hero, Überschrift:** Gesunde Jahre. In Bewegung.
-- [ ] **Hero, Satz:** Longevity, Orthopädie und Funktionelle Medizin bei Dr. med. Hildegard Muhle in Baden-Baden.
-- [ ] **Kacheln, Überschrift:** Zwei Schwerpunkte
-- [ ] **Kachel Longevity:** Risiken früh erkennen. Kraft, Schlaf und Stoffwechsel im Blick.
-- [ ] **Kachel Orthopädie:** Rücken, Gelenke und Sport. Konservativ und manuell.
-- [ ] **Sequenz 1, Longevity:** Jedes Jahr hinterlässt Spuren. Wir lesen sie früh.
-- [ ] **Sequenz 2, Orthopädie:** Beweglichkeit trägt durch jedes Alter.
-- [ ] **Sequenz 3, Beides zusammen gedacht:** Wer lange gesund leben will, muss sich bewegen können.
-- [ ] **Sequenz 4, Funktionelle Medizin:** Sie verbindet, was einzelne Befunde trennen.
-- [ ] **Leistungen, Satz:** Geordnet nach Schwerpunkt. Tippen Sie auf eine Leistung.
-- [ ] **Ärztin, Satz:** Dr. Muhle verbindet Erfahrung aus Klinik, Notarztdienst und Naturheilkunde.
-- [ ] **Ärztin, Kernqualifikation 1:** Fachärztin für Allgemeinmedizin
-- [ ] **Ärztin, Kernqualifikation 2:** Chirotherapie und Sportmedizin
-- [ ] **Ärztin, Kernqualifikation 3:** Osteopathie, Diplom der DAAO
-- [ ] **Ablauf, Überschrift:** In drei Schritten
-- [ ] **Ablauf, Gespräch:** Vorgeschichte, Befunde und Ziele. In Ruhe.
-- [ ] **Ablauf, Untersuchung:** Diagnostik nur mit klarer Fragestellung.
-- [ ] **Ablauf, Plan:** Wenige, überprüfbare Schritte. Gemeinsam festgelegt.
-- [ ] **Termin, Satz:** Online bei Doctolib, telefonisch oder über das Formular.
+- [ ] **Hero, Satz:** Privatpraxis in Baden-Baden
+- [ ] **Sequenz 1, Longevity:** Risiken früh erkennen.
+- [ ] **Sequenz 2, Orthopädie:** Beweglich bleiben, in jedem Alter.
+- [ ] **Sequenz 3, Funktionelle Medizin:** Verbinden, was einzelne Befunde trennen.
+- [ ] **Schluss, Überschrift:** Termin buchen
 
 ## Longevity (/longevity)
 
@@ -100,19 +87,23 @@ Angaben in 【…】 fehlen und müssen von der Praxis kommen.
 - [ ] **Titel in der Suche:** Leistungen | Dr. med. Hildegard Muhle, Baden-Baden
 - [ ] **Beschreibung in der Suche:** Leistungen der Privatpraxis in Baden-Baden, geordnet nach Longevity, Orthopädie und Funktioneller Medizin.
 - [ ] **Satz:** Angewendet wird, was nach Untersuchung und Gespräch begründet ist.
+- [ ] **Ablauf, Überschrift:** In drei Schritten
+- [ ] **Ablauf, Gespräch:** Vorgeschichte, Befunde und Ziele. In Ruhe.
+- [ ] **Ablauf, Untersuchung:** Diagnostik nur mit klarer Fragestellung.
+- [ ] **Ablauf, Plan:** Wenige, überprüfbare Schritte. Gemeinsam festgelegt.
 
 ### Longevity
 
 - [ ] **Prävention (auch Startseite):** Blutdruck, Stoffwechsel, Familie und Lebensstil ergeben Ihr Risikoprofil. Daraus entstehen wenige, überprüfbare Ziele.
 - [ ] **Labordiagnostik (auch Startseite):** Jeder Wert beantwortet eine Frage. Beurteilt wird er zusammen mit Beschwerden, Medikamenten und Verlauf.
-- [ ] **Hormone und Stoffwechsel (auch Startseite):** Hormone wirken in Regelkreisen, nie als Einzelwert. Behandelt wird nur bei ärztlicher Indikation.
+- [ ] **Hormone und Stoffwechsel:** Hormone wirken in Regelkreisen, nie als Einzelwert. Behandelt wird nur bei ärztlicher Indikation.
 - [ ] **Ernährungstherapie:** Eine Beratung, die zu Diagnose, Alltag und Verträglichkeit passt. Risiken und Medikamente werden vorab geprüft.
 
 ### Orthopädie
 
 - [ ] **Osteopathie (auch Startseite):** Mit den Händen werden Beweglichkeit und Gewebe beurteilt. Behandelt wird nach Untersuchung und Sicherheitsprüfung.
 - [ ] **Chirotherapie (auch Startseite):** Ärztliche manuelle Techniken für bestimmte Funktionsstörungen des Bewegungsapparats. Vorab werden Gegenanzeigen ausgeschlossen.
-- [ ] **Schmerzmedizin (auch Startseite):** Schmerz hat viele mögliche Ursachen. Sorgfältige Diagnostik und realistische Ziele stehen vor jeder Behandlung.
+- [ ] **Schmerzmedizin:** Schmerz hat viele mögliche Ursachen. Sorgfältige Diagnostik und realistische Ziele stehen vor jeder Behandlung.
 - [ ] **Akupunktur:** Feine, sterile Nadeln als ergänzender Baustein. Sie folgt auf die Diagnostik und ersetzt sie nicht.
 - [ ] **Sportmedizin:** Belastbarkeit, Regeneration und Training werden gemeinsam betrachtet. Die Rückkehr richtet sich nach dem Befund.
 - [ ] **Neuraltherapie:** Örtliche Betäubungsmittel werden gezielt injiziert. Allergien, Medikamente und Blutungsrisiken werden zuvor geklärt.
@@ -133,6 +124,10 @@ Angaben in 【…】 fehlen und müssen von der Praxis kommen.
 - [ ] **Beschreibung in der Suche:** Dr. med. Hildegard Muhle, Fachärztin für Allgemeinmedizin in Baden-Baden: Werdegang und Qualifikationen.
 - [ ] **Satz:** Fachärztin für Allgemeinmedizin in Baden-Baden.
 - [ ] **Haltung:** Manchmal sind alle Befunde unauffällig, und der Mensch ist trotzdem nicht gesund. Dafür braucht es mehr Systematik und mehr Zeit.
+- [ ] **Kernqualifikation 1:** Fachärztin für Allgemeinmedizin
+- [ ] **Kernqualifikation 2:** Chirotherapie und Sportmedizin
+- [ ] **Kernqualifikation 3:** Osteopathie, Diplom der DAAO
+- [ ] **Erfahrung:** Dr. Muhle verbindet Erfahrung aus Klinik, Notarztdienst und Naturheilkunde.
 - [ ] **Qualifikation, Facharzt:** Fachärztin für Allgemeinmedizin
 - [ ] **Qualifikation, Zusatzbezeichnungen:** Naturheilverfahren, Homöopathie, Akupunktur, Sportmedizin, Chirotherapie
 - [ ] **Qualifikation, Osteopathie:** Diplom der DAAO, auch Kinderosteopathie
@@ -166,6 +161,7 @@ Angaben in 【…】 fehlen und müssen von der Praxis kommen.
 - [ ] **Titel in der Suche:** Kontakt und Termin | Dr. med. Hildegard Muhle
 - [ ] **Beschreibung in der Suche:** Privatpraxis Dr. med. Hildegard Muhle, Ludwig-Wilhelm-Platz 7, 76530 Baden-Baden. Termin online, telefonisch oder per Formular.
 - [ ] **Satz:** Mitten in Baden-Baden, am Ludwig-Wilhelm-Platz.
+- [ ] **Termin, Satz (alle Seiten):** Online bei Doctolib, telefonisch oder über das Formular.
 - [ ] **Sprechzeiten:** Montag bis Freitag, 09:00–17:00. Termine nach Vereinbarung
 - [ ] **Bus:** Haltestelle Augustaplatz, wenige Gehminuten
 - [ ] **Barrierefreiheit:** 【Zugang, Stockwerk, Aufzug】 ⟵ **Angabe fehlt**

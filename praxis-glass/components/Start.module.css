@@ -1,0 +1,96 @@
+/* Startseite. Grundform: ruhig und vollständig (ohne JavaScript, bei reduzierter Bewegung).
+   Die Scroll-Fassung steht unten in der Media Query. */
+.rand{width:100%;padding-inline:clamp(1rem,4.4vw,5rem)}
+.riesig{--gr:min(13.2vw,23svh,11.5rem);font-size:var(--gr);line-height:.92;letter-spacing:-.055em;font-weight:600;text-wrap:balance}
+.riesig span{display:block}
+/* So groß, dass das längste Wort (--n Zeichen) die Breite füllt */
+.riesig[style]{--f:.545;--gr:min(calc((100vw - 2*clamp(1rem,4.4vw,5rem))/(var(--n)*var(--f))),20vw,21svh,11.5rem)}
+:lang(uk) .riesig[style],:lang(ru) .riesig[style]{--f:.64}
+:lang(zh-Hans) .riesig[style]{--f:1}
+.satz{font-size:clamp(1.1875rem,1rem + .9vw,1.75rem);line-height:1.3;letter-spacing:-.018em}
+.gold{display:block;width:clamp(4rem,12vw,11rem);height:1px;background:var(--gold-hell)}
+:lang(uk) .riesig,:lang(ru) .riesig{--gr:min(10.6vw,20svh,9rem);letter-spacing:-.045em}
+:lang(fr) .riesig{--gr:min(12vw,21svh,10rem)}
+:lang(zh-Hans) .riesig{--gr:min(12.5vw,20svh,9.500rem);letter-spacing:-.03em;line-height:1.08}
+
+/* Abdunkelung: oben für die Leiste, unten für den Text, Kanten laufen in den Grund */
+.leinwand::after,.kapitelFilm::after,.hinten>div::after,.schlussFilm::after{content:"";position:absolute;inset:0;pointer-events:none}
+.leinwand::after{background:linear-gradient(rgba(7,9,12,.5),rgba(7,9,12,.22) 20%,rgba(7,9,12,.64) 35%,rgba(7,9,12,.66) 60%,rgba(7,9,12,.8))}
+.kapitelFilm::after{background:linear-gradient(rgba(7,9,12,.5),rgba(7,9,12,.3) 16%,rgba(7,9,12,.44) 34%,rgba(7,9,12,.52) 48%,rgba(7,9,12,.6) 66%,rgba(7,9,12,.8) 88%,var(--grund))}
+.hinten>div::after{background:rgba(7,9,12,.55)}
+.schlussFilm::after{background:linear-gradient(var(--grund),rgba(7,9,12,.3) 24%,rgba(7,9,12,.66) 50%,rgba(7,9,12,.76) 84%,var(--grund))}
+
+/* a + b */
+.auftakt{position:relative}
+.auftakt .buehne{position:relative;display:grid}
+.leinwand{position:relative;grid-area:1/1;height:100svh;overflow:hidden}
+.titel{position:relative;grid-area:1/1;display:grid;gap:clamp(1.125rem,2.4svh,1.75rem);align-content:end;justify-items:start;padding-bottom:max(2.25rem,6svh)}
+.rahmen{grid-area:2/1;margin:var(--s6) clamp(1rem,4.4vw,5rem);padding:var(--s4);border-radius:var(--r-gross)}
+.schild{display:grid;gap:.375rem;align-content:center}
+.schild h2{font-size:clamp(1.5rem,1.1rem + 1.6vw,2.5rem);letter-spacing:-.036em;line-height:1.05}
+.schild p{color:var(--tinte-2);line-height:1.35}
+
+/* c */
+.sequenz{position:relative}
+/* Weicher Eintritt: wandert mit dem Scrollen hinaus */
+.sequenz::before{content:"";position:absolute;z-index:3;inset:0 0 auto;height:34svh;background:linear-gradient(var(--grund),transparent);pointer-events:none}
+.kapitel{position:relative;display:grid;align-items:end;min-height:100svh}
+.kapitelFilm{position:absolute;inset:0;overflow:hidden}
+.zoom{position:absolute;inset:0}
+.kapitelText{position:relative;display:grid;gap:clamp(1rem,2.2svh,1.5rem);justify-items:start;padding:7rem clamp(1rem,4.4vw,5rem) max(4.5rem,9svh)}
+.mehr{display:inline-flex;align-items:center;min-height:3.25rem;padding:.75rem 1.625rem;border-radius:var(--r-voll);font-weight:600}
+.weg{display:none}
+
+/* d */
+.kachelOrt{position:relative;padding-block:clamp(7rem,20svh,13rem) clamp(7rem,24svh,14rem);isolation:isolate;background:var(--grund)}
+.hinten{position:absolute;inset:0;z-index:-1;-webkit-mask-image:linear-gradient(transparent,#000 14svh,#000 calc(100% - 14svh),transparent);mask-image:linear-gradient(transparent,#000 14svh,#000 calc(100% - 14svh),transparent)}
+.hinten>div{position:sticky;top:0;height:100lvh;max-height:100%;overflow:hidden}
+.kacheln{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.75rem,1.4vw,1.5rem);margin-top:clamp(2.5rem,7svh,5rem)}
+.kachel{display:flex;align-items:end;min-height:clamp(11rem,27svh,20rem);padding:clamp(1rem,2vw,2.25rem);border-radius:clamp(1.5rem,2.4vw,2.5rem);font-size:clamp(1.0625rem,.62rem + 1.9vw,2.375rem);font-weight:600;letter-spacing:-.034em;line-height:1.08}
+.kachel>span{min-width:0;overflow-wrap:break-word;hyphens:auto}
+@media (min-width:56rem){.kacheln{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:23rem){.kachel{font-size:1.0625rem;padding:1rem}}
+
+/* e */
+.schluss{position:relative;display:grid;align-items:end;min-height:100svh;overflow:clip}
+.schlussFilm{position:absolute;inset:0;overflow:hidden}
+.schlussText{position:relative;display:grid;gap:clamp(1.25rem,3svh,2.25rem);padding-block:8rem max(3rem,10svh)}
+.knoepfe{display:flex;flex-wrap:wrap;gap:.75rem}
+
+@media (scripting:enabled) and (prefers-reduced-motion:no-preference){
+  .auftakt{--s:.68;--u:2.75rem;--rahmen:.625rem;--fuss:6.5rem;--k:calc(1 - (1 - var(--s))*var(--q,0));height:240svh}
+  .buehne,.auftakt .buehne{position:sticky;top:0;display:block;height:100svh;overflow:clip}
+  .leinwand{position:absolute;inset:0;height:auto;z-index:1;transform:translateY(calc(var(--u)*-1*var(--q,0))) scale(var(--k));border-radius:calc(var(--q,0)*1.75rem/var(--k));will-change:transform}
+  .titel{position:absolute;inset:0;z-index:2;opacity:var(--o,1);transform:translateY(calc(var(--y,0)*1px))}
+  .titel[data-weg]{pointer-events:none}
+  .rahmen{position:absolute;margin:0;padding:0;z-index:0;left:calc(50% - 50vw*var(--s) - var(--rahmen));width:calc(100vw*var(--s) + 2*var(--rahmen));
+    top:calc(50% - 50svh*var(--s) - var(--u) - var(--rahmen));height:calc(100svh*var(--s) + var(--rahmen) + var(--fuss));border-radius:2.375rem;
+    transform-origin:50% calc(var(--rahmen) + 50svh*var(--s));transform:translateY(calc(var(--u)*(1 - var(--q,0)))) scale(calc(var(--k)/var(--s)));opacity:min(1,var(--q,0)*12)}
+  .schild{position:absolute!important;inset:auto clamp(1.125rem,2.2vw,2rem) 0;height:var(--fuss);opacity:var(--c,0)}
+
+  .sequenz{height:460svh}
+  .sequenz .kapitel{display:contents}
+  .kapitelFilm{opacity:var(--o);will-change:opacity}
+  .zoom{transform:scale(var(--z));will-change:transform}
+  .kapitelText{position:absolute;inset:auto 0 0;z-index:2;opacity:var(--o);transform:translateY(calc(var(--y)*1px))}
+  .kapitelText[data-weg]{pointer-events:none}
+  .weg{display:block;position:absolute;z-index:3;left:clamp(1rem,4.4vw,5rem);right:max(6.5rem,7.5vw);bottom:max(2rem,4.5svh);height:1px;background:rgba(255,255,255,.22)}
+  .weg i{display:block;height:100%;background:var(--gold-hell);transform-origin:0 0}
+
+  .kacheln li{transform:translateY(calc(var(--v,0)*3rem))}
+  .kacheln li:nth-child(even){transform:translateY(calc(var(--v,0)*9rem))}
+  .schlussFilm>div{transform:scale(var(--z,1))}
+  .schlussText>h2{transform:translateY(calc(var(--y,0)*1px))}
+}
+@media (scripting:enabled) and (prefers-reduced-motion:no-preference) and (min-width:56rem){
+  .kacheln li:nth-child(even){transform:translateY(calc(var(--v,0)*3rem))}
+  .kacheln li:nth-child(3n+2){transform:translateY(calc(var(--v,0)*8rem))}
+  .kacheln li:nth-child(3n){transform:translateY(calc(var(--v,0)*13rem))}
+}
+@media (scripting:enabled) and (prefers-reduced-motion:no-preference) and (max-width:48rem){.sequenz{height:380svh}.auftakt{height:210svh}}
+@media (scripting:enabled) and (prefers-reduced-motion:no-preference) and (max-aspect-ratio:4/5){.auftakt{--s:.72;--u:1.25rem;--rahmen:.5rem}.schild h2{font-size:min(1.375rem,5.1vw);white-space:nowrap}}
+/* Hochformat: Der Text steht tiefer, darüber darf das Bild heller bleiben */
+@media (max-aspect-ratio:4/5){
+  .leinwand::after{background:linear-gradient(rgba(7,9,12,.42),rgba(7,9,12,.1) 20%,rgba(7,9,12,.16) 46%,rgba(7,9,12,.6) 64%,rgba(7,9,12,.8))}
+  .kapitelFilm::after{background:linear-gradient(rgba(7,9,12,.42),rgba(7,9,12,.16) 18%,rgba(7,9,12,.2) 44%,rgba(7,9,12,.6) 62%,rgba(7,9,12,.8) 88%,var(--grund))}
+}

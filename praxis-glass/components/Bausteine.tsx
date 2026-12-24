@@ -1,12 +1,12 @@
-import Image, { type StaticImageData } from 'next/image';
 import Link from 'next/link';
 import type { CSSProperties, ReactNode } from 'react';
-import stadt from '@/public/bilder/stadt.jpg';
+import type { FilmName } from '@/lib/film';
 import { pfad, type Sprache } from '@/lib/i18n';
 import { PRAXIS } from '@/lib/praxis';
 import { formularAktiv } from '@/lib/versand';
 import type { Texte } from '@/texte/typ';
 import { Ankommen } from './Bewegung';
+import { Film } from './Film';
 import { Formular } from './Formular';
 import { Glas, Reflex, glasKlasse } from './Glas';
 import { TerminKnopf } from './Knopf';
@@ -15,10 +15,10 @@ import s from './Bausteine.module.css';
 
 export type Punkt = { titel: string; text: string };
 
-export function Seitenkopf({ titel, satz, bild, lage, children }: { titel: string; satz?: string; bild?: StaticImageData; lage?: string; children?: ReactNode }) {
+export function Seitenkopf({ titel, satz, film, children }: { titel: string; satz?: string; film?: FilmName; children?: ReactNode }) {
   return (
-    <section className={`${s.seitenkopf} ${bild ? '' : s.schmal}`}>
-      {bild && <div className={s.bild}><Image src={bild} alt="" fill sizes="(max-aspect-ratio: 4/5) 75vh, 100vw" preload fetchPriority="high" quality={60} style={{ objectPosition: lage }} /></div>}
+    <section className={`${s.seitenkopf} ${film ? '' : s.schmal}`}>
+      {film && <div className={s.bild}><Film name={film} zuerst /></div>}
       <div className={`${s.kopfInhalt} huelle`}>
         <Glas stufe="mittel" linse className={s.kopfPlatte}><h1>{titel}</h1>{satz && <p>{satz}</p>}{children && <div>{children}</div>}</Glas>
       </div>
@@ -60,21 +60,6 @@ export function Schritte({ schritte }: { schritte: Punkt[] }) {
   );
 }
 
-export function GrosseKacheln({ kacheln }: { kacheln: { titel: string; satz: string; href: string; bild: StaticImageData; mehr: string; lage?: string }[] }) {
-  return (
-    <div className={s.paar}>
-      {kacheln.map((k, i) => (
-        <Ankommen key={k.href} stufe={i}>
-          <Link href={k.href} className={s.gross}>
-            <span><Image src={k.bild} alt="" fill sizes="(min-width: 48rem) 600px, 100vw" style={{ objectPosition: k.lage }} /></span>
-            <Glas stufe="klar" linse className={s.schild}><h3>{k.titel}</h3><p>{k.satz}</p><span className="link" style={{ justifySelf: 'start' }}>{k.mehr}</span></Glas>
-          </Link>
-        </Ankommen>
-      ))}
-    </div>
-  );
-}
-
 /** Porträt: Datei public/bilder/portrait.jpg ablegen und hier einbinden (BILDER.md). */
 export function Portrait({ text }: { text: string }) {
   return <Glas stufe="klar" className={s.portrait} role="img" aria-label={`${PRAXIS.name}: ${text}`}><div><Zeichen groesse={64} /><p>{text}<br /><code>portrait.jpg</code></p></div></Glas>;
@@ -86,9 +71,9 @@ export function Termin({ lang, t, mitFormular }: { lang: Sprache; t: Texte; mitF
   const k = t.kontakt;
   return (
     <section className={`${s.terminOrt} abschnitt`} id="termin" aria-labelledby="termin-t">
-      <div className={s.terminBild}><Image src={stadt} alt="" fill sizes="(max-aspect-ratio: 4/5) 75vh, 100vw" quality={60} /></div>
+      <div className={s.terminBild}><Film name="gold" /></div>
       <div className="huelle"><div className={s.termin} data-paar={mitFormular ? '' : undefined}>
-        <Glas stufe="dicht" className={s.terminPlatte}>
+        <Glas stufe="mittel" linse className={s.terminPlatte}>
           <div className={s.buchen}>
           <h2 id="termin-t">{t.start.termin.titel}</h2>
           <p className="gross">{t.start.termin.satz}</p>

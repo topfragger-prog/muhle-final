@@ -1,64 +1,44 @@
 import type { ReactNode } from 'react';
 import Link from 'next/link';
-import type { StaticImageData } from 'next/image';
-import flugBild from '@/public/bilder/flug.jpg';
-import funktionellBild from '@/public/bilder/funktionell.jpg';
-import longevityBild from '@/public/bilder/longevity.jpg';
-import orthopaedieBild from '@/public/bilder/orthopaedie.jpg';
-import stadtBild from '@/public/bilder/stadt.jpg';
-import zusammenBild from '@/public/bilder/zusammen.jpg';
+import type { FilmName } from '@/lib/film';
 import { GRUPPEN, GRUPPEN_SEITE, LEISTUNGEN, type Gruppe } from '@/lib/leistungen';
 import { pfad, type Seite, type Sprache } from '@/lib/i18n';
 import { PRAXIS } from '@/lib/praxis';
 import { DATENSCHUTZ, IMPRESSUM, type Block } from '@/texte/recht';
 import type { Texte } from '@/texte/typ';
-import { Abschnitt, Aerztin, Formulare, GrosseKacheln, Hinweis, Kern, Klassen, Portrait, Saetze, Schritte, Seitenkopf, Termin, Zeilen, Zwei } from './Bausteine';
+import { Abschnitt, Aerztin, Formulare, Hinweis, Kern, Klassen, Portrait, Saetze, Schritte, Seitenkopf, Termin, Zeilen, Zwei } from './Bausteine';
 import { Faq } from './Faq';
-import { Glas } from './Glas';
-import { Hero } from './Hero';
-import { KnopfLink, TerminKnopf } from './Knopf';
+import { Glas, Reflex } from './Glas';
+import { TerminKnopf, knopfKlasse } from './Knopf';
 import { Leistungen, type KachelGruppe } from './Leistungen';
-import { Sequenz } from './Sequenz';
+import { Auftakt, Kacheln, Schluss, Sequenz } from './Start';
 import s from './Bausteine.module.css';
 
 type P = { lang: Sprache; t: Texte };
 const FORMULARE = ['antrag-tauglichkeitszeugnis.pdf', 'mental-health-fragebogen-flugmedizin.pdf', 'anleitung-augenaerztlicher-untersuchungsbericht.pdf'];
-const BILD: Record<Gruppe, StaticImageData> = { longevity: longevityBild, orthopaedie: orthopaedieBild, funktionell: funktionellBild };
 
-function gruppen({ lang, t }: P, auswahl: readonly Gruppe[] = GRUPPEN, nurStart = false): KachelGruppe[] {
+function gruppen({ lang, t }: P, auswahl: readonly Gruppe[] = GRUPPEN): KachelGruppe[] {
   return auswahl.map((g) => ({
     id: `leistungen-${g}`, titel: t.nav[g], href: pfad(lang, GRUPPEN_SEITE[g]),
-    kacheln: LEISTUNGEN.filter((l) => l.gruppe === g && (!nurStart || l.start)).map((l) => ({ id: l.id, ...t.leistungen.liste[l.id] })),
+    kacheln: LEISTUNGEN.filter((l) => l.gruppe === g).map((l) => ({ id: l.id, ...t.leistungen.liste[l.id] })),
   }));
 }
 const Buchen = ({ t }: { t: Texte }) => <TerminKnopf text={t.allgemein.terminOnline} neuerTab={t.allgemein.neuerTab} />;
 
+/** Nur Blickfang. Alles zum Lesen steht auf den Unterseiten. */
 function Start({ lang, t }: P) {
-  const x = t.start, k = x.kacheln, bilder = [longevityBild, orthopaedieBild, zusammenBild, funktionellBild];
+  const x = t.start, a = t.allgemein;
   return (
     <>
-      <Hero titel={x.hero.titel} satz={x.hero.satz} pause={t.allgemein.pause} abspielen={t.allgemein.abspielen}>
-        <TerminKnopf text={t.allgemein.termin} neuerTab={t.allgemein.neuerTab} />
-        <KnopfLink href="#schwerpunkte" innen>{t.allgemein.mehr}</KnopfLink>
-      </Hero>
-      <Abschnitt id="schwerpunkte" titel={k.titel}>
-        <GrosseKacheln kacheln={[
-          { ...k.longevity, href: pfad(lang, 'longevity'), bild: longevityBild, mehr: t.allgemein.mehr, lage: '50% 50%' },
-          { ...k.orthopaedie, href: pfad(lang, 'orthopaedie'), bild: orthopaedieBild, mehr: t.allgemein.mehr, lage: '50% 50%' },
-        ]} />
-      </Abschnitt>
-      <Sequenz titel={x.sequenz.titel} kapitel={x.sequenz.kapitel.map((c, i) => ({ ...c, bild: bilder[i] }))} />
-      <Abschnitt id="leistungen" titel={x.leistungen.titel} satz={x.leistungen.satz}>
-        <Leistungen gruppen={gruppen({ lang, t }, GRUPPEN, true)} linkText={t.allgemein.zurSeite} />
-        <p style={{ marginTop: 'var(--s4)' }}><KnopfLink href={pfad(lang, 'leistungen')}>{t.allgemein.alle}</KnopfLink></p>
-      </Abschnitt>
-      <section className="abschnitt huelle" aria-labelledby="aerztin">
-        <Aerztin links={<Portrait text={t.allgemein.portraitPlatzhalter} />} rechts={
-          <><h2 id="aerztin">{x.aerztin.titel}</h2><p className="gross" style={{ marginTop: 'var(--s3)' }}>{x.aerztin.satz}</p><Kern punkte={t.ueber.kern} />
-            <KnopfLink href={pfad(lang, 'ueber-mich')}>{t.nav.ueber}</KnopfLink></>} />
-      </section>
-      <Abschnitt id="ablauf" titel={x.ablauf.titel}><Schritte schritte={x.ablauf.schritte} /></Abschnitt>
-      <Termin lang={lang} t={t} mitFormular />
+      <Auftakt titel={x.hero} satz={a.privatpraxis} name={PRAXIS.name} fach={t.ueber.satz.replace(/[.。]$/, '')}>
+        <TerminKnopf text={a.termin} neuerTab={a.neuerTab} innen={false} />
+      </Auftakt>
+      <Sequenz titel={x.sequenz.titel} mehr={a.mehr} kapitel={x.sequenz.kapitel.map((k, i) => ({ ...k, film: GRUPPEN[i] as FilmName, href: pfad(lang, GRUPPEN_SEITE[GRUPPEN[i]]) }))} />
+      <Kacheln titel={a.leistungen} kacheln={LEISTUNGEN.filter((l) => l.start).map((l) => ({ titel: t.leistungen.liste[l.id].titel, href: pfad(lang, 'leistungen', `#leistungen-${l.gruppe}`) }))} />
+      <Schluss titel={x.buchen}>
+        <TerminKnopf text="Doctolib" neuerTab={a.neuerTab} innen={false} />
+        <a className={knopfKlasse({})} data-glas="" href={PRAXIS.telHref}><Reflex /><span>{PRAXIS.tel}</span></a>
+      </Schluss>
     </>
   );
 }
@@ -67,7 +47,7 @@ function Schwerpunkt({ lang, t, g }: P & { g: Gruppe }) {
   const x = t.schwerpunkt[g], a = t.allgemein;
   return (
     <>
-      <Seitenkopf titel={x.titel} satz={x.satz} bild={BILD[g]}><Buchen t={t} /></Seitenkopf>
+      <Seitenkopf titel={x.titel} satz={x.satz} film={g}><Buchen t={t} /></Seitenkopf>
       <Zwei id="fuer-wen" titel={a.fuerWen}><Saetze saetze={x.fuerWen} /></Zwei>
       <Zwei id="ansatz" titel={a.ansatz}><Zeilen punkte={x.ansatz} /></Zwei>
       <Abschnitt id="ablauf" titel={a.ablauf}><Schritte schritte={x.ablauf} /></Abschnitt>
@@ -82,8 +62,9 @@ function LeistungenSeite({ lang, t }: P) {
   const l = t.leistungen;
   return (
     <>
-      <Seitenkopf titel={l.titel} satz={l.satz} bild={zusammenBild} />
+      <Seitenkopf titel={l.titel} satz={l.satz} film="wasser" />
       <section className="abschnitt huelle" aria-label={l.titel}><Leistungen voll ebene={2} gruppen={gruppen({ lang, t })} linkText={t.allgemein.zurSeite} /></section>
+      <Abschnitt id="ablauf" titel={t.start.ablauf.titel}><Schritte schritte={t.start.ablauf.schritte} /></Abschnitt>
       <Zwei id="flug" titel={l.flugTitel}>
         <Glas className={s.zeilen}><ul><li><h3>{t.flug.titel}</h3><p>{t.flug.satz}</p><p><Link className="link" href={pfad(lang, 'flugmedizin')}>{t.allgemein.mehr}<span className="nur-vorlesen">: {t.flug.titel}</span></Link></p></li></ul></Glas>
       </Zwei>
@@ -98,7 +79,7 @@ function Ueber({ lang, t }: P) {
     <>
       <Seitenkopf titel={u.titel} satz={u.satz} />
       <section className="abschnitt huelle" aria-labelledby="haltung">
-        <Aerztin links={<Portrait text={t.allgemein.portraitPlatzhalter} />} rechts={<><h2 id="haltung">{u.haltungTitel}</h2><p className="gross" style={{ marginTop: 'var(--s3)' }}>{u.haltung}</p></>} />
+        <Aerztin links={<Portrait text={t.allgemein.portraitPlatzhalter} />} rechts={<><h2 id="haltung">{u.haltungTitel}</h2><p className="gross" style={{ marginTop: 'var(--s3)' }}>{u.haltung}</p><Kern punkte={u.kern} /><p className="leise">{t.start.aerztin.satz}</p></>} />
       </section>
       <Zwei id="qualifikationen" titel={u.qualiTitel}><Zeilen punkte={u.quali} /></Zwei>
       <Zwei id="werdegang" titel={u.wegTitel}><Zeilen weg punkte={u.weg} /></Zwei>
@@ -111,7 +92,7 @@ function Flug({ lang, t }: P) {
   const f = t.flug;
   return (
     <>
-      <Seitenkopf titel={f.titel} satz={f.satz} bild={flugBild} lage="70% 50%"><Buchen t={t} /></Seitenkopf>
+      <Seitenkopf titel={f.titel} satz={f.satz} film="flug"><Buchen t={t} /></Seitenkopf>
       <Zwei id="klassen" titel={f.klassenTitel}><Klassen klassen={f.klassen} /><Hinweis>{f.anerkennung}</Hinweis></Zwei>
       <Zwei id="anlass" titel={f.anlassTitel}><Zeilen weg punkte={f.anlass} /></Zwei>
       <Abschnitt id="ablauf" titel={t.allgemein.ablauf}><Schritte schritte={f.ablauf} /></Abschnitt>

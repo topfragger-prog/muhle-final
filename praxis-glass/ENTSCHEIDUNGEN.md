@@ -30,13 +30,18 @@ Getroffen ohne Zwischenfreigaben, wie beauftragt. `praxis-final/` wurde nicht ve
 | # | Entscheidung | Warum | Alternative |
 |---|---|---|---|
 | G1 | Logo A „Gemeinsamer Stab“: H und M teilen sich einen goldenen Stamm. B „Stab und Bahn“ liegt bei | A bleibt auch bei 26 px lesbar | `public/logo/logo-b.svg` |
-| G2 | Eigene 3D-Bilder aus Glas und Gold, für jeden Schwerpunkt eine Form | Kein Material im Auftrag, keine Stock-Ärzte. Passt zum Glas | Eigene Fotos, siehe `BILDER.md` |
+| G2 | Dunkle, einheitlich abgestimmte Pexels-Videos auf der ganzen Website statt heller 3D-Bilder | Auftrag. Glas mit 4 bis 30 % Weiß trägt nur helle Schrift, darum sind auch die Unterseiten dunkel | – |
 | G3 | Glas auf Glas ohne eigene Unschärfe | Weniger Rechenlast, sonst ruckelt es auf älteren Geräten | – |
 | G4 | Lichtbrechung am Rand nur in Chromium mit Maus | Safari kann es nicht. Das Grundglas ist überall gleich | – |
-| G5 | Fester heller Hintergrund mit weichen Ringen | Glas braucht etwas, das durchscheint | – |
+| G5 | Fester Hintergrund aus dunklem Wasser | Hinter jedem Glas liegt ein Bild | – |
 | G6 | Einblendungen bewegen nur, sie blenden nie von unsichtbar ein | Text bleibt ohne JavaScript und bei Fehlern lesbar | – |
-| G7 | Sequenz ohne JavaScript, bei reduzierter Bewegung und in älteren Browsern als ruhige Übersicht mit vier Bildern | Kein Inhalt geht verloren | – |
-| G8 | Am Handy liegt der Pause-Knopf unter der Hero-Platte links, die Chatkugel rechts | Nichts überdeckt sich | – |
+| G7 | Startseite ohne JavaScript und bei reduzierter Bewegung: dieselben Szenen untereinander mit Standbildern | Kein Inhalt geht verloren | – |
+| G8 | Ein Pause-Knopf für alle Filme in der Kopfleiste | Bewegte Bilder müssen anhaltbar sein, auf dem Film selbst stört nichts | – |
+| G9 | Glas: Weiß 0.04 / 0.10 / 0.30, Unschärfe 6 / 12 / 22 px wie beauftragt. Zusätzlich dunkelt ein Filter das Bild hinter dem Glas ab (`--hell`) | 4,5:1 ohne weiße Füllung | – |
+| G10 | Schrumpft das Video, stehen Name und „Fachärztin für Allgemeinmedizin“ in der Glasfläche | Zeigt sofort, wer behandelt, und ordnet „Orthopädie“ ein | – |
+| G11 | Sechs Kacheln, je zwei pro Schwerpunkt, ohne Text | Groß und ruhig. Alle 17 stehen auf „Leistungen“ | `start` in `lib/leistungen.ts` |
+| G12 | Höchstens 4 Wörter je Überschrift und 8 je Satz, wird in allen Sprachen automatisch geprüft (`knapp`) | Auftrag | – |
+| G13 | Von der alten Startseite umgezogen: Ablauf nach „Leistungen“, Kernqualifikationen und Erfahrung nach „Über mich“, Formular steht auf „Kontakt“ | Auftrag. Entfallen sind nur Kurzsätze, die auf den Unterseiten ausführlicher stehen | – |
 
 ## Funktionen
 

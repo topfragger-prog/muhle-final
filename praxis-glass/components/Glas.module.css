@@ -1,0 +1,45 @@
+/* Das Material. Eine Stelle für alle Glasflächen. */
+.glas{
+  --blur:18px; --weiss:.42; --satt:1.7;
+  position:relative; border-radius:var(--r);
+  background:linear-gradient(155deg,rgba(255,255,255,calc(var(--weiss) + .16)),rgba(255,255,255,var(--weiss)) 45%,rgba(255,255,255,calc(var(--weiss) - .06)));
+  -webkit-backdrop-filter:blur(var(--blur)) saturate(var(--satt));
+  backdrop-filter:blur(var(--blur)) saturate(var(--satt));
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,.5),
+    inset 0 1.5px 1px -.5px #fff,
+    inset 1px 0 1px -.5px rgba(255,255,255,.8),
+    inset 0 -14px 28px -18px rgba(255,255,255,.95),
+    inset 0 -1px 1px rgba(19,19,18,.05),
+    0 0 0 .5px rgba(19,19,18,.07),
+    0 2px 6px rgba(19,19,18,.04),
+    0 28px 56px -28px rgba(19,19,18,.24);
+}
+.klar{--blur:9px;--weiss:.26;--satt:1.5}
+.mittel{--blur:18px;--weiss:.46}
+.dicht{--blur:32px;--weiss:.76;--satt:1.9}
+
+/* Glas auf Glas: die äußere Platte trägt den Weichzeichner, innere Flächen sparen ihn */
+.innen{-webkit-backdrop-filter:none;backdrop-filter:none;border-radius:calc(var(--r) - .5rem);
+  background:linear-gradient(155deg,rgba(255,255,255,.62),rgba(255,255,255,.3));
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.55),inset 0 1.5px 1px -.5px #fff,0 0 0 .5px rgba(19,19,18,.06),0 8px 20px -14px rgba(19,19,18,.2)}
+
+/* Lichtreflex: wird nur per transform bewegt (Licht.tsx) */
+.reflex{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none;z-index:0}
+.reflex i{position:absolute;left:0;top:0;width:28rem;height:28rem;margin:-14rem 0 0 -14rem;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.72),rgba(255,255,255,.22) 45%,transparent);
+  transform:translate3d(18%,-12%,0);opacity:.55;will-change:transform}
+.glas>:not(.reflex){position:relative;z-index:1}
+
+/* Antippen: leichtes Nachgeben mit Feder */
+.fest{transition:transform .9s var(--feder)}
+.fest:active{transform:scale(.975);transition:transform .16s ease-out}
+
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .glas:not(.innen){background:rgba(252,252,251,.94)}
+}
+@media (prefers-reduced-transparency:reduce){
+  .glas{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:var(--flaeche);box-shadow:0 0 0 1px var(--linie)}
+  .reflex{display:none}
+}
+@media (prefers-contrast:more){.glas{background:#fff;box-shadow:0 0 0 1.5px var(--tinte)}}
